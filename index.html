@@ -14199,7 +14199,8 @@ window.__ART4={"bg_tablinum": "data:image/webp;base64,UklGRopbAQBXRUJQVlA4IH5bAQ
  function atrium(){var art='<div class="artban" data-cue="room-enter" style="position:relative"><img src="'+A4('bg_atrium')+'" alt="The atrium of a Roman house, with a table and lamp"></div>';if(window.__atriumView)return window.__atriumView(art);return art+'<div class="panel"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Atrium</h2><p style="margin:0 0 .5em;max-width:72ch">In the atrium a Roman <i>patrōnus</i> received his <i>clientēs</i> each morning. Here a student who wants help with a checkpoint will find a patron among the class, a strong student will be invited to offer service, and the teacher will be able to pair students. Patrons earn Līberālitās when their client passes; clients earn Cōnstantia for seeing it through.</p><p class="note" style="margin:0"><span class="chip">Opening soon</span> The Atrium needs the whole class signed in together, which your developer is preparing.</p></div>'}
  function lararium(){var a=S.av,t=a&&a.patron;return '<div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div class="dmtut">'+(window.__tutelaHtml?window.__tutelaHtml():'')+'</div><div style="flex:1 1 240px"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Larārium</h2><p style="margin:0 0 .4em;max-width:68ch">Every Roman house kept a small shrine, the <i>larārium</i>, for the Lares who guarded the household, the Penates of the storeroom, and the family’s Genius. Here stands your <i>tutēla</i>'+(t?', <b>'+esc(t)+'</b>':'')+'.</p>'+(a&&a.done?'<button class="btn sm ghost" data-act="dm-tutela">Choose your tutēla</button>':'<button class="btn sm" data-act="open-avatar">Choose your calling first</button>')+'</div></div>'}
  screenDomus=function(){var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Domus</h1><p class="note" style="max-width:70ch;margin:0 0 .5em">Your Roman house. The Tablīnum keeps your record, your worksheets, and your projects; the Ātrium '+(PUBLIC_PRACTICE?'introduces Roman patronage':'is where students help one another')+'; the Larārium holds your guardian deity.</p>'+roomTabs();
-  if(DM.room==='atrium')return h+atrium()+(PUBLIC_PRACTICE?window.__householdArca()+window.__companionCard()+
+  if(PUBLIC_PRACTICE&&DM.room==='atrium'&&V.ws==='w116')return h+window.__forumDiscussion()+'</main>';
+  if(DM.room==='atrium')return h+atrium()+(PUBLIC_PRACTICE?window.__forumDiscussionLink()+window.__householdArca()+window.__companionCard()+
    '<section aria-label="Honōrēs (Honors)"><h2>Honōrēs</h2>'+
    (window.__signatureHonors()||'<p>Choose your Persōna to discover its honors.</p>')+'</section>':'')+'</main>';
   if(DM.room==='lararium')return h+lararium()+'</main>';
@@ -17754,6 +17755,42 @@ if(PUBLIC_PRACTICE){
     }
   `;
   document.head.appendChild(style);
+})();
+
+/* The Forum uses the existing Lesson XI worksheet and its local save. */
+(function () {
+  if (!PUBLIC_PRACTICE) return;
+  var ws=wsById('w116');
+  var replyIndex=ws.items.findIndex(function(item){
+    return (item.f||[]).some(function(field){return field.id==='dq3'});
+  });
+  var samples=[
+    ['Alliances','I think alliances were the most important factor. Rome could call on communities beyond the city for soldiers. An army drawn from a wider network could recover from losses that would have overwhelmed a single city.'],
+    ['Political competition','I would emphasize competition among Roman leaders. Success in war brought prestige, so ambitious leaders had a reason to pursue victories. That might help explain why expansion kept going even after Rome had become powerful.'],
+    ['Adaptation','I think the ability to adapt mattered most. Rome faced opponents whose strengths were different from its own. The wars against Carthage make me wonder how far Rome’s success depended on learning to fight at sea.']
+  ];
+  ws.kind='Independent discussion';
+  ws.introH='Watch the video and answer the three questions. Then read the sample responses and write a reply. Your work saves on this device.';
+  // The original reply heading and instructions immediately precede dq3.
+  ws.items.splice(replyIndex-2,3,
+    {h:'Sample responses to Question 1'},
+    {p:'These examples model three positions a learner could take.'},
+    {html:'<ol>'+samples.map(function(sample){
+      return '<li><b>'+esc(sample[0])+'</b><p>'+esc(sample[1])+'</p></li>';
+    }).join('')+'</ol>'},
+    {h:'Your reply'},
+    {p:'Choose one sample. In about 20 to 50 words, add a specific example from the video or lesson, or ask a follow-up question and explain why it matters.'},
+    {t:'Which sample are you replying to?',f:[T_('dq-sample',1,'Sample number or title')]},
+    {t:'Your reply',f:[T_('dq3',3,'Your reply to the sample')]}
+  );
+  window.__forumDiscussionLink=function(){
+    return '<section class="panel"><h2>Lesson XI discussion</h2><p>Explore the rise of Rome and respond to a sample argument.</p>'+
+      '<button class="btn ghost" data-act="ws-open" data-id="w116">Open the discussion</button></section>';
+  };
+  window.__forumDiscussion=function(){
+    return '<div class="crumb"><button class="link" data-act="ws-back">← Ātrium</button></div>'+
+      '<section class="panel" aria-labelledby="forum-discussion-title"><h2 id="forum-discussion-title">'+esc(ws.title)+'</h2>'+wsView(ws,true)+'</section>';
+  };
 })();
 
 /* The review pass reuses the existing grade, wallet, and review actions. */
