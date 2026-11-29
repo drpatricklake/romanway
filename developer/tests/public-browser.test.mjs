@@ -44,6 +44,13 @@ try{
  const map=page.getByRole('img',{name:/Road from the Prologue to Byzantium/});
  assert.ok(await map.isVisible());
  assert.ok(await map.evaluate(el=>el.getBoundingClientRect().right<=document.documentElement.clientWidth));
+ const chapter=page.getByRole('combobox',{name:'Explore a chapter'});
+ await chapter.selectOption({label:'Carthage'});
+ await page.getByRole('heading',{name:'Carthage',exact:true}).waitFor();
+ assert.equal(await chapter.inputValue(),'7');
+ await page.getByRole('button',{name:'View chapter',exact:true}).click();
+ await page.locator('.stretchcard').getByRole('heading',{name:'Carthage',exact:true}).waitFor();
+ await page.getByRole('button',{name:'← Forum',exact:true}).click();
  await page.getByRole('button',{name:'Open Via (The Road)',exact:true}).click();
  await page.locator('[data-act="open-lesson"][data-l="1"]').first().click();
  await page.getByRole('button',{name:'Mark as read',exact:true}).click();
@@ -93,5 +100,5 @@ try{
   assert.equal(r.method,'GET');assert.equal(r.body,null);
   assert.ok(!r.url.includes('824619'));
  }
- console.log(`PASS Chromium Public Practice: exact answer survives reload, solo Arena input, classroom controls absent, device saving, ${requests.length} same-origin static GETs, zero response uploads or third-party requests, zero script/CSP errors.`);
+ console.log(`PASS Chromium Public Practice: mobile Via chapter navigation, exact answer survives reload, solo Arena input, classroom controls absent, device saving, ${requests.length} same-origin static GETs, zero response uploads or third-party requests, zero script/CSP errors.`);
 }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve))}

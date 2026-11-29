@@ -5,6 +5,29 @@ function lessonPartStatus(done, kind, refs, count) {
 function summarizeLessonParts(parts, total) {
   return {done:parts.filter(function(p){return typeof p==='object'?p.done:p}).length,total:total,parts:parts};
 }
+function lessonTaskButton(task,n,label,css) {
+  return '<button class="'+css+'" data-act="lesson-checklist-go" data-l="'+n+'" data-tab="'+esc(task.id)+'"'+(task.circus?' data-circus="1"':'')+
+    (task.biblioteca?' data-biblioteca="1"':'')+(task.worksheet?' data-ws="'+esc(task.worksheet)+'"':'')+'>'+esc(label)+'</button>';
+}
+function lessonRequiredItems(m) {
+  return '<ol>'+m.required.map(function(group){
+    return '<li><b>'+esc(group.title)+'</b> <span class="note">'+(group.done?'Complete':'To do')+'</span><ul>'+group.links.map(function(task){
+      return '<li>'+lessonTaskButton(task,m.n,task.label,'link')+' <span class="note">'+esc(task.detail)+'</span></li>';
+    }).join('')+'</ul></li>';
+  }).join('')+'</ol>';
+}
+function lessonContinuation() {
+  if(!S.av||!S.av.done)return null;
+  var opened=Object.keys(S.opened||{}).map(Number).filter(function(n){return n>=1&&n<=57}).sort(function(a,b){return b-a});
+  function unfinished(n){var p=lessonProgress(n);return p.done<p.total}
+  var n=opened.find(unfinished);
+  if(!n)for(var i=1;i<=57;i++){if(unfinished(i)){n=i;break}}
+  if(!n)return null;
+  var model=window.__lessonChecklist(n),next=model.next;
+  if(!next)return {model:model,label:null};
+  var reward=model.xp.find(function(item){return item.tab===next.id&&!item.done});
+  return {model:model,label:'Continue: '+next.label+(reward?', up to +'+reward.xp+' XP':'')};
+}
 (function(){
   function lessonTasks(n) {
     var previous=V.lesson,tabs;
@@ -104,10 +127,6 @@ function summarizeLessonParts(parts, total) {
     return {n:n,done:progress.done,total:progress.total,required:required,optional:optional,xp:xp,denarii:denarii,next:next};
   }
   window.__lessonChecklist=lessonTasks;
-  function action(task,n,label,css) {
-    return '<button class="'+css+'" data-act="lesson-checklist-go" data-l="'+n+'" data-tab="'+esc(task.id)+'"'+(task.circus?' data-circus="1"':'')+
-      (task.biblioteca?' data-biblioteca="1"':'')+(task.worksheet?' data-ws="'+esc(task.worksheet)+'"':'')+'>'+esc(label)+'</button>';
-  }
   ACT['lesson-checklist-go']=function(t){
     var data=t.dataset;
     if(data.ws){ACT['dm-ws']({dataset:{l:data.l}});ACT['ws-open']({dataset:{id:data.ws}});return}
@@ -124,12 +143,8 @@ function summarizeLessonParts(parts, total) {
       '<progress value="'+m.done+'" max="'+Math.max(1,m.total)+'" aria-label="Lesson completion"></progress>'+
       '<p class="note"><span title="Experience points toward rank">'+(PUBLIC_PRACTICE?'Auctōritās (XP) · ':'')+'</span>'+earned+' XP earned · '+left+' XP available'+(m.denarii?' · '+m.denarii.earned+' denarii credited · '+m.denarii.remaining+' denarii available'+(m.denarii.pending?' · '+m.denarii.pending+' denarii pending':''):'')+'</p>'+
       (m.denarii&&m.denarii.gate?'<p class="note">Gate bonus · '+m.denarii.gate.reward+' denarii '+(m.denarii.gate.earned?'credited':m.denarii.gate.pending?'pending':'available')+'</p>':'')+
-      '<details open><summary>Required activities</summary><ol>'+m.required.map(function(g){
-        return '<li><b>'+esc(g.title)+'</b> <span class="note">'+(g.done?'Complete':'To do')+'</span><ul>'+g.links.map(function(l){
-          return '<li>'+action(l,m.n,l.label,'link')+' <span class="note">'+esc(l.detail)+'</span></li>';
-        }).join('')+'</ul></li>';
-      }).join('')+'</ol></details>'+
-      (m.optional.length?'<details><summary>Optional for lesson completion</summary><ul>'+m.optional.map(function(l){return '<li>'+action(l,m.n,l.label,'link')+'</li>'}).join('')+'</ul></details>':'')+
+      '<details open><summary>Required activities</summary>'+lessonRequiredItems(m)+'</details>'+
+      (m.optional.length?'<details><summary>Optional for lesson completion</summary><ul>'+m.optional.map(function(l){return '<li>'+lessonTaskButton(l,m.n,l.label,'link')+'</li>'}).join('')+'</ul></details>':'')+
       '<details><summary>XP by activity</summary><ul>'+m.xp.map(function(i){
         return '<li>'+esc(i.name)+' · '+i.xp+' XP '+(i.done?'earned':'available')+'</li>';
       }).join('')+'</ul></details></section>';
@@ -158,16 +173,12 @@ function summarizeLessonParts(parts, total) {
         return main+setup[0];
       });
     }
-    var open=Object.keys(S.opened||{}).map(Number).filter(function(n){return n>=1&&n<=57}).sort(function(a,b){return b-a});
-    var n=open.find(function(n){var p=lessonProgress(n);return p.done<p.total});
-    if(!n)for(var i=1;i<=57;i++){var p=lessonProgress(i);if(p.done<p.total){n=i;break}}
-    if(!n)return html;
-    var m=lessonTasks(n),t=m.next;
-    if(!t)return html;
-    var reward=m.xp.find(function(i){return i.tab===t.id&&!i.done});
-    var button='Continue: '+t.label+(reward?', up to +'+reward.xp+' XP':'');
+    if(PUBLIC_PRACTICE)return secondaryHomeButtons(html);
+    var next=lessonContinuation();
+    if(!next||!next.model.next)return html;
+    var m=next.model;
     html=secondaryHomeButtons(html);
-    return html.replace(/(<main\b[^>]*>)/,'$1<section class="panel lc lc-next" aria-label="Continue your lesson"><p>Lesson '+ROMAN[n-1]+' · '+m.done+' of '+m.total+' required parts complete</p>'+action(t,n,button,'btn')+'</section>');
+    return html.replace(/(<main\b[^>]*>)/,'$1<section class="panel lc lc-next" aria-label="Continue your lesson"><p>Lesson '+ROMAN[m.n-1]+' · '+m.done+' of '+m.total+' required parts complete</p>'+lessonTaskButton(m.next,m.n,next.label,'btn')+'</section>');
   };
   var styles=document.createElement('style');
   styles.textContent='.lc{margin:.6rem 0}.lc h2,.lc p{margin:.25rem 0}.lc progress{width:min(100%,22rem);accent-color:var(--acc,#846020)}.lc details{margin:.35rem 0}.lc summary{cursor:pointer}.lc li{margin:.2rem 0}.lc .link{text-align:left}.lc-next .btn{margin-top:.3rem}';

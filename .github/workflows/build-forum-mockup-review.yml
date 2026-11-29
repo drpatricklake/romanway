@@ -1,0 +1,27 @@
+name: Regenerate Forum homepage review
+on:
+  push:
+    branches: [feat/via-reading-progress]
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Rebuild and verify the Forum preview
+        run: |
+          set -euo pipefail
+          python3 developer/build.py
+          test "$(git hash-object index.html)" = "e132331651980e5c1ce854342c8814a09c3d57e3"
+          node developer/tests/forum-home.test.mjs
+          node developer/tests/lesson-checklist.test.mjs
+          node developer/tests/tablinum-projects.test.mjs
+          node scripts/build-public-practice.mjs
+          node developer/tests/public-isolation.test.mjs
+          git add index.html
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Regenerate the Forum homepage preview"
+          git push origin HEAD:refs/heads/feat/via-reading-progress
