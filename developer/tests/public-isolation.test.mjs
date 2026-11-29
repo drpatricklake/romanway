@@ -24,6 +24,25 @@ for(const key of Object.keys(p.model.actions).filter(k=>/^(teacher-|class-|board
  await action(p,key);
 }
 for(const k of ['pilot-room-create','pilot-room-join','pilot-ghost-start','ar-find','ar-share','ar-ranked','ai-check','lab-ai','set-ai'])await action(p,k);
+// Exercise the original Lesson XI activity through its Forum Ātrium entry.
+assert.match(p.markup(),/Open the discussion/);
+action(p,'ws-open',{id:'w116'});
+assert.match(p.markup(),/id="forum-discussion-title"/);
+assert.match(p.markup(),/Sample responses to Question 1/);
+assert.doesNotMatch(plain(p.markup()),/classmate|discussion board/i);
+p.input('wf-dq0','Rome drew soldiers from its allies.',{ws:'w116',fid:'dq0'});
+p.input('wf-dq-sample','1',{ws:'w116',fid:'dq-sample'});
+p.input('wf-dq3','How did Rome respond when allies disagreed?',{ws:'w116',fid:'dq3'});
+action(p,'ws-submit',{id:'w116'});
+const reopened=harness('.vercel/output/static/index.html',{edition:'public-practice',seedStorage:Object.fromEntries(p.saved)});
+action(reopened,'local-start');
+action(reopened,'open-domus',{r:'atrium'});
+action(reopened,'ws-open',{id:'w116'});
+assert.match(reopened.markup(),/Rome drew soldiers from its allies\./);
+assert.match(reopened.markup(),/id="wf-dq-sample"[^>]* value="1"/);
+assert.match(reopened.markup(),/How did Rome respond when allies disagreed\?/);
+action(p,'ws-back');
+assert.match(p.markup(),/Open the discussion/);
 action(p,'dm-room',{r:'tablinum'});
 for(const ws of p.model.worksheets){
  action(p,'ws-open',{id:ws.id});
