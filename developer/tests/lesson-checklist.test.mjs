@@ -17,9 +17,9 @@ const reopened=harness(process.argv[2]||'index.html',{
 });
 action(reopened,'local-start');
 assert.equal(reopened.model.state.av.done,true);
-assert.match(reopened.markup(),/Continue: Guided notes/);
+assert.match(reopened.markup(),/Continue: Lesson text/);
 assert.doesNotMatch(reopened.markup(),/class="panel avbar cta"/);
-assert.match(p.markup(),/Continue: Guided notes/);
+assert.match(p.markup(),/Continue: Lesson text/);
 const filled=[...p.markup().matchAll(/<button class="(btn(?: [^"]*)?)"[^>]*>/g)].filter(m=>!m[1].split(' ').includes('ghost'));
 assert.equal(filled.length,1);
 assert.match(filled[0][0],/data-act="lesson-checklist-go"/);
@@ -28,11 +28,13 @@ const baseline=process.argv[3]?harness(process.argv[3],{edition:'public-practice
 if(baseline)action(baseline,'local-start');
 for(let n=1;n<=57;n++){
  const m=c.__lessonChecklist(n), tile=c.__rinfo(n);
- if(baseline){const old=baseline.context.__rinfo(n);assert.equal(tile.total,old.total,'original total '+n);assert.equal(tile.done,old.done,'original done '+n);}
+ if(baseline){const old=baseline.context.__rinfo(n);assert.equal(tile.total,old.total+1,'adds one reading step '+n);assert.equal(tile.done,old.done,'original done '+n);}
  assert.equal(m.total,tile.total,'total '+n);
  assert.equal(m.done,tile.done,'done '+n);
  assert.equal(m.required.length,m.total,'groups '+n);
  assert.equal(m.required.filter(g=>g.done).length,m.done,'completed groups '+n);
+ assert.equal(m.required[0].links[0].id,'text','Lesson text first '+n);
+ assert.ok(!m.optional.some(t=>t.id==='text'));
  for(const g of m.required)assert.ok(g.links.length,'Missing destination '+n+' '+g.title);
  assert.equal(m.xp.filter(i=>i.done).reduce((sum,i)=>sum+i.xp,0),c.__xpLesson(n),'earned xp '+n);
 }
@@ -43,6 +45,8 @@ action(p,'lesson-checklist-go',{l:'1',tab:drill.id,circus:'1'});
 assert.equal(p.model.view.screen,'circus');
 action(p,'lesson-checklist-go',{l:'1',tab:'notes'});
 assert.equal(p.model.view.tab,'notes');
+action(p,'lesson-mark-read');
+assert.equal(c.__lessonChecklist(1).next.id,'text','cannot mark a lesson from another tab');
 assert.match(p.markup(),/Lesson checklist/);
 assert.match(p.markup(),/XP available/);
 const t=p.model.state.settings.threshold;

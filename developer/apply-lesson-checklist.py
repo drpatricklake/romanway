@@ -94,6 +94,9 @@ once("return Object.assign({},r,{done:Math.max(0,r.done-(d?1:0)),total:Math.max(
 once("function sync(){\n  if(!window.__rinfo||!S.user)return;var f=F(),changed=false,n;",
      """function lessonDenarii(done,total){return total?Math.floor(LESSON*done/total):0}
  window.__lessonDenarii=function(n,done,total){
+  if(PUBLIC_PRACTICE&&n!=='intro'){
+   var academic=lessonRewardProgress(n);done=academic.done;total=academic.total;
+  }
   if(!coinsOn()||!total)return null;
   var ledger=S.forum||{},paid=Math.min(total,(ledger.paid||{})[n]||0);
   var earned=lessonDenarii(paid,total), maximum=lessonDenarii(total,total);
@@ -106,6 +109,8 @@ once("function sync(){\n  if(!window.__rinfo||!S.user)return;var f=F(),changed=f
  function sync(){
   if(!window.__rinfo||!S.user)return;var f=F(),changed=false,n;""")
 once("Math.floor(LESSON*inf.done/inf.total)-Math.floor(LESSON*paid/inf.total)", "lessonDenarii(inf.done,inf.total)-lessonDenarii(paid,inf.total)")
+once("if(!inf.live)continue;var paid=f.paid[n]||0;",
+     "if(!inf.live)continue;if(PUBLIC_PRACTICE)inf=lessonRewardProgress(n);var paid=f.paid[n]||0;")
 once("Math.floor(LESSON*ip.d/ip.t)-Math.floor(LESSON*pi/ip.t)", "lessonDenarii(ip.d,ip.t)-lessonDenarii(pi,ip.t)")
 old = "function lessonPart(n){var ex=tabsOf(n).filter(function(t){return /^Exercise/.test(t[1])&&okS(t)}).length;return {notes:notes(n)?20:0,ex:ex*10,done:done(n)?30:0,gate:gate(n)?25:0}}"
 new = """function lessonXPItems(n){
@@ -125,5 +130,6 @@ new = """function lessonXPItems(n){
  }"""
 once(old,new)
 marker='\nrender();\n})();\n</script>\n<script type="module" src="/app-bootstrap.js"'
-once(marker,'\n'+(root/'lesson-checklist.js').read_text(encoding='utf-8')+marker)
+once(marker,'\n'+(root/'lesson-checklist.js').read_text(encoding='utf-8')+
+     '\n'+(root/'lesson-reading.js').read_text(encoding='utf-8')+marker)
 page.write_text(html,encoding='utf-8')

@@ -32,6 +32,39 @@
     return button('forum-monuments','Monumenta <span class="note">'+m.earned+'/'+m.total+'</span>',
       ' title="Monuments" aria-label="'+esc(label)+'"');
   }
+  function courseOverview(){
+    var nodes=roadNodes(),first=nodes[0],last=nodes[nodes.length-1];
+    var progress=lessonsDone(),position=roadPos(progress);
+    function x(point){return 24+Math.round(552*(point.x-first.x)/(last.x-first.x))}
+    function y(point){return 56+Math.round((point.y-120)*.49)}
+    var road='M'+x(first)+' '+y(first),covered='';
+    nodes.slice(1).forEach(function(end,i){
+      var start=nodes[i],mid=(x(start)+x(end))/2;
+      road+=' C'+mid+' '+y(start)+' '+mid+' '+y(end)+' '+x(end)+' '+y(end);
+      if(position.x<=start.x)return;
+      for(var step=0;step<=24;step++){
+        var point=bez(start,end,step/24);
+        if(point.x>=position.x)break;
+        covered+=x(point)+','+y(point)+' ';
+      }
+    });
+    if(covered)covered+=x(position)+','+y(position);
+    var completed=0;
+    for(var n=1;n<=57;n++){
+      var lesson=window.__rinfo(n);
+      if(lesson.total&&lesson.done>=lesson.total)completed++;
+    }
+    var stop=ROAD[position.si]||BYZ;
+    return '<section class="panel fh-via" aria-labelledby="fh-via-title"><div class="fh-via-heading">'+
+      '<div><h2 id="fh-via-title">Via</h2><p><strong>'+esc(stop.n)+'</strong> · '+completed+' of 57 lessons complete</p></div>'+
+      place('open-road','Open Via','The Road','<span aria-hidden="true">↝</span>')+
+      '</div><svg class="fh-via-map" viewBox="0 0 600 106" role="img" aria-label="Road from the Prologue to Byzantium. You are at '+esc(stop.n)+'.">'+
+      '<path class="fh-via-edge" d="'+road+'"/><path class="fh-via-track" d="'+road+'"/>'+
+      (covered?'<polyline class="fh-via-done" points="'+covered+'"/>':'')+
+      nodes.map(function(node){return '<circle class="fh-via-stop" cx="'+x(node)+'" cy="'+y(node)+'" r="4"/>'}).join('')+
+      '<circle class="fh-via-you" cx="'+x(position)+'" cy="'+y(position)+'" r="8"/></svg>'+
+      '<div class="fh-via-endpoints"><span>Prologue</span><span>Byzantium</span></div></section>';
+  }
   function courseView(legacy){
     var road=legacy.indexOf('<section class="panel journey" id="roadpanel"');
     var goals=legacy.indexOf('<div class="goals">',road);
@@ -69,10 +102,11 @@
       .replace('Choose your calling','Choose your Persōna')
       .replace('your calling grows','your Persōna grows'):'';
     return '<main class="wrap fh">'+onboarding+
-      '<section class="fh-hero"><div><p class="fh-date lat" aria-label="Roman date">'+esc(window.__civicForum.date())+'</p><h1>Forum</h1>'+
+      '<section class="fh-hero"><div><p class="fh-date lat" aria-label="Roman date">'+esc(window.__civicForum.date())+'</p><h1>Latin: The Roman Way</h1>'+
       (S.av&&S.av.done?'<p class="fh-greeting">Salvē, '+esc(S.av.name)+'.</p>':'')+'</div>'+
       (!setup?'<div class="fh-actions">'+primary+practiceLink+'</div>':'')+'</section>'+
-      '<nav class="fh-places" aria-label="Forum places">'+place('open-road','Via','The Road','<span aria-hidden="true">↝</span>')+
+      courseOverview()+
+      '<h2 class="fh-forum-title">Forum</h2><nav class="fh-places" aria-label="Forum places">'+
       place('forum-persona-tab','Persōna','Character',art('rank_tiro','fh-place-art'),' data-t="portrait"')+
       place('open-tabernae','Tabernae','Market',window.__sp('st_market','fh-place-art'))+
       place('open-domus','Domus','House',art('bg_atrium','fh-place-art'),' data-r="tablinum"')+
@@ -124,11 +158,13 @@
 
   var style=document.createElement('style');
   style.textContent=`
-    .fh-hero{display:grid;grid-template-columns:1fr minmax(0,1.15fr);align-items:center;gap:1rem;padding:clamp(.75rem,2vw,1.25rem);margin:.4rem 0 0;background:#203c5a;color:#fff;border-radius:12px 12px 0 0;overflow:hidden}
+    .fh-hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:1rem;padding:clamp(.85rem,2vw,1.4rem);margin:.4rem 0 .65rem;background:#203c5a;color:#fff;border-radius:12px;overflow:hidden}
     .fh-actions{display:grid;gap:.4rem;justify-items:start}.fh-actions .lc-next{width:100%}.fh-actions>.btn{color:inherit;border-color:#bdcbd9}.fh-actions>.btn:hover{color:var(--ink)}
-    .fh-hero h1{font-size:clamp(2.5rem,6vw,4.2rem);line-height:1;margin:.22em 0 .12em;color:inherit}.fh-hero p{margin:.2rem 0}.fh-date{color:#f0d99e;font-size:clamp(1rem,2.4vw,1.28rem)}.fh-greeting{overflow-wrap:anywhere}
+    .fh-hero h1{font-size:clamp(1.9rem,4.2vw,3.4rem);line-height:1.05;margin:.22em 0 .18em;color:inherit}.fh-hero p{margin:.2rem 0}.fh-date{color:#f0d99e;font-size:clamp(.95rem,2vw,1.12rem)}.fh-greeting{overflow-wrap:anywhere}
     .fh-hero .lc-next{background:var(--surface);color:var(--ink);margin:0;min-width:0}.fh-hero .lc-next .btn{white-space:normal;text-align:left}.fh-next{justify-self:end}
-    .fh-places{display:flex;flex-wrap:wrap;gap:.4rem;padding:.55rem;background:var(--surface);border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;margin-bottom:.7rem}.fh-places .btn{font-weight:650}
+    .fh-via{margin:0 0 .8rem;padding:.75rem 1rem;background:#f3f0e6}.fh-via-heading,.fh-via-endpoints{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}.fh-via-heading h2,.fh-via-heading p{margin:0}.fh-via-heading p,.fh-via-endpoints{font-size:.85rem}.fh-via-endpoints{color:#4c5260}
+    .fh-via-map{display:block;width:100%;height:clamp(65px,12vw,145px);margin:.2rem auto}.fh-via-edge,.fh-via-track,.fh-via-done{fill:none;stroke-linecap:round}.fh-via-edge{stroke:#a39372;stroke-width:12}.fh-via-track{stroke:#e0d2b1;stroke-width:8}.fh-via-done{stroke:#426d75;stroke-width:8}.fh-via-stop{fill:#f8f2df;stroke:#7a6953;stroke-width:2}.fh-via-you{fill:#244b6c;stroke:#fff;stroke-width:2}
+    .fh-forum-title{font-size:1.35rem;margin:.35rem 0}.fh-places{display:flex;flex-wrap:wrap;gap:.4rem;padding:.55rem;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:.7rem}.fh-places .btn{font-weight:650}
     .fh-places .btn,.fh-actions>.btn{display:inline-flex;align-items:center;gap:.35rem}
     .fh-place-art,.fh-place-art.sp{display:inline-block;width:1.35rem;height:1.35rem;border-radius:4px;object-fit:cover;flex:none}
     .fh-civic{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:.8rem;align-items:start}.fh-civic .panel{margin:0;padding:.9rem}.fh-civic h2{font-size:1.4rem;margin:0 0 .25rem}.fh-civic p{margin:.3rem 0 .6rem}

@@ -28,6 +28,9 @@ function summarizeLessonParts(parts, total) {
     function build(p){
       var links=[],title;
       switch(p.kind){
+        case 'lessonText':
+          links.push(link('text',p.done?'':'Mark as read at the end of the lesson text',p.done));
+          break;
         case 'notes':{
           var note=notesStatus(n==='intro'?'intro':'l'+n);
           links.push(link('notes',count(note.d,note.t,'quick checks'),p.done));
