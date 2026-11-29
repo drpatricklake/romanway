@@ -7838,7 +7838,7 @@ LABSETS.P=Object.assign({},LABSETS.I,{ids:[],title:'Exercise A',src:'Lesson XIX,
  var RB=[['Historical Accuracy',20,'Clothing, materials, and social meanings are accurate and clearly based on the Roman clothing chapter.','Mostly accurate with only minor errors.','Some correct information but several inaccuracies or missing details.','Major inaccuracies or minimal understanding of Roman clothing.'],['Explanation & Content',15,'Clear, thorough explanation of garments, social status, materials, and purpose. Demonstrates strong understanding.','Explanation is mostly clear but lacks some depth.','Basic explanation with limited detail.','Explanation unclear or missing key information.'],['Use of Latin Vocabulary',10,'Uses 5+ Latin clothing terms correctly (e.g. tunica, toga praetexta).','Uses 4 terms correctly.','Uses 2–3 terms correctly.','Uses 0–1 terms or uses them incorrectly.'],['Creativity & Effort',10,'Project is creative, engaging, and clearly shows significant effort.','Good effort and some creativity.','Adequate effort but limited creativity.','Minimal effort or incomplete work.'],['Presentation Quality',10,'Clear, organized, confident presentation. Visuals/design are neat and effective.','Mostly clear and organized.','Some organization but presentation is uneven.','Disorganized or difficult to understand.'],['Preparation & Completion',5,'Project fully complete and prepared on time.','Minor elements missing.','Several required elements missing.','Incomplete or late.']];
  var rub='<div class="callout"><b>Roman Fashion Project: grading rubric (70 points)</b></div><div class="tablewrap"><table class="para"><thead><tr><th>Category</th><th>Excellent (A)</th><th>Good (B)</th><th>Satisfactory (C)</th><th>Needs improvement (D/F)</th></tr></thead><tbody>'+RB.map(function(r){return '<tr><th scope="row" style="text-align:left;vertical-align:top">'+esc(r[0])+'<br><span class="note">'+r[1]+' points</span></th>'+r.slice(2).map(function(c){return '<td style="vertical-align:top">'+esc(c)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>';
  var li=function(a){return '<ul>'+a.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'};
- WS.push({id:'w193',lesson:19,code:'XIX.3',title:'Vestis Loquitur: The Language of Roman Dress',kind:'Project: Roman Fashion (with rubric)',project:true,introH:'',items:[
+ WS.push({id:'w193',selfRubric:{clothing:RB},lesson:19,code:'XIX.3',title:'Vestis Loquitur: The Language of Roman Dress',kind:'Project: Roman Fashion (with rubric)',project:true,introH:'',items:[
   {h:'Description'},
   {ph:'As you have read in your textbook, Roman clothing—more so than clothing today—was not simply a matter of comfort or personal taste. Rather, it had a pronounced social function, serving to indicate status, citizenship, gender, profession, and moral identity.'},
   {ph:'The toga, for example, was a simple rectangular piece of woolen cloth; however, symbolically it indicated that the men who wore it were free citizens, bound by civic duty and granted certain rights. Similarly, the stola distinguished the respectable Roman matron from other women, particularly those women compelled to wear the toga due to their disreputable profession.'},
@@ -8026,7 +8026,7 @@ function tabRead20(){
  var rub=[['Step 1: Selection of poem',5,'5: Poem is selected and is appropriate for the assignment. 0: Poem is missing or not appropriate.'],['Step 2: Trot translation',30,'1 point per word (proportioned to a 30-point scale): each Latin word is correctly translated in the proper order and formatted as shown in the sample. Deductions: −1 per mistranslated word, −1 per incorrect word-order mistake, −1 per formatting issue.']];
  var so=[['Speaker',3,'Clearly identifies the speaker with insightful analysis of their perspective and role in the poem.'],['Occasion',9,'Thoroughly explains the context of the poem, including historical and literary background.'],['Addressee',6,'Clearly identifies the addressee and explains their role in the poem’s meaning.'],['Purpose',12,'Clearly articulates the poem’s intent, demonstrating a strong understanding of its message and themes.'],['Subject',6,'Summarizes the poem accurately and concisely, capturing its key ideas.'],['Tone',9,'Insightfully explains the humor, irony, or satire, with strong textual support.']];
  var rhtml='<div class="callout"><b>Grading rubric: Poeta Martialis (80 points, plus up to 8 extra credit)</b></div><div class="tablewrap"><table class="para"><thead><tr><th>Component</th><th>Points</th><th>What earns full credit</th></tr></thead><tbody>'+rub.map(function(r){return '<tr><td>'+esc(r[0])+'</td><td>'+r[1]+'</td><td>'+esc(r[2])+'</td></tr>'}).join('')+'<tr class="vgrp"><th colspan="3">Step 3: SOAPSTone analysis (45 points). Two-thirds of the points for a satisfactory answer; one-third for an answer that needs improvement.</th></tr>'+so.map(function(r){return '<tr><td>'+esc(r[0])+'</td><td>'+r[1]+'</td><td>'+esc(r[2])+'</td></tr>'}).join('')+'<tr class="vgrp"><th colspan="3">Extra credit (up to 8 points): rhyming verse translation. 8: skillful and clever use of rhyme while preserving meaning. 5: attempts rhyming but with minor infidelities to the original. 0: no rhyming translation.</th></tr></tbody></table></div>';
- WS.push({id:'w203',lesson:20,code:'XX.3',title:'Poeta Martialis',kind:'Project: translation and analysis (with rubric)',project:true,introH:'',items:[
+ WS.push({id:'w203',selfRubric:{steps:rub,analysis:so},lesson:20,code:'XX.3',title:'Poeta Martialis',kind:'Project: translation and analysis (with rubric)',project:true,introH:'',items:[
   {ph:'Martial (c. A.D. 38–102) was a Silver Age Latin poet who wrote under the Emperors Domitian, Nerva, and Trajan. He specialized in the epigram, producing over 1,500 of these poems, and he used the form primarily to satirize the foibles and vices of his Roman contemporaries. A characteristic of Martial’s style is the use of a punchline, often in the form of a single word at the end of the poem upon which the humor of the entire piece depends.'},
   {h:'Directions'},
   {html:'<p><b>Step 1: Choose a poem</b> from Martial’s collection of epigrams. Some highlights to narrow your selection: I.1, I.10, I.16, I.32, I.38, I.47, I.67, I.83, I.91; II.38, II.39, II.42; III.9, III.26, III.27; IV.69; V.43, V.47, V.58, V.64, V.66, V.81; VI.60; VII.3, VII.27, VII.69, VII.73, VII.76; X.8, X.47; XI.3, XI.13; XII.20, XII.46. Your teacher will give you the links for English translations and the Latin text.</p><p><b>Step 2: Translate your poem into English in trot form</b>, that is, reorder the Latin words to reflect the exact order in which you translated it into English. Extra credit: translate your poem into rhyming verse.</p><p><b>Step 3: Create a SOAPSTone for your poem.</b> A SOAPSTone is an analytical tool that can be used for virtually any work of art as a starting point for deeper analysis: Speaker, Occasion, Addressee, Purpose, Subject, Tone.</p>'},
@@ -17418,33 +17418,77 @@ if(PUBLIC_PRACTICE){
   };
 }
 
-/* Attach Forum reflections to the original worksheet record after submission. */
+/* Forum ratings and reflections belong to the original submitted project. */
 (function () {
-  if (!PUBLIC_PRACTICE) return;
+  if(!PUBLIC_PRACTICE)return;
 
   var projectIds=['w193','w203'];
   projectIds.forEach(function(id){
     var ws=wsById(id);
-    var rubric=ws.items.find(function(item){return item.h==='Grading rubric'});
-    var rubricContent=ws.items[ws.items.indexOf(rubric)+1];
-    rubricContent.html='<div id="project-rubric" tabindex="-1">'+rubricContent.html+'</div>';
     var instructions=ws.items.find(function(item){
       return item.ph==='Your work saves as you type. Your instructor will read it and score it with the rubric.';
     });
-    instructions.ph='Your work saves on this device as you type. After you save and check the project, use the rubric to assess your work.';
+    instructions.ph='Your work saves on this device as you type. After you save and check the project, you can rate your work on the rubric.';
   });
-
-  var assessment=T_('rubricAssessment',3,'How well did your work meet one rubric criterion? Name the criterion and cite evidence from your work.');
+  var assessment=T_('rubricAssessment',3,'What evidence from your work supports your ratings?');
   var improvement=T_('rubricImprovement',3,'What is one concrete improvement you would make?');
+
+  function radios(ws,vals,key,title,description,choices){
+    var name='rubricRating-'+key;
+    return '<fieldset class="project-rating"><legend>'+esc(title)+'</legend>'+
+      (description?'<p class="note">'+esc(description)+'</p>':'')+
+      '<div class="project-rating-options">'+choices.map(function(choice){
+        var value=String(choice[0]);
+        return '<label class="project-rating-option"><input type="radio" name="'+name+'" value="'+esc(value)+
+          '" data-ws="'+ws.id+'" data-fid="'+name+'"'+(vals[name]===value?' checked':'')+
+          '><span><strong>'+esc(choice[1])+'</strong>'+(choice[2]?'<span>'+esc(choice[2])+'</span>':'')+'</span></label>';
+      }).join('')+'</div></fieldset>';
+  }
+  function rubric(ws,vals){
+    var data=ws.selfRubric;
+    if(data.clothing){
+      var levels=[['A','Excellent (A)'],['B','Good (B)'],['C','Satisfactory (C)'],['DF','Needs improvement (D/F)']];
+      return '<h4>Roman Fashion Project rubric (70 points)</h4>'+data.clothing.map(function(row,i){
+        return radios(ws,vals,'vestis-'+i,row[0]+' ('+row[1]+' points)','',levels.map(function(level,j){
+          return [level[0],level[1],row[j+2]];
+        }));
+      }).join('');
+    }
+    var selection=data.steps[0],translation=data.steps[1],translationKey='rubricRating-trot';
+    return '<h4>Poeta Martialis rubric (80 points, plus up to 8 extra credit)</h4>'+
+      radios(ws,vals,'poem',selection[0],selection[2],[[5,'5 points'],[0,'0 points']])+
+      '<fieldset class="project-rating"><legend>'+esc(translation[0])+'</legend><p class="note">'+esc(translation[2])+'</p>'+
+      '<label for="rubric-trot">Translation score out of '+translation[1]+'</label>'+
+      '<select class="fld" id="rubric-trot" data-ws="'+ws.id+'" data-fid="'+translationKey+'"><option value="">Choose points</option>'+
+      Array.from({length:translation[1]+1},function(_,score){
+        return '<option value="'+score+'"'+(vals[translationKey]===String(score)?' selected':'')+'>'+score+'</option>';
+      }).join('')+'</select></fieldset><h5>Step 3: SOAPSTone analysis</h5>'+
+      data.analysis.map(function(row,i){
+        return radios(ws,vals,'soapstone-'+i,row[0],row[2],[
+          [row[1],'Full credit ('+row[1]+' points)'],
+          [row[1]*2/3,'Satisfactory ('+row[1]*2/3+' points)'],
+          [row[1]/3,'Needs improvement ('+row[1]/3+' points)']
+        ]);
+      }).join('')+
+      radios(ws,vals,'verse','Extra credit: rhyming verse translation','',[
+        [8,'8 points','Skillful and clever use of rhyme while preserving meaning.'],
+        [5,'5 points','Attempts rhyming but with minor infidelities to the original.'],
+        [0,'0 points','No rhyming translation.']
+      ]);
+  }
+
   var renderWorksheet=wsView;
   wsView=function(ws,embed){
-    var html=renderWorksheet(ws,embed),st=S.ws[ws.id];
-    if(!projectIds.includes(ws.id)||!st?.sub)return html;
-    return html+'<section class="panel project-self-assessment" aria-labelledby="project-self-assessment">'+
+    var st=S.ws[ws.id];
+    if(!projectIds.includes(ws.id)||!st?.sub)return renderWorksheet(ws,embed);
+    var vals=st.vals||{},rubricIndex=ws.items.findIndex(function(item){return item.h==='Grading rubric'});
+    var items=ws.items.filter(function(_,i){return i!==rubricIndex&&i!==rubricIndex+1});
+    return renderWorksheet(Object.assign({},ws,{items:items}),embed)+
+      '<section class="panel project-self-assessment" aria-labelledby="project-self-assessment">'+
       '<h3 id="project-self-assessment" tabindex="-1">Self-assessment</h3>'+
-      '<p>Use the <a href="#project-rubric">project rubric</a> to reflect on your work. Your reflections save on this device as you type.</p>'+
-      [assessment,improvement].map(function(field){
-        return '<div class="wsq project-assessment-field">'+wsField(ws,field,st.vals||{})+'</div>';
+      '<p>Select the rating that best fits your work for each criterion. Your ratings and reflections save on this device as you go.</p>'+
+      rubric(ws,vals)+[assessment,improvement].map(function(field){
+        return '<div class="wsq project-assessment-field">'+wsField(ws,field,vals)+'</div>';
       }).join('')+'</section>';
   };
 
@@ -17454,7 +17498,22 @@ if(PUBLIC_PRACTICE){
     if(projectIds.includes(t.dataset.id))document.getElementById('project-self-assessment')?.focus();
   };
   var style=document.createElement('style');
-  style.textContent='#project-self-assessment,#project-rubric{scroll-margin-top:7rem}.project-assessment-field .wl{display:block;margin-bottom:.35rem;white-space:normal;overflow-wrap:anywhere}.project-assessment-field .fld{box-sizing:border-box;width:100%;min-width:0;max-width:100%}';
+  style.textContent=`
+    #project-self-assessment{scroll-margin-top:7rem}
+    .project-rating{min-width:0;margin:0 0 .9rem;padding:.65rem;border:1px solid var(--line);border-radius:8px}
+    .project-rating legend{font-weight:700;padding:0 .25rem;max-width:100%}
+    .project-rating p{margin:0 0 .5rem}
+    .project-rating-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.4rem}
+    .project-rating-option{display:flex;align-items:flex-start;gap:.45rem;padding:.6rem;border:1px solid var(--line);border-radius:6px;cursor:pointer;overflow-wrap:anywhere}
+    .project-rating-option:has(input:checked){border-color:var(--accent);background:var(--surface-2)}
+    .project-rating-option:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+    .project-rating-option input{flex:none;accent-color:var(--accent);margin:.2rem 0 0}
+    .project-rating-option strong,.project-rating-option span span{display:block}
+    .project-rating-option span span{font-size:.9rem;margin-top:.2rem}
+    #rubric-trot{display:block;max-width:100%;margin-top:.25rem}
+    .project-assessment-field .wl{display:block;margin-bottom:.35rem;white-space:normal;overflow-wrap:anywhere}
+    .project-assessment-field .fld{box-sizing:border-box;width:100%;min-width:0;max-width:100%}
+  `;
   document.head.appendChild(style);
 })();
 
