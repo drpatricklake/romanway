@@ -130,6 +130,32 @@ for (const { l, tab } of activities) {
 }
 
 const classroom = open('classroom');
+for (const [id, fieldId] of [['w193', 'v19c'], ['w203', 'm20b']]) {
+  const learner = open('public-practice');
+  action(learner, 'dm-proj', { id });
+  assert.doesNotMatch(learner.markup(), /id="project-self-assessment"/);
+  learner.input('wf-' + fieldId, existingDraft, { ws: id, fid: fieldId });
+  action(learner, 'ws-submit', { id });
+  const previousSubmission = JSON.stringify(learner.model.state.ws[id].sub);
+  const reopened = open('public-practice', Object.fromEntries(learner.saved));
+  action(reopened, 'dm-proj', { id });
+  assert.match(reopened.markup(), /id="project-self-assessment"/);
+  assert.match(reopened.markup(), /href="#project-rubric"/);
+  for (const [key, answer] of [['rubricAssessment', 'I used evidence to support my explanation.'], ['rubricImprovement', 'I would quote one more specific example.']]) {
+    reopened.input('wf-' + key, answer, { ws: id, fid: key });
+  }
+  const reviewed = open('public-practice', Object.fromEntries(reopened.saved));
+  action(reviewed, 'dm-proj', { id });
+  assert.match(reviewed.markup(), /I used evidence to support my explanation/);
+  assert.match(reviewed.markup(), /I would quote one more specific example/);
+  assert.equal(reviewed.model.state.ws[id].vals[fieldId], existingDraft);
+  assert.equal(JSON.stringify(reviewed.model.state.ws[id].sub), previousSubmission);
+  action(classroom, 'dm-proj', { id });
+  assert.match(plain(classroom.markup()), /Your instructor will read it and score it with the rubric/);
+  action(classroom, 'ws-submit', { id });
+  assert.doesNotMatch(classroom.markup(), /id="project-self-assessment"/);
+}
+
 classroom.context.__pilot.assignments = [
   { id: 'ws_w115', kind: 'project', source: 'worksheet', targetId: 'w115', lesson: 11, title: 'Roman History Discussion', audience: [] },
   { id: 'project_cw47', kind: 'project', source: 'project', targetId: 'cw47', lesson: 47, title: 'Caesar Dicit', audience: [] },
