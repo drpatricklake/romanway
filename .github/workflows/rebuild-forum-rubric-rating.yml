@@ -1,0 +1,23 @@
+name: Build interactive project rubrics
+on:
+  push:
+    branches: [feat/forum-project-self-assessment]
+permissions:
+  contents: write
+jobs:
+  rebuild:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - run: |
+          set -euo pipefail
+          python3 developer/build.py
+          test "$(git hash-object index.html)" = "3f48360b479fb73672c6ff4cccb7867842bdfb1b"
+          node developer/tests/tablinum-projects.test.mjs
+          node scripts/build-public-practice.mjs
+          node developer/tests/public-isolation.test.mjs
+          git add index.html
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Regenerate the interactive rubric preview"
+          git push origin HEAD:refs/heads/feat/forum-project-self-assessment

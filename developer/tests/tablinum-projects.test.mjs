@@ -140,7 +140,9 @@ for (const [id, fieldId] of [['w193', 'v19c'], ['w203', 'm20b']]) {
   const reopened = open('public-practice', Object.fromEntries(learner.saved));
   action(reopened, 'dm-proj', { id });
   assert.match(reopened.markup(), /id="project-self-assessment"/);
-  assert.match(reopened.markup(), /href="#project-rubric"/);
+  const [rating, value] = id === 'w193' ? ['rubricRating-vestis-0','B'] : ['rubricRating-soapstone-0','2'];
+  assert.match(reopened.markup(), new RegExp('type="radio" name="'+rating+'" value="'+value+'"'));
+  reopened.input(rating, value, { ws: id, fid: rating });
   for (const [key, answer] of [['rubricAssessment', 'I used evidence to support my explanation.'], ['rubricImprovement', 'I would quote one more specific example.']]) {
     reopened.input('wf-' + key, answer, { ws: id, fid: key });
   }
@@ -148,6 +150,7 @@ for (const [id, fieldId] of [['w193', 'v19c'], ['w203', 'm20b']]) {
   action(reviewed, 'dm-proj', { id });
   assert.match(reviewed.markup(), /I used evidence to support my explanation/);
   assert.match(reviewed.markup(), /I would quote one more specific example/);
+  assert.match(reviewed.markup(), new RegExp('type="radio" name="'+rating+'" value="'+value+'"[^>]* checked'));
   assert.equal(reviewed.model.state.ws[id].vals[fieldId], existingDraft);
   assert.equal(JSON.stringify(reviewed.model.state.ws[id].sub), previousSubmission);
   action(classroom, 'dm-proj', { id });
