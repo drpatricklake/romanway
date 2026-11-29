@@ -146,13 +146,19 @@ for (const [id, fieldId] of [['w193', 'v19c'], ['w203', 'm20b']]) {
   for (const [key, answer] of [['rubricAssessment', 'I used evidence to support my explanation.'], ['rubricImprovement', 'I would quote one more specific example.']]) {
     reopened.input('wf-' + key, answer, { ws: id, fid: key });
   }
+  action(reopened, 'project-assessment-complete', { id });
   const reviewed = open('public-practice', Object.fromEntries(reopened.saved));
   action(reviewed, 'dm-proj', { id });
+  assert.match(reviewed.markup(), /Self-assessment submitted on this device/);
+  assert.equal(reviewed.model.state.ws[id].selfAssessmentSubmitted,true);
   assert.match(reviewed.markup(), /I used evidence to support my explanation/);
   assert.match(reviewed.markup(), /I would quote one more specific example/);
   assert.match(reviewed.markup(), new RegExp('type="radio" name="'+rating+'" value="'+value+'"[^>]* checked'));
   assert.equal(reviewed.model.state.ws[id].vals[fieldId], existingDraft);
   assert.equal(JSON.stringify(reviewed.model.state.ws[id].sub), previousSubmission);
+  action(reviewed, 'project-assessment-complete', { id });
+  assert.equal(reviewed.model.state.ws[id].selfAssessmentSubmitted,false);
+  assert.match(reviewed.markup(), /Submit self-assessment/);
   action(classroom, 'dm-proj', { id });
   assert.match(plain(classroom.markup()), /Your instructor will read it and score it with the rubric/);
   action(classroom, 'ws-submit', { id });

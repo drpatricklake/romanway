@@ -100,6 +100,8 @@ try{
  assert.ok(await good.evaluate(el=>el.checked));
  const improvement='I would add an example of how a garment indicated civic status.';
  await page.locator('#wf-rubricImprovement').fill(improvement);
+ await page.getByRole('button',{name:'Submit self-assessment',exact:true}).click();
+ assert.ok(await page.getByText('Self-assessment submitted on this device.',{exact:true}).isVisible());
  await page.reload();
  await page.getByRole('button',{name:'Start or resume practice'}).click();
  await page.locator('[data-act="open-domus"]').first().click();
@@ -107,6 +109,8 @@ try{
  await page.locator('[data-act="dm-proj"][data-id="w193"]').click();
  assert.ok(await good.evaluate(el=>el.checked));
  assert.equal(await page.locator('#wf-rubricImprovement').inputValue(),improvement);
+ assert.ok(await page.getByText('Self-assessment submitted on this device.',{exact:true}).isVisible());
+ assert.equal(await page.locator('#wf-rubricImprovement').isEnabled(),false);
  await page.getByRole('button',{name:'All projects',exact:true}).click();
  await page.locator('[data-act="dm-proj"][data-id="w203"]').click();
  await page.locator('#wf-m20b').fill('A word-for-word translation of a Martial epigram.');
