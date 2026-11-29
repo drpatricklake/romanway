@@ -10,7 +10,8 @@
   }
   function art(key,cls){
     var asset=(window.__ART||{})[key];
-    return asset?'<img class="'+cls+'" src="'+asset.u+'" alt="">':'';
+    var src=asset?asset.u:(window.__ART4||{})[key];
+    return src?'<img class="'+cls+'" src="'+src+'" alt="">':'';
   }
   function standing(){
     var xp=window.__xp,m=xp.compute(),rank=xp.RANKS[xp.rankOf(m)],signature=xp.signature();
@@ -74,7 +75,7 @@
       '<nav class="fh-places" aria-label="Forum places">'+place('open-road','Via','The Road','<span aria-hidden="true">↝</span>')+
       place('forum-persona-tab','Persōna','Character',art('rank_tiro','fh-place-art'),' data-t="portrait"')+
       place('open-tabernae','Tabernae','Market',window.__sp('st_market','fh-place-art'))+
-      place('open-domus','Domus','House',window.__sp('bg_atrium','fh-place-art'),' data-r="tablinum"')+
+      place('open-domus','Domus','House',art('bg_atrium','fh-place-art'),' data-r="tablinum"')+
       place('open-appendix','Codex','Grammar and vocabulary reference',art('bg_codex','fh-place-art'))+
       place('open-biblioteca','Bibliothēca','Library',art('bg_biblio','fh-place-art'))+
       place('open-spectacula','Spectācula','Arena and Circus',art('bg_colosseum','fh-place-art'))+
