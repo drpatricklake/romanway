@@ -1199,7 +1199,7 @@ function render(nav){
   if(V.screen==='login'||!S.user)body=screenLogin();
   else if(!CLOUD.ready||CLOUD.phase==='conflict')body=screenCloud();
   else if(V.screen==='instructor')body=screenTeacherCloud();
-  else if(V.screen==='road')body=screenRoad();else if(V.screen==='forum')body=screenForum();else if(V.screen==='avatar')body=screenAvatar();else if(V.screen==='signin')body=screenSignin();else if(V.screen==='board')body=screenBoard();else if(V.screen==='arena')body=screenArena();else if(V.screen==='biblioteca')body=screenBiblioteca();else if(V.screen==='circus')body=screenCircus();else if(V.screen==='spectacula')body=screenSpectacula();else if(V.screen==='virtutes')body=screenVirtutes();else if(V.screen==='domus')body=screenDomus();else if(V.screen==='appendix')body=screenAppendix();else if(V.screen==='readings')body=screenReadings();
+  else if(V.screen==='road')body=screenRoad();else if(V.screen==='forum')body=screenForum();else if(V.screen==='avatar'||V.screen==='tabernae')body=screenAvatar();else if(V.screen==='signin')body=screenSignin();else if(V.screen==='board')body=screenBoard();else if(V.screen==='arena')body=screenArena();else if(V.screen==='biblioteca')body=screenBiblioteca();else if(V.screen==='circus')body=screenCircus();else if(V.screen==='spectacula')body=screenSpectacula();else if(V.screen==='virtutes')body=screenVirtutes();else if(V.screen==='domus')body=screenDomus();else if(V.screen==='appendix')body=screenAppendix();else if(V.screen==='readings')body=screenReadings();
   else if(V.screen==='review')body=screenReview();
   else if(V.screen==='lesson')body=screenLesson();
   else body=screenHome();
@@ -1415,9 +1415,9 @@ function bestGame(g){var a=vocabAttempts(curNo()).filter(function(x){return x.ga
 function tabVocab(){
   if(V.game)return gameView();
   var vs=vocabStatus(curNo());
-  var h='<div class="sec"><div class="score"><div><h2 style="margin:0">Vocabulary</h2><p class="note" style="margin:.3em 0 0">'+LV().length+' words. Practice with a game. Your accuracy is logged for every round.</p></div>'+chip(vs)+'</div></div>';
+  var h='<div class="sec"><div class="score"><div><h2 style="margin:0">Vocabulary</h2><p class="note" style="margin:.3em 0 0">'+LV().length+' words. '+(S.settings.vocabRule?'Meet the Quiz or Type it requirement below to complete this tab.':'Finish any vocabulary game to complete this tab.')+'</p></div>'+chip(vs)+'</div></div>';
   h+=reviewNudge();if(S.settings.vocabRule)h+='<div class="callout'+(vs.s==='required'?' warn':'')+'"><b>Vocabulary requirement is on.</b> Score at least '+T()+'% on one Quiz or Type round of 8 or more questions.</div>';
-  h+='<div class="sec"><div class="score"><h3 style="margin:0">Choose a game</h3><span class="seg" role="group" aria-label="Direction"><button data-act="vdir" data-d="la-en" aria-pressed="'+(V.vdir==='la-en')+'">Latin to English</button><button data-act="vdir" data-d="en-la" aria-pressed="'+(V.vdir==='en-la')+'">English to Latin</button><button data-act="vdir" data-d="mix" aria-pressed="'+(V.vdir==='mix')+'">Mixed</button></span></div><div class="gamegrid">'+
+  h+='<div class="sec"><div class="score"><h3 style="margin:0">Choose a game</h3><span class="seg" role="group" aria-label="Direction"><button data-act="vdir" data-d="la-en" aria-pressed="'+(V.vdir==='la-en')+'">Latin to English</button><button data-act="vdir" data-d="en-la" aria-pressed="'+(V.vdir==='en-la')+'">English to Latin</button><button data-act="vdir" data-d="mix" aria-pressed="'+(V.vdir==='mix')+'">Mixed</button></span></div><p class="note">Direction applies to Flashcards, Quiz, and Type it. Match pairs Latin with English.</p><div class="gamegrid">'+
     [['flash','Flashcards','Flip each card and mark whether you knew it.'],['match','Match','Pair six Latin words with their meanings against the clock.'],['quiz','Quiz','Ten multiple-choice questions with instant feedback.'],['type','Type it','Type the answer from memory.']].map(function(g){return '<button class="gcard" data-act="game-start" data-g="'+g[0]+'"><b>'+g[1]+'</b><span>'+g[2]+'</span><span class="note">'+bestGame(g[0])+'</span></button>'}).join('')+'</div></div>';
   var weak=LV().filter(function(v){var s=S.vocab[v.id];return s&&s.n>0&&s.c<s.n}).sort(function(a,b){return (S.vocab[a.id].c/S.vocab[a.id].n)-(S.vocab[b.id].c/S.vocab[b.id].n)}).slice(0,6);
   if(weak.length)h+='<div class="sec"><h3>Words to review</h3><p>'+weak.map(function(v){var s=S.vocab[v.id];return '<span class="chip warn" style="margin:0 6px 6px 0"><span class="lat">'+esc(v.head)+'</span> '+pct(s.c,s.n)+'%</span>'}).join('')+'</p></div>';
@@ -1731,7 +1731,7 @@ function roadSvg(g,pos){
   for(i=0;i<=10;i++){
     var st3=i<10?ROAD[i]:BYZ,reached=(i===0)||g>=ROAD[i-1].to-1e-9,cls='rd-node'+(reached?' on':''),x=n[i].x,y=n[i].y;
     s+=st3.tag==='legend'?'<circle class="'+cls+'" cx="'+x+'" cy="'+y+'" r="15"/>':'<rect class="'+cls+'" x="'+(x-14)+'" y="'+(y-14)+'" width="28" height="28" rx="5"/>';
-    s+='<text class="rd-name" x="'+x+'" y="'+(y+40)+'" text-anchor="middle">'+esc(st3.n)+'</text><text class="rd-rank" x="'+x+'" y="'+(y+57)+'" text-anchor="middle">'+esc(st3.rank)+'</text><text class="rd-tag" x="'+x+'" y="'+(y+72)+'" text-anchor="middle">'+(st3.tag==='legend'?'Legend':'History')+'</text>';
+    s+='<text class="rd-name" x="'+x+'" y="'+(y+40)+'" text-anchor="middle">'+esc(st3.n)+'</text><text class="rd-rank" x="'+x+'" y="'+(y+57)+'" text-anchor="middle">'+esc(st3.rank)+'</text><text class="rd-tag" x="'+x+'" y="'+(y+72)+'" text-anchor="middle">'+(st3.tag==='legend'?'Fābula':'Historia')+'</text>';
   }
   s+='<g class="rd-you" transform="translate('+Math.round(pos.x)+','+Math.round(pos.y)+')"><circle r="10"/><text y="-17" text-anchor="middle">You</text></g></svg>';
   return s;
@@ -1999,6 +1999,7 @@ function wsField(ws,f,vals,res){
   if(f.k==='mc')el='<select class="fld'+cls+'"'+at+'><option value="">Choose</option>'+f.opts.map(function(o){return '<option'+(o===v?' selected':'')+'>'+esc(o)+'</option>'}).join('')+'</select>';
   else if(f.k==='text'&&f.rows>1)el='<textarea class="fld" rows="'+f.rows+'"'+at+'>'+esc(v)+'</textarea>';
   else el='<input type="text" class="fld'+(lat?' lat-in':'')+cls+'" value="'+esc(v)+'" data-lat="'+(lat?1:0)+'" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"'+sty+at+'>';
+  if(f.inline)return '<span class="lat ws-inline">'+esc(f.inline[0])+el+esc(f.inline[1])+'</span>'+fb;
   return (f.label?'<label class="wl" for="wf-'+f.id+'">'+esc(f.label)+'</label>':'')+el+fb;
 }
 function wsStatusChip(ws){
@@ -4050,7 +4051,7 @@ var VB4={
  var L5=[['casa','casa, -ae f.','noun','cottage',['cottage','house','hut'],''],['herba','herba, -ae f.','noun','grass, herb',['grass','herb'],'herbaceous'],['iānua','iānua, -ae f.','noun','door',['door'],'janitor'],['porta','porta, -ae f.','noun','gate',['gate'],'portal'],['rosa','rosa, -ae f.','noun','rose',['rose'],'rosette'],['silva','silva, -ae f.','noun','forest, woods',['forest','woods'],'sylvan'],['vacca','vacca, -ae f.','noun','cow',['cow'],'vaccine'],
   ['ambulō','ambulō (1)','verb','walk',['walk'],'ambulatory'],['cēlō','cēlō (1)','verb','hide, conceal',['hide','conceal'],''],['habitō','habitō (1)','verb','live',['live'],'habitation'],['dēleō','dēleō, dēlēre, dēlēvī, dēlētum','verb','destroy',['destroy'],'delete'],['salveō','salveō, salvēre, ____, ____','verb','be well; (in the impv.) hello',['be well','hello'],'salutations'],['valeō','valeō, valēre, valuī, ____','verb','be strong, be able; be well; (in the impv.) goodbye',['be strong','be able','be well','goodbye'],'valence'],
   ['ā (ab)','ā (ab) (prep. with abl.)','prep','from, away from; (prep. to express agency, cf. Lesson VIII) by',['from','away from','by'],'aberration','a'],['ad','ad (prep. with acc.)','prep','to, toward; near',['to','toward','near'],'advocate'],['dē','dē (prep. with abl.)','prep','from, down from; concerning, about',['from','down from','concerning','about'],'deport'],['ē (ex)','ē (ex) (prep. with abl.)','prep','out of, from',['out of','from'],'export','e'],['in','in (prep. with acc.)','prep','into, in (with verbs of motion); against; in (prep. with abl.) in, on',['into','in','against','on'],'import'],['per','per (prep. with acc.)','prep','through',['through'],'perspire'],['sub','sub (prep. with acc.)','prep','under, up to, to the foot of (with verbs of motion); (prep. with abl.) under, at the foot of',['under','up to','at the foot of'],'subterranean'],['trāns','trāns (prep. with acc.)','prep','across',['across'],'transport']];
- var L6=[['amīcus','amīcus, amīcī m.','noun','friend',['friend'],'amicable'],['deus','deus, deī m.','noun','god',['god'],'deify'],['discipulus','discipulus, discipulī m.','noun','student',['student'],'disciple'],['dominus','dominus, dominī m.','noun','master, owner, lord',['master','owner','lord'],'domination'],['equus','equus, equī m.','noun','horse',['horse'],'equine'],['fīlius','fīlius, fīlī m.','noun','son',['son'],'filial'],['fīlia','fīlia, fīliae f.','noun','daughter',['daughter'],''],['Mārcus','Mārcus, Mārcī m.','noun','Marcus',['Marcus','Mark'],'Mark'],['servus','servus, servī m.','noun','slave',['slave'],'servile'],['ager','ager, agrī m.','noun','field',['field'],'agriculture'],['liber','liber, librī m.','noun','book',['book'],'library'],['magister','magister, magistrī m.','noun','teacher, master',['teacher','master'],''],['puer','puer, puerī m.','noun','boy',['boy'],'puerile'],['bellum','bellum, bellī n.','noun','war',['war'],'belligerent'],['perīculum','perīculum, perīculī n.','noun','danger',['danger'],'peril'],['proelium','proelium, proelī n.','noun','battle',['battle'],''],
+ var L6=[['amīcus','amīcus, amīcī m.','noun','friend',['friend'],'amicable'],['deus','deus, deī m.','noun','god',['god'],'deify'],['discipulus','discipulus, discipulī m.','noun','student',['student'],'disciple'],['dominus','dominus, dominī m.','noun','master, owner, lord',['master','owner','lord'],'domination'],['equus','equus, equī m.','noun','horse',['horse'],'equine'],['fīlius','fīlius, fīlī m.','noun','son',['son'],'filial, affiliate'],['fīlia','fīlia, fīliae f.','noun','daughter',['daughter'],''],['Mārcus','Mārcus, Mārcī m.','noun','Marcus',['Marcus','Mark'],'Mark'],['servus','servus, servī m.','noun','slave',['slave'],'servile'],['ager','ager, agrī m.','noun','field',['field'],'agriculture'],['liber','liber, librī m.','noun','book',['book'],'library'],['magister','magister, magistrī m.','noun','teacher, master',['teacher','master'],''],['puer','puer, puerī m.','noun','boy',['boy'],'puerile'],['bellum','bellum, bellī n.','noun','war',['war'],'belligerent'],['perīculum','perīculum, perīculī n.','noun','danger',['danger'],'peril'],['proelium','proelium, proelī n.','noun','battle',['battle'],''],
   ['cum','cum (prep. with abl.)','prep','with',['with'],'compatriot'],['quod','quod (conj.)','conj','because',['because'],''],['nunc','nunc (adv.)','adverb','now',['now'],''],['pugnō','pugnō (1)','verb','fight',['fight'],'pugnacious']];
  push(L4,4);push(L5,5);push(L6,6);
  VGROUPS[4]=[['Nouns','noun'],['Verbs','verb'],['Conjunctions','conj']];
@@ -4567,7 +4568,7 @@ GRIDS.l6A={title:'Drill A',intro:'Give the following forms. On paper or in your 
  {label:'3. The genitive plural of',col1:'Noun',col2:'Genitive plural',rows:[{given:'amīcus',ans:['amīcōrum']},{given:'epistula',ans:['epistulārum']},{given:'ager',ans:['agrōrum']},{given:'discipulus',ans:['discipulōrum']}]},
  {label:'4. The dative singular of',col1:'Noun',col2:'Dative singular',rows:[{given:'perīculum',ans:['perīculō']},{given:'fīlius',ans:['fīliō']},{given:'dominus',ans:['dominō']}]},
  {label:'5. The accusative plural of',col1:'Noun',col2:'Accusative plural',rows:[{given:'proelium',ans:['proelia']},{given:'via',ans:['viās']},{given:'servus',ans:['servōs']}]}]};
-TSETS.l6C={title:'Drill C',intro:'Translate into English.',dir:'la-en',items:[{p:'Pugnāmus bellum.',m:'We fight a war.'},{p:'Manē, domine!',m:'Stay, master!'},{p:'vocābunt',m:'They will call.'},{p:'dēmōnstrābās',m:'You (sing.) were pointing out (showing).'},{p:'Estis cum deō.',m:'You (pl.) are with the god.'},{p:'poteritis',m:'You (pl.) will be able.'},{p:'habitābimus',m:'We will live.'},{p:'Pugnāte cum fīliō.',m:'Fight with (your) son!'}]};
+TSETS.l6C={title:'Drill C',intro:'Translate into English.',dir:'la-en',items:[{p:'Pugnāmus bellum.',m:'We fight a war.'},{p:'Manē, domine!',m:'Stay, master!'},{p:'vocābunt.',m:'They will call.'},{p:'dēmōnstrābās',m:'You (sing.) were pointing out (showing).'},{p:'Estis cum deō.',m:'You (pl.) are with the god.'},{p:'poteritis',m:'You (pl.) will be able.'},{p:'habitābimus',m:'We will live.'},{p:'Pugnāte cum fīliō.',m:'Fight with (your) son!'}]};
 TSETS.l6D={title:'Drill D',intro:'Translate into Latin.',dir:'en-la',items:[{p:'to hide',m:['cēlāre']},{p:'Work, Marcus!',m:['Labōrā, Mārce!','Mārce, labōrā!']},{p:'I’ll be with the boy',m:['Erō cum puerō.']},{p:'you (pl.) destroy',m:['dēlētis']},{p:'it will not fight',m:['Nōn pugnābit.']},{p:'we greeted',m:['salūtābāmus']},{p:'you (sing.) will owe',m:['dēbēbis']},{p:'I will see now',m:['Nunc vidēbō.']}]};
 TSETS.l6X={title:'Exercise B',intro:'Translate into Latin.',dir:'en-la',items:[
  {p:'The master’s son will now see the queen’s horses.',m:['Dominī fīlius nunc rēgīnae equōs vidēbit.']},{p:'The slave-girl was in the field with the farmer.',m:['Ancilla in agrō cum agricolā erat.']},{p:'We hastened into the cottage with (our) friends.',m:['In casam cum amīcīs properābāmus.']},{p:'The owner stood in the field and showed the roses to (his) daughters.',m:['Dominus in agrō stābat et fīliābus rosās dēmōnstrābat.']},{p:'Marcus was looking across the water at the island and pointing out the sailors to (his) friend.',m:['Mārcus trāns aquam īnsulam spectābat et nautās amīcō dēmōnstrābat.']},
@@ -4606,7 +4607,12 @@ KIND_LABELS.near='Nearness (accusative)';KIND_HINT.near='With ad or prope, “ne
  var it=[{ph:'Circle the Latin word in parentheses that correctly completes the translation of the English sentence.'}];
  C5.forEach(function(q,i){it.push({qh:'<b>'+'abcde'.charAt(i)+'.</b> '+q[0]+'<br><span class="lat">'+q[1]+'</span>',f:[MCF('c6'+i,q[3],q[2],'Choose')]})});
  it.push({ph:'Fill in the blank with the correct form of the underlined English noun to complete the Latin sentence.'});
- F6.forEach(function(q,i){it.push({qh:q[0],f:[LF('f6'+i,[q[2]],q[1],'16ch')]})});
+ F6.forEach(function(q,i){
+  var field=LF('f6'+i,[q[2]],'','12ch');
+  field.inline=q[1].split(/_{3,}/);
+  field.aria=q[1].replace(/_{3,}/,'blank');
+  it.push({qh:q[0],f:[field]});
+ });
  it.push({qh:'I will bring <u>a battle</u> into <u>the fields</u>.',f:[LF('f65a',['proelium'],'Portābō ___________ …','14ch'),LF('f65b',['agrōs'],'… in ___________.','14ch')]});
  WS.push({id:'w61',lesson:6,inNotes:true,code:'VI.1',title:'The Second Declension: Basics (practice)',kind:'Mixed, auto-graded',intro:'Choose or write the correct forms. Auto-graded answers are marked '+(PUBLIC_PRACTICE?"when you check your work":"when you submit")+'.',items:it});
  var D=[['away from (my) friend','He ran <u>away from (my) friend</u>.','Place from which (ablative)','Ablative singular','ab amīcō'],['The friends’','The <u>friends’</u> plans were complicated.','Possession (genitive)','Genitive plural','amīcōrum'],['friend','My <u>friend</u> is tall.','Subject','Nominative singular','amīcus'],['land','I gave <u>land</u> to (my) friends.','Direct object','Accusative singular','terram'],['to (my) friends','I gave land <u>to (my) friends</u>.','Indirect object','Dative plural','amīcīs'],['friend','Did you see my <u>friend</u>, son?','Direct object','Accusative singular','amīcum'],['son','Did you see my friend, <u>son</u>?','Direct address','Vocative singular','fīlī'],['queen’s','The <u>queen’s</u> fields were dry.','Possession (genitive)','Genitive singular','rēgīnae'],['fields','The queen’s <u>fields</u> were dry.','Subject','Nominative plural','agrī'],['On the island','<u>On the island</u>, the field’s soil was fertile.','Place where (ablative)','Ablative singular','in īnsulā'],['field’s','On the island, the <u>field’s</u> soil was fertile.','Possession (genitive)','Genitive singular','agrī'],['The farmers','<u>The farmers</u> fought the war for the fields.','Subject','Nominative plural','agricolae'],['the war','The farmers fought <u>the war</u> for the fields.','Direct object','Accusative singular','bellum'],['for the fields','The farmers fought the war <u>for the fields</u>.','Indirect object','Dative plural','agrīs'],['fields','We need to buy new <u>fields</u>, master.','Direct object','Accusative plural','agrōs'],['master','We need to buy new fields, <u>master</u>.','Direct address','Vocative singular','domine'],['into war','We rushed <u>into war</u> after we lost the battle.','Place to which (accusative)','Accusative singular','in bellum'],['the battle','We rushed into war after we lost <u>the battle</u>.','Direct object','Accusative singular','proelium']];
@@ -6118,7 +6124,7 @@ function nleView(id,np){
     h+='<div class="sec"><h3>'+esc(part.h)+'</h3>'+(part.intro?'<p class="note">'+part.intro+'</p>':'');
     if(part.passage&&!np)h+=nlePassage(part.passage,st,id);
     part.items.forEach(function(it){var i=n++;
-      h+='<div class="nleq" style="margin:.9em 0"><p id="nq-'+id+'-'+i+'" style="margin:0 0 .3em"><b>'+(i+1)+'.</b> '+it.q+'</p><div role="radiogroup" aria-labelledby="nq-'+id+'-'+i+'" style="display:flex;flex-direction:column;gap:4px;align-items:flex-start">';
+      h+='<div class="nleq" style="margin:.9em 0"><p id="nq-'+id+'-'+i+'" style="margin:0 0 .3em"><b>'+(i+1)+'.</b> '+it.q+'</p><div role="radiogroup" aria-labelledby="nq-'+id+'-'+i+'" class="nle-answer-grid">';
       it.o.forEach(function(o,k){var cls='btn ghost nleopt'+(st.ans[i]===k?' on':'')+(st.done&&k===it.a?' ok':'')+(st.done&&st.ans[i]===k&&k!==it.a?' no':'');
         h+='<button class="'+cls+'" role="radio" aria-checked="'+(st.ans[i]===k)+'" data-act="nle-pick" data-s="'+id+'" data-i="'+i+'" data-v="'+k+'"'+(st.done?' disabled':'')+'>'+L[k]+') '+o+'</button>'});
       h+='</div>'+(st.done?'<p class="note" style="margin:.3em 0 0">'+(st.ans[i]===it.a?'<b>Correct.</b> ':'<b>The answer is '+L[it.a]+'.</b> ')+(it.e||'')+' <span class="chip">'+esc(NLE_CATS[it.c]||it.c)+'</span></p>':'')+'</div>'});
@@ -8268,11 +8274,11 @@ function tabEtym(n){
     else if(it.t==='cloze')h+='<p class="note">Choose the word that fits.</p><p style="font-size:1.1em;margin:.2em 0">'+esc(it.q).replace('____','<b>______</b>')+'</p>';
     else h+='<p style="font-size:1.1em;margin:.2em 0">'+esc(it.q)+'</p>';
     if(it.t==='eq'||it.t==='clue'){
-      h+='<p><label for="etymIn" class="note">Your answer</label><br><input id="etymIn" type="text" autocomplete="off" '+(fb?'disabled value="'+esc(e.last.given)+'"':'')+' style="min-width:14em"> '+(fb?'':'<button class="btn" data-act="et-submit">Check</button>')+'</p>'+(!fb&&it.t==='eq'?'<p><button class="btn ghost sm" data-act="et-hint">'+(e.hint?'Latin root: '+esc(it.roots[0]):'Show the Latin root')+'</button></p>':'');
+      h+='<p><label for="etymIn" class="note">Your answer</label><br><input id="etymIn" type="text" autocomplete="off" '+(fb?'disabled value="'+esc(e.last.given)+'"':'data-autofocus')+' style="min-width:14em"> '+(fb?'':'<button class="btn" data-act="et-submit">Check</button>')+'</p>'+(!fb&&it.t==='eq'?'<p><button class="btn ghost sm" data-act="et-hint">'+(e.hint?'Latin root: '+esc(it.roots[0]):'Show the Latin root')+'</button></p>':'');
     }else{
       h+='<div role="radiogroup" style="display:flex;flex-direction:column;gap:4px;align-items:flex-start">'+it.opts.map(function(o,k){var cls='btn ghost nleopt'+(fb&&it.a.indexOf(o)>=0?' ok':'')+(fb&&e.last.given===o&&!e.last.ok?' no':'');return '<button class="'+cls+'" role="radio" aria-checked="'+(fb&&e.last.given===o)+'" data-act="et-submit" data-v="'+k+'"'+(fb?' disabled':'')+'>'+esc(o)+'</button>'}).join('')+'</div>';
     }
-    if(fb){var L=e.last;h+='<div class="callout '+(L.ok?'ok':'')+'" role="status" style="margin-top:.8em"><b>'+(L.ok?'Correct.':'The answer is '+esc(it.a[0])+'.')+'</b>'+(it.t==='eq'?' The Latin root is <span class="lat">'+esc(it.roots[0])+'</span>.':'')+(it.t==='odd'&&it.root?' The common root is <span class="lat">'+esc(it.root)+'</span> (“'+esc(it.mean)+'”). '+esc(it.ex||''):'')+(it.t==='clue'&&it.root?' The Latin root is <span class="lat">'+esc(it.root)+'</span> (“'+esc(it.mean||'')+'”).':'')+(it.fact?'<br><span class="note"><b>Roman tangent.</b> '+esc(it.fact)+'</span>':'')+'</div><p><button class="btn" data-act="et-next">'+(e.i+1>=e.items.length?'See your results':'Next question')+'</button></p>'}
+    if(fb){var L=e.last;h+='<div class="callout '+(L.ok?'ok':'')+'" role="status" style="margin-top:.8em"><b>'+(L.ok?'Correct.':'The answer is '+esc(it.a[0])+'.')+'</b>'+(it.t==='eq'?' The Latin root is <span class="lat">'+esc(it.roots[0])+'</span>.':'')+(it.t==='odd'&&it.root?' The common root is <span class="lat">'+esc(it.root)+'</span> (“'+esc(it.mean)+'”). '+esc(it.ex||''):'')+(it.t==='clue'&&it.root?' The Latin root is <span class="lat">'+esc(it.root)+'</span> (“'+esc(it.mean||'')+'”).':'')+(it.fact?'<br><span class="note"><b>Roman tangent.</b> '+esc(it.fact)+'</span>':'')+'</div><p><button class="btn" data-act="et-next" data-autofocus>'+(e.i+1>=e.items.length?'See your results':'Next question')+'</button></p>'}
     return h+'</div>';
   }
   var d=ETYM[n],best=(S.etymBest||{}),nl=Object.keys(ETYM).filter(function(L){return parseInt(L,10)<=n}).length;
@@ -8290,7 +8296,11 @@ function tabEtym(n){
     var ok=etCorrect(it,given);if(ok&&!e.hint){e.ok++;e.streak++;if(e.streak>e.best)e.best=e.streak}else if(ok){e.ok++;e.streak=0}else e.streak=0;
     e.log.push({t:it.t,ok:ok,ans:it.a[0],note:it.t==='eq'?'('+it.q+', from '+it.roots[0]+')':(it.root?'(root: '+it.root+')':'')});e.last={ok:ok,given:given};e.state='fb';render()};
 }})();
-document.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target&&ev.target.id==='etymIn'){var b=document.querySelector('[data-act=et-submit]');if(b)b.click()}});
+document.addEventListener('keydown',function(ev){
+  if(ev.key!=='Enter'||ev.repeat||ev.isComposing||!ev.target||ev.target.id!=='etymIn')return;
+  var check=document.querySelector('[data-act="et-submit"]');
+  if(check&&!check.disabled){ev.preventDefault();check.click()}
+});
 function etymAttachAll(){
   (function(){var _lt=lessonTabs,_sl=screenLesson;
     function oldOk(n){return typeof n==='number'&&!LREG[n]&&ETYM[n]}
@@ -11121,7 +11131,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   farmer:{art:'farmer',en:'Farmer and gardener',tut:'Ceres',latin:['Agricola','Agricola'],trojan:['Hortulānus','Hortulāna']},
   herder:{art:'herder',en:'Shepherd and herder',tut:'Pales',latin:['Pāstor','Pāstor'],trojan:['Armentārius','Armentāria']},
   stoneworker:{art:'stoneworker',en:'Stoneworker and miner',tut:'Pluto',latin:['Lapicīda','Lapicīda'],trojan:['Metallurgus','Metallurgus']},
-  metalworker:{art:'metalworker',en:'Smith and bronzeworker',tut:'Vulcan',latin:['Faber','Faber'],trojan:['Faber Aerārius','Faber Aerārius']},
+  metalworker:{art:'metalworker',en:'Smith and bronzeworker',tut:'Vulcan',latin:['Faber','Faber'],trojan:['Faber Aerārius','Artifex']},
   dancer:{art:'artisan',en:'Artisan and dancer',tut:'Venus',latin:['Opifex','Opifex'],trojan:['Saltātor','Saltātrīx']},
   textile:{art:'textile-pottery',en:'Weaver and potter',tut:'Minerva',latin:['Textor','Textrīx'],trojan:['Figulus','Figula']},
   soldier:{art:'soldier',en:'Soldier and horseman',tut:'Mars',latin:['Pedes','Pedes'],trojan:['Eques','Eques']},
@@ -11171,7 +11181,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   h+='<div class="prestcard"><b class="lat">'+esc(ctitle(a))+'</b><span class="note">stay, and rise in your own craft</span><button class="btn sm ghost" data-act="av-prest" data-r="stay">Choose</button></div>';
   return h+'</div></div>'}
  window.__tutelaHtml=function(){var a=S.av;if(!a||!a.patron)return '';var k=String(a.patron).toLowerCase();return AT['pp_'+k]?sp('pp_'+k,'patimg'):(A3('gd_'+k)?'<img class="patimg" src="'+A3('gd_'+k)+'" alt="">':'')};
- window.__prestigePrompt=function(){var a=S.av;if(!a||!a.done||a.prestige||!done(38))return '';return '<section class="panel prestprompt"><div style="flex:1 1 240px"><b>Lesson XXXVIII: a new path is open.</b> <span class="note">Rome reaches Greece, and your calling can grow. Choose your path in your avatar’s portrait.</span></div><button class="btn sm" data-act="open-avatar">Choose your path</button></section>'};
+ window.__prestigePrompt=function(){var a=S.av;if(!a||!a.done||a.prestige||!done(38))return '';return '<section class="panel prestprompt"><div style="flex:1 1 240px"><b>Lesson XXXVIII: a new path is open.</b> <span class="note">Rome reaches Greece, and your calling can grow. Choose your path in your Persōna’s Effigiēs.</span></div><button class="btn sm" data-act="open-avatar">Choose your path</button></section>'};
  var _jpPR=journeyPanel;journeyPanel=function(){var h=_jpPR(),b=window.__prestigePrompt();if(!b)return h;var i=h.indexOf('<section class="panel avbar'),j=i>=0?h.indexOf('</section>',i):-1;return j>=0?h.slice(0,j+10)+b+h.slice(j+10):b+h};
  var _laPR=labActs;labActs=function(Ac){_laPR(Ac);
   Ac['av-prest']=function(t){var a=A();a.prestige={r:t.dataset.r,alt:t.dataset.alt||null,t:Date.now()};a.__reveal=1;persist();V.avTab='portrait';render(true)};
@@ -11260,18 +11270,18 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
  var personaSerial=0;
  function personaFigure(a,cls,bustOnly,extra){
   var e=dressed(a),u=bustOnly?e.bust:e.url;
-  return '<img class="'+cls+'" data-persona-render="'+e.token+'"'+(bustOnly?' data-persona-bust="1"':'')+(u?' src="'+u+'" alt=""':' alt="'+(e.state==='error'?'Persona image unavailable':'Fitting persona…')+'"')+(extra||'')+'>';
+  return '<img class="'+cls+'" data-persona-render="'+e.token+'"'+(bustOnly?' data-persona-bust="1"':'')+(u?' src="'+u+'" alt=""':' alt="'+(e.state==='error'?'Persona image unavailable':'')+'"')+(extra||'')+'>';
  }
  function canWearItem(a,i){var pose=WD.poses.filter(function(p){return p.id===a.calling+'-'+(a.pres==='f'?'female':'male')})[0],wi=WD.items.filter(function(x){return x.id===i.id})[0];return !!(pose&&wi&&window.RomanWardrobe.canWear(pose,wi,57))}
  var WLABEL={garment:'Garment',footwear:'Footwear',mantle:'Mantle or cloak',clasp:'Clasp',emblem:'Patron emblem',apron:'Apron',belt:'Belt',sash:'Sash',ring:'Ring',headpiece:'Headpiece',wraps:'Leg wraps'};
  function tabWardrobe(a){
   var s=stageOf(a),ent=dressed(a),own=D.items.filter(function(i){return WSLOT[i.id]&&a.owned[i.id]&&canWearItem(a,i)});
-  var h='<p class="note" style="max-width:72ch">Your figure for the <b>'+esc(s.ph.n)+'</b> stage, ready for fitting. Wear the pieces you own: a belt or apron goes under a mantle, and a clasp or emblem over it. Buy more in the Market.</p><div class="avlayout"><div class="avleft">';
+  var h='<p class="note" style="max-width:72ch">Your figure for the <b>'+esc(s.ph.n)+'</b> stage, ready for fitting. Wear the pieces you own: a belt or apron goes under a mantle, and a clasp or emblem over it. <button class="link" data-act="av-tab" data-t="market">Visit the Tabernae</button>.</p><div class="avlayout"><div class="avleft">';
   h+='<div class="avport big wd" role="img" aria-label="'+esc(a.name)+' in the pieces you wear">'+backdrop(a,s.k)+personaFigure(a,'avdr')+'</div>';
   h+='</div><div style="flex:1;min-width:260px">';
   var by={};own.forEach(function(i){(by[WSLOT[i.id]]=by[WSLOT[i.id]]||[]).push(i)});
   var order=Object.keys(WLABEL).filter(function(k){return by[k]});
-  if(!order.length)h+='<div class="panel"><p class="note" style="margin:0">You do not own any wearable pieces yet. Visit the Market.</p></div>';
+  if(!order.length)h+='<div class="panel"><p class="note" style="margin:0">You do not own any wearable pieces yet. <button class="link" data-act="av-tab" data-t="market">Visit the Tabernae</button>.</p></div>';
   order.forEach(function(k){h+='<div class="panel" style="margin:0 0 8px"><b>'+WLABEL[k]+'</b><div style="margin-top:6px">'+by[k].map(function(i){var on=isWorn(a,i);return '<button class="btn sm'+(on?'':' ghost')+'" data-act="av-wear" data-id="'+i.id+'" aria-pressed="'+on+'" style="margin:0 6px 6px 0">'+esc(i.style)+(on?' · wearing':'')+'</button>'}).join('')+'</div></div>'});
   return h+'</div></div>';
  }
@@ -11287,6 +11297,24 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
  function cCard(c,a){if(cAccess(c,a)==='locked')return null;var e=c.earlyAccess,early=e&&!done(c.unlockAfterLesson);return {text:(early&&e.cardText)||c.cardText,source:(early&&e.source)||c.source||null,more:(early&&e.additionalSources)||c.additionalSources||[]}}
  function cSeal(a,c){var k=ccalling(a);if(!k||!a.owned[c.id])return null;var pk=cprof(a).patronId,prim=k.primary.some(function(p){return p.companionId===c.id&&(p.patronId===undefined||p.patronId===pk)});return (prim||c.id===k.starter||k.related.indexOf(c.id)>=0)?k.seal:null}
  function compOf(a){var id=cid(a.worn.Companion||'');return a.owned[id]&&CBY[id]?CBY[id]:null}
+ window.__companionCard=function(){
+  var a=S.av,c=a&&a.done&&compOf(a);
+  return c?'<section class="panel fh-companion" aria-labelledby="fh-companion"><h2 id="fh-companion">Comes</h2>'+
+   sp('cp_'+c.id,'','width:90px')+'<p>'+esc(c.name)+'</p></section>':'';
+ };
+ window.__householdArca=function(){
+  var a=A(),owned=Object.keys(a.owned).filter(function(id){return a.owned[id]});
+  var possessions=owned.map(function(id){
+   var item=D.items.find(function(i){return i.id===id}),companion=CBY[cid(id)];
+   return '<li>'+(item?sp('shop_'+id,'fh-possession-art'):companion?sp('ci_'+companion.id,'fh-possession-art'):'')+
+    '<span>'+esc(item?iname(item):companion?companion.name:id)+'</span></li>';
+  });
+  return '<section class="panel fh-arca" aria-labelledby="arca"><div class="score"><h2 id="arca" tabindex="-1">Arca</h2>'+
+   '<span class="chip acc">'+bal()+' dēnāriī</span></div>'+
+   '<p>The <i>arca</i> was a Roman household strongbox. Yours holds your coins and acquired goods.</p>'+
+   '<h3>Rēs</h3>'+(possessions.length?'<ul>'+possessions.join('')+'</ul>':'<p>No possessions yet.</p>')+
+   '<button class="btn ghost" data-act="forum-persona-tab" data-t="wardrobe" title="Wardrobe" aria-label="Vestīmenta (Wardrobe)">Vestīmenta</button></section>';
+ };
  function sealChip(sl){return '<span class="cpseal" style="background:'+sl.color+'" title="'+esc(sl.name)+'">'+esc(sl.initials)+'</span> <span class="note">'+esc(sl.name)+'</span>'}
  function lockText(c,a){var e=c.earlyAccess;if(c.unlockAfterLesson>57)return mineSel(c,a)?'First access for your calling'+(e.unlockAfterLesson?' after Lesson '+ROMAN[e.unlockAfterLesson-1]:''):'Belongs to another calling';return mineSel(c,a)?'First access for your calling after Lesson '+ROMAN[e.unlockAfterLesson-1]+'; for everyone after Lesson '+ROMAN[c.unlockAfterLesson-1]:'Opens after Lesson '+ROMAN[c.unlockAfterLesson-1]}
  function reach(c,a){var e=c.earlyAccess;return mineSel(c,a)?Math.min(e.unlockAfterLesson,c.unlockAfterLesson):c.unlockAfterLesson}
@@ -11303,9 +11331,13 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   var k=ccalling(a),own=!!a.owned[c.id],wearing=cid(a.worn.Companion||'')===c.id,seal=cSeal(a,c),starter=!!(k&&k.starter===c.id),card=cCard(c,a),price=c.priceDenarii,need=Math.max(0,price-bal()),on=coinsOn();
   var status=own?'Owned':(ac==='first-access'?'First access for your calling':(ac==='public'?'Available':lockText(c,a)));
   var h='<div class="panel cpcard'+(ac==='locked'?' locked':'')+'"><div class="cpimg">'+sp('ci_'+c.id,'cpico')+'</div><div class="cpt"><b>'+esc(c.name)+'</b>'+(c.latinLabel?' <span class="lat note">'+esc(c.latinLabel)+'</span>':'')+'<div class="note">'+esc(c.tier)+' · '+(own?'owned':price+' denarii')+'</div><div style="margin:.2em 0">'+(own?'<span class="chip ok">Owned</span>':'<span class="chip'+(ac==='first-access'?' acc':'')+'">'+esc(status)+'</span>')+(starter&&!own?' <span class="chip">Featured for your calling</span>':'')+(seal?' '+sealChip(seal):'')+'</div>';
+  if(PUBLIC_PRACTICE&&ac==='locked'){
+   var lesson=reach(c,a);
+   if(lesson>=1&&lesson<=57)h+='<button type="button" class="link" data-act="via-jump" data-l="'+lesson+'">Find Lesson '+ROMAN[lesson-1]+' on Via</button>';
+  }
   if(card)h+='<details class="cpstory"><summary>The story</summary><p style="margin:.3em 0">'+esc(card.text)+'</p>'+srcHtml(card)+'</details>';
   h+='</div><div class="cpact">';
-  if(own)h+='<button class="btn sm'+(wearing?'':' ghost')+'" data-act="av-cwear" data-id="'+c.id+'" aria-pressed="'+wearing+'">'+(wearing?'Take off':'Equip')+'</button>';
+  if(own)h+='<button class="btn sm'+(wearing?'':' ghost')+'" data-act="av-cwear" data-id="'+c.id+'" aria-pressed="'+wearing+'">'+(wearing?'Rest':'Bring along')+'</button>';
   else if(ac==='first-access'||ac==='public')h+='<button class="btn sm" data-act="av-cbuy" data-id="'+c.id+'"'+(need>0?' disabled':'')+'>'+(price?'Buy for '+price:'Take as your companion')+'</button>'+(need>0?'<div class="note">'+(on?'You need '+need+' more denarii.':'Denarii are off for this class, and you do not have '+price+' to spend.')+'</div>':'');
   return h+'</div></div>';
  }
@@ -11314,7 +11346,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   var owned=all.filter(function(c){return a.owned[c.id]}),avail=all.filter(function(c){var x=cAccess(c,a);return !a.owned[c.id]&&(x==='first-access'||x==='public')}),locked=all.filter(function(c){return cAccess(c,a)==='locked'});
   avail.sort(function(x,y){var fx=cAccess(x,a)==='first-access'?0:1,fy=cAccess(y,a)==='first-access'?0:1,st=(k&&k.starter)||'';return fx-fy||x.unlockAfterLesson-y.unlockAfterLesson||((x.id===st?0:1)-(y.id===st?0:1))});
   locked.sort(function(x,y){return reach(x,a)-reach(y,a)||x.priceDenarii-y.priceDenarii});
-  var h='<div class="panel"><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">'+(eq?sp('ci_'+eq.id,'cpico big'):'')+'<div style="flex:1;min-width:220px"><b>'+(eq?esc(eq.name)+' walks beside you.':'No companion walks beside you yet.')+'</b><div class="note" style="max-width:62ch">'+(coinsOn()||bal()>0?'<b>'+bal()+'</b> denarii'+(coinsOn()?'':' (earning is off for this class, but you may spend what you have)')+'. ':'')+'One companion walks beside your avatar at a time, and once you own one it is yours for good, whatever your calling becomes. A companion is for company only: it changes nothing in the course or in the Arena.</div>'+(eq&&cSeal(a,eq)?'<div style="margin-top:.3em">'+sealChip(cSeal(a,eq))+'</div>':'')+'</div></div></div>';
+  var h='<div class="panel"><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">'+(eq?sp('ci_'+eq.id,'cpico big'):'')+'<div style="flex:1;min-width:220px"><b>'+(eq?esc(eq.name)+' walks beside you.':'No companion walks beside you yet.')+'</b><div class="note" style="max-width:62ch">'+(coinsOn()||bal()>0?'<b>'+bal()+'</b> denarii'+(coinsOn()?'':' (earning is off for this class, but you may spend what you have)')+'. ':'')+'One companion walks beside your Persōna at a time, and once you own one it is yours for good, whatever your calling becomes. A companion is for company only: it changes nothing in the course or in the Arena.</div>'+(eq&&cSeal(a,eq)?'<div style="margin-top:.3em">'+sealChip(cSeal(a,eq))+'</div>':'')+'</div></div></div>';
   if(avail.length){h+='<h3 style="margin:.9em 0 .3em">Ready to buy</h3>'+avail.map(function(c){return compCard(c,a,cAccess(c,a))}).join('')}
   if(owned.length){h+='<h3 style="margin:.9em 0 .3em">Your companions</h3>'+owned.map(function(c){return compCard(c,a,'owned')}).join('')}
   if(locked.length){var next=locked.slice(0,2);h+='<h3 style="margin:.9em 0 .3em">Coming up</h3>'+next.map(function(c){return compCard(c,a,'locked')}).join('');
@@ -11353,7 +11385,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
  }
  function artDiagnostics(){return new URLSearchParams(window.location.search).get('devArt')==='1'}
  function setup(){
-  var a=A(),h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Choose your calling</h1><p class="note" style="max-width:72ch;margin:0 0 .8em">A <i>vocātiō</i> is a calling: the life you walk through the textbook. You begin as a Trojan refugee or a local Latin, and your calling grows with the history of Rome, from legend to kings, republic, empire, and legacy. Each calling has a guardian deity, its <i>tutēla</i>, and its own stages, drawn from real people and sources.</p>';
+  var a=A(),h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">'+(PUBLIC_PRACTICE?'Choose your Persōna':'Choose your calling')+'</h1><p class="note" style="max-width:72ch;margin:0 0 .8em">A <i>vocātiō</i> is a calling: the life you walk through the textbook. You begin as a Trojan refugee or a local Latin, and your calling grows with the history of Rome, from legend to kings, republic, empire, and legacy. Each calling has a guardian deity, its <i>tutēla</i>, and its own stages, drawn from real people and sources.</p>';
   if(V.avStep===1){
    h+=PICKBAR(a)+'<div class="avgrid">'+D.callings.filter(function(c){return !LEGACY_CALL[c.id]||a.calling===c.id}).map(function(c){var sel=a.calling===c.id,r=ROST[c.id],ti=r?r[a.origin==='latin'?'latin':'trojan'][a.pres==='m'?0:1]:c.latin;return '<button class="avcard'+(sel?' sel':'')+'" data-act="av-pick" data-id="'+c.id+'" aria-pressed="'+sel+'">'+selectionFigure(c.id,a,'avc-img')+'<span class="avc-n">'+esc(callingEnglish(c.id,a))+'</span><span class="avc-l lat">'+esc(ti)+'</span><span class="avc-p">Tutēla: '+esc(c.patron)+'</span><span class="avc-s">'+esc((c.stages||c.stagesF)[0].t)+'</span></button>'}).join('')+'</div>';
   }else{
@@ -11365,11 +11397,13 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
  /* ---------- the studio ---------- */
  function itemsFor(a){return D.items.filter(function(i){return (i.for==='all'||i.for.indexOf(a.calling)>=0)&&(!i.pres||i.pres===a.pres)})}
  function iname(i){return latn(i)+(i.style?' ('+i.style+')':'')}
- function tabs(){var t=[['portrait','Portrait'],['path','Your path'],['wardrobe','Wardrobe'],['market','Market'],['comp','Companions'],['patron','Tutēla']].concat(phaseIdx()>=5?[['keepsake','Legacy portrait']]:[]).concat(artDiagnostics()?[['art','Art status']]:[]);return '<div class="tabs" role="tablist">'+t.map(function(x){return '<button class="tab" role="tab" aria-selected="'+(V.avTab===x[0])+'" data-act="av-tab" data-t="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div>'}
+ function tabs(){var t=(PUBLIC_PRACTICE?
+  [['portrait','Effigiēs','Portrait'],['path','Aetātēs','Stages'],['wardrobe','Vestīmenta','Wardrobe'],['market','Tabernae','Market'],['comp','Comitēs','Companions'],['patron','Tutēla','Guardian']]:
+  [['portrait','Portrait'],['path','Your path'],['wardrobe','Wardrobe'],['market','Market'],['comp','Companions'],['patron','Tutēla']]).concat(phaseIdx()>=5?[['keepsake','Legacy portrait']]:[]).concat(artDiagnostics()?[['art','Art status']]:[]);return '<div class="tabs" role="tablist">'+t.map(function(x){return '<button class="tab" role="tab" aria-selected="'+(V.avTab===x[0])+'" data-act="av-tab" data-t="'+x[0]+'"'+(x[2]?' title="'+esc(x[2])+'" aria-label="'+esc(x[1]+' ('+x[2]+')')+'"':'')+'>'+x[1]+'</button>'}).join('')+'</div>'}
  function tabPortrait(a){
   var s=stageOf(a),wr=Object.keys(a.worn).map(function(sl){return D.items.filter(function(i){return i.id===a.worn[sl]})[0]}).filter(Boolean),sc=V.avView==='scene';
   var left=sc?scene(a):portrait(a,true);
-  return prestPanel(a)+'<div class="avlayout"><div class="avleft">'+left+'<div class="seg" role="group" aria-label="View" style="margin-top:8px"><button data-act="av-view" data-v="portrait" aria-pressed="'+(!sc)+'">Portrait</button><button data-act="av-view" data-v="scene" aria-pressed="'+sc+'">Scene with tutēla</button></div></div><div style="flex:1;min-width:240px"><h2 style="margin:0">'+esc(a.name)+'</h2><p class="note" style="margin:.1em 0 .5em"><span class="lat">'+esc(ctitle(a))+'</span> · '+esc(callingEnglish(s.c.id,a))+(a.prestige?' · <b class="lat">'+esc(prestigeLabel(a))+'</b>':'')+' · '+(a.origin==='trojan'?'a Trojan refugee':'a local Latin')+(a.patron?' · tutēla: '+esc(a.patron):'')+'</p><p style="margin:0 0 .3em;display:flex;align-items:center;gap:8px">'+sp('pb_'+PHID[s.ph.id],'phbadge')+'<span><span class="chip acc">'+esc(s.ph.n)+'</span> <b>'+esc(s.st.t)+'</b></span></p><p class="note" style="margin:0 0 .6em">'+esc(s.st.who)+(s.st.tag?' · '+esc(s.st.tag):'')+'</p><p style="margin:0 0 .6em">'+esc(s.st.task)+'</p>'+(compOf(a)?'<p class="note" style="margin:0 0 .3em"><b>Companion:</b> '+esc(compOf(a).name)+(cSeal(a,compOf(a))?' · '+sealChip(cSeal(a,compOf(a))):'')+'</p>':'')+(coinsOn()?'<p style="margin:0 0 .3em;display:flex;align-items:center;gap:6px">'+sp('ui_denarius','coinimg')+'<b>'+bal()+'</b> denarii</p>':'')+'<p class="note" style="margin:0"><b>Wearing:</b> '+(wr.length?wr.map(function(i){return esc(iname(i))}).join(' · '):'nothing yet. Visit the market.')+'</p>'+''+'</div></div>';
+  return prestPanel(a)+'<div class="avlayout"><div class="avleft">'+left+'<div class="seg" role="group" aria-label="View" style="margin-top:8px"><button data-act="av-view" data-v="portrait" aria-pressed="'+(!sc)+'""'+(PUBLIC_PRACTICE?' title="Portrait" aria-label="Effigiēs (Portrait)"':'')+'>'+(PUBLIC_PRACTICE?'Effigiēs':'Portrait')+'</button><button data-act="av-view" data-v="scene" aria-pressed="'+sc+'"'+(PUBLIC_PRACTICE?' title="Scene with guardian" aria-label="Scaena cum Tutēlā (Scene with guardian)"':'')+'>'+(PUBLIC_PRACTICE?'Scaena cum Tutēlā':'Scene with tutēla')+'</button></div></div><div style="flex:1;min-width:240px"><h2 style="margin:0">'+esc(a.name)+'</h2><p class="note" style="margin:.1em 0 .5em"><span class="lat">'+esc(ctitle(a))+'</span> · '+esc(callingEnglish(s.c.id,a))+(a.prestige?' · <b class="lat">'+esc(prestigeLabel(a))+'</b>':'')+' · '+(a.origin==='trojan'?'a Trojan refugee':'a local Latin')+(a.patron?' · tutēla: '+esc(a.patron):'')+'</p><p style="margin:0 0 .3em;display:flex;align-items:center;gap:8px">'+sp('pb_'+PHID[s.ph.id],'phbadge')+'<span><span class="chip acc">'+esc(s.ph.n)+'</span> <b>'+esc(s.st.t)+'</b></span></p><p class="note" style="margin:0 0 .6em">'+esc(s.st.who)+(s.st.tag?' · '+esc(s.st.tag):'')+'</p><p style="margin:0 0 .6em">'+esc(s.st.task)+'</p>'+(compOf(a)?'<p class="note" style="margin:0 0 .3em"><b>Companion:</b> '+esc(compOf(a).name)+(cSeal(a,compOf(a))?' · '+sealChip(cSeal(a,compOf(a))):'')+'</p>':'')+(coinsOn()?'<p style="margin:0 0 .3em;display:flex;align-items:center;gap:6px">'+sp('ui_denarius','coinimg')+'<b>'+bal()+'</b> denarii</p>':'')+'<p class="note" style="margin:0"><b>Wearing:</b> '+(wr.length?wr.map(function(i){return esc(iname(i))}).join(' · '):'nothing yet. <button class="link" data-act="av-tab" data-t="market">Visit the Tabernae</button>.')+'</p>'+''+'</div></div>';
  }
  function tabPath(a){
   var c=cal(a.calling),sts=stagesOf(c,a.pres),k=phaseIdx(),h='<p class="note" style="max-width:72ch">Your calling grows through six stages. Each stage opens when you complete the lesson before it, and each is told through a real person or a source.</p>';
@@ -11384,14 +11418,22 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   var all=itemsFor(a).filter(function(i){return i.slot!=='Companion'&&!i.gift&&!i.kit}),on=coinsOn();
   if(!on)return '<div class="panel"><p class="note">Your teacher has turned off the market for this class. You can still choose your calling, your companion, and your tutēla.</p></div>';
   var CATS=[['Vestīmenta','Clothing',['Clothing','Cloak','Footwear']],['Ōrnāmenta','Accessories',['Accessory']],['Rēs','Things to carry and display',['Prop']],['Scaenae','Backgrounds',['Setting']],['Margīnēs','Frames',['Frame']]];
-  var h=(AT['st_market']?'<div class="mkwrap">'+sp('st_market','mkimg')+'</div>':'')+'<p style="margin:.5em 0"><b>'+bal()+'</b> denarii · '+all.filter(function(i){return a.owned[i.id]}).length+' of '+all.length+' items owned. Items are grouped by kind, each group in the order its items open. Every item has its Latin name; the picture shows what it is, and the English is beneath. Companions have their own tab.</p>'+kitPanel(a);
-  CATS.forEach(function(c){var list=all.filter(function(i){return c[2].indexOf(i.slot)>=0}).sort(function(x,y){return x.n-y.n||x.p-y.p||x.id.localeCompare(y.id)});if(!list.length)return;
-   h+='<h3 class="mkcat"><span class="lat">'+c[0]+'</span> <span class="note">'+c[1]+' · '+list.filter(function(i){return a.owned[i.id]}).length+' of '+list.length+' owned</span></h3><div class="shopgrid2">';
+  var h=(AT['st_market']?'<div class="mkwrap">'+sp('st_market','mkimg')+'</div>':'')+'<p>'+all.filter(function(i){return a.owned[i.id]}).length+' of '+all.length+' items owned.</p><details class="fh-market-info"><summary>About the Tabernae</summary><p>Complete lessons to unlock goods. Spend dēnāriī to buy them. Companions are in Comitēs.</p></details>'+kitPanel(a);
+  CATS.forEach(function(c,index){var list=all.filter(function(i){return c[2].indexOf(i.slot)>=0}).sort(function(x,y){return x.n-y.n||x.p-y.p||x.id.localeCompare(y.id)});if(!list.length)return;
+   h+='<details class="fh-market-category" data-market-category="'+index+'"'+((V.marketCategories||{})[index]??index===0?' open':'')+'><summary class="mkcat" title="'+esc(c[1])+'" aria-label="'+esc(c[0]+' ('+c[1]+')')+'"><span class="lat">'+c[0]+'</span> <span class="note">'+
+    list.filter(function(i){return a.owned[i.id]}).length+' of '+list.length+' owned</span></summary><div class="shopgrid2">';
    list.forEach(function(i){var open=done(i.n),own=!!a.owned[i.id],wear=isWorn(a,i),img=AT['shop_'+i.id];
-    h+='<div class="panel avitem'+(open?'':' locked')+'">'+(img?sp((AT['emb_'+i.id+'_'+pkey(a)]?'emb_'+i.id+'_'+pkey(a):'shop_'+i.id),'avitem-img'+(i.slot==='Setting'?' wide':'')):'<div class="avitem-ph">'+esc(i.fam.charAt(0))+'</div>')+'<div class="avitem-t"><b class="lat">'+esc(latn(i))+'</b><div class="note">'+esc(i.fam+(i.style?': '+i.style:''))+'</div><div class="note">'+(open?'':'opens after Lesson '+ROMAN[i.n-1]+' · ')+(own?'owned':i.p+' denarii')+'</div>'+(i.note?'<div class="note">'+esc(i.note)+'</div>':'')+'</div><div>'+(own?'<button class="btn sm" data-act="av-wear" data-id="'+i.id+'">'+(wear?'Take off':'Wear')+'</button>':'<button class="btn sm" data-act="av-buy" data-id="'+i.id+'"'+((!open||bal()<i.p)?' disabled':'')+'>Buy</button>')+'</div></div>'});
-   h+='</div>'});
+    h+='<div class="panel avitem'+(open?'':' locked')+'">'+(img?sp((AT['emb_'+i.id+'_'+pkey(a)]?'emb_'+i.id+'_'+pkey(a):'shop_'+i.id),'avitem-img'+(i.slot==='Setting'?' wide':'')):'<div class="avitem-ph">'+esc(i.fam.charAt(0))+'</div>')+'<div class="avitem-t"><b class="lat">'+esc(latn(i))+'</b><div class="note">'+esc(i.fam+(i.style?': '+i.style:''))+'</div><div class="note">'+(open?'':(PUBLIC_PRACTICE?'<button class="link" data-act="via-jump" data-l="'+i.n+'" aria-label="Requires Lesson '+ROMAN[i.n-1]+'">🔒 Lesson '+ROMAN[i.n-1]+'</button>':'Opens after Lesson '+ROMAN[i.n-1])+' · ')+
+     (own?'Owned':'<span class="'+(open&&bal()<i.p?'fh-price-unaffordable':'')+'">'+i.p+' dēnāriī</span>'+ (open&&bal()<i.p?' <span class="note">Insufficient funds</span>':''))+'</div>'+(i.note?'<details class="fh-item-note"><summary>About this item</summary><p class="note">'+esc(i.note)+'</p></details>':'')+'</div><div>'+(own?'<button class="btn sm" data-act="av-wear" data-id="'+i.id+'">'+(wear?'Unequip':'Equip')+'</button>':'<button class="btn sm" data-act="av-buy" data-id="'+i.id+'"'+((!open||bal()<i.p)?' disabled':'')+'>Buy</button>')+'</div></div>'});
+   h+='</div></details>'});
   return h;
  }
+ document.addEventListener('toggle',function(event){
+  var element=event.target;
+  if(element.isConnected&&element.dataset&&element.dataset.marketCategory!==undefined){
+   (V.marketCategories||(V.marketCategories={}))[element.dataset.marketCategory]=element.open;
+  }
+ },true);
  function patronCardArt(k){
   if(AT['pp_'+k])return sp('pp_'+k,'patimg');
   var url=A3('gd_'+k);
@@ -11424,9 +11466,12 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
  }
  screenAvatar=function(){
   var a=A();
+  if(PUBLIC_PRACTICE&&V.screen==='tabernae')return '<main class="wrap"><div class="crumb"><button class="link" data-act="home">Forum</button></div>'+
+   '<div class="score fh-market"><h1>Tabernae</h1><button class="btn ghost" data-act="open-arca">Arca · '+bal()+' dēnāriī</button></div>'+
+   (a.done?tabMarket(a):'<p>Choose your Persōna to shop for clothing and equipment.</p><button class="btn" data-act="open-avatar">Choose your Persōna</button>')+'</main>';
   if(!artDiagnostics()&&V.avTab==='art')V.avTab='portrait';
   if(!a.done)return setup();
-  var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button> · <button class="link" data-act="open-forum">Your Forum</button></div><h1 style="font-size:2.1rem;margin-bottom:.2em">Your avatar</h1>'+tabs()+'<div style="margin-top:.7em">';
+  var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button> · <button class="link" data-act="open-forum">Your Forum</button></div><h1 style="font-size:2.1rem;margin-bottom:.2em">'+(PUBLIC_PRACTICE?'Persōna':'Your avatar')+'</h1>'+tabs()+'<div style="margin-top:.7em">';
   h+=(V.avTab==='portrait'?tabPortrait(a):V.avTab==='path'?tabPath(a):V.avTab==='wardrobe'?tabWardrobe(a):V.avTab==='market'?tabMarket(a):V.avTab==='comp'?tabComp(a):V.avTab==='patron'?tabPatron(a):V.avTab==='keepsake'?tabKeepsake(a):tabArt(a));
   return h+'</div></main>';
  };
@@ -11714,7 +11759,7 @@ var TABLINUM_PROJECTS=[];
   var o=ob(),a=S.av&&S.av.done?S.av:null,c=a?COM[a.calling]:null;
   var h='<div class="sec"><h2 style="margin:0">ORBIS: a journey through the Roman world</h2><p class="note" style="margin:.2em 0 .7em;max-width:74ch">You will plan a journey across the Roman Empire and then test your plan on ORBIS, the Stanford model of Roman travel, which works out how long a trip took and what it cost by road, river, and sea. Make your plan and your predictions <b>before</b> you open ORBIS.</p>';
   if(c)h+='<div class="panel" style="border-color:#c8a24a;background:rgba(228,186,84,.1)"><p style="margin:0 0 .3em"><b>Your imperial commission, '+esc(a.name)+'</b></p><p style="margin:0 0 .4em">'+esc(c[2])+' <span class="note">From <b>'+esc(c[0])+'</b> to <b>'+esc(c[1])+'</b>.</span></p>'+(LAT[a.calling]?'<p style="margin:.2em 0 .5em" class="lat"><b>Mandātum</b> ('+(SENDER[a.calling]||'Order from the emperor')+'): <i>'+esc(LAT[a.calling][0])+'</i></p><p style="margin:0 0 .5em"><button class="btn ghost sm" data-act="ob-lat" aria-expanded="'+(!!o.lat)+'">'+(o.lat?'Hide the translation':'Show the translation')+'</button> '+(o.lat?'<span>'+esc(LAT[a.calling][1])+'</span>':'<span class="note">Read the order first: where must you go, and what must you carry?</span>')+'</p>':'')+'<p style="margin:0"><button class="btn sm" data-act="ob-use">Use this commission</button> <span class="note">You may change any of it, or plan a journey of your own.</span></p></div>';
-  else h+='<div class="panel"><p class="note" style="margin:0">Choose a calling for your avatar and this activity will offer you an imperial commission to carry out. You can also plan any journey you like.</p></div>';
+  else h+='<div class="panel"><p class="note" style="margin:0">Choose a Persōna and this activity will offer you an imperial commission to carry out. You can also plan any journey you like.</p></div>';
   h+='<h3>Step 1. Plan your journey</h3><p style="margin:.3em 0"><b>A. Who are you?</b> A citizen, a trader, a soldier, or someone else?</p>'+ta('who','Describe who you are for this journey')+'<p style="margin:.6em 0 .3em"><b>B. Where are you traveling?</b></p><p>From '+inp('from','Starting point',14)+' to '+inp('to','Ending point',14)+'</p><p style="margin:.6em 0 .3em"><b>C. Why are you traveling?</b></p>'+ta('why','The purpose of your trip')+'<p style="margin:.6em 0 .3em"><b>D. Choose your priority and your season.</b></p>'+seg('pri',['Fastest','Cheapest','Shortest'])+'<div style="height:6px"></div>'+seg('season',['Winter','Spring','Summer','Fall'])+'<p style="margin:.6em 0 .3em">How did your identity and purpose shape those choices?</p>'+ta('choice','Explain your choices');
   h+='<h3>Step 2. Predict</h3><p>How far? '+inp('pkm','km',6)+' km <span class="note">(a Roman mile is about 1.5 km; a modern mile is about 1.6 km)</span></p><p>How long? '+inp('pdays','days',6)+' days</p><p>What will it cost? '+inp('pden','amount',6)+' '+inp('punit','unit, e.g. denarii per passenger',18)+' <span class="note">(ORBIS gives each cost in a particular unit, such as denarii per passenger or denarii per kilogram of wheat; write the unit you expect)</span></p>';
   h+='<h3>Step 3. Open ORBIS</h3><p><a class="btn" href="https://orbis.stanford.edu/" target="_blank" rel="noopener">Open ORBIS in a new tab</a></p><p class="note" style="max-width:72ch">Enter your starting point, ending point, season, and priority. Choose the other settings (on foot, by oxcart, by fast carriage, by river or sea) that suit your journey. If a place is not listed, choose the nearest city that is. ORBIS models the Roman world as it was around A.D. 200, lets you depart in a particular month or season, and gives its costs in denarii (for freight, per kilogram of grain), so read the site’s notes on what its figures mean for the settings you choose.</p>';
@@ -12525,7 +12570,7 @@ window.__arenaAssets={"aurelia.webp": "data:image/webp;base64,UklGRtR2AABXRUJQVl
   var m=AR.m,it=m.items[m.i];
   if(!m.ready)return '<div class="panel"><p class="note" style="margin:0">Taking your place in the arena…</p></div>';
   var tag={ludus:'the Ludus'+(m.label?' · '+m.label:''),ghost:'a ghost bout',ranked:'the ranked checkpoint',baseline:'the checkpoint against a trainer'}[m.mode];
-  var h='<p class="note" style="margin:.2em 0">Round '+Math.min(m.i+1,m.items.length)+' of '+m.items.length+' · '+tag+'</p><div id="ar-scene"></div>';
+  var h='<p class="note" style="margin:.2em 0">Round '+Math.min(m.i+1,m.items.length)+' of '+m.items.length+' · '+tag+'</p><div id="ar-scene" class="ar-active"></div>';
   h+='<div class="panel arq" role="group" aria-label="Question"><p style="margin:0 0 .6em;font-size:1.05rem">'+it.q+'</p><div class="arops">'+it.o.map(function(o,k){var c='btn ghost',sel=m.sel;if(sel!==null){if(k===it.a)c='btn arok';else if(k===sel)c='btn arno'}return '<button class="'+c+'" data-act="ar-ans" data-k="'+k+'"'+(sel!==null?' disabled':'')+'>'+o+'</button>'}).join('')+'</div>';
   if(m.sel!==null){var L=m.last,txt={'parry':'You both answer correctly. A parry: both guards hold.','player-hit':'Only you answer correctly, and you strike.','opponent-hit':'Only your opponent answers correctly, and strikes.','reset':'You both miss. The guards hold.'}[L.move];
    h+='<div class="arfb">'+sprite(L.ok?'ac_correct-token':'ac_retry-token','arico')+'<div><b>'+(L.ok?'Correct.':'Not this time.')+'</b> '+txt+(it.e?' <span class="note">'+it.e+'</span>':'')+'</div></div><p style="margin:.6em 0 0"><button class="btn" data-act="ar-next">'+(m.i+1>=m.items.length?'See the result':'Next round')+'</button></p>'}
@@ -12560,7 +12605,7 @@ window.__arenaAssets={"aurelia.webp": "data:image/webp;base64,UklGRtR2AABXRUJQVl
   }catch(e){}
  }
  screenArena=function(){
-  var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">The Arena</h1>';
+  var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><p class="note arena-eyebrow">The Amphitheātrum</p><h1 class="arena-title">The Arena</h1>';
   h+=(AR.view==='match'&&AR.m?(AR.m.done?endView():matchView()):menu());
   if(AR.view==='match'&&AR.m)setTimeout(sceneFx,0);
   return h+'</main>';
@@ -12623,7 +12668,7 @@ var screenArena;
    stones+='<g class="ms'+(reached?' on':'')+(st3.tag==='legend'?' lg':' hs')+'"><rect class="ms-stone" x="'+(x0-15.5)+'" y="'+(y0-15.5)+'" width="31" height="31" rx="7"/>'+(st3.tag==='legend'?'<rect class="ms-dia" x="'+(x0-5)+'" y="'+(y0-5)+'" width="10" height="10" rx="1.5" transform="rotate(45 '+x0+' '+y0+')"/>':'<rect class="ms-sq" x="'+(x0-5.5)+'" y="'+(y0-5.5)+'" width="11" height="11" rx="2"/>')+'</g>';
    caps+='<text class="rd-name" x="'+x0+'" y="'+ny+'" text-anchor="middle">'+lines.map(function(l,k){return '<tspan x="'+x0+'" dy="'+(k?22:0)+'">'+esc(l)+'</tspan>'}).join('')+'</text>';
    var ry=ny+(lines.length-1)*22+25,ty=ry+17;capY[st3.n]=ty;
-   caps+='<text class="rd-rank" x="'+x0+'" y="'+ry+'" text-anchor="middle">'+esc(st3.rank)+'<tspan class="rd-dot" dx="7"> · </tspan><tspan class="rd-tag">'+(st3.tag==='legend'?'Legend':'History')+'</tspan></text>';
+   caps+='<text class="rd-rank" x="'+x0+'" y="'+ry+'" text-anchor="middle">'+esc(st3.rank)+'<tspan class="rd-dot" dx="7"> · </tspan><tspan class="rd-tag">'+(st3.tag==='legend'?'Fābula':'Historia')+'</tspan></text>';
   }
   s=s.replace(/<g class="rd-feud"([^>]*?)transform="translate\((\d+),(\d+)\)"/g,function(m,a,x,y){var nm=(/data-stop="([^"]*)"/.exec(a)||[])[1],ty=capY[nm];return '<g class="rd-feud"'+a+'transform="translate('+x+','+(ty!=null?ty+26:y)+')"'});
   add+='<path class="rd-leader" d="'+leaders+'"/>'+stones+caps;
@@ -12642,13 +12687,14 @@ var screenArena;
   /* a clickable stone for every lesson, with its numeral */
   for(var i=0;i<N;i++){var st=ROAD[i],k=st.to-st.from+1;
    for(var j=0;j<k;j++){var L2=st.from+j,pm2=bez(n[i],n[i+1],lessonT(n,i,j)),x2=Math.round(pm2.x),y2=Math.round(pm2.y),stt=state(L2),up=(L2%2===0),isG=!!gateLessons[L2],cur=(L2===Math.floor(g)+1),ny2=isG?y2+30:(cur?y2-36:(up?y2-15:y2-33)),rn=ROMAN[L2-1];
-    add+='<g class="rd-les rl-'+stt+(cur?' cur':'')+(isG?' wg':'')+'" role="button" tabindex="0" data-act="open-lesson" data-l="'+L2+'" aria-label="Lesson '+rn+', '+({done:'complete',part:'in progress',new:'not started',soon:'in development'}[stt])+(cur?', current lesson':'')+'"><title>Lesson '+rn+'</title><rect class="rl-hit" x="'+(x2-21)+'" y="'+(Math.min(ny2-16,y2-16))+'" width="42" height="'+(Math.max(ny2+7,y2+16)-Math.min(ny2-16,y2-16))+'" rx="8"/>'+(cur?'<rect class="rl-pill" x="'+(x2-rn.length*4.6-9)+'" y="'+(ny2-14)+'" width="'+(rn.length*9.2+18)+'" height="22" rx="6"/>':'')+'<circle class="rl-dot" cx="'+x2+'" cy="'+y2+'" r="'+(isG?5:7.5)+'"/><text class="rl-num" x="'+x2+'" y="'+ny2+'" text-anchor="middle">'+rn+'</text></g>';
+    add+='<g class="rd-les rl-'+stt+(cur?' cur':'')+(isG?' wg':'')+'" role="button" tabindex="0" data-act="open-lesson" data-l="'+L2+'" aria-label="Lesson '+rn+', '+({done:'complete',part:'in progress',new:'not started',soon:'in development'}[stt])+(cur?', current lesson':'')+'" aria-description="'+esc(LESSONS[L2-1])+'"><title>Lesson '+rn+' · '+esc(LESSONS[L2-1])+'</title><rect class="rl-hit" x="'+(x2-21)+'" y="'+(Math.min(ny2-16,y2-16))+'" width="42" height="'+(Math.max(ny2+7,y2+16)-Math.min(ny2-16,y2-16))+'" rx="8"/>'+(cur?'<rect class="rl-pill" x="'+(x2-rn.length*4.6-9)+'" y="'+(ny2-14)+'" width="'+(rn.length*9.2+18)+'" height="22" rx="6"/>':'')+'<circle class="rl-dot" cx="'+x2+'" cy="'+y2+'" r="'+(isG?5:7.5)+'"/><text class="rl-num" x="'+x2+'" y="'+ny2+'" text-anchor="middle">'+rn+'</text></g>';
    }}
   /* you */
   var bust=window.__avatarBust?window.__avatarBust(34):'';
   var you='<g class="rd-you2" transform="translate('+Math.round(pos.x)+','+(Math.round(pos.y)-92)+')" pointer-events="none"><path class="yo-pin" d="M0 34C-18 14 -22 6 -22 -4A22 22 0 0 1 22 -4C22 6 18 14 0 34Z"/>'+(bust?'<foreignObject x="-17" y="-21" width="34" height="34">'+bust+'</foreignObject>':'<circle class="yo-dot" cy="-4" r="9"/>')+'<text class="yo-t" y="-32" text-anchor="middle">You</text></g>';
   s=s.replace(/<g class="rd-you"[\s\S]*?<\/g><\/svg>/,add+you+'</svg>');
   s=s.replace(/height="\d+" viewBox="0 0 (\d+) \d+"/,'height="440" viewBox="0 -76 $1 440"');
+  s=s.replace(/(<text class="rd-vol" x="\d+" )y="22"(>Volume I<)/,'$1y="-40"$2');
   return s;
  };
  /* the card below the map: one stretch of the road, its lessons, stones, and gates */
@@ -12793,9 +12839,20 @@ var screenArena;
   h+='<p class="note" style="max-width:72ch;margin:0 0 .6em">The reading library. Each scroll is a short original story, a little harder than the one before it, with questions in the style of the National Latin Exam. A new scroll opens each time you finish the lesson it belongs to. Reading a lot of easy Latin builds fluency faster than reading a little hard Latin, and the scrolls make good review whenever you return to Latin after a break.</p>';
   if(task()!=='read'&&window.__fc&&window.__fc.coinsOn&&window.__fc.coinsOn())h+='<p class="note" style="margin:0 0 .6em">The first time you finish a scroll it pays '+PAY+' denarii, up to '+capPaid()+' scrolls a day. Reading more is always welcome, paid or not.</p>';
   if(mode()!=='sequence')h+='<div class="callout" style="max-width:72ch"><p style="margin:0">'+(mode()==='all'?'Your teacher has opened every scroll.':'Your teacher has opened the scrolls through Lesson '+ROMAN[through()-1]+'.')+'</p></div>';
-  h+=all.map(function(r,i){var done=isDone(r.id),un=unlocked(r),sc=needsQuestions(task())&&nleState(r.id).done?nleScore(r.id):null,words=r.lines.join(' ').split(/\s+/).length;
+  function readingRow(r,i){var done=isDone(r.id),un=unlocked(r),sc=needsQuestions(task())&&nleState(r.id).done?nleScore(r.id):null,words=r.lines.join(' ').split(/\s+/).length;
    var chip=done?'<span class="chip ok">Finished</span>':(un?(b.seen[r.id]?'':'<span class="chip acc">New</span>'):'<span class="chip">Locked</span>');
-   return '<div class="panel" style="margin:.6em 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap'+(un?'':';opacity:.72')+'"><div><b>Scroll '+(i+1)+': '+(un?esc(r.title):'a scroll not yet opened')+'</b> '+chip+'<br><span class="note">'+(un?words+' words'+(sc?'. Your score: '+sc.ok+' of '+sc.tot:''):'Opens after the core work in Lesson '+ROMAN[r.L-1])+'</span></div>'+(un?'<button class="btn'+(done?' ghost':'')+'" data-act="bb-read" data-id="'+r.id+'">'+(done?'Read again':'Read this scroll')+'</button>':'')+'</div>'}).join('');
+   return '<div class="panel" style="margin:.6em 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap'+(un?'':';opacity:.72')+'"><div><b>Scroll '+(i+1)+': '+(un||PUBLIC_PRACTICE?esc(r.title):'a scroll not yet opened')+'</b> '+chip+'<br><span class="note">'+(un?words+' words'+(sc?'. Your score: '+sc.ok+' of '+sc.tot:''):'Opens after the core work in Lesson '+ROMAN[r.L-1])+'</span>'+
+    (PUBLIC_PRACTICE&&!un&&r.sub?'<p class="note">'+esc(r.sub)+'</p>':'')+'</div>'+(un?'<button class="btn'+(done?' ghost':'')+'" data-act="bb-read" data-id="'+r.id+'">'+(done?'Read again':'Read this scroll')+'</button>':'')+'</div>'}
+  if(PUBLIC_PRACTICE){
+   ROAD.forEach(function(era,index){
+    var list=all.filter(function(r){return r.L>=era.from&&r.L<=era.to});
+    if(!list.length)return;
+    var open=index===0||list.some(function(r){return unlocked(r)&&!isDone(r.id)});
+    h+='<details class="subm bb-era"'+(open?' open':'')+'><summary>'+esc(era.n)+' · '+list.length+' readings</summary>'+
+     list.map(function(r){return readingRow(r,all.indexOf(r))}).join('')+'</details>';
+   });
+   h+=all.filter(function(r){return !stationOf(r.L)}).map(function(r){return readingRow(r,all.indexOf(r))}).join('');
+  }else h+=all.map(readingRow).join('');
   if(BI.canEdit){var m=mode();h+='<div class="panel" style="margin-top:1.2em"><b>For the teacher</b><p class="note" style="margin:.3em 0 .5em;max-width:70ch">Choose how the scrolls open for the whole class. In sequence is the usual setting. Open all, or open through a lesson, is useful for review, for example when students return to Latin after a break.</p><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="btn'+(m==='sequence'?'':' ghost')+'" data-act="bb-mode" data-m="sequence">In sequence</button><button class="btn'+(m==='all'?'':' ghost')+'" data-act="bb-mode" data-m="all">Open all</button><label>Open through Lesson <input id="bb-n" type="number" min="1" max="57" value="'+(through()||30)+'" style="width:4.5em"></label><button class="btn'+(m==='through'?'':' ghost')+'" data-act="bb-mode" data-m="through">Apply</button></div><p style="margin:.8em 0 .3em"><b>What each scroll asks</b></p><div class="seg" role="group" aria-label="What each scroll asks"><button data-act="bb-task" data-k="mc" aria-pressed="'+(task()==='mc')+'">Questions only</button><button data-act="bb-task" data-k="tr" aria-pressed="'+(task()==='tr')+'">Translation only</button><button data-act="bb-task" data-k="both" aria-pressed="'+(task()==='both')+'">Both</button></div><p style="margin:.6em 0 0"><label>Paid scrolls a day <input id="bb-paid" type="number" min="0" max="50" value="'+capPaid()+'" style="width:4.5em"></label> <button class="btn sm ghost" data-act="bb-paid">Save</button></p>'+(BI.msg?'<p class="note" role="status" style="margin:.5em 0 0">'+esc(BI.msg)+'</p>':'')+'</div>'}
   return h+'</main>'};
  var _la=labActs;labActs=function(A){_la(A);
@@ -12859,6 +12916,7 @@ var screenBiblioteca;
  function myFaction(){if(window.__pilotFaction){var own=window.__pilotFaction();if(own)return own}var call=S.av&&S.av.calling,mode=CI.settings&&CI.settings.assign;
   if(mode!=='even'&&call&&BYCALL[call])return facOf(BYCALL[call]);
   return FAC[hash((S.user&&S.user.name)||'student')%4]}
+ window.__circusFactionId=function(){return myFaction().id};
  var DRIVERS=[{n:'Crescens',acc:.62,t:7000,tag:'steady'},{n:'Scorpus',acc:.7,t:5200,tag:'swift'},{n:'Diocles',acc:.82,t:4000,tag:'a champion'}];
  /* the lessons: their quick-recall drills now live here */
  window.__lregCirc=window.__lregCirc||{};
@@ -12930,7 +12988,7 @@ var screenBiblioteca;
  function art(k){var a=(window.__ART||{})[k];return a?a.u:''}
  function facChip(f){var u=art('fac_'+f.id);return (u?'<img class="cirbadge" src="'+u+'" alt="">':'')+'<span class="cirfac" style="background:'+f.c+';color:'+f.t+'">'+f.n+'</span>'}
  function menu(){var fac=myFaction(),ts=trainedSet(),c=cs(),h='<p class="note" style="max-width:72ch;margin:.2em 0 .7em">The Circus is for speed and accuracy. Your quick-recall drills are training runs here, each against a driver who runs it with you. When you have trained a lesson, races open on that lesson, and you may back your faction with a stake.</p>';
-  h+='<div class="panel" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div>You race for '+facChip(fac)+'</div><div class="note" style="flex:1 1 220px">'+(S.av&&S.av.calling?'Your faction follows your calling.':'Choose a calling for your avatar and your faction will follow it.')+' Record: '+c.stats.w+' won, '+c.stats.l+' lost, '+c.stats.d+' drawn.</div></div>';
+  h+='<div class="panel" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div>You race for '+facChip(fac)+'</div><div class="note" style="flex:1 1 220px">'+(S.av&&S.av.calling?'Your faction follows your calling.':'Choose a Persōna and your faction will follow it.')+' Record: '+c.stats.w+' won, '+c.stats.l+' lost, '+c.stats.d+' drawn.</div></div>';
   /* training */
   var next=null,rows=[];for(var n=1;n<=57;n++){var s=trainStat(n);if(!s.total)continue;rows.push({n:n,s:s});if(!next&&s.done<s.total)next=rows[rows.length-1]}
   h+='<h2 style="margin:1em 0 .3em;font-size:1.3rem">Training runs</h2>';
@@ -13212,8 +13270,14 @@ var screenAppendix;
  function done(L){try{var n=notesStatus(key(L));return n.t>0&&n.s==='done'}catch(e){return false}}
  function lname(L){return L===0?'the Introduction':'Lesson '+ROMAN[L-1]}
  /* chisel a section in as soon as its lesson's guided notes are done; students already past this point are not celebrated */
+ var moment=null;
  function refresh(){var c=cx(),first=!c.init,any=false;
-  Object.keys(M).forEach(function(i){if(c.ch[i])return;if(done(M[i])){c.ch[i]=Date.now();any=true;if(!first)c.fresh.push(+i)}});
+  var inNotes=V.screen==='lesson'&&V.tab==='notes';
+  if(moment&&(!inNotes||V.lesson!==moment.lesson))moment=null;
+  Object.keys(M).forEach(function(i){if(c.ch[i])return;if(done(M[i])){c.ch[i]=Date.now();any=true;if(!first){
+    if(!PUBLIC_PRACTICE)c.fresh.push(+i);
+    else if(inNotes){moment=moment||{lesson:V.lesson,ids:[]};moment.ids.push(+i)}
+   }}});
   if(first)c.init=true;if(any||first)persist()}
  function keep(i){var k=window.__cxKeep;return !k||!!k[i]}
  function count(){var c=cx();return Object.keys(c.ch).filter(keep).length}
@@ -13221,9 +13285,11 @@ var screenAppendix;
  window.__codexBadge=function(i){var L=M[i];if(L===undefined)return '';var c=cx();
   return c.ch[i]?' <span class="cxbadge on" title="Chiseled in when you finished the guided notes of '+lname(L)+'">'+CHISEL+' Chiseled</span>':' <span class="cxbadge" title="Chiseled in when you finish the guided notes of '+lname(L)+'">'+(L===0?'Introduction':'Lesson '+ROMAN[L-1])+'</span>'};
  function titlesOf(list){var seen={},out=[];list.forEach(function(i){var t=APX.G[i].title.replace(/\s*\(.*$/,'');var k=t+'|'+APX.G[i].v;if(seen[k])return;seen[k]=1;out.push(t)});return out}
- function freshText(){var c=cx(),f=c.fresh;if(!f.length)return '';var t=titlesOf(f),s=t.slice(0,3).join('; ');return esc(s)+(t.length>3?' and '+(t.length-3)+' more':'')}
- function banner(cls){var c=cx();if(!c.fresh.length)return '';
-  return '<div class="panel cxfresh '+(cls||'')+'" role="region" aria-label="New in the Codex"><div class="cxic" aria-hidden="true">'+((window.__ART||{}).chisel?'<img src="'+window.__ART.chisel.u+'" alt="" style="width:40px;height:auto" data-cue="codex-engrave">':CHISEL.replace('width="14" height="14"','width="30" height="30"'))+'</div><div class="cxt"><b>Chiseled into the Codex</b><div>'+freshText()+'</div></div><button class="btn sm" data-act="codex-open">Open the Codex</button> <button class="btn sm ghost" data-act="codex-dismiss">Dismiss</button></div>'}
+ function freshText(f){if(!f.length)return '';var t=titlesOf(f),s=t.slice(0,3).join('; ');return esc(s)+(t.length>3?' and '+(t.length-3)+' more':'')}
+ function banner(cls){
+  var f=PUBLIC_PRACTICE?(cls==='cxlesson'&&moment?moment.ids:[]):cx().fresh;
+  if(!f.length)return '';
+  return '<div class="panel cxfresh '+(cls||'')+'" role="region" aria-label="New in the Codex"><div class="cxic" aria-hidden="true">'+((window.__ART||{}).chisel?'<img src="'+window.__ART.chisel.u+'" alt="" style="width:40px;height:auto" data-cue="codex-engrave">':CHISEL.replace('width="14" height="14"','width="30" height="30"'))+'</div><div class="cxt"><b>Chiseled into the Codex</b><div>'+freshText(f)+'</div></div><button class="btn sm" data-act="codex-open">Open the Codex</button> <button class="btn sm ghost" data-act="codex-dismiss">Dismiss</button></div>'}
  function peekBar(){return '<div class="codexbar"><button class="btn sm ghost" data-act="codex-peek" aria-haspopup="dialog">Codex <span class="note">('+count()+' chiseled)</span></button> <button class="btn sm ghost" data-act="vocab-peek" aria-haspopup="dialog">Vocabulary</button></div>'}
  window.__codexBar=peekBar;
  /* the quick-view: only what the student has chiseled, for use while reading and working */
@@ -13293,8 +13359,8 @@ var screenAppendix;
  var _la=labActs;labActs=function(A){_la(A);
   A['codex-peek']=function(t){openPeek(t)};
   A['vocab-peek']=function(t){openVocab(t)};
-  A['codex-dismiss']=function(){cx().fresh=[];persist();render(true)};
-  A['codex-open']=function(){cx().fresh=[];persist();var st0=S.apx||(S.apx={});V.screen='appendix';V.read=null;window.scrollTo(0,0);render(true)};
+  A['codex-dismiss']=function(){moment=null;cx().fresh=[];persist();render(true)};
+  A['codex-open']=function(){moment=null;cx().fresh=[];persist();var st0=S.apx||(S.apx={});V.screen='appendix';V.read=null;window.scrollTo(0,0);render(true)};
  };
  /* where it shows */
  var _jp=journeyPanel;journeyPanel=function(){refresh();var h=_jp(),b=banner();if(!b)return h;var i=h.indexOf('<section class="panel avbar'),j=i>=0?h.indexOf('</section>',i):-1;return j>=0?h.slice(0,j+10)+b+h.slice(j+10):b+h};
@@ -13485,9 +13551,9 @@ window.__ART={"bg_circus": {"u": "data:image/webp;base64,UklGRv7gAABXRUJQVlA4IPL
  new MutationObserver(function(){sweep()}).observe(document.body,{childList:true,subtree:true});
  /* the Spectacula: the Arena, the Circus, and the record of victories under one entrance */
  var A=window.__ART;
- screenSpectacula=function(){return '<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Spectacula</h1><p class="note" style="max-width:70ch;margin:0 0 .4em">The games of Rome. In the Amphitheātrum you duel over reading and translation; in the Circus Maximus you race for speed and accuracy. The record of victories is kept here too.</p><div class="specgrid">'+
-  '<div class="speccard"><img src="'+A.bg_colosseum.u+'" alt="The Colosseum"><div class="sb"><b style="font-size:1.15rem">The Amphitheātrum</b><span class="note">The Arena: duels of reading and translation against trainers, ghosts, and classmates.</span><button class="btn" data-act="open-arena">Enter the Arena</button></div></div>'+
-  '<div class="speccard"><img src="'+A.bg_circus.u+'" alt="The Circus Maximus"><div class="sb"><b style="font-size:1.15rem">The Circus Maximus</b><span class="note">Races of speed and accuracy: training runs, the four factions, and stakes.</span><button class="btn" data-act="open-circus">Enter the Circus</button></div></div>'+
+ screenSpectacula=function(){return '<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Spectācula</h1><p class="note" style="max-width:70ch;margin:0 0 .4em">The games of Rome. In the Amphitheātrum you duel over reading and translation; in the Circus Maximus you race for speed and accuracy. The record of victories is kept here too.</p><div class="specgrid">'+
+  '<div class="speccard"><img src="'+A.bg_colosseum.u+'" alt="The Colosseum"><div class="sb"><b style="font-size:1.15rem">The Amphitheātrum</b><span class="note">The Arena: duels of reading and translation against trainers, ghosts, and classmates.</span>'+(PUBLIC_PRACTICE?forumArenaStatus():'')+'<button class="btn" data-act="open-arena">Enter the Arena</button></div></div>'+
+  '<div class="speccard"><img src="'+A.bg_circus.u+'" alt="The Circus Maximus"><div class="sb"><b style="font-size:1.15rem">The Circus Maximus</b><span class="note">Races of speed and accuracy: training runs, the four factions, and stakes.</span>'+(PUBLIC_PRACTICE?forumCircusStatus():'')+'<button class="btn" data-act="open-circus">Enter the Circus</button></div></div>'+
   '<div class="speccard"><div style="aspect-ratio:16/9;display:flex;align-items:center;justify-content:center;background:#f3efe2"><img src="data:image/webp;base64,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" alt="A victor’s wreath" style="width:auto;height:70%;aspect-ratio:auto;object-fit:contain"></div><div class="sb"><b style="font-size:1.15rem">Victories</b><span class="note">The leaderboards: who leads the class, overall and lesson by lesson.</span><button class="btn ghost" data-act="open-board">See the leaderboards</button></div></div>'+
   '</div></main>'};
  var _la=labActs;labActs=function(A2){_la(A2);A2['open-spectacula']=function(){V.screen='spectacula';window.scrollTo(0,0);render(true)}};
@@ -14011,7 +14077,7 @@ Object.assign(window.__ART=window.__ART||{},{"rank_civis": {"u": "data:image/web
  function art(k){var a=(window.__ART||{})[k];return a?a.u:''}
  window.__xpTotal=function(){return compute().total};
  window.__xpLesson=function(n){return compute().per[n]||0};
- window.__xp={compute:compute,rankOf:rankOf,RANKS:RANKS,VIR:VIR};
+ window.__xp={compute:compute,rankOf:rankOf,RANKS:RANKS,VIR:VIR,signature:sigOf};
  /* a promotion is noticed once, the first time it happens */
  function promo(){var m=compute(),r=rankOf(m),x=xs();if(x.rank==null){x.rank=r;persist();return null}if(r>x.rank){x.rank=r;x.promo=r;persist()}return x.promo!=null?x.promo:null}
  function standing(){var m=compute(),r=rankOf(m),nx=RANKS[r+1],pct=nx?Math.max(0,Math.min(100,100*(m.total-RANKS[r].min)/(nx.min-RANKS[r].min))):100,ep=epithet(m);
@@ -14019,13 +14085,20 @@ Object.assign(window.__ART=window.__ART||{},{"rank_civis": {"u": "data:image/web
  function honorNews(){var m=compute(),x=xs(),h=honorsOf(m).length;if(x.hon==null){x.hon=h;persist();return null}if(h>x.hon){x.hon=h;x.honNew=h-1;persist()}return x.honNew!=null?x.honNew:null}
  function honorBanner(){var i=honorNews(),g=sigOf();if(i==null||!g)return '';var hh=HON[g][i],hic=((window.__HONICON||{})[g]||[])[i];return '<section class="panel xppromo" role="status"><img src="'+(hic||art('vir_'+g))+'" alt="" data-cue="perfect-score"><div style="flex:1 1 200px"><b>Honor earned: <span class="lat">'+hh[0]+'</span></b><div class="note">'+hh[1]+', for '+hstep(g)[i]+' XP in '+VIR.filter(function(q){return q.id===g})[0].n+', the virtue of your calling.</div></div><button class="btn sm ghost" data-act="xp-hon-dismiss">Dismiss</button></section>'}
  function promoBanner(){var p=promo();if(p==null)return '';return '<section class="panel xppromo" role="status"><img src="'+art('rank_'+RANKS[p].id)+'" alt="" data-cue="rank-up"><div style="flex:1 1 200px"><b>Promoted: '+rname(p)+'</b><div class="note">You have risen to the rank of '+rname(p)+' (“'+RANKS[p].en+'”).</div></div><button class="btn sm ghost" data-act="xp-dismiss">Dismiss</button></section>'}
+ function signatureHonors(m){
+  var x=xs(),h='';
+  var g=sigOf();
+  if(g){var gq=VIR.filter(function(q){return q.id===g})[0],hs=honorsOf(m);if(x.honNew!=null){x.honNew=null;persist()}
+   h+='<div class="panel xpsig"><img src="'+art('vir_'+g)+'" alt=""><div style="flex:1 1 260px"><b>The virtue of your calling: '+gq.n+'</b> <span class="note">(“'+gq.en+'”)</span><div class="note" style="margin:.2em 0 .4em">Every virtue counts the same toward your rank. Yours gives you your epithet, '+EPI[g][fem()?1:0]+', and its honors.</div><div class="xphon">'+HON[g].map(function(hh,i){var got=hs.indexOf(i)>=0;return '<div class="xph'+(got?' on':'')+'">'+(((window.__HONICON||{})[g]||[])[i]?'<img src="'+window.__HONICON[g][i]+'" alt="">':'')+'<b class="lat">'+hh[0]+'</b><span class="note">'+hh[1]+'</span><span class="chip'+(got?' ok':'')+'">'+(got?'Earned':hstep(g)[i]+' XP')+'</span></div>'}).join('')+'</div></div></div>'}
+  return h;
+ }
+ window.__signatureHonors=function(){return signatureHonors(compute())};
  screenVirtutes=function(){var m=compute(),r=rankOf(m),ep=epithet(m),x=xs();
   var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Virtūtēs</h1><p class="note" style="max-width:70ch;margin:0 0 .6em">Your XP is the permanent record of your growth as a scholar and a citizen. It is never spent; denarii are what you spend. Your rank rises with the total, and the virtue of your calling gives you your epithet and its honors.</p>';
   h+=promoBanner();
   h+='<div class="panel xpstand"><img class="xpins" src="'+art('rank_'+RANKS[r].id)+'" alt="" style="width:84px;height:84px"><div class="xpmain"><div style="font-size:1.25rem"><b>'+rname(r)+'</b> <span class="note">(“'+RANKS[r].en+'”)</span></div><div>'+m.total+' XP'+(ep?' · epithet <span class="lat"><b>'+ep+'</b></span>':'')+'</div><div class="note">'+m.days+' day'+(m.days===1?'':'s')+' of study'+(m.streak?' · current streak '+m.streak+' day'+(m.streak===1?'':'s'):'')+'</div></div></div>';
   var g=sigOf();
-  if(g){var gq=VIR.filter(function(q){return q.id===g})[0],hs=honorsOf(m);if(x.honNew!=null){x.honNew=null;persist()}
-   h+='<div class="panel xpsig"><img src="'+art('vir_'+g)+'" alt=""><div style="flex:1 1 260px"><b>The virtue of your calling: '+gq.n+'</b> <span class="note">(“'+gq.en+'”)</span><div class="note" style="margin:.2em 0 .4em">Every virtue counts the same toward your rank. Yours gives you your epithet, '+EPI[g][fem()?1:0]+', and its honors.</div><div class="xphon">'+HON[g].map(function(hh,i){var got=hs.indexOf(i)>=0;return '<div class="xph'+(got?' on':'')+'">'+(((window.__HONICON||{})[g]||[])[i]?'<img src="'+window.__HONICON[g][i]+'" alt="">':'')+'<b class="lat">'+hh[0]+'</b><span class="note">'+hh[1]+'</span><span class="chip'+(got?' ok':'')+'">'+(got?'Earned':hstep(g)[i]+' XP')+'</span></div>'}).join('')+'</div></div></div>'}
+  if(!PUBLIC_PRACTICE)h+=signatureHonors(m);
   h+='<div class="xpgrid">'+VIR.map(function(q){return '<div class="panel xpvir'+(q.id===g?' sig':'')+'"><img src="'+art('vir_'+q.id)+'" alt=""><div><b>'+q.n+'</b> <span class="note">(“'+q.en+'”)</span><div style="font-size:1.2rem;font-weight:700">'+m.v[q.id]+' XP</div><div class="note">'+q.how+'</div></div></div>'}).join('')+'</div>';
   h+='<h2 style="font-size:1.3rem;margin:1em 0 .3em">The ranks</h2><div class="xpladder">'+RANKS.map(function(R,i){return '<div class="xprung'+(i===r?' on':'')+(i>r?' off':'')+'"><img src="'+art('rank_'+R.id)+'" alt=""><b>'+(fem()?R.f:R.m)+'</b><span class="note">'+(R.id==='divus'&&PILOT?'Opens in the full course':(R.each?R.min+' XP, and '+R.each+' in every virtue':R.min+' XP'))+'</span></div>'}).join('')+'</div>';
   var APO=[{id:'augustus',n:'Augustus',cog:['Pater Patriae','Māter Patriae'],why:'for civic and priestly paths'},{id:'trajan',n:'Trajan',cog:['Optimus','Optima'],why:'for soldiers, builders, and generous patrons'},{id:'hadrian',n:'Hadrian',cog:['Restitūtor','Restitūtrīx'],why:'for architects, artists, and travelers'},{id:'marcus-aurelius',n:'Marcus Aurelius',cog:['Philosophus','Philosopha'],why:'for philosophers and scholars'}];
@@ -14089,14 +14162,16 @@ window.__ART4={"bg_tablinum": "data:image/webp;base64,UklGRopbAQBXRUJQVlA4IH5bAQ
   var hasProjects=projWs().some(function(w){return String(w.lesson)===l})||
    TABLINUM_PROJECTS.some(function(p){return String(p.l)===l});
   if(!worksheets&&!hasProjects)return h;
-  var materials=worksheets?(hasProjects?'worksheets and projects':'worksheets'):'projects';
+  var materials=hasProjects?'worksheets and projects':'worksheets';
   var b='<div class="panel dmlesson" role="region" aria-label="Lesson materials in the Tablinum">'+
    '<div style="flex:1 1 240px"><b>This lesson’s '+materials+' are in the Tablinum.</b></div>'+
    (worksheets?'<button class="btn sm ghost" data-act="dm-ws" data-l="'+l+'">'+(hasProjects?'Open worksheets':'Open the Tablinum')+'</button>':'')+
    (hasProjects?'<button class="btn sm ghost" data-act="dm-project-list">Open projects</button>':'')+'</div>';
   return h.replace('<div class="tabs" role="tablist">',b+'<div class="tabs" role="tablist">')};
  function A4(k){return (window.__ART4||{})[k]||''}
- function roomTabs(){var R=[['tablinum','Tablinum'],['atrium','Atrium'],['lararium','Lararium']];return '<div class="tabs" role="tablist">'+R.map(function(r){return '<button class="tab" role="tab" aria-selected="'+(DM.room===r[0])+'" data-act="dm-room" data-r="'+r[0]+'">'+r[1]+'</button>'}).join('')+'</div>'}
+ function roomTabs(){var R=PUBLIC_PRACTICE?
+  [['tablinum','Tablīnum','Study'],['atrium','Ātrium','Reception hall'],['lararium','Larārium','Household shrine']]:
+  [['tablinum','Tablinum'],['atrium','Atrium'],['lararium','Lararium']];return '<div class="tabs" role="tablist">'+R.map(function(r){return '<button class="tab" role="tab" aria-selected="'+(DM.room===r[0])+'" data-act="dm-room" data-r="'+r[0]+'"'+(r[2]?' title="'+esc(r[2])+'" aria-label="'+esc(r[1]+' ('+r[2]+')')+'"':'')+'>'+r[1]+'</button>'}).join('')+'</div>'}
  function subTabs(){var R=[['record','Your record'],['ws','Worksheets'],['proj','Projects']];return '<div class="seg" role="group" aria-label="Tablinum" style="margin:.2em 0 .8em">'+R.map(function(r){return '<button data-act="dm-sub" data-s="'+r[0]+'" aria-pressed="'+(DM.sub===r[0])+'">'+r[1]+'</button>'}).join('')+'</div>'}
  function record(){var h=screenVirtutes(),i=h.indexOf('</h1>'),j=h.lastIndexOf('</main>');return i>=0&&j>i?h.slice(i+5,j):h}
  function wsRow(w){var s=wsStatus(w),as=assigned().indexOf(w.id)>=0;return '<div class="dmrow"><div style="flex:1 1 220px"><b><span class="lat">'+esc(w.code||'')+'</span> '+esc(w.title)+'</b>'+(as?' <span class="chip warn">Assigned</span>':'')+'<div class="note">'+esc(w.kind||'')+'</div></div>'+chipFor(s)+'<button class="btn sm" data-act="ws-open" data-id="'+w.id+'">'+(s==='done'?'Review':'Open')+'</button>'+(DM.canEdit?'<button class="btn sm ghost" data-act="dm-assign" data-id="'+w.id+'" aria-pressed="'+as+'">'+(as?'Unassign':'Assign')+'</button>':'')+'</div>'}
@@ -14122,9 +14197,11 @@ window.__ART4={"bg_tablinum": "data:image/webp;base64,UklGRopbAQBXRUJQVlA4IH5bAQ
   }).join('')}
  window.__domusRoom=function(r){DM.room=r;DM.project=null;if(!DM.loaded)load()};
  function atrium(){var art='<div class="artban" data-cue="room-enter" style="position:relative"><img src="'+A4('bg_atrium')+'" alt="The atrium of a Roman house, with a table and lamp"></div>';if(window.__atriumView)return window.__atriumView(art);return art+'<div class="panel"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Atrium</h2><p style="margin:0 0 .5em;max-width:72ch">In the atrium a Roman <i>patrōnus</i> received his <i>clientēs</i> each morning. Here a student who wants help with a checkpoint will find a patron among the class, a strong student will be invited to offer service, and the teacher will be able to pair students. Patrons earn Līberālitās when their client passes; clients earn Cōnstantia for seeing it through.</p><p class="note" style="margin:0"><span class="chip">Opening soon</span> The Atrium needs the whole class signed in together, which your developer is preparing.</p></div>'}
- function lararium(){var a=S.av,t=a&&a.patron;return '<div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div class="dmtut">'+(window.__tutelaHtml?window.__tutelaHtml():'')+'</div><div style="flex:1 1 240px"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Lararium</h2><p style="margin:0 0 .4em;max-width:68ch">Every Roman house kept a small shrine, the <i>larārium</i>, for the Lares who guarded the household, the Penates of the storeroom, and the family’s Genius. Here stands your <i>tutēla</i>'+(t?', <b>'+esc(t)+'</b>':'')+'.</p>'+(a&&a.done?'<button class="btn sm ghost" data-act="dm-tutela">Choose your tutēla</button>':'<button class="btn sm" data-act="open-avatar">Choose your calling first</button>')+'</div></div>'}
- screenDomus=function(){var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Domus</h1><p class="note" style="max-width:70ch;margin:0 0 .5em">Your Roman house. The Tablinum keeps your record, your worksheets, and your projects; the Atrium is where students help one another; the Lararium holds your guardian deity.</p>'+roomTabs();
-  if(DM.room==='atrium')return h+atrium()+'</main>';
+ function lararium(){var a=S.av,t=a&&a.patron;return '<div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div class="dmtut">'+(window.__tutelaHtml?window.__tutelaHtml():'')+'</div><div style="flex:1 1 240px"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Larārium</h2><p style="margin:0 0 .4em;max-width:68ch">Every Roman house kept a small shrine, the <i>larārium</i>, for the Lares who guarded the household, the Penates of the storeroom, and the family’s Genius. Here stands your <i>tutēla</i>'+(t?', <b>'+esc(t)+'</b>':'')+'.</p>'+(a&&a.done?'<button class="btn sm ghost" data-act="dm-tutela">Choose your tutēla</button>':'<button class="btn sm" data-act="open-avatar">Choose your calling first</button>')+'</div></div>'}
+ screenDomus=function(){var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Domus</h1><p class="note" style="max-width:70ch;margin:0 0 .5em">Your Roman house. The Tablīnum keeps your record, your worksheets, and your projects; the Ātrium '+(PUBLIC_PRACTICE?'introduces Roman patronage':'is where students help one another')+'; the Larārium holds your guardian deity.</p>'+roomTabs();
+  if(DM.room==='atrium')return h+atrium()+(PUBLIC_PRACTICE?window.__householdArca()+window.__companionCard()+
+   '<section aria-label="Honōrēs (Honors)"><h2>Honōrēs</h2>'+
+   (window.__signatureHonors()||'<p>Choose your Persōna to discover its honors.</p>')+'</section>':'')+'</main>';
   if(DM.room==='lararium')return h+lararium()+'</main>';
   if(DM.project){
    return h+'<div class="crumb"><button class="link" data-act="dm-sub" data-s="proj">All projects</button></div>'+
@@ -14132,9 +14209,9 @@ window.__ART4={"bg_tablinum": "data:image/webp;base64,UklGRopbAQBXRUJQVlA4IH5bAQ
   }
   if(V.ws){var w=wsById(V.ws);if(w){V.lesson=(w.lesson==='intro'?'intro':w.lesson);return h+(window.__codexBar?window.__codexBar():'')+'<div class="sec">'+wsView(w)+'</div></main>'}V.ws=null}
   h+='<div class="artban" data-cue="room-enter"><img src="'+A4('bg_tablinum')+'" alt="The tablinum, a quiet room of records and writing"></div>'+subTabs();
-  if(DM.sub==='ws')return h+wsList()+'</main>';
+  if(DM.sub==='ws')return h+'<p class="note">The Tablīnum keeps worksheet copies and printable files where available. Interactive drills such as Lesson VI’s Drill B are in the lesson.</p>'+wsList()+'</main>';
   if(DM.sub==='proj')return h+projList()+'</main>';
-  return h+record()+'</main>'};
+  return h+(PUBLIC_PRACTICE?window.__companionCard():'')+record()+'</main>'};
  function clearTablinumItem(){DM.project=null;V.ws=null;V.mapSel=null}
  function enterTablinum(sub){
   clearTablinumItem();
@@ -14418,7 +14495,7 @@ var screenDomus;
   var led=[];Object.keys(AT.docs).forEach(function(k){(AT.docs[k].earned||[]).forEach(function(e){if(e.xp>0)led.push({uid:k,e:e})})});
   h+='<details class="panel atd"><summary><b>Atrium rewards</b> ('+led.length+' awards)</summary>'+(led.length?'<div class="tablewrap"><table class="apx-t" style="min-width:0"><tbody>'+led.slice(-80).reverse().map(function(x){return '<tr><td>'+esc(who(x.uid))+'</td><td>'+esc({reply:'Reply',helpful:'Marked helpful',patron:'Client finished Lesson '+R(x.e.lesson),followup:'Follow-up practice',baseline:'Starting balance (reviewed)'}[x.e.why]||x.e.why)+'</td><td>'+x.e.xp+' '+(x.e.v==='con'?'Cōnstantia':'Līberālitās')+'</td><td>'+esc(x.e.day||'')+'</td></tr>'}).join('')+'</tbody></table></div>':'<p class="note">None yet.</p>')+'</details>';
   return h}
- window.__atriumView=function(art){if(PUBLIC_PRACTICE)return art+'<section class="panel"><h2>The Atrium</h2><p>In Roman homes, patrons received their clients here. Peer tutoring and shared messages are available in the classroom edition.</p><p>Your Public Practice work stays on this device.</p></section>';
+ window.__atriumView=function(art){if(PUBLIC_PRACTICE)return art+'<section class="panel"><h2>Ātrium</h2><p>In Roman homes, patrons received their clients here. Peer tutoring and shared messages are available in the classroom edition.</p><p>Your Public Practice work stays on this device.</p></section>';
   if(!AT.loaded&&!AT.busy&&!AT.err)setTimeout(load,0);
   var diag=window.RomanWayAtriumTiming||{};var h=art+(AT.loaded?'<details class="panel"><summary>Loading diagnostics</summary><pre>'+esc(JSON.stringify({discussionMs:AT.readMs,eligibilityMs:AT.syncing?'updating':AT.syncMs,database:diag},null,2))+'</pre></details>':'')+'<div class="panel"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Atrium</h2><p style="margin:0;max-width:72ch">In the atrium a Roman <i>patrōnus</i> received his <i>clientēs</i> each morning. Here classmates help one another: send a question you are stuck on, answer one you have mastered, or pair up as patron and client.</p></div>';
   if(AT.err==='no-shared-storage')return h+'<div class="panel"><p style="margin:0"><span class="chip">Needs the class page</span> The Atrium works when everyone opens the class’s hosted page and signs in, so that questions and replies can be shared. Sign in with Google and ask your instructor to approve your membership, then select Refresh.</p></div>';
@@ -14851,7 +14928,7 @@ window.__LABCL={"LA1":{"L":3,"k":"simple","m":[0]},"LA2":{"L":3,"k":"simple","m"
    return op+'<button class="'+cls+'" data-act="'+act+'" data-id="'+id+'" data-i="'+i+'" data-rd="'+id+'" data-w="'+esc(k)+'" aria-label="'+esc(aria)+'">'+esc(tok)+sup+'</button>'+cl;
   }).join(' ');
  }
- function legend(){return '<div class="lablegend c2leg" aria-label="Key"><span class="lg c2-V">Verb</span><span class="lg c2-S c2-nom">Subject</span><span class="lg c2-DO c2-acc">Direct object</span><span class="lg c2-gen">Genitive: dashed</span><span class="lg c2-dat">Dative: dotted</span><span class="lg c2-abl">Ablative: wavy</span><span class="lg c2-ph">Prepositional phrase</span><span class="note">Each case has its own line style as well as a color.</span></div>'}
+ function legend(){return '<div class="lablegend c2leg" aria-label="Key"><b>Key</b><span class="lg c2-V">Verb</span><span class="lg c2-S c2-nom">Subject</span><span class="lg c2-DO c2-acc">Direct object</span><span class="lg c2-gen">Genitive: dashed</span><span class="lg c2-dat">Dative: dotted</span><span class="lg c2-abl">Ablative: wavy</span><span class="lg c2-ph">Prepositional phrase</span><span class="note">Each case has its own line style as well as a color.</span></div>'}
  function modeSeg(){var m=pref(),lock=S.labLock;return '<span class="seg" role="group" aria-label="How much of the Lab to use">'+[['full','Full Lab'],['anchors','Key sentences full'],['light','Stripped-down Lab'],['off','Translate only']].map(function(o){return '<button data-act="lab2-pref" data-v="'+o[0]+'" aria-pressed="'+(m===o[0])+'"'+(lock?' disabled':'')+'>'+o[1]+'</button>'}).join('')+'</span>'}
  function stepper(id){var v=st2(id),ph=phasesFor(id),cur=ph.indexOf(v.phase),st=labState(id);return '<ol class="c2steps" aria-label="Steps">'+ph.map(function(p,i){return '<li class="'+(st.done||i<cur?'done':(i===cur?'cur':''))+'">'+(p==='translate'?PN[p]:(i+1)+'. '+PN[p])+'</li>'}).join('')+'</ol>'}
  /* panels */
@@ -15111,14 +15188,14 @@ window.__LABCL={"LA1":{"L":3,"k":"simple","m":[0]},"LA2":{"L":3,"k":"simple","m"
  function caseTokens(C){var M=am(),out=[];C.models[0].forEach(function(t){var e=M[t];if(!e)return;var cases=LAB2.casesOf(t);if(cases.length&&!/pres\.|imperf|fut\.|perf\.|infin|subj|imper|indic/.test(e.parse||(e.parses||[]).join(' ')))out.push({t:t,cases:cases})});return out}
  function chip(c,act,extra,cls){return '<button class="gw labt c2t '+(cls||'')+'" data-act="'+act+'" '+(extra||'')+'>'+esc(c)+'</button>'}
  function view(id){
-  var C=V.comp,T=TSETS[id],it=T.items[C.i],h='<div class="crumb"><button class="link" data-act="comp-back">Back to Exercise B</button></div><div class="sec"><div class="score"><div><h2 style="margin:0">Compose Lab</h2><p class="note" style="margin:.3em 0 0">'+esc(T.title)+', sentence '+(C.i+1)+'</p></div><span class="chip acc">Build, then name the cases</span></div></div>';
+  var C=V.comp,T=TSETS[id],it=T.items[C.i],back='Back to '+esc(T.title),h='<div class="crumb"><button class="link" data-act="comp-back">← '+back+'</button></div><div class="sec"><div class="score"><div><h2 style="margin:0">Compose Lab</h2><p class="note" style="margin:.3em 0 0">'+esc(T.title)+', sentence '+(C.i+1)+'</p></div><span class="chip acc">Build, then name the cases</span></div></div>';
   h+='<div class="callout"><p class="note" style="margin:0 0 3px"><b>Translate into Latin</b></p><p style="margin:0;font-size:1.1rem">'+esc(it.p)+'</p></div>';
   var line=C.chosen.map(function(k,ix){return chip(C.bank[k].t,'comp-del','data-ix="'+ix+'"','c2-nom')}).join(' ');
   if(C.phase==='build'){
    h+='<div class="panel labpanel"><h3 style="margin:.2em 0">1. Build the sentence</h3><p class="note">Tap words from the bank, in the order you want them. Some words in the bank are the wrong form of a word you need (for example the wrong case or person), so think about what each word is doing. Word order in Latin is flexible, so any order that uses the right words counts. (The bank has no macrons.)</p>';
    h+='<div class="labsent lat" translate="no" style="min-height:2.4em">'+(line||'<span class="note">Your sentence will appear here.</span>')+'</div>';
    if(C.msg)h+='<p class="fb-no" role="status">'+esc(C.msg)+'</p>';
-   h+='<div class="c2opts" aria-label="Word bank">'+C.bank.map(function(b,k){return C.chosen.indexOf(k)>=0?'':chip(b.t,'comp-pick','data-k="'+k+'"')}).join('')+'</div>';
+   h+='<div class="c2opts compose-bank" role="group" aria-label="Word bank">'+C.bank.map(function(b,k){return C.chosen.indexOf(k)>=0?'':chip(b.t,'comp-pick','data-k="'+k+'"')}).join('')+'</div>';
    h+='<div class="submitbar"><button class="btn" data-act="comp-check" '+(C.chosen.length?'':'disabled')+'>Check my sentence</button><button class="btn ghost" data-act="comp-undo">Undo</button><button class="btn ghost" data-act="comp-clear">Clear</button><button class="btn ghost" data-act="comp-hint">Hint</button><button class="btn ghost" data-act="comp-show">Show me</button></div></div>';
   }else if(C.phase==='cases'){
    var ct=caseTokens(C),cur=ct[C.ci];
@@ -15127,7 +15204,7 @@ window.__LABCL={"LA1":{"L":3,"k":"simple","m":[0]},"LA2":{"L":3,"k":"simple","m"
    h+='</div>';
   }
   if(C.phase==='done'){
-   h+='<div class="labsent lat" translate="no">'+line+'</div><div class="callout ok"><b>Sentence built.</b> '+(C.shown?'You used the model for this one.':'Well done.')+'</div><div class="callout"><p class="note" style="margin:0 0 3px"><b>Accepted Latin</b></p>'+it.m.map(function(m){return '<p class="lat" style="margin:.2em 0">'+esc(m)+'</p>'}).join('')+'<p class="note" style="margin:.5em 0 0">Now try typing it yourself from the English alone in the Exercise B box.</p></div><div class="submitbar">'+(C.i<T.items.length-1?'<button class="btn" data-act="comp-next">Next sentence</button>':'')+'<button class="btn ghost" data-act="comp-back">Back to Exercise B</button></div>';
+   h+='<div class="labsent lat" translate="no">'+line+'</div><div class="callout ok"><b>Sentence built.</b> '+(C.shown?'You used the model for this one.':'Well done.')+'</div><div class="callout"><p class="note" style="margin:0 0 3px"><b>Accepted Latin</b></p>'+it.m.map(function(m){return '<p class="lat" style="margin:.2em 0">'+esc(m)+'</p>'}).join('')+'<p class="note" style="margin:.5em 0 0">Now try typing it yourself from the English alone in the Exercise B box.</p></div><div class="submitbar">'+(C.i<T.items.length-1?'<button class="btn" data-act="comp-next">Next sentence</button>':'')+'<button class="btn ghost" data-act="comp-back">← '+back+'</button></div>';
   }
   return h;
  }
@@ -15237,7 +15314,7 @@ _roadSvgOrig=function(g,pos){
  s+='<text class="rd-vol" x="'+(n[0].x-30)+'" y="22">Volume I</text><line class="rd-volline" x1="'+n[v2].x+'" y1="40" x2="'+n[v2].x+'" y2="'+(n[v2].y-24)+'"/><text class="rd-vol" x="'+(n[v2].x+8)+'" y="22">Volume II begins</text>';
  for(i=0;i<=N;i++){var st3=i<N?ROAD[i]:BYZ,reached=(i===0)||g>=ROAD[i-1].to-1e-9,cls='rd-node'+(reached?' on':''),x=n[i].x,y=n[i].y;
   s+=st3.tag==='legend'?'<circle class="'+cls+'" cx="'+x+'" cy="'+y+'" r="15"/>':'<rect class="'+cls+'" x="'+(x-14)+'" y="'+(y-14)+'" width="28" height="28" rx="5"/>';
-  s+='<text class="rd-name" x="'+x+'" y="'+(y+40)+'" text-anchor="middle">'+esc(st3.n)+'</text><text class="rd-rank" x="'+x+'" y="'+(y+57)+'" text-anchor="middle">'+esc(st3.rank)+'</text><text class="rd-tag" x="'+x+'" y="'+(y+72)+'" text-anchor="middle">'+(st3.tag==='legend'?'Legend':'History')+'</text>'}
+  s+='<text class="rd-name" x="'+x+'" y="'+(y+40)+'" text-anchor="middle">'+esc(st3.n)+'</text><text class="rd-rank" x="'+x+'" y="'+(y+57)+'" text-anchor="middle">'+esc(st3.rank)+'</text><text class="rd-tag" x="'+x+'" y="'+(y+72)+'" text-anchor="middle">'+(st3.tag==='legend'?'Fābula':'Historia')+'</text>'}
  s+='<g class="rd-you" transform="translate('+Math.round(pos.x)+','+Math.round(pos.y)+')"><circle r="10"/><text y="-17" text-anchor="middle">You</text></g></svg>';
  return s};
 _journeyPanelOrig=function(){
@@ -15450,7 +15527,7 @@ var screenRoad;
  }
  /* ---------- screens ---------- */
  V.fTab=V.fTab||'map';
- function tabs(){var t=[['map','Monuments'],['tit','Inscriptions'],['coins','Coin cabinet'],['wall','The wall'],['today','Today'],['me','Denarii']];
+ function tabs(){var t=[['map','Monumenta'],['tit','Inscriptions'],['coins','Coin cabinet'],['wall','The wall'],['today','Today'],['me','Denarii']];
   if(!coinsOn())t=t.filter(function(x){return x[0]!=='me'||true});
   return '<div class="tabs" role="tablist">'+t.map(function(x){return '<button class="tab" role="tab" aria-selected="'+(V.fTab===x[0])+'" data-act="forum-tab" data-t="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div>'}
  function monDetail(m){
@@ -15491,15 +15568,24 @@ var screenRoad;
   if(!wallOpen())return h+'<div class="panel"><p class="note">This wall is shown when you finish Lesson LV, the lesson on Vesuvius and Pompeii.</p></div>';
   return h+D.WALL.map(function(w){return '<div class="panel"><p class="lat" style="font-size:1.1em;margin:0 0 .2em">'+esc(w.la)+'</p><p style="margin:0">'+esc(w.en)+'</p><p class="note" style="margin:.3em 0 0">'+esc(w.src)+'</p></div>'}).join('');
  }
- function tabToday(){
-  var d=new Date(),f=F(),k=dayKey(d),p=proverb(d),rec=f.day[k]||{},h='<div class="panel"><p class="note" style="margin:0">Today, by the Roman reckoning, is</p><p class="lat" style="font-size:1.35em;margin:.1em 0 .2em">'+romanDate(d)+'</p><p class="note" style="margin:0">The Romans counted backward from three fixed days of the month: the Kalends (the 1st), the Nones, and the Ides. The Ides of March was a day like any other until 44 B.C.</p></div>';
+ function tabToday(compact){
+  var d=new Date(),f=F(),k=dayKey(d),p=proverb(d),rec=f.day[k]||{},h=compact?'':'<div class="panel"><p class="note" style="margin:0">Today, by the Roman reckoning, is</p><p class="lat" style="font-size:1.35em;margin:.1em 0 .2em">'+romanDate(d)+'</p><p class="note" style="margin:0">The Romans counted backward from three fixed days of the month: the Kalends (the 1st), the Nones, and the Ides. The Ides of March was a day like any other until 44 B.C.</p></div>';
   h+='<div class="panel"><p class="note" style="margin:0 0 .3em">A saying for today</p><p class="lat" style="font-size:1.25em;margin:.1em 0 .4em">'+esc(p.la)+'</p><div class="c2opts">'+p.opts.map(function(o,oi){var cls='btn ghost sm'+(rec.pick===oi?(oi===p.tg?' fl-ok':' fl-no'):'');return '<button class="'+cls+'" data-act="forum-day" data-o="'+oi+'" data-tg="'+p.tg+'">'+esc(o)+'</button>'}).join('')+'</div>'+(rec.pick!=null?'<p class="note" role="status">'+(rec.pick===p.tg?'Correct. ':'The saying means: ')+esc(p.en)+(rec.pay&&coinsOn()?' (+'+DAY+' denarius)':'')+'</p>':'<p class="note">Choose the best translation. A new saying comes each day.</p>')+'</div>';
   return h;
  }
  function tabMe(){
-  var f=F(),h='<div class="panel"><p style="font-size:1.4rem;margin:0 0 4px">'+coin(26)+' <b>'+f.coins+'</b> denarii</p>'+(coinsOn()?'<p class="note" style="margin:0 0 8px">You earn <b>'+LESSON+' denarii</b> for each lesson you complete, including the Introduction (spread over its parts), <b>'+GATEB+'</b> for each gate you close, <b>'+TIT+'</b> for each inscription you read, and <b>'+DAY+'</b> a day for the day’s saying. Denarii buy clothing, companions, props, and settings for your avatar. Nothing in the course ever depends on them.</p>':'<p class="note">Your teacher has turned off the denarii for this class. Your monuments, inscriptions, coins, and the wall are still yours.</p>')+'<p style="margin:0"><button class="btn" data-act="open-avatar">Open your avatar and the market</button></p></div><div class="note"><b>Recent:</b> '+(f.log.length?f.log.map(esc).join(' · '):'nothing yet')+'</div>';
+  var f=F(),h='<div class="panel"><p style="font-size:1.4rem;margin:0 0 4px">'+coin(26)+' <b>'+f.coins+'</b> denarii</p>'+(coinsOn()?'<p class="note" style="margin:0 0 8px">You earn <b>'+LESSON+' denarii</b> for each lesson you complete, including the Introduction (spread over its parts), <b>'+GATEB+'</b> for each gate you close, <b>'+TIT+'</b> for each inscription you read, and <b>'+DAY+'</b> a day for the day’s saying. Denarii buy clothing, companions, props, and settings for your avatar. Nothing in the course ever depends on them.</p>':'<p class="note">Your teacher has turned off the denarii for this class. Your monuments, inscriptions, coins, and the wall are still yours.</p>')+'<p style="margin:0"><button class="btn ghost" data-act="open-avatar">Open your Persōna</button>'+
+    (PUBLIC_PRACTICE?' <button class="btn ghost" data-act="open-tabernae">Visit the Tabernae</button>':'')+'</p></div><div class="note"><b>Recent:</b> '+(f.log.length?f.log.map(esc).join(' · '):'nothing yet')+'</div>';
   return h;
  }
+ window.__civicForum={
+  date:function(){return romanDate(new Date())},
+  saying:function(){return tabToday(true)},
+  monuments:function(){
+   var recorded=F().mon;
+   return {earned:D.MONS.filter(function(m){return recorded[m.id]}).length,total:D.MONS.length};
+  }
+ };
  screenForum=function(){
   sync();var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button> · <button class="link" data-act="open-avatar">Your avatar</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Your Forum</h1><p class="note" style="margin:0 0 .6em;max-width:72ch">The Forum was where Rome kept its memory: statues, inscriptions, arches, and the news of the day. This one is yours. It grows as you walk the road, and nothing here ever blocks your lessons.</p>';
   if(mode()==='off')return h+'<div class="panel"><p>Your teacher has turned the Forum off for this class.</p></div><details class="subm" style="margin-top:1.2em"><summary>Have a class code from your teacher?</summary><p><input id="forum-code" type="text" placeholder="Paste the code" style="width:16em"> <button class="btn sm" data-act="forum-code">Use code</button></p>'+(V.fMsg?'<p class="note" role="status">'+esc(V.fMsg)+'</p>':'')+'</details></main>';
@@ -17062,7 +17148,6 @@ if (PUBLIC_PRACTICE) {
       .replace(/<button[^>]*data-act="(?:ai-check|lab-ai|set-ai)"[^>]*>[\s\S]*?<\/button>/g,'')
       .replace(/against trainers, ghosts, and classmates/g,'against trainers')
       .replace(/The record of victories is kept here too\./g,'Your game records stay on this device.')
-      .replace(/; the Atrium is where students help one another/g,'; the Atrium introduces Roman patronage')
       .replace(/and 10 for each lesson you finish while you have a patron in the Atrium\./g,'.')
       .replace(/Helping classmates in the Atrium \([\s\S]*?service your teacher assigns\./g,'Peer tutoring rewards are available in the classroom edition.')
       .replace(/Līberālitās can come from tutoring in the Atrium or from service your teacher assigns\./g,'Peer tutoring rewards are available in the classroom edition.')
@@ -17150,7 +17235,8 @@ function summarizeLessonParts(parts, total) {
             var w=WS.find(function(w){return w.id===id});
             var tab='l'+n+id.slice(('w'+n).length);
             var complete=!!(S.ws[id]&&S.ws[id].sub);
-            links.push(byTab[tab]?link(tab,'Submit the activity',complete):link('ws','Submit the activity',complete,w));
+            var inline=byTab[tab],label=inline&&/^Drill [A-D]$/.test(inline[1])?'Interactive worksheet':'Submit the activity';
+            links.push(inline?link(tab,label,complete):link('ws','Submit the activity',complete,w));
           });
           break;
         case 'translationSets':
@@ -17203,9 +17289,9 @@ function summarizeLessonParts(parts, total) {
     return '<section class="panel lc" aria-label="Lesson completion and rewards"><h2>Lesson checklist</h2>'+
       '<p>'+m.done+' of '+m.total+' '+(m.n==='intro'?'quick checks':'required parts')+' complete</p>'+
       '<progress value="'+m.done+'" max="'+Math.max(1,m.total)+'" aria-label="Lesson completion"></progress>'+
-      '<p class="note">'+earned+' XP earned · '+left+' XP available'+(m.denarii?' · '+m.denarii.earned+' denarii credited · '+m.denarii.remaining+' denarii available'+(m.denarii.pending?' · '+m.denarii.pending+' denarii pending':''):'')+'</p>'+
+      '<p class="note"><span title="Experience points toward rank">'+(PUBLIC_PRACTICE?'Auctōritās (XP) · ':'')+'</span>'+earned+' XP earned · '+left+' XP available'+(m.denarii?' · '+m.denarii.earned+' denarii credited · '+m.denarii.remaining+' denarii available'+(m.denarii.pending?' · '+m.denarii.pending+' denarii pending':''):'')+'</p>'+
       (m.denarii&&m.denarii.gate?'<p class="note">Gate bonus · '+m.denarii.gate.reward+' denarii '+(m.denarii.gate.earned?'credited':m.denarii.gate.pending?'pending':'available')+'</p>':'')+
-      '<details><summary>Required activities</summary><ol>'+m.required.map(function(g){
+      '<details open><summary>Required activities</summary><ol>'+m.required.map(function(g){
         return '<li><b>'+esc(g.title)+'</b> <span class="note">'+(g.done?'Complete':'To do')+'</span><ul>'+g.links.map(function(l){
           return '<li>'+action(l,m.n,l.label,'link')+' <span class="note">'+esc(l.detail)+'</span></li>';
         }).join('')+'</ul></li>';
@@ -17253,6 +17339,223 @@ function summarizeLessonParts(parts, total) {
   var styles=document.createElement('style');
   styles.textContent='.lc{margin:.6rem 0}.lc h2,.lc p{margin:.25rem 0}.lc progress{width:min(100%,22rem);accent-color:var(--acc,#846020)}.lc details{margin:.35rem 0}.lc summary{cursor:pointer}.lc li{margin:.2rem 0}.lc .link{text-align:left}.lc-next .btn{margin-top:.3rem}';
   document.head.appendChild(styles);
+})();
+
+/* Public Practice civic home. Existing lesson and market actions own their state. */
+(function(){
+  if(!PUBLIC_PRACTICE)return;
+
+  function button(action,label,extra){
+    return '<button type="button" class="btn ghost" data-act="'+action+'"'+(extra||'')+'>'+label+'</button>';
+  }
+  function place(action,latin,english,icon,extra){
+    return button(action,icon+latin,' title="'+esc(english)+'" aria-label="'+esc(latin+' ('+english+')')+'"'+(extra||''));
+  }
+  function art(key,cls){
+    var asset=(window.__ART||{})[key];
+    var src=asset?asset.u:(window.__ART4||{})[key];
+    return src?'<img class="'+cls+'" src="'+src+'" alt="">':'';
+  }
+  function standing(){
+    var xp=window.__xp,m=xp.compute(),rank=xp.RANKS[xp.rankOf(m)],signature=xp.signature();
+    return '<section class="panel fh-standing" aria-label="Your standing"><div class="fh-rank">'+art('rank_'+rank.id,'fh-rank-image')+
+      '<div><h2>'+esc(S.av&&S.av.pres==='f'?rank.f:rank.m)+'</h2><p>'+m.total+' <span title="Experience points toward rank">Auctōritās (XP)</span></p></div></div>'+
+      '<div class="fh-virtues" aria-label="Virtues">'+xp.VIR.map(function(v){
+        var highlighted=signature===v.id;
+        return '<details class="fh-virtue'+(highlighted?' fh-signature':'')+'"><summary aria-label="'+esc(v.n+' · '+m.v[v.id]+' XP'+
+          (highlighted?' · signature virtue':''))+'" title="'+esc(v.en)+'">'+art('vir_'+v.id,'fh-virtue-image')+
+          '<span>'+m.v[v.id]+'</span><span class="fh-virtue-name">'+esc(v.n)+'</span></summary>'+
+          '<p><b>'+esc(v.n)+'</b> · '+esc(v.en)+'</p>'+(highlighted?
+          '<p>The ring marks your Persōna’s signature virtue. Its XP unlocks its own honors. All six virtues count equally toward rank.</p>':'')+'</details>';
+      }).join('')+'</div>'+place('open-virtutes','Virtūtēs','Record','')+'</section>';
+  }
+  function monuments(){
+    var m=window.__civicForum.monuments();
+    var label='Monumenta ('+m.earned+' of '+m.total+' earned)';
+    return button('forum-monuments','Monumenta <span class="note">'+m.earned+'/'+m.total+'</span>',
+      ' title="Monuments" aria-label="'+esc(label)+'"');
+  }
+  function courseView(legacy){
+    var road=legacy.indexOf('<section class="panel journey" id="roadpanel"');
+    var goals=legacy.indexOf('<div class="goals">',road);
+    if(road<0||goals<0)return legacy;
+    var roadEnd=legacy.lastIndexOf('</section>',goals)+'</section>'.length;
+    var current=legacy.match(/data-act="lesson-checklist-go" data-l="(\d+)"/);
+    var controls='<div class="via-controls" role="group" aria-label="Road map navigation">'+
+      button('via-pan','←',' data-d="-1" aria-label="Scroll road left"')+
+      button('via-pan','→',' data-d="1" aria-label="Scroll road right"')+
+      button('via-jump','Jump to current lesson',current?' data-l="'+current[1]+'"':'')+'</div>'+
+      '<div class="via-eras" role="group" aria-label="Road chapters">'+ROAD.concat(BYZ).map(function(stop,i){
+        return button('road-sel',esc(stop.n),' data-i="'+i+'"');
+      }).join('')+'</div>';
+    return '<main class="wrap"><div class="crumb"><button class="link" data-act="home">Forum</button></div><h1>Via</h1>'+
+      legacy.slice(road,roadEnd).replace('<div class="roadscroll"',controls+'<div class="roadscroll"')+legacy.slice(goals);
+  }
+  function palaestra(practice){
+    var review=reviewCounts(),goal=goalStats();
+    return '<main class="wrap narrow"><div class="crumb"><button class="link" data-act="home">Forum</button></div>'+
+      '<h1>Palaestra</h1>'+practice+'<section class="panel"><h2>Daily review</h2><p>'+goal.n+' of '+goal.goal+' cards toward today’s goal'+
+      (review.due?' · '+review.due+' due':'')+'</p><button class="btn" data-act="'+(review.due||review.newN?'rev-start':'rev-more')+'">Start review</button></section></main>';
+  }
+  var legacyHome=screenHome;
+  screenHome=function(){
+    var legacy=legacyHome().replace(/<p class="protonote">[\s\S]*?<\/p>/,'');
+    if(V.screen==='via')return courseView(legacy);
+    var practice=legacy.match(/<div class="alert" role="status">[\s\S]*?<\/div>/);
+    if(V.screen==='palaestra')return palaestra(practice?practice[0]:'');
+    var setup=legacy.match(/<section class="panel avbar cta">[\s\S]*?<\/section>/);
+    var next=legacy.match(/<section class="panel lc lc-next"[^>]*>[\s\S]*?<\/section>/);
+    var primary=next?next[0]:'<section class="fh-next"><button class="btn" data-act="open-road">Review the Via</button></section>';
+    var awards=legacy.match(/<section class="panel (?:prestprompt|xppromo)"[^>]*>[\s\S]*?<\/section>/g)||[];
+    var practiceLink=place('open-palaestra','Palaestra','Daily practice',art('bg_circus','fh-place-art'));
+    var onboarding=setup?setup[0].replace(/<div class="avlinks">[\s\S]*?<\/div>/,'')
+      .replace('Choose your calling','Choose your Persōna')
+      .replace('your calling grows','your Persōna grows'):'';
+    return '<main class="wrap fh">'+onboarding+
+      '<section class="fh-hero"><div><p class="fh-date lat" aria-label="Roman date">'+esc(window.__civicForum.date())+'</p><h1>Forum</h1>'+
+      (S.av&&S.av.done?'<p class="fh-greeting">Salvē, '+esc(S.av.name)+'.</p>':'')+'</div>'+
+      (!setup?'<div class="fh-actions">'+primary+practiceLink+'</div>':'')+'</section>'+
+      '<nav class="fh-places" aria-label="Forum places">'+place('open-road','Via','The Road','<span aria-hidden="true">↝</span>')+
+      place('forum-persona-tab','Persōna','Character',art('rank_tiro','fh-place-art'),' data-t="portrait"')+
+      place('open-tabernae','Tabernae','Market',window.__sp('st_market','fh-place-art'))+
+      place('open-domus','Domus','House',art('bg_atrium','fh-place-art'),' data-r="tablinum"')+
+      place('open-appendix','Codex','Grammar and vocabulary reference',art('bg_codex','fh-place-art'))+
+      place('open-biblioteca','Bibliothēca','Library',art('bg_biblio','fh-place-art'))+
+      place('open-spectacula','Spectācula','Arena and Circus',art('bg_colosseum','fh-place-art'))+
+      monuments()+(setup?practiceLink:'')+'</nav>'+
+      awards.join('')+(practice?practice[0]:'')+
+      '<div class="fh-civic"><div class="fh-today">'+window.__civicForum.saying()+'</div>'+
+      standing()+'</div></main>';
+  };
+
+  ACT['open-road']=function(){V.screen='via';render(true)};
+  ACT['via-pan']=function(t){
+    var road=document.getElementById('roadscroll');
+    if(road)road.scrollLeft+=Number(t.dataset.d)*road.clientWidth*.8;
+  };
+  ACT['via-jump']=function(t){
+    var lesson=Number(t.dataset.l),station=stationOf(lesson);
+    if(station)V.roadSel=ROAD.indexOf(station);
+    V.screen='via';render();
+    var road=document.getElementById('roadscroll'),node=road&&road.querySelector(lesson?'[data-act="open-lesson"][data-l="'+lesson+'"]':'.rd-les.cur');
+    if(node){node.scrollIntoView({block:'nearest',inline:'center'});node.focus({preventScroll:true})}
+  };
+  ACT['open-palaestra']=function(){V.screen='palaestra';render(true)};
+  ACT['forum-monuments']=function(){V.fTab='map';ACT['open-forum']()};
+  ACT['open-tabernae']=function(){V.screen='tabernae';render(true)};
+  ACT['open-arca']=function(){
+    ACT['open-domus']({dataset:{r:'atrium'}});
+    var arca=document.getElementById('arca');if(arca)arca.focus();
+  };
+  ACT['forum-persona-tab']=function(t){V.avTab=t.dataset.t;ACT['open-avatar']()};
+  var oldHeader=header;
+  header=function(){
+    return oldHeader().replace('id="cloud-status" role','id="cloud-status" class="fh-storage" role')
+      .replace('>Device progress</button>','>Progress settings</button>');
+  };
+  var oldMarkup=publicPracticeMarkup;
+  publicPracticeMarkup=function(html){
+    return oldMarkup(html)
+      .replace(/(<div class="crumb"><button class="link" data-act="home">)(All lessons|Back to lessons|Forum)<\/button>(?: · <button class="link" data-act="open-forum">Your Forum<\/button>)?/g,'$1← Forum</button>')
+      .replace(/data-act="home">Back to lessons<\/button>/g,'data-act="home">Back to Forum</button>');
+  };
+  var reviewScreen=screenReview;
+  screenReview=function(){
+    return reviewScreen().replace('>Today’s review</h1>','>Palaestra</h1><h2>Daily review</h2>')
+      .replace('data-act="home">Back to lessons</button>','data-act="open-palaestra">← Palaestra</button>');
+  };
+
+  var style=document.createElement('style');
+  style.textContent=`
+    .fh-hero{display:grid;grid-template-columns:1fr minmax(0,1.15fr);align-items:center;gap:1rem;padding:clamp(.75rem,2vw,1.25rem);margin:.4rem 0 0;background:#203c5a;color:#fff;border-radius:12px 12px 0 0;overflow:hidden}
+    .fh-actions{display:grid;gap:.4rem;justify-items:start}.fh-actions .lc-next{width:100%}.fh-actions>.btn{color:inherit;border-color:#bdcbd9}.fh-actions>.btn:hover{color:var(--ink)}
+    .fh-hero h1{font-size:clamp(2.5rem,6vw,4.2rem);line-height:1;margin:.22em 0 .12em;color:inherit}.fh-hero p{margin:.2rem 0}.fh-date{color:#f0d99e;font-size:clamp(1rem,2.4vw,1.28rem)}.fh-greeting{overflow-wrap:anywhere}
+    .fh-hero .lc-next{background:var(--surface);color:var(--ink);margin:0;min-width:0}.fh-hero .lc-next .btn{white-space:normal;text-align:left}.fh-next{justify-self:end}
+    .fh-places{display:flex;flex-wrap:wrap;gap:.4rem;padding:.55rem;background:var(--surface);border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;margin-bottom:.7rem}.fh-places .btn{font-weight:650}
+    .fh-places .btn,.fh-actions>.btn{display:inline-flex;align-items:center;gap:.35rem}
+    .fh-place-art,.fh-place-art.sp{display:inline-block;width:1.35rem;height:1.35rem;border-radius:4px;object-fit:cover;flex:none}
+    .fh-civic{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:.8rem;align-items:start}.fh-civic .panel{margin:0;padding:.9rem}.fh-civic h2{font-size:1.4rem;margin:0 0 .25rem}.fh-civic p{margin:.3rem 0 .6rem}
+    .fh-rank{display:flex;gap:.6rem;align-items:center}.fh-rank-image{width:3.25rem;height:3.25rem;object-fit:contain}.fh-virtues{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;margin:.6rem 0}
+    .fh-virtue{min-width:0}.fh-virtue summary{list-style:none;border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.12rem .24rem;padding:.26rem;cursor:pointer;min-height:2.6rem;font-size:.82rem}.fh-virtue summary::-webkit-details-marker{display:none}
+    .fh-virtue-name{width:100%;text-align:center;font-size:.72rem;overflow-wrap:anywhere}
+    .fh-virtue[open]{grid-column:1/-1}.fh-virtue p{font-size:.86rem}.fh-signature summary{border:2px solid var(--brass)}.fh-virtue-image{width:1.35rem;height:1.35rem;object-fit:contain}
+    .fh-arca h2,.fh-market h1{margin:.15rem 0}.fh-arca ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.5rem}.fh-arca li{display:flex;align-items:center;gap:.45rem;padding:.4rem;border:1px solid var(--line);border-radius:6px}.fh-possession-art{width:2.4rem;flex:none}
+    .via-controls,.via-eras{display:flex;flex-wrap:wrap;gap:.3rem;margin:.35rem 0}.via-eras .btn{font-size:.8rem;padding:.3rem .55rem}
+    .fh-storage{background:var(--surface-2);border-radius:1rem;padding:.25rem .58rem;overflow-wrap:anywhere}
+    @media(max-width:490px){.fh-hero,.fh-civic{grid-template-columns:minmax(0,1fr);gap:.65rem}.fh-hero .lc-next{margin-top:.3rem}.fh-next{justify-self:start}.fh .c2opts .btn{white-space:normal}.top-in,.top-r{min-width:0;flex-wrap:wrap}.fh-storage{flex:1 1 auto}.fh-places .btn{padding:.42rem .6rem}}
+  `;
+  document.head.appendChild(style);
+})();
+
+/* The review pass reuses the existing grade, wallet, and review actions. */
+function forumArenaStatus(){
+  var history=(S.arena&&S.arena.hist)||[],wins=0;
+  for(var i=history.length-1;i>=0&&history[i].r===1;i--)wins++;
+  return '<span class="note">Win streak · '+(wins===50?'50+':wins)+'</span>';
+}
+function forumCircusStatus(){
+  var names={red:'Russāta',white:'Albāta',blue:'Veneta',green:'Prasina'};
+  return '<span class="note">'+names[window.__circusFactionId()]+' · '+window.__fc.coins()+' dēnāriī</span>';
+}
+(function(){
+  var lessonScreen=screenLesson;
+  screenLesson=function(){
+    return lessonScreen().replace('<div class="tabs" role="tablist">','<div class="tabs lesson-workspace-tabs" role="tablist">');
+  };
+  var originalNotes=tabNotes;
+  tabNotes=function(key){
+    var html=originalNotes(key),sections=NOTES_BY[key]||[];
+    if(sections.length<4)return html;
+    var nav='<details class="subm notes-jump"><summary>Jump to a notes section</summary><ul>'+sections.map(function(section){
+      return '<li><button type="button" class="link" data-act="notes-jump" data-id="'+esc(section.id)+'">'+esc(section.title)+'</button></li>';
+    }).join('')+'</ul></details>';
+    return html.replace(/(<section class="segcard")/,nav+'$1');
+  };
+  ACT['notes-jump']=function(t){
+    var section=document.getElementById('seg-'+t.dataset.id);
+    if(section) section.focus();
+  };
+
+  var renderApp=render;
+  function syncHeaderHeight(){
+    var top=$app.querySelector('.top');
+    if(top) $app.style.setProperty('--app-header-height',top.getBoundingClientRect().height+'px');
+  }
+  render=function(nav){
+    renderApp(nav);
+    if(V.screen==='lesson')syncHeaderHeight();
+  };
+  window.addEventListener('resize',syncHeaderHeight);
+
+  $app.addEventListener('keydown',function(event){
+    if(V.screen!=='circus'||event.key!=='Enter'||event.repeat||event.isComposing)return;
+    var field=event.target;
+    if(!field.matches||!field.matches('input[id^="gc-"]:not([disabled])'))return;
+    var section=field.closest('main'),inputs=section.querySelectorAll('input[id^="gc-"]:not([disabled])');
+    var submit=section.querySelector('[data-act="submit-grid"]');
+    if(submit&&inputs[inputs.length-1]===field){event.preventDefault();submit.click()}
+  });
+
+  var style=document.createElement('style');
+  style.textContent=`
+    .lesson-workspace-tabs{position:sticky;top:calc(var(--app-header-height,58px) + env(safe-area-inset-top,0px));z-index:12;flex-wrap:wrap;overflow:visible;background:var(--surface);gap:.2rem;margin-bottom:.65rem;align-content:start}
+    .lesson-workspace-tabs .tab{white-space:normal;line-height:1.22;padding:.42rem .6rem}
+    .notes-jump{margin:.5rem 0}.notes-jump ul{columns:2;list-style:none;padding-left:.5rem}.notes-jump li{break-inside:avoid}
+    .para input[id^="fm-"],.para input[id^="cb-"]{text-align:center}
+    .ws-inline{line-height:2.1}.ws-inline input{max-width:42vw;vertical-align:baseline}
+    .segcard{scroll-margin-top:calc(var(--app-header-height,58px) + 8rem)}
+    .nle-answer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem;align-items:stretch}
+    .nle-answer-grid .nleopt,.arops button{white-space:normal;text-align:left;overflow-wrap:anywhere}
+    .c2leg{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem;padding:.4rem;background:var(--surface-2);border-radius:6px}.c2leg .lg{border:0;box-shadow:none;cursor:default}
+    .compose-bank .c2t{border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;background:var(--surface);padding:.35rem .65rem;font-size:1rem}
+    .arena-eyebrow{margin:0}.arena-title{margin:.1rem 0 .2rem}#ar-scene.ar-active .am-stage{min-height:0;height:clamp(115px,28vh,224px);aspect-ratio:auto}
+    #ar-scene.ar-active .am-barboard{inset:5px 8px auto}#ar-scene.ar-active .am-side{height:70%;bottom:0}#ar-scene.ar-active .am-caption{margin-top:3px}
+    .fh-market-category{margin:.45rem 0}.fh-market-category summary,.fh-item-note summary,.fh-market-info summary{cursor:pointer}.fh-price-unaffordable{color:#9b292a}
+    .bb-era summary{cursor:pointer}
+    @media(max-width:570px){.lesson-workspace-tabs .tab{padding:.32rem .45rem;font-size:.8rem}.notes-jump ul{columns:1}}
+    @media(max-width:340px){.nle-answer-grid{grid-template-columns:1fr}}
+  `;
+  document.head.appendChild(style);
 })();
 
 render();

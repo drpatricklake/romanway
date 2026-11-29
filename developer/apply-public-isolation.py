@@ -18,7 +18,7 @@ once(' function refreshAll(){', ' function refreshAll(){if(PUBLIC_PRACTICE)retur
 once('function sharedCircusMenu(){', "function sharedCircusMenu(){if(PUBLIC_PRACTICE)return '';")
 once('window.__pilotTrainerFinished=function(R){', 'window.__pilotTrainerFinished=function(R){if(PUBLIC_PRACTICE)return;')
 once('async function publishPendingGhosts(){', 'async function publishPendingGhosts(){if(PUBLIC_PRACTICE)return;')
-once('window.__atriumView=function(art){', "window.__atriumView=function(art){if(PUBLIC_PRACTICE)return art+'<section class=\"panel\"><h2>The Atrium</h2><p>In Roman homes, patrons received their clients here. Peer tutoring and shared messages are available in the classroom edition.</p><p>Your Public Practice work stays on this device.</p></section>';")
+once('window.__atriumView=function(art){', "window.__atriumView=function(art){if(PUBLIC_PRACTICE)return art+'<section class=\"panel\"><h2>Ātrium</h2><p>In Roman homes, patrons received their clients here. Peer tutoring and shared messages are available in the classroom edition.</p><p>Your Public Practice work stays on this device.</p></section>';")
 once(' function decorate(){var main=', ' function decorate(){if(PUBLIC_PRACTICE)return;var main=')
 once('var h=_jpAT();if(promptedToday())return h;', 'var h=_jpAT();if(PUBLIC_PRACTICE||promptedToday())return h;')
 # Select fixed interface copy before learner values are inserted into markup.
