@@ -16,7 +16,7 @@ def once(old, new):
 once("{p:'vocābunt',m:'They will call.'}", "{p:'vocābunt.',m:'They will call.'}")
 once(">Spectacula</h1>", ">Spectācula</h1>")
 once("The Tablinum keeps your record, your worksheets, and your projects; the Atrium is where students help one another; the Lararium holds your guardian deity.",
-     "The Tablīnum keeps your record, your worksheets, and your projects; the Ātrium is where students help one another; the Larārium holds your guardian deity.")
+     "The Tablīnum keeps your record, your worksheets, and your projects; the Ātrium '+(PUBLIC_PRACTICE?'introduces Roman patronage':'is where students help one another')+'; the Larārium holds your guardian deity.")
 once(">The Lararium</h2>", ">The Larārium</h2>")
 once("['map','Monuments']", "['map','Monumenta']")
 once("latin:['Faber','Faber'],trojan:['Faber Aerārius','Faber Aerārius']",

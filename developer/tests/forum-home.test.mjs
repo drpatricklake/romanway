@@ -91,6 +91,8 @@ action(p,'open-arca');
 assert.equal(p.model.view.screen,'domus');
 assert.equal(p.context.__domus.room,'atrium');
 assert.match(p.markup(),/<h2 id="arca"[^>]*>Arca<\/h2>/);
+assert.match(plain(p.markup()),/the Ātrium introduces Roman patronage/);
+assert.doesNotMatch(plain(p.markup()),/where students help one another/);
 assert.ok(plain(p.markup()).includes(balance+' dēnāriī'));
 assert.doesNotMatch(p.markup(),/No possessions yet/);
 action(p,'open-domus',{r:'atrium'});
