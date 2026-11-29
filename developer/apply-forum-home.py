@@ -106,9 +106,11 @@ once("""   h+='</div>'});
 once(" function tabToday(){", " function tabToday(compact){")
 once("""rec=f.day[k]||{},h='<div class="panel"><p class="note" style="margin:0">Today, by the Roman reckoning, is""",
      """rec=f.day[k]||{},h=compact?'':'<div class="panel"><p class="note" style="margin:0">Today, by the Roman reckoning, is""")
+once("""h+='<div class="panel"><p class="note" style="margin:0 0 .3em">A saying for today</p><p class="lat" """,
+     """h+='<div class="panel">'+(compact?'':'<p class="note" style="margin:0 0 .3em">A saying for today</p>')+'<p class="lat" """)
 once(" screenForum=function(){\n  sync();", """ window.__civicForum={
   date:function(){return romanDate(new Date())},
-  saying:function(){return tabToday(true)},
+  saying:function(){return {latin:proverb(new Date()).la,markup:tabToday(true)}},
   monuments:function(){
    var recorded=F().mon;
    return {earned:D.MONS.filter(function(m){return recorded[m.id]}).length,total:D.MONS.length};

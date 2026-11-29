@@ -40,8 +40,21 @@ try{
  });
  await page.goto(base);
  await page.getByRole('button',{name:'Start or resume practice'}).click();
- await page.getByRole('button',{name:'Via (The Road)',exact:true}).click();
+ await page.getByRole('heading',{name:'Latin: The Roman Way',exact:true}).waitFor();
+ const map=page.getByRole('img',{name:/Road from the Prologue to Byzantium/});
+ assert.ok(await map.isVisible());
+ assert.ok(await map.evaluate(el=>el.getBoundingClientRect().right<=document.documentElement.clientWidth));
+ const chapter=page.getByRole('combobox',{name:'Explore a chapter'});
+ await chapter.selectOption({label:'Carthage'});
+ await page.getByRole('heading',{name:'Carthage',exact:true}).waitFor();
+ assert.equal(await chapter.inputValue(),'7');
+ await page.getByRole('button',{name:'View chapter',exact:true}).click();
+ await page.locator('.stretchcard').getByRole('heading',{name:'Carthage',exact:true}).waitFor();
+ await page.getByRole('button',{name:'← Forum',exact:true}).click();
+ await page.getByRole('button',{name:'Open Via (The Road)',exact:true}).click();
  await page.locator('[data-act="open-lesson"][data-l="1"]').first().click();
+ await page.getByRole('button',{name:'Mark as read',exact:true}).click();
+ await page.getByText('Marked as read',{exact:true}).waitFor();
  await page.getByRole('tab',{name:'Guided notes',exact:true}).click();
  // Include interface-like wording to catch accidental rewriting of learner text.
  const answer='Submitted — Your instructor can read it. Local audit 824619.';
@@ -50,8 +63,9 @@ try{
  await page.waitForFunction(({key,answer})=>localStorage.getItem(key)?.includes(answer),{key,answer});
  await page.reload();
  await page.getByRole('button',{name:'Start or resume practice'}).click();
- await page.getByRole('button',{name:'Via (The Road)',exact:true}).click();
+ await page.getByRole('button',{name:'Open Via (The Road)',exact:true}).click();
  await page.locator('[data-act="open-lesson"][data-l="1"]').first().click();
+ await page.getByText('Marked as read',{exact:true}).waitFor();
  await page.getByRole('tab',{name:'Guided notes',exact:true}).click();
  assert.equal(await page.locator('#w-s1-conj').inputValue(),answer);
  assert.doesNotMatch(await page.locator('body').innerText(),/your instructor can read these/i);
@@ -86,5 +100,5 @@ try{
   assert.equal(r.method,'GET');assert.equal(r.body,null);
   assert.ok(!r.url.includes('824619'));
  }
- console.log(`PASS Chromium Public Practice: exact answer survives reload, solo Arena input, classroom controls absent, device saving, ${requests.length} same-origin static GETs, zero response uploads or third-party requests, zero script/CSP errors.`);
+ console.log(`PASS Chromium Public Practice: mobile Via chapter navigation, exact answer survives reload, solo Arena input, classroom controls absent, device saving, ${requests.length} same-origin static GETs, zero response uploads or third-party requests, zero script/CSP errors.`);
 }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve))}

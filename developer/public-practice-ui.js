@@ -40,6 +40,7 @@ if (PUBLIC_PRACTICE) {
   function beginLocalPractice() {
     /* This is an internal learner role, not an authenticated account. */
     S.user = {role:'student',name:'Learner',start:'student'};
+    initializeLessonReading();
     V.screen='home';V.practice=null;V.game=null;
     persist();render(true);
   }
