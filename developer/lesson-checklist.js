@@ -65,7 +65,8 @@ function summarizeLessonParts(parts, total) {
             var w=WS.find(function(w){return w.id===id});
             var tab='l'+n+id.slice(('w'+n).length);
             var complete=!!(S.ws[id]&&S.ws[id].sub);
-            links.push(byTab[tab]?link(tab,'Submit the activity',complete):link('ws','Submit the activity',complete,w));
+            var inline=byTab[tab],label=inline&&/^Drill [A-D]$/.test(inline[1])?'Interactive worksheet':'Submit the activity';
+            links.push(inline?link(tab,label,complete):link('ws','Submit the activity',complete,w));
           });
           break;
         case 'translationSets':
@@ -118,9 +119,9 @@ function summarizeLessonParts(parts, total) {
     return '<section class="panel lc" aria-label="Lesson completion and rewards"><h2>Lesson checklist</h2>'+
       '<p>'+m.done+' of '+m.total+' '+(m.n==='intro'?'quick checks':'required parts')+' complete</p>'+
       '<progress value="'+m.done+'" max="'+Math.max(1,m.total)+'" aria-label="Lesson completion"></progress>'+
-      '<p class="note">'+earned+' XP earned · '+left+' XP available'+(m.denarii?' · '+m.denarii.earned+' denarii credited · '+m.denarii.remaining+' denarii available'+(m.denarii.pending?' · '+m.denarii.pending+' denarii pending':''):'')+'</p>'+
+      '<p class="note"><span title="Experience points toward rank">'+(PUBLIC_PRACTICE?'Auctōritās (XP) · ':'')+'</span>'+earned+' XP earned · '+left+' XP available'+(m.denarii?' · '+m.denarii.earned+' denarii credited · '+m.denarii.remaining+' denarii available'+(m.denarii.pending?' · '+m.denarii.pending+' denarii pending':''):'')+'</p>'+
       (m.denarii&&m.denarii.gate?'<p class="note">Gate bonus · '+m.denarii.gate.reward+' denarii '+(m.denarii.gate.earned?'credited':m.denarii.gate.pending?'pending':'available')+'</p>':'')+
-      '<details><summary>Required activities</summary><ol>'+m.required.map(function(g){
+      '<details open><summary>Required activities</summary><ol>'+m.required.map(function(g){
         return '<li><b>'+esc(g.title)+'</b> <span class="note">'+(g.done?'Complete':'To do')+'</span><ul>'+g.links.map(function(l){
           return '<li>'+action(l,m.n,l.label,'link')+' <span class="note">'+esc(l.detail)+'</span></li>';
         }).join('')+'</ul></li>';
