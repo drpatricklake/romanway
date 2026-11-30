@@ -97,6 +97,13 @@ social.discussion={
   post:async(text,parent)=>{classPosts.push({id:'post'+classPosts.length,author:'player',teacher:teacherView,text,parent,hidden:false})},
   moderate:async(id,hidden)=>{classPosts.find(post=>post.id===id).hidden=hidden}
 };
+const watchClassroom=()=>()=>{};
+p.context.RomanWayData.classroom={
+  now:()=>Date.now(),syncClock:async()=>{},profile:async()=>{},
+  watchAssignments:watchClassroom,watchClassmates:watchClassroom,
+  watchRooms:watchClassroom,watchGhosts:watchClassroom,watchResults:watchClassroom,
+  publishGhost:async()=>{}
+};
 const classroomAuth=p.context.RomanWayAuthApp;
 classroomAuth.databaseHooks.access({teacher:false,member:{status:'active'},classInfo:{threshold:80}});
 classroomAuth.databaseReady();
