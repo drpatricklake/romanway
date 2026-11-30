@@ -156,4 +156,10 @@ once(
     """'+(PUBLIC_PRACTICE?'After you present, use the same rubric to score your work and identify one improvement.':'This is for you; your instructor will score your presentation with the rubric.')});""",
 )
 
+once("WS.push({id:'w193',", "WS.push({id:'w193',selfRubric:{clothing:RB},")
+once("WS.push({id:'w203',", "WS.push({id:'w203',selfRubric:{steps:rub,analysis:so},")
+
+end = '\nrender();\n})();\n</script>\n<script type="module" src="/app-bootstrap.js"'
+once(end, '\n' + (page.parent / 'developer' / 'project-self-assessment.js').read_text(encoding='utf-8') + end)
+
 page.write_text(source, encoding='utf-8')
