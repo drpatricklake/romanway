@@ -17481,15 +17481,36 @@ if(PUBLIC_PRACTICE){
   wsView=function(ws,embed){
     var st=S.ws[ws.id];
     if(!projectIds.includes(ws.id)||!st?.sub)return renderWorksheet(ws,embed);
+    var submitted=!!st.selfAssessmentSubmitted;
     var vals=st.vals||{},rubricIndex=ws.items.findIndex(function(item){return item.h==='Grading rubric'});
     var items=ws.items.filter(function(_,i){return i!==rubricIndex&&i!==rubricIndex+1});
     return renderWorksheet(Object.assign({},ws,{items:items}),embed)+
       '<section class="panel project-self-assessment" aria-labelledby="project-self-assessment">'+
       '<h3 id="project-self-assessment" tabindex="-1">Self-assessment</h3>'+
-      '<p>Select the rating that best fits your work for each criterion. Your ratings and reflections save on this device as you go.</p>'+
+      (submitted?'<p role="status">Self-assessment submitted on this device.</p>':
+        '<p>Select the rating that best fits your work for each criterion. Your ratings and reflections save on this device as you go.</p>')+
+      '<fieldset class="project-assessment-fields" aria-label="Rubric ratings and reflections"'+(submitted?' disabled':'')+'>'+
       rubric(ws,vals)+[assessment,improvement].map(function(field){
         return '<div class="wsq project-assessment-field">'+wsField(ws,field,vals)+'</div>';
-      }).join('')+'</section>';
+      }).join('')+'</fieldset><p id="project-assessment-error" role="alert" hidden></p>'+
+      '<button type="button" class="btn project-assessment-submit" data-act="project-assessment-complete" data-id="'+ws.id+'">'+
+      (submitted?'Edit self-assessment':'Submit self-assessment')+'</button></section>';
+  };
+
+  ACT['project-assessment-complete']=function(t){
+    var id=t.dataset.id,st=S.ws[id];
+    if(!projectIds.includes(id)||!st?.sub)return;
+    var previous=st.selfAssessmentSubmitted;
+    st.selfAssessmentSubmitted=!previous;
+    if(!persist()){
+      if(previous===undefined)delete st.selfAssessmentSubmitted;
+      else st.selfAssessmentSubmitted=previous;
+      var error=document.getElementById('project-assessment-error');
+      if(error){error.hidden=false;error.textContent='Your self-assessment status could not be saved. Please try again.'}
+      return;
+    }
+    render();
+    document.querySelector('[data-act="project-assessment-complete"]')?.focus({preventScroll:true});
   };
 
   var submitWorksheet=ACT['ws-submit'];
@@ -17500,6 +17521,9 @@ if(PUBLIC_PRACTICE){
   var style=document.createElement('style');
   style.textContent=`
     #project-self-assessment{scroll-margin-top:7rem}
+    .project-assessment-fields{border:0;padding:0;margin:0;min-width:0}
+    .btn.project-assessment-submit{background:#193a64;border-color:#193a64;color:#fff}
+    .project-assessment-fields[disabled] .project-rating-option{cursor:default}
     .project-rating{min-width:0;margin:0 0 .9rem;padding:.65rem;border:1px solid var(--line);border-radius:8px}
     .project-rating legend{font-weight:700;padding:0 .25rem;max-width:100%}
     .project-rating p{margin:0 0 .5rem}
