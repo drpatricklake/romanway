@@ -97,6 +97,9 @@ social.discussion={
   post:async(text,parent)=>{classPosts.push({id:'post'+classPosts.length,author:'player',teacher:teacherView,text,parent,hidden:false})},
   moderate:async(id,hidden)=>{classPosts.find(post=>post.id===id).hidden=hidden}
 };
+const classroomAuth=p.context.RomanWayAuthApp;
+classroomAuth.databaseHooks.access({teacher:false,member:{status:'active'},classInfo:{threshold:80}});
+classroomAuth.databaseReady();
 action(p,'open-domus',{r:'atrium'});await settle();
 assert.match(p.markup(),/Lesson XI class discussion/);
 await action(p,'class-discussion-load');
