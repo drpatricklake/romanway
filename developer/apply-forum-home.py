@@ -59,7 +59,7 @@ once(" screenVirtutes=function(){var m=compute(),r=rankOf(m),ep=epithet(m),x=xs(
  screenVirtutes=function(){var m=compute(),r=rankOf(m),ep=epithet(m),x=xs();""")
 once("if(DM.room==='atrium')return h+atrium()+'</main>';", """if(DM.room==='atrium')return h+atrium()+(PUBLIC_PRACTICE?window.__householdArca()+window.__companionCard()+
    '<section aria-label="Honōrēs (Honors)"><h2>Honōrēs</h2>'+
-   (window.__signatureHonors()||'<p>Choose your Persōna to discover its honors.</p>')+'</section>':'')+'</main>';""")
+   (window.__signatureHonors()||'<p>Choose your Persōna to discover its honors.</p>')+'</section>':window.__classDiscussion())+'</main>';""")
 once("return h+record()+'</main>'};", "return h+(PUBLIC_PRACTICE?window.__companionCard():'')+record()+'</main>'};")
 once("function roomTabs(){var R=[['tablinum','Tablinum'],['atrium','Atrium'],['lararium','Lararium']];", """function roomTabs(){var R=PUBLIC_PRACTICE?
   [['tablinum','Tablīnum','Study'],['atrium','Ātrium','Reception hall'],['lararium','Larārium','Household shrine']]:
@@ -138,5 +138,6 @@ once("A['codex-open']=function(){cx().fresh=[];", "A['codex-open']=function(){mo
 
 once("\nrender();\n})();\n</script>\n<script type=\"module\" src=\"/app-bootstrap.js\"",
      "\n"+(root/'forum-home.js').read_text(encoding='utf-8')+
+     "\n"+(root/'classroom-discussion.js').read_text(encoding='utf-8')+
      "\nrender();\n})();\n</script>\n<script type=\"module\" src=\"/app-bootstrap.js\"")
 page.write_text(source, encoding='utf-8')
