@@ -57,7 +57,8 @@ once(" screenVirtutes=function(){var m=compute(),r=rankOf(m),ep=epithet(m),x=xs(
  }
  window.__signatureHonors=function(){return signatureHonors(compute())};
  screenVirtutes=function(){var m=compute(),r=rankOf(m),ep=epithet(m),x=xs();""")
-once("if(DM.room==='atrium')return h+atrium()+'</main>';", """if(DM.room==='atrium')return h+atrium()+(PUBLIC_PRACTICE?window.__householdArca()+window.__companionCard()+
+once("if(DM.room==='atrium')return h+atrium()+'</main>';", """if(PUBLIC_PRACTICE&&DM.room==='atrium'&&V.ws==='w116')return h+window.__forumDiscussion()+'</main>';
+  if(DM.room==='atrium')return h+atrium()+(PUBLIC_PRACTICE?window.__forumDiscussionLink()+window.__householdArca()+window.__companionCard()+
    '<section aria-label="Honōrēs (Honors)"><h2>Honōrēs</h2>'+
    (window.__signatureHonors()||'<p>Choose your Persōna to discover its honors.</p>')+'</section>':window.__classDiscussion())+'</main>';""")
 once("return h+record()+'</main>'};", "return h+(PUBLIC_PRACTICE?window.__companionCard():'')+record()+'</main>'};")
@@ -139,5 +140,6 @@ once("A['codex-open']=function(){cx().fresh=[];", "A['codex-open']=function(){mo
 once("\nrender();\n})();\n</script>\n<script type=\"module\" src=\"/app-bootstrap.js\"",
      "\n"+(root/'forum-home.js').read_text(encoding='utf-8')+
      "\n"+(root/'classroom-discussion.js').read_text(encoding='utf-8')+
+     "\n"+(root/'forum-discussion.js').read_text(encoding='utf-8')+
      "\nrender();\n})();\n</script>\n<script type=\"module\" src=\"/app-bootstrap.js\"")
 page.write_text(source, encoding='utf-8')

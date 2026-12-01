@@ -7838,7 +7838,7 @@ LABSETS.P=Object.assign({},LABSETS.I,{ids:[],title:'Exercise A',src:'Lesson XIX,
  var RB=[['Historical Accuracy',20,'Clothing, materials, and social meanings are accurate and clearly based on the Roman clothing chapter.','Mostly accurate with only minor errors.','Some correct information but several inaccuracies or missing details.','Major inaccuracies or minimal understanding of Roman clothing.'],['Explanation & Content',15,'Clear, thorough explanation of garments, social status, materials, and purpose. Demonstrates strong understanding.','Explanation is mostly clear but lacks some depth.','Basic explanation with limited detail.','Explanation unclear or missing key information.'],['Use of Latin Vocabulary',10,'Uses 5+ Latin clothing terms correctly (e.g. tunica, toga praetexta).','Uses 4 terms correctly.','Uses 2–3 terms correctly.','Uses 0–1 terms or uses them incorrectly.'],['Creativity & Effort',10,'Project is creative, engaging, and clearly shows significant effort.','Good effort and some creativity.','Adequate effort but limited creativity.','Minimal effort or incomplete work.'],['Presentation Quality',10,'Clear, organized, confident presentation. Visuals/design are neat and effective.','Mostly clear and organized.','Some organization but presentation is uneven.','Disorganized or difficult to understand.'],['Preparation & Completion',5,'Project fully complete and prepared on time.','Minor elements missing.','Several required elements missing.','Incomplete or late.']];
  var rub='<div class="callout"><b>Roman Fashion Project: grading rubric (70 points)</b></div><div class="tablewrap"><table class="para"><thead><tr><th>Category</th><th>Excellent (A)</th><th>Good (B)</th><th>Satisfactory (C)</th><th>Needs improvement (D/F)</th></tr></thead><tbody>'+RB.map(function(r){return '<tr><th scope="row" style="text-align:left;vertical-align:top">'+esc(r[0])+'<br><span class="note">'+r[1]+' points</span></th>'+r.slice(2).map(function(c){return '<td style="vertical-align:top">'+esc(c)+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>';
  var li=function(a){return '<ul>'+a.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'};
- WS.push({id:'w193',lesson:19,code:'XIX.3',title:'Vestis Loquitur: The Language of Roman Dress',kind:'Project: Roman Fashion (with rubric)',project:true,introH:'',items:[
+ WS.push({id:'w193',selfRubric:{clothing:RB},lesson:19,code:'XIX.3',title:'Vestis Loquitur: The Language of Roman Dress',kind:'Project: Roman Fashion (with rubric)',project:true,introH:'',items:[
   {h:'Description'},
   {ph:'As you have read in your textbook, Roman clothing—more so than clothing today—was not simply a matter of comfort or personal taste. Rather, it had a pronounced social function, serving to indicate status, citizenship, gender, profession, and moral identity.'},
   {ph:'The toga, for example, was a simple rectangular piece of woolen cloth; however, symbolically it indicated that the men who wore it were free citizens, bound by civic duty and granted certain rights. Similarly, the stola distinguished the respectable Roman matron from other women, particularly those women compelled to wear the toga due to their disreputable profession.'},
@@ -8026,7 +8026,7 @@ function tabRead20(){
  var rub=[['Step 1: Selection of poem',5,'5: Poem is selected and is appropriate for the assignment. 0: Poem is missing or not appropriate.'],['Step 2: Trot translation',30,'1 point per word (proportioned to a 30-point scale): each Latin word is correctly translated in the proper order and formatted as shown in the sample. Deductions: −1 per mistranslated word, −1 per incorrect word-order mistake, −1 per formatting issue.']];
  var so=[['Speaker',3,'Clearly identifies the speaker with insightful analysis of their perspective and role in the poem.'],['Occasion',9,'Thoroughly explains the context of the poem, including historical and literary background.'],['Addressee',6,'Clearly identifies the addressee and explains their role in the poem’s meaning.'],['Purpose',12,'Clearly articulates the poem’s intent, demonstrating a strong understanding of its message and themes.'],['Subject',6,'Summarizes the poem accurately and concisely, capturing its key ideas.'],['Tone',9,'Insightfully explains the humor, irony, or satire, with strong textual support.']];
  var rhtml='<div class="callout"><b>Grading rubric: Poeta Martialis (80 points, plus up to 8 extra credit)</b></div><div class="tablewrap"><table class="para"><thead><tr><th>Component</th><th>Points</th><th>What earns full credit</th></tr></thead><tbody>'+rub.map(function(r){return '<tr><td>'+esc(r[0])+'</td><td>'+r[1]+'</td><td>'+esc(r[2])+'</td></tr>'}).join('')+'<tr class="vgrp"><th colspan="3">Step 3: SOAPSTone analysis (45 points). Two-thirds of the points for a satisfactory answer; one-third for an answer that needs improvement.</th></tr>'+so.map(function(r){return '<tr><td>'+esc(r[0])+'</td><td>'+r[1]+'</td><td>'+esc(r[2])+'</td></tr>'}).join('')+'<tr class="vgrp"><th colspan="3">Extra credit (up to 8 points): rhyming verse translation. 8: skillful and clever use of rhyme while preserving meaning. 5: attempts rhyming but with minor infidelities to the original. 0: no rhyming translation.</th></tr></tbody></table></div>';
- WS.push({id:'w203',lesson:20,code:'XX.3',title:'Poeta Martialis',kind:'Project: translation and analysis (with rubric)',project:true,introH:'',items:[
+ WS.push({id:'w203',selfRubric:{steps:rub,analysis:so},lesson:20,code:'XX.3',title:'Poeta Martialis',kind:'Project: translation and analysis (with rubric)',project:true,introH:'',items:[
   {ph:'Martial (c. A.D. 38–102) was a Silver Age Latin poet who wrote under the Emperors Domitian, Nerva, and Trajan. He specialized in the epigram, producing over 1,500 of these poems, and he used the form primarily to satirize the foibles and vices of his Roman contemporaries. A characteristic of Martial’s style is the use of a punchline, often in the form of a single word at the end of the poem upon which the humor of the entire piece depends.'},
   {h:'Directions'},
   {html:'<p><b>Step 1: Choose a poem</b> from Martial’s collection of epigrams. Some highlights to narrow your selection: I.1, I.10, I.16, I.32, I.38, I.47, I.67, I.83, I.91; II.38, II.39, II.42; III.9, III.26, III.27; IV.69; V.43, V.47, V.58, V.64, V.66, V.81; VI.60; VII.3, VII.27, VII.69, VII.73, VII.76; X.8, X.47; XI.3, XI.13; XII.20, XII.46. Your teacher will give you the links for English translations and the Latin text.</p><p><b>Step 2: Translate your poem into English in trot form</b>, that is, reorder the Latin words to reflect the exact order in which you translated it into English. Extra credit: translate your poem into rhyming verse.</p><p><b>Step 3: Create a SOAPSTone for your poem.</b> A SOAPSTone is an analytical tool that can be used for virtually any work of art as a starting point for deeper analysis: Speaker, Occasion, Addressee, Purpose, Subject, Tone.</p>'},
@@ -14199,7 +14199,8 @@ window.__ART4={"bg_tablinum": "data:image/webp;base64,UklGRopbAQBXRUJQVlA4IH5bAQ
  function atrium(){var art='<div class="artban" data-cue="room-enter" style="position:relative"><img src="'+A4('bg_atrium')+'" alt="The atrium of a Roman house, with a table and lamp"></div>';if(window.__atriumView)return window.__atriumView(art);return art+'<div class="panel"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Atrium</h2><p style="margin:0 0 .5em;max-width:72ch">In the atrium a Roman <i>patrōnus</i> received his <i>clientēs</i> each morning. Here a student who wants help with a checkpoint will find a patron among the class, a strong student will be invited to offer service, and the teacher will be able to pair students. Patrons earn Līberālitās when their client passes; clients earn Cōnstantia for seeing it through.</p><p class="note" style="margin:0"><span class="chip">Opening soon</span> The Atrium needs the whole class signed in together, which your developer is preparing.</p></div>'}
  function lararium(){var a=S.av,t=a&&a.patron;return '<div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div class="dmtut">'+(window.__tutelaHtml?window.__tutelaHtml():'')+'</div><div style="flex:1 1 240px"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Larārium</h2><p style="margin:0 0 .4em;max-width:68ch">Every Roman house kept a small shrine, the <i>larārium</i>, for the Lares who guarded the household, the Penates of the storeroom, and the family’s Genius. Here stands your <i>tutēla</i>'+(t?', <b>'+esc(t)+'</b>':'')+'.</p>'+(a&&a.done?'<button class="btn sm ghost" data-act="dm-tutela">Choose your tutēla</button>':'<button class="btn sm" data-act="open-avatar">Choose your calling first</button>')+'</div></div>'}
  screenDomus=function(){var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Domus</h1><p class="note" style="max-width:70ch;margin:0 0 .5em">Your Roman house. The Tablīnum keeps your record, your worksheets, and your projects; the Ātrium '+(PUBLIC_PRACTICE?'introduces Roman patronage':'is where students help one another')+'; the Larārium holds your guardian deity.</p>'+roomTabs();
-  if(DM.room==='atrium')return h+atrium()+(PUBLIC_PRACTICE?window.__householdArca()+window.__companionCard()+
+  if(PUBLIC_PRACTICE&&DM.room==='atrium'&&V.ws==='w116')return h+window.__forumDiscussion()+'</main>';
+  if(DM.room==='atrium')return h+atrium()+(PUBLIC_PRACTICE?window.__forumDiscussionLink()+window.__householdArca()+window.__companionCard()+
    '<section aria-label="Honōrēs (Honors)"><h2>Honōrēs</h2>'+
    (window.__signatureHonors()||'<p>Choose your Persōna to discover its honors.</p>')+'</section>':window.__classDiscussion())+'</main>';
   if(DM.room==='lararium')return h+lararium()+'</main>';
@@ -17418,6 +17419,129 @@ if(PUBLIC_PRACTICE){
   };
 }
 
+/* Forum ratings and reflections belong to the original submitted project. */
+(function () {
+  if(!PUBLIC_PRACTICE)return;
+
+  var projectIds=['w193','w203'];
+  projectIds.forEach(function(id){
+    var ws=wsById(id);
+    var instructions=ws.items.find(function(item){
+      return item.ph==='Your work saves as you type. Your instructor will read it and score it with the rubric.';
+    });
+    instructions.ph='Your work saves on this device as you type. After you save and check the project, you can rate your work on the rubric.';
+  });
+  var assessment=T_('rubricAssessment',3,'What evidence from your work supports your ratings?');
+  var improvement=T_('rubricImprovement',3,'What is one concrete improvement you would make?');
+
+  function radios(ws,vals,key,title,description,choices){
+    var name='rubricRating-'+key;
+    return '<fieldset class="project-rating"><legend>'+esc(title)+'</legend>'+
+      (description?'<p class="note">'+esc(description)+'</p>':'')+
+      '<div class="project-rating-options">'+choices.map(function(choice){
+        var value=String(choice[0]);
+        return '<label class="project-rating-option"><input type="radio" name="'+name+'" value="'+esc(value)+
+          '" data-ws="'+ws.id+'" data-fid="'+name+'"'+(vals[name]===value?' checked':'')+
+          '><span><strong>'+esc(choice[1])+'</strong>'+(choice[2]?'<span>'+esc(choice[2])+'</span>':'')+'</span></label>';
+      }).join('')+'</div></fieldset>';
+  }
+  function rubric(ws,vals){
+    var data=ws.selfRubric;
+    if(data.clothing){
+      var levels=[['A','Excellent (A)'],['B','Good (B)'],['C','Satisfactory (C)'],['DF','Needs improvement (D/F)']];
+      return '<h4>Roman Fashion Project rubric (70 points)</h4>'+data.clothing.map(function(row,i){
+        return radios(ws,vals,'vestis-'+i,row[0]+' ('+row[1]+' points)','',levels.map(function(level,j){
+          return [level[0],level[1],row[j+2]];
+        }));
+      }).join('');
+    }
+    var selection=data.steps[0],translation=data.steps[1],translationKey='rubricRating-trot';
+    return '<h4>Poeta Martialis rubric (80 points, plus up to 8 extra credit)</h4>'+
+      radios(ws,vals,'poem',selection[0],selection[2],[[5,'5 points'],[0,'0 points']])+
+      '<fieldset class="project-rating"><legend>'+esc(translation[0])+'</legend><p class="note">'+esc(translation[2])+'</p>'+
+      '<label for="rubric-trot">Translation score out of '+translation[1]+'</label>'+
+      '<select class="fld" id="rubric-trot" data-ws="'+ws.id+'" data-fid="'+translationKey+'"><option value="">Choose points</option>'+
+      Array.from({length:translation[1]+1},function(_,score){
+        return '<option value="'+score+'"'+(vals[translationKey]===String(score)?' selected':'')+'>'+score+'</option>';
+      }).join('')+'</select></fieldset><h5>Step 3: SOAPSTone analysis</h5>'+
+      data.analysis.map(function(row,i){
+        return radios(ws,vals,'soapstone-'+i,row[0],row[2],[
+          [row[1],'Full credit ('+row[1]+' points)'],
+          [row[1]*2/3,'Satisfactory ('+row[1]*2/3+' points)'],
+          [row[1]/3,'Needs improvement ('+row[1]/3+' points)']
+        ]);
+      }).join('')+
+      radios(ws,vals,'verse','Extra credit: rhyming verse translation','',[
+        [8,'8 points','Skillful and clever use of rhyme while preserving meaning.'],
+        [5,'5 points','Attempts rhyming but with minor infidelities to the original.'],
+        [0,'0 points','No rhyming translation.']
+      ]);
+  }
+
+  var renderWorksheet=wsView;
+  wsView=function(ws,embed){
+    var st=S.ws[ws.id];
+    if(!projectIds.includes(ws.id)||!st?.sub)return renderWorksheet(ws,embed);
+    var submitted=!!st.selfAssessmentSubmitted;
+    var vals=st.vals||{},rubricIndex=ws.items.findIndex(function(item){return item.h==='Grading rubric'});
+    var items=ws.items.filter(function(_,i){return i!==rubricIndex&&i!==rubricIndex+1});
+    return renderWorksheet(Object.assign({},ws,{items:items}),embed)+
+      '<section class="panel project-self-assessment" aria-labelledby="project-self-assessment">'+
+      '<h3 id="project-self-assessment" tabindex="-1">Self-assessment</h3>'+
+      (submitted?'<p role="status">Self-assessment submitted on this device.</p>':
+        '<p>Select the rating that best fits your work for each criterion. Your ratings and reflections save on this device as you go.</p>')+
+      '<fieldset class="project-assessment-fields" aria-label="Rubric ratings and reflections"'+(submitted?' disabled':'')+'>'+
+      rubric(ws,vals)+[assessment,improvement].map(function(field){
+        return '<div class="wsq project-assessment-field">'+wsField(ws,field,vals)+'</div>';
+      }).join('')+'</fieldset><p id="project-assessment-error" role="alert" hidden></p>'+
+      '<button type="button" class="btn project-assessment-submit" data-act="project-assessment-complete" data-id="'+ws.id+'">'+
+      (submitted?'Edit self-assessment':'Submit self-assessment')+'</button></section>';
+  };
+
+  ACT['project-assessment-complete']=function(t){
+    var id=t.dataset.id,st=S.ws[id];
+    if(!projectIds.includes(id)||!st?.sub)return;
+    var previous=st.selfAssessmentSubmitted;
+    st.selfAssessmentSubmitted=!previous;
+    if(!persist()){
+      if(previous===undefined)delete st.selfAssessmentSubmitted;
+      else st.selfAssessmentSubmitted=previous;
+      var error=document.getElementById('project-assessment-error');
+      if(error){error.hidden=false;error.textContent='Your self-assessment status could not be saved. Please try again.'}
+      return;
+    }
+    render();
+    document.querySelector('[data-act="project-assessment-complete"]')?.focus({preventScroll:true});
+  };
+
+  var submitWorksheet=ACT['ws-submit'];
+  ACT['ws-submit']=function(t){
+    submitWorksheet(t);
+    if(projectIds.includes(t.dataset.id))document.getElementById('project-self-assessment')?.focus();
+  };
+  var style=document.createElement('style');
+  style.textContent=`
+    #project-self-assessment{scroll-margin-top:7rem}
+    .project-assessment-fields{border:0;padding:0;margin:0;min-width:0}
+    .btn.project-assessment-submit{background:#193a64;border-color:#193a64;color:#fff}
+    .project-assessment-fields[disabled] .project-rating-option{cursor:default}
+    .project-rating{min-width:0;margin:0 0 .9rem;padding:.65rem;border:1px solid var(--line);border-radius:8px}
+    .project-rating legend{font-weight:700;padding:0 .25rem;max-width:100%}
+    .project-rating p{margin:0 0 .5rem}
+    .project-rating-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.4rem}
+    .project-rating-option{display:flex;align-items:flex-start;gap:.45rem;padding:.6rem;border:1px solid var(--line);border-radius:6px;cursor:pointer;overflow-wrap:anywhere}
+    .project-rating-option:has(input:checked){border-color:var(--accent);background:var(--surface-2)}
+    .project-rating-option:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+    .project-rating-option input{flex:none;accent-color:var(--accent);margin:.2rem 0 0}
+    .project-rating-option strong,.project-rating-option span span{display:block}
+    .project-rating-option span span{font-size:.9rem;margin-top:.2rem}
+    #rubric-trot{display:block;max-width:100%;margin-top:.25rem}
+    .project-assessment-field .wl{display:block;margin-bottom:.35rem;white-space:normal;overflow-wrap:anywhere}
+    .project-assessment-field .fld{box-sizing:border-box;width:100%;min-width:0;max-width:100%}
+  `;
+  document.head.appendChild(style);
+})();
+
 /* Public Practice civic home. Existing lesson and market actions own their state. */
 (function(){
   if(!PUBLIC_PRACTICE)return;
@@ -17841,6 +17965,166 @@ if(PUBLIC_PRACTICE){
   };
   var style=document.createElement('style');
   style.textContent='.class-discussion-post{white-space:pre-wrap;overflow-wrap:anywhere}.class-discussion-form{margin-top:1rem}.class-discussion-form label{display:block;font-weight:600}.class-discussion-form textarea{box-sizing:border-box;width:100%}';
+  document.head.appendChild(style);
+})();
+
+/* The Forum uses the existing Lesson XI worksheet and its local save. */
+(function () {
+  if (!PUBLIC_PRACTICE) return;
+
+  var ws=wsById('w116');
+  var questions=ws.items.filter(function(item){return /^dq[0-2]$/.test(item.f?.[0]?.id)});
+  var samples=[
+    {id:'alliances',title:'Alliances',text:'I think alliances were the most important factor. Rome could call on communities beyond the city for soldiers. An army drawn from a wider network could recover from losses that would have overwhelmed a single city.'},
+    {id:'competition',title:'Political competition',text:'I would emphasize competition among Roman leaders. Success in war brought prestige, so ambitious leaders had a reason to pursue victories. That might help explain why expansion kept going even after Rome had become powerful.'},
+    {id:'adaptation',title:'Adaptation',text:'I think the ability to adapt mattered most. Rome faced opponents whose strengths were different from its own. The wars against Carthage make me wonder how far Rome’s success depended on learning to fight at sea.'}
+  ];
+  ws.kind='Independent discussion';
+
+  function progress(){return S.ws[ws.id]||{}}
+  function unanswered(vals){
+    return questions.find(function(item){return !String(vals[item.f[0].id]||'').trim()});
+  }
+  function previousSample(vals){
+    var choice=String(vals['dq-sample']||'').trim().toLowerCase();
+    return samples.find(function(sample,i){return choice===String(i+1)||choice===sample.title.toLowerCase()});
+  }
+  function replyFor(sample){
+    var st=progress(),vals=st.vals||{};
+    return st.discussionReplies?.[sample.id]??(previousSample(vals)===sample?vals.dq3||'':'');
+  }
+  function original(vals){
+    return '<p>Your answers save on this device as you write. Submit all three to see the sample responses.</p>'+
+      '<p class="wsp">'+ws.items[0].ph+'</p>'+
+      questions.map(function(item){
+        return '<div class="wsq"><p class="wsq-t"><b>'+esc(item.t)+'</b></p>'+
+          '<div class="wsf">'+wsField(ws,item.f[0],vals)+'</div></div>';
+      }).join('')+
+      '<p id="discussion-original-error" role="alert"></p>'+
+      '<button type="button" class="btn" data-act="discussion-submit">Submit your answers</button>';
+  }
+  function responses(vals){
+    return '<h3 id="discussion-stage" tabindex="-1">Sample responses to Question 1</h3>'+
+      '<p>Choose a response and add evidence from the video or lesson, or ask a follow-up question.</p>'+
+      '<details class="discussion-original"><summary>Your answers</summary><dl>'+
+      questions.map(function(item){
+        return '<dt>'+esc(item.t)+'</dt><dd>'+esc(vals[item.f[0].id])+'</dd>';
+      }).join('')+'</dl><button type="button" class="btn ghost" data-act="discussion-edit">Edit your answers</button></details>'+
+      samples.map(function(sample){
+        var reply=replyFor(sample);
+        return '<article class="discussion-sample" aria-labelledby="discussion-'+sample.id+'">'+
+          '<h4 id="discussion-'+sample.id+'">'+esc(sample.title)+'</h4><p>'+esc(sample.text)+'</p>'+
+          (reply?'<div class="discussion-saved"><strong>Your reply</strong><p>'+esc(reply)+'</p></div>':'')+
+          '<button type="button" class="btn discussion-respond" data-act="discussion-respond" data-id="'+sample.id+
+          '" aria-label="'+(reply?'Edit reply to ':'Respond to ')+esc(sample.title)+'">'+(reply?'Edit reply':'Respond')+'</button></article>';
+      }).join('')+
+      (vals.dq3&&!previousSample(vals)?'<details class="discussion-original"><summary>Earlier reply</summary><p class="discussion-saved">'+esc(vals.dq3)+'</p></details>':'')+
+      '<p id="discussion-reply-status" role="status" class="note"></p>'+
+      '<dialog id="discussion-reply" aria-labelledby="discussion-reply-title">'+
+      '<h3 id="discussion-reply-title"></h3><blockquote id="discussion-quote"></blockquote>'+
+      '<label for="discussion-message">Your reply</label>'+
+      '<textarea class="fld" id="discussion-message" rows="4" aria-describedby="discussion-reply-hint" autofocus></textarea>'+
+      '<p id="discussion-reply-hint" class="note">Aim for 20 to 50 words.</p>'+
+      '<p id="discussion-reply-error" role="alert"></p>'+
+      '<div class="submitbar"><button type="button" class="btn" data-act="discussion-save-reply">Save reply</button>'+
+      '<button type="button" class="btn ghost" data-act="discussion-close">Cancel</button></div></dialog>';
+  }
+
+  window.__forumDiscussionLink=function(){
+    return '<section class="panel"><h2>Lesson XI discussion</h2><p>Explore the rise of Rome and respond to a sample argument.</p>'+
+      '<button class="btn ghost" data-act="ws-open" data-id="w116">Open the discussion</button></section>';
+  };
+  window.__forumDiscussion=function(){
+    var st=progress(),vals=st.vals||{},showResponses=st.sub&&!unanswered(vals)&&!V.editForumDiscussion;
+    return '<div class="crumb"><button class="link" data-act="ws-back">← Ātrium</button></div>'+
+      '<section class="panel forum-discussion" aria-labelledby="forum-discussion-title">'+
+      '<h2 id="forum-discussion-title" tabindex="-1">'+esc(ws.title)+'</h2>'+
+      (showResponses?responses(vals):original(vals))+'</section>';
+  };
+
+  var openWorksheet=ACT['ws-open'];
+  ACT['ws-open']=function(t){
+    if(t.dataset.id!==ws.id)return openWorksheet(t);
+    if(V.screen!=='domus'||window.__domus.room!=='atrium')ACT['open-domus']({dataset:{r:'atrium'}});
+    V.editForumDiscussion=false;
+    openWorksheet(t);
+    document.getElementById('forum-discussion-title')?.focus();
+  };
+  ACT['discussion-submit']=function(){
+    var missing=unanswered(progress().vals||{});
+    if(missing){
+      var error=document.getElementById('discussion-original-error');
+      if(error)error.textContent='Answer each question before submitting.';
+      document.getElementById('wf-'+missing.f[0].id)?.focus();
+      return;
+    }
+    V.editForumDiscussion=false;
+    ACT['ws-submit']({dataset:{id:ws.id}});
+    document.getElementById('discussion-stage')?.focus();
+  };
+  ACT['discussion-edit']=function(){
+    V.editForumDiscussion=true;
+    render(true);
+    document.getElementById('forum-discussion-title')?.focus();
+  };
+  ACT['discussion-respond']=function(t){
+    var sample=samples.find(function(item){return item.id===t.dataset.id});
+    var dialog=document.getElementById('discussion-reply');
+    if(!sample||!dialog)return;
+    dialog.dataset.sample=sample.id;
+    document.getElementById('discussion-reply-title').textContent='Respond to '+sample.title;
+    document.getElementById('discussion-quote').textContent=sample.text;
+    document.getElementById('discussion-message').value=replyFor(sample);
+    document.getElementById('discussion-reply-error').textContent='';
+    dialog.showModal();
+  };
+  ACT['discussion-close']=function(){document.getElementById('discussion-reply')?.close()};
+  ACT['discussion-save-reply']=function(){
+    var dialog=document.getElementById('discussion-reply');
+    if(!dialog?.open)return;
+    var message=document.getElementById('discussion-message');
+    var error=document.getElementById('discussion-reply-error');
+    if(!message.value.trim()){
+      error.textContent='Write a reply before saving.';
+      message.focus();
+      return;
+    }
+    var st=progress(),sample=dialog.dataset.sample,previous=st.discussionReplies;
+    st.discussionReplies=Object.assign({},previous,{[sample]:message.value});
+    if(!persist()){
+      if(previous)st.discussionReplies=previous;
+      else delete st.discussionReplies;
+      error.textContent='Your reply could not be saved. Keep this dialog open and try again.';
+      return;
+    }
+    dialog.close();
+    render();
+    document.getElementById('discussion-reply-status').textContent='Reply saved on this device.';
+    document.querySelector('[data-act="discussion-respond"][data-id="'+sample+'"]')?.focus({preventScroll:true});
+  };
+
+  var style=document.createElement('style');
+  style.textContent=`
+    .forum-discussion,.forum-discussion .wsf,.forum-discussion .wl{min-width:0;overflow-wrap:anywhere}
+    .forum-discussion .wsf{display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem}
+    .forum-discussion .wl{white-space:normal}
+    .forum-discussion .fld{box-sizing:border-box;min-width:0;width:100%;max-width:100%;font-size:1rem}
+    .forum-discussion :is(#forum-discussion-title,#discussion-stage){scroll-margin-top:7rem}
+    .discussion-original{margin:.75rem 0}
+    .discussion-original summary{cursor:pointer}
+    .discussion-original dt{font-weight:600}
+    .discussion-original dd{margin:0 0 .75rem;white-space:pre-wrap}
+    .discussion-sample{border:1px solid var(--line);border-radius:8px;padding:.85rem;margin:.65rem 0}
+    .discussion-sample h4,.discussion-sample p{margin:0 0 .5rem}
+    .discussion-sample .discussion-respond{color:#fff;background:#214b80;border-color:#214b80}
+    .discussion-saved{border-left:3px solid var(--line);padding-left:.65rem;margin:.6rem 0;white-space:pre-wrap}
+    #discussion-reply{box-sizing:border-box;width:min(34rem,calc(100% - 2rem));max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem);overflow:auto;overflow-wrap:anywhere;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:clamp(.8rem,4vw,1.3rem)}
+    #discussion-reply::backdrop{background:#142138a6}
+    #discussion-reply h3{margin:0 0 .6rem}
+    #discussion-reply blockquote{margin:0 0 .8rem;padding:.6rem .7rem;border-left:3px solid var(--accent);background:var(--surface-2)}
+    #discussion-reply label{display:block;margin-bottom:.3rem;font-weight:600}
+    .forum-discussion [role="alert"]:empty,.forum-discussion [role="status"]:empty{display:none}
+  `;
   document.head.appendChild(style);
 })();
 
