@@ -181,5 +181,30 @@ try {
   await B.db.doc('atrium/bob').set({...fromShared,claim:null,replies:fromShared.replies.concat([{id:'new_reply',ask:'a1',to:'alice',kind:'rule',text:'The preposition takes the accusative when it expresses motion toward a place.',t:Date.now()}])});
 
   assert.deepEqual((await getDoc(savedRef)).data(),savedReply,'Retry preserves the original reply');
+  // The Lesson XI thread is independent from mentoring and its reward ledger.
+  await reset();
+  const teacherDiscussion=createSocial(t,{uid:OWNER,classId:'pilot'}).discussion;
+  const aliceDiscussion=createSocial(a,{uid:'alice',classId:'pilot'}).discussion;
+  const bobDiscussion=createSocial(b,{uid:'bob',classId:'pilot'}).discussion;
+  const outsiderDiscussion=createSocial(as('outsider'),{uid:'outsider',classId:'pilot'}).discussion;
+  await assertFails(aliceDiscussion.setOpen(true));
+  await assertFails(aliceDiscussion.post('The teacher has not opened the thread.'));
+  await assertSucceeds(teacherDiscussion.setOpen(true));
+  const questionId=await assertSucceeds(aliceDiscussion.post('I think alliances were important to Rome.'));
+  const replyId=await assertSucceeds(bobDiscussion.post('How did these alliances change over time?',questionId));
+  assert.ok((await aliceDiscussion.read()).posts.some(post=>post.id===replyId&&post.parent===questionId));
+  await assertFails(outsiderDiscussion.read());
+  await assertFails(outsiderDiscussion.post('I am outside the class.'));
+  await assertFails(aliceDiscussion.moderate(replyId,true));
+  await assertSucceeds(teacherDiscussion.moderate(replyId,true));
+  assert.ok(!(await aliceDiscussion.read()).posts.some(post=>post.id===replyId));
+  assert.ok((await teacherDiscussion.read()).posts.some(post=>post.id===replyId&&post.hidden));
+  await assertSucceeds(teacherDiscussion.setOpen(false));
+  await assertFails(bobDiscussion.post('Posting is closed.'));
+  assert.ok((await bobDiscussion.read()).posts.some(post=>post.id===questionId));
+  await assertSucceeds(teacherDiscussion.setOpen(true));
+  await assertSucceeds(bobDiscussion.post('Posting has reopened.'));
+  assert.equal((await teacherDiscussion.read()).open,true);
+  console.log('PASS teacher-led class discussion, posting and replies, moderation, closure, and outside-class denial.');
   console.log('PASS atrium-rules: server-only ledger, the strict transition switch, marks, claims, completions, follow-ups, protected settings, and the migration display policy.');
 } finally { await env.cleanup(); }

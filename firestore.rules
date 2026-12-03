@@ -73,6 +73,39 @@ service cloud.firestore {
           && get(/databases/$(database)/documents/classes/$(classId)/members/$(request.auth.uid)).data.status == 'active';
       }
       function participant() { return active() || classTeacher(classId); }
+      // Teacher-started Lesson XI discussion, scoped to one active class.
+      match /lessonDiscussions/{threadId} {
+        function validThread() {return threadId == 'lesson-xi' && !classId.matches('solo_.*');}
+        allow get: if validThread() && participant();
+        allow create, update: if validThread() && classTeacher(classId)
+          && request.resource.data.keys().hasOnly(['open','updatedAt'])
+          && request.resource.data.open is bool && request.resource.data.updatedAt == request.time;
+        match /posts/{postId} {
+          function threadOpen() {
+            let p=/databases/$(database)/documents/classes/$(classId)/lessonDiscussions/$(threadId);
+            return exists(p) && get(p).data.open == true;
+          }
+          function canReply(parentId) {
+            let p=/databases/$(database)/documents/classes/$(classId)/lessonDiscussions/$(threadId)/posts/$(parentId);
+            return exists(p) && get(p).data.hidden == false && get(p).data.parent == '';
+          }
+          allow read: if validThread() && participant() && (classTeacher(classId) || resource.data.hidden == false);
+          allow create: if validThread() && participant() && threadOpen()
+            && request.resource.data.keys().hasOnly(['author','teacher','text','parent','hidden','createdAt'])
+            && request.resource.data.author == request.auth.uid
+            && request.resource.data.teacher == classTeacher(classId)
+            && request.resource.data.text is string && request.resource.data.text.size() >= 1
+            && request.resource.data.text.size() <= 2000 && request.resource.data.text.matches('(?s).*[^\\s].*')
+            && request.resource.data.parent is string && request.resource.data.parent.size() <= 40
+            && (request.resource.data.parent == '' || request.resource.data.parent.matches('[A-Za-z0-9]+'))
+            && (request.resource.data.parent == '' || canReply(request.resource.data.parent))
+            && request.resource.data.hidden == false && request.resource.data.createdAt == request.time;
+          allow update: if validThread() && classTeacher(classId)
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['hidden'])
+            && request.resource.data.hidden is bool;
+        }
+      }
+
       function safePack(q) {
         return q is list && q.size() == 8
           && safeQuestion(q[0]) && safeQuestion(q[1]) && safeQuestion(q[2]) && safeQuestion(q[3])
