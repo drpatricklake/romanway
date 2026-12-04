@@ -62,6 +62,14 @@ for (const edition of ['public-practice', 'classroom']) {
   action(p, 'ws-open', { id: 'wordsense' });
   assert.equal(plain(p.markup()).includes('Choose a partner'), !forumEdition);
   action(p, 'dm-ws', { l: '18' });
+  p.model.state.ws.w182 = { vals: { cl0: 'APPOSITIvN', h18d1: 'ātrium' } };
+  action(p, 'ws-open', { id: 'w182' });
+  assert.match(p.markup(), /A cutaway drawing of a Roman house/);
+  assert.match(p.markup(), /Bonus: Roman cuisine word puzzle/);
+  assert.match(p.markup(), /value="ātrium"[^>]*id="wf-h18d1"/);
+  assert.match(plain(p.markup()), forumEdition ? /numbering differs/ : /Your teacher will review your labels/);
+  assert.equal(p.model.state.ws.w182.vals.cl0, 'APPOSITIvN');
+  assert.match(p.markup(), /id="bx-cl0-0" value="A"/);
   action(p, 'ws-open', { id: 'w184' });
   assert.match(plain(p.markup()), forumEdition ? /Respond to an interpretation/ : /Reply to a classmate/);
   assert.equal(plain(p.markup()).includes('Your teacher will post the link here'), !forumEdition);

@@ -7477,7 +7477,7 @@ LABSETS.N=Object.assign({},LABSETS.I,{ids:[],title:'Exercise A',src:'Lesson XVII
  var it=[{ph:'<b>The Roman house.</b> Use your lesson text and the floor plan of the House of Pansa.'},{h:'I. Matching'},{ph:'Match each Latin house term with its English definition.'}];
  TERMS.forEach(function(t,i){it.push({qh:'<b>'+(i+1)+'.</b> <span class="lat">'+t+'</span>',f:[MCF('h18m'+i,DEFS[KEY[i]],DEFS,'Definition')]})});
  it.push({h:'II. Diagram'});
- it.push({ph:'The plan below is of a typical Roman house. Label each numbered room using this word bank: <span class="lat">ātrium, faucēs, postīcum, tabernae, trīclīnium, impluvium, ālae, cubiculum, culīna, peristȳlium, tablīnum</span>. Some numbers appear more than once. Your teacher will review your labels.'});
+ it.push({ph:'The plan below is of a typical Roman house. Label each numbered room using this word bank: <span class="lat">ātrium, faucēs, postīcum, tabernae, trīclīnium, impluvium, ālae, cubiculum, culīna, peristȳlium, tablīnum</span>. Some numbers appear more than once. '+(PUBLIC_PRACTICE?"Compare the locations and uses of the rooms with the labeled House of Pansa plan in the lesson text. The numbering differs between the two plans.":"Your teacher will review your labels.")+''});
  it.push({html:fig(img18('diagram'),'A cutaway drawing of a Roman house above a floor plan whose rooms are numbered 1 to 11.','<b>Diagram for part II.</b> Label the numbered rooms using the word bank.')});
  for(var i=1;i<=11;i++)it.push({qh:'<b>'+i+'.</b>',f:[T_('h18d'+i,1,'Label for '+i)]});
  it.push({h:'III. Fill in the blanks'});
@@ -14612,8 +14612,9 @@ var _laWC=labActs;labActs=function(A){_laWC(A);
   if(!w||w.__boxed)return;w.__boxed=1;
   var f=[],R=rows.map(function(r,i){var id='cl'+i;f.push({id:id,k:'plain',ans:r.a,aria:'Clue '+(i+1)});return {id:id,len:r.a[0].length,clue:r.c,pre:r.pre||{},map:r.map||{}}});
   var F=finals.map(function(x,i){var id='fn'+(i+1);f.push({id:id,k:'plain',ans:x.a,aria:'Final answer '+(i+1)});return {id:id,len:x.a[0].length,nums:x.nums,pre:x.pre||{},clue:x.c}});
-  w.kind='Letter-box puzzle, auto-graded';
-  w.items=[{ph:dir},{custom:'boxes',rows:R,finals:F,finalClue:finalClue,hint:{wsid:w.id,rows:R.map(function(r){return {id:r.id,map:r.map}})},f:f}];
+  var items=w.id==='w182'?w.items.concat({h:'Bonus: Roman cuisine word puzzle'}):[];
+  if(w.id!=='w182')w.kind='Letter-box puzzle, auto-graded';
+  w.items=items.concat([{ph:dir},{custom:'boxes',rows:R,finals:F,finalClue:finalClue,hint:{wsid:w.id,rows:R.map(function(r){return {id:r.id,map:r.map}})},f:f}]);
  }
  function run(){
  build('XXVII.1','<b>Directions:</b> Using the Latin word in parentheses and the English clue, fill in the letters of the English word related to it. Then copy the letters from the numbered boxes into the matching numbered boxes below to answer the final question.',
