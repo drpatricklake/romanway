@@ -1,4 +1,5 @@
 """Keep the course's project workspaces in the Tablīnum in both editions."""
+import json
 from pathlib import Path
 
 page = Path(__file__).resolve().parents[1] / 'index.html'
@@ -9,6 +10,11 @@ def once(old, new):
     global source
     assert source.count(old) == 1, old[:90]
     source = source.replace(old, new, 1)
+
+
+def forum_copy(classroom, forum):
+    """Choose edition-specific wording within an existing HTML or JS string."""
+    once(classroom, "'+(PUBLIC_PRACTICE?" + json.dumps(forum) + ":" + json.dumps(classroom) + ")+'")
 
 
 # Remove the old project list and its lesson-tab injection.
@@ -154,6 +160,46 @@ once(
 once(
     "This is for you; your instructor will score your presentation with the rubric.'});",
     """'+(PUBLIC_PRACTICE?'After you present, use the same rubric to score your work and identify one improvement.':'This is for you; your instructor will score your presentation with the rubric.')});""",
+)
+
+# Give independent learners the materials and feedback paths these activities require.
+forum_copy(
+    'For a visual, give your brief explanation of the symbols and your instructor will tell you how to hand in the artwork.',
+    'For a visual, keep the artwork with your own materials and use this space to explain the symbols.',
+)
+forum_copy('Hand in your commission', 'Save your commission report')
+forum_copy('Copy this report and send it to your teacher.', 'Your report is saved on this device. You can copy it for your records.')
+forum_copy(
+    ', using the list in your textbook, those accompanying the figures and images, or by consulting with your teacher.',
+    '. Choose from the topics below or from the monuments pictured in the lesson.',
+)
+forum_copy(
+    'Sources and anything else your instructor should know',
+    'Sources and notes on your choices',
+)
+forum_copy(
+    'Your teacher will give you the links for English translations and the Latin text.',
+    'Find the original in <a href="https://www.thelatinlibrary.com/martial.html" target="_blank" rel="noopener noreferrer">The Latin Library</a>. After trying your own translation, compare it with the <a href="https://www.loc.gov/item/17004956/" target="_blank" rel="noopener noreferrer">Bohn translation at the Library of Congress</a>.',
+)
+
+forum_copy(
+    '<b>Video.</b> Watch the sixteen-minute video “Ancient Roman Garum Revisited.” Your teacher will post the link here. Respond in full sentences to the questions below, and be sure to respond to a classmate after you register your responses.',
+    '<b>Sources.</b> Watch <a href="https://www.youtube.com/watch?v=ICZww0DtQKk" target="_blank" rel="noopener noreferrer">Ancient Roman Garum Revisited</a>. For questions 3 and 4, read Max Miller’s <a href="https://www.tastinghistory.com/recipes/quickgarum" target="_blank" rel="noopener noreferrer">Quick Garum</a> write-up. Both links open in a new tab. Answer in complete sentences before opening the sample response.',
+)
+forum_copy(
+    'Why did garum production often take place outside cities?',
+    'Why might a large fish-sauce workshop have been unwelcome near homes? Use a detail from the sources.',
+)
+forum_copy(
+    'What ingredients are needed to make garum?',
+    'What are the main ingredients in the fermented garum shown in the video?',
+)
+once(
+    """{h:'Reply to a classmate'},{t:'Your reply',f:[T_('g18r',4,'Your reply to a classmate')]}""",
+    """{h:PUBLIC_PRACTICE?'Respond to an interpretation':'Reply to a classmate'},
+  ...(PUBLIC_PRACTICE?[{html:'<details class="callout"><summary>Read the sample response</summary><p>I think the strong smell mattered less once garum was mixed into a dish. The video shows a sauce meant to season food, and Miller says it was used in both sweet and savory dishes. That variety suggests the flavor was worth putting up with the smell.</p></details>'},
+    {ph:'In two or three sentences, build on or challenge the sample. Support your reply with a detail from the video, write-up, or Lesson XVIII.'}]:[]),
+  {t:'Your reply',f:[T_('g18r',4,PUBLIC_PRACTICE?'Your reply to the sample response':'Your reply to a classmate')]}""",
 )
 
 once("WS.push({id:'w193',", "WS.push({id:'w193',selfRubric:{clothing:RB},")

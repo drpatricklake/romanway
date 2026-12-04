@@ -25,6 +25,13 @@ once('var h=_jpAT();if(promptedToday())return h;', 'var h=_jpAT();if(PUBLIC_PRAC
 # A render-time replacement would also rewrite matching words in saved answers.
 prefix, public_ui = s.split('/* Browser-only learner mode.', 1)
 for old,new in {
+ 'Partner activity, written':'Independent activity, written',
+ 'Choose a partner (or two). Look at the practice words from the pronunciation section.':'Look at the practice words from the pronunciation section.',
+ 'The computer voice is an approximation, so listen to your teacher too.':'Use the computer voice as a rough guide and compare it with the pronunciation notes.',
+ 'trust your teacher’s ear first.':'use the pronunciation notes and self-check buttons to review your attempt.',
+ 'Ask your teacher if something seems off.':'If something seems off, compare your answer with the model and the relevant grammar notes.',
+ 'Read it with care, and talk with your teacher if you have questions.':'Read it with care. You can pause and return when you feel ready.',
+ 'Read it as a poet arguing with himself about heartbreak, and talk with your teacher if you have questions.':'Read it as a poet arguing with himself about heartbreak. You can pause and return when you feel ready.',
  'Your instructor can read it.':'Your translation stays on this device.',
  'Your answers save as you type, and your instructor can read them.':'Your answers save as you type on this device.',
  'Your work saves as you type, and your instructor reads it.':'Your work saves as you type on this device.',
