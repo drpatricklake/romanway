@@ -197,7 +197,7 @@ forum_copy(
 once(
     """{h:'Reply to a classmate'},{t:'Your reply',f:[T_('g18r',4,'Your reply to a classmate')]}""",
     """{h:PUBLIC_PRACTICE?'Respond to an interpretation':'Reply to a classmate'},
-  ...(PUBLIC_PRACTICE?[{html:'<details class="callout"><summary>Read the sample response</summary><p>I think the strong smell mattered less once garum was mixed into a dish. The video shows a sauce meant to season food, and Miller’s write-up says it was used in both sweet and savory dishes. That variety suggests the flavor was worth putting up with the smell.</p></details>'},
+  ...(PUBLIC_PRACTICE?[{html:'<details class="callout"><summary>Read the sample response</summary><p>I think the strong smell mattered less once garum was mixed into a dish. The video shows a sauce meant to season food, and Miller says it was used in both sweet and savory dishes. That variety suggests the flavor was worth putting up with the smell.</p></details>'},
     {ph:'In two or three sentences, build on or challenge the sample. Support your reply with a detail from the video, write-up, or Lesson XVIII.'}]:[]),
   {t:'Your reply',f:[T_('g18r',4,PUBLIC_PRACTICE?'Your reply to the sample response':'Your reply to a classmate')]}""",
 )
