@@ -57,6 +57,19 @@ for (const edition of ['public-practice', 'classroom']) {
   assert.match(notes.lines[0], /In that same use, ~is~ occurs __ .* than ~hic~ and ~ille~/);
   assert.equal(notes.blanks[1].a[0], 'less commonly');
 
+  const forumEdition = edition === 'public-practice';
+  action(p, 'dm-ws', { l: 'intro' });
+  action(p, 'ws-open', { id: 'wordsense' });
+  assert.equal(plain(p.markup()).includes('Choose a partner'), !forumEdition);
+  action(p, 'dm-ws', { l: '18' });
+  action(p, 'ws-open', { id: 'w184' });
+  assert.match(plain(p.markup()), forumEdition ? /Respond to an interpretation/ : /Reply to a classmate/);
+  assert.equal(plain(p.markup()).includes('Your teacher will post the link here'), !forumEdition);
+  assert.equal(p.markup().includes('youtube.com/watch?v=ICZww0DtQKk'), forumEdition);
+  assert.equal(p.markup().includes('tastinghistory.com/recipes/quickgarum'), forumEdition);
+  assert.match(p.markup(), /id="wf-g18r"/);
+  action(p, 'ws-back');
+
   action(p, 'open-domus', { r: 'tablinum' });
   action(p, 'dm-sub', { s: 'ws' });
   for (const id of worksheetIds) assert.ok(!p.markup().includes('data-id="' + id + '"'), id);
@@ -76,6 +89,13 @@ for (const edition of ['public-practice', 'classroom']) {
         ? 'use the same rubric to score your work'
         : 'your instructor will score your presentation'));
     }
+    if (id === 'w36') {
+      assert.match(plain(p.markup()), forumEdition ? /keep the artwork with your own materials/ : /your instructor will tell you how to hand in the artwork/);
+    }
+    if (id === 'w203') {
+      assert.equal(p.markup().includes('https://www.thelatinlibrary.com/martial.html'), forumEdition);
+      assert.equal(plain(p.markup()).includes('Your teacher will give you the links'), !forumEdition);
+    }
     assert.match(p.markup(), /data-act="ws-back">All projects/);
     action(p, 'ws-back');
     assertInProjects(p);
@@ -92,9 +112,11 @@ for (const edition of ['public-practice', 'classroom']) {
   }
 
   action(p, 'open-avatar');
+  p.model.state.orbis = { from: 'Roma', to: 'Ostia', final: true };
   action(p, 'open-orbis');
   assertInProjects(p);
   assert.match(plain(p.markup()), /ORBIS: a journey through the Roman world/);
+  assert.match(plain(p.markup()), forumEdition ? /Your report is saved on this device/ : /Copy this report and send it to your teacher/);
   action(p, 'dm-room', { r: 'lararium' });
   action(p, 'dm-room', { r: 'tablinum' });
   assert.match(p.markup(), /data-act="dm-proj" data-l="51" data-tab="orbis"/);

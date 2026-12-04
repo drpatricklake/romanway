@@ -162,6 +162,29 @@ try{
  await page.getByRole('button',{name:'All projects',exact:true}).click();
  await page.locator('[data-act="dm-proj"][data-id="w203"]').click();
  assert.equal(await page.getByLabel('Translation score out of 30').inputValue(),'26');
+ const openGarum=async()=>{
+  await page.locator('[data-act="open-domus"]').first().click();
+  await page.locator('[data-act="dm-sub"][data-s="ws"]').click();
+  const worksheet=page.locator('[data-act="ws-open"][data-id="w184"]');
+  if(!await worksheet.isVisible())await page.locator('details.dmles').filter({has:worksheet}).locator('summary').click();
+  await worksheet.click();
+ };
+ await page.locator('[data-act="home"]').first().click();
+ await openGarum();
+ const video=page.getByRole('link',{name:'Ancient Roman Garum Revisited',exact:true});
+ assert.equal(await video.getAttribute('href'),'https://www.youtube.com/watch?v=ICZww0DtQKk');
+ const garumAnswer='Fish and salt are the main ingredients.';
+ const garumReply='The quick method shows why convenience also mattered.';
+ await page.locator('#wf-g18a').fill(garumAnswer);
+ await page.getByText('Read the sample response',{exact:true}).click();
+ await page.locator('#wf-g18r').fill(garumReply);
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Garum worksheet fits a 320px viewport');
+ await page.getByRole('button',{name:'Save and check',exact:true}).click();
+ await page.reload();
+ await page.getByRole('button',{name:'Start or resume practice'}).click();
+ await openGarum();
+ assert.equal(await page.locator('#wf-g18a').inputValue(),garumAnswer);
+ assert.equal(await page.locator('#wf-g18r').inputValue(),garumReply);
  await page.setViewportSize({width:390,height:844});
  await page.locator('[data-act="open-signin"]').first().click();
  await page.getByRole('button',{name:'Save now',exact:true}).click();
@@ -180,5 +203,5 @@ try{
   assert.equal(r.method,'GET');assert.equal(r.body,null);
   assert.ok(!r.url.includes('824619'));
  }
- console.log(`PASS Chromium Public Practice: mobile discussion and Via navigation, replies and notes survive reload, solo Arena input, classroom controls absent, ${requests.length} same-origin static GETs, zero response uploads or third-party requests, zero script/CSP errors.`);
+ console.log(`PASS Chromium Public Practice: mobile discussion, garum, and Via navigation, replies and notes survive reload, solo Arena input, classroom controls absent, ${requests.length} same-origin static GETs, zero response uploads or third-party requests, zero script/CSP errors.`);
 }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve))}
