@@ -202,6 +202,19 @@ once(
   {t:'Your reply',f:[T_('g18r',4,PUBLIC_PRACTICE?'Your reply to the sample response':'Your reply to a classmate')]}""",
 )
 
+# Keep the Lesson XVIII puzzle on its original record alongside the restored worksheet.
+once(
+    "  w.kind='Letter-box puzzle, auto-graded';\n  w.items=[{ph:dir}",
+    """  var items=w.id==='w182'?w.items.concat({h:'Bonus: Roman cuisine word puzzle'}):[];
+  if(w.id!=='w182')w.kind='Letter-box puzzle, auto-graded';
+  w.items=items.concat([{ph:dir}""",
+)
+once("},f:f}];\n }\n function run(){", "},f:f}]);\n }\n function run(){")
+forum_copy(
+    'Your teacher will review your labels.',
+    'Compare the locations and uses of the rooms with the labeled House of Pansa plan in the lesson text. The numbering differs between the two plans.',
+)
+
 once("WS.push({id:'w193',", "WS.push({id:'w193',selfRubric:{clothing:RB},")
 once("WS.push({id:'w203',", "WS.push({id:'w203',selfRubric:{steps:rub,analysis:so},")
 
