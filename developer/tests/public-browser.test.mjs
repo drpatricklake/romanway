@@ -193,7 +193,11 @@ try{
  const seating=page.getByRole('img',{name:'168. Seating in the Colosseum',exact:true});
  await seating.scrollIntoViewIfNeeded();
  assert.equal(await seating.getAttribute('src'),'/assets/textbook/figures/f168_L54.jpg');
- assert.equal(await seating.evaluate(async img=>{await img.decode();return img.naturalWidth}),1038);
+ const seatingDimensions=await seating.evaluate(async img=>{
+  await img.decode();
+  return [img.naturalWidth,img.naturalHeight];
+ });
+ assert.deepEqual(seatingDimensions,[877,824],'Figure 168 uses the approved textbook crop');
  await page.locator('[data-act="open-signin"]').first().click();
  await page.getByRole('button',{name:'Save now',exact:true}).click();
  assert.match(await page.locator('body').innerText(),/Saved on this device/);
