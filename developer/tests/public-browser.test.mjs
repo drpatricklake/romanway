@@ -186,6 +186,14 @@ try{
  assert.equal(await page.locator('#wf-g18a').inputValue(),garumAnswer);
  assert.equal(await page.locator('#wf-g18r').inputValue(),garumReply);
  await page.setViewportSize({width:390,height:844});
+ await page.locator('[data-act="home"]').first().click();
+ await page.getByRole('button',{name:'Open Via (The Road)',exact:true}).click();
+ await page.locator('[data-act="open-lesson"][data-l="54"]').first().click();
+ await page.locator('[data-act="tab"][data-tab="colosseum"]').click();
+ const seating=page.getByRole('img',{name:'168. Seating in the Colosseum',exact:true});
+ await seating.scrollIntoViewIfNeeded();
+ assert.equal(await seating.getAttribute('src'),'/assets/textbook/figures/f168_L54.jpg');
+ assert.equal(await seating.evaluate(async img=>{await img.decode();return img.naturalWidth}),1038);
  await page.locator('[data-act="open-signin"]').first().click();
  await page.getByRole('button',{name:'Save now',exact:true}).click();
  assert.match(await page.locator('body').innerText(),/Saved on this device/);

@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Apply the reviewed assets to the generated HTML, without changing activity logic."""
-import base64
 import json
 import re
 from pathlib import Path
@@ -46,9 +45,16 @@ def apply(html):
         title = re.search(r'<b>(.*?)</b>', caption)[1]
         html = re.sub(pattern, lambda m: m[1] + json.dumps(title, ensure_ascii=False) + ', "cap": ' + json.dumps(caption, ensure_ascii=False) + '}', html)
     assert not re.search(r'"cap": "<b>Figure (?:15[4-9]|16\d|17\d|18[0-5])</b>"',html), 'placeholder caption remains'
-    jpg = base64.b64encode((ROOT/'assets/textbook/figures/f168_L54.jpg').read_bytes()).decode('ascii')
-    html, count = re.subn(r'("f168": ")[A-Za-z0-9+/=]+(")',lambda m:m[1]+jpg+m[2],html)
-    assert count == 1, 'Figure 168 inline image not uniquely identified'
+    route = '/assets/textbook/figures/f168_L54.jpg'
+    html, count = re.subn(
+        r'("f168": ")[^"]+(")', lambda m: m[1] + route + m[2], html
+    )
+    old_renderer = "function im(k){return 'data:image/jpeg;base64,'+IM[k]}"
+    new_renderer = "function im(k){var src=IM[k];return src&&src.startsWith('/assets/')?src:'data:image/jpeg;base64,'+src}"
+    if new_renderer not in html:
+        assert html.count(old_renderer) == 1, 'lesson image renderer not uniquely identified'
+        html = html.replace(old_renderer, new_renderer, 1)
+    assert count == 1, 'Figure 168 image not uniquely identified'
     assert '© Melissa Toomey.' in caps['185']
     return html
 
