@@ -2,5 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "installCommand": "echo 'Static Public Practice build: no dependencies required'",
-  "buildCommand": "node scripts/build-public-practice.mjs"
+  "buildCommand": "sh scripts/build-vercel.sh",
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build"
+    }
+  ]
 }

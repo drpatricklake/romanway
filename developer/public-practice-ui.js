@@ -40,6 +40,7 @@ if (PUBLIC_PRACTICE) {
   function beginLocalPractice() {
     /* This is an internal learner role, not an authenticated account. */
     S.user = {role:'student',name:'Learner',start:'student'};
+    initializeLessonReading();
     V.screen='home';V.practice=null;V.game=null;
     persist();render(true);
   }
@@ -73,7 +74,6 @@ if (PUBLIC_PRACTICE) {
       .replace(/<button[^>]*data-act="(?:ai-check|lab-ai|set-ai)"[^>]*>[\s\S]*?<\/button>/g,'')
       .replace(/against trainers, ghosts, and classmates/g,'against trainers')
       .replace(/The record of victories is kept here too\./g,'Your game records stay on this device.')
-      .replace(/; the Atrium is where students help one another/g,'; the Atrium introduces Roman patronage')
       .replace(/and 10 for each lesson you finish while you have a patron in the Atrium\./g,'.')
       .replace(/Helping classmates in the Atrium \([\s\S]*?service your teacher assigns\./g,'Peer tutoring rewards are available in the classroom edition.')
       .replace(/Līberālitās can come from tutoring in the Atrium or from service your teacher assigns\./g,'Peer tutoring rewards are available in the classroom edition.')

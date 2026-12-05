@@ -18,13 +18,20 @@ once(' function refreshAll(){', ' function refreshAll(){if(PUBLIC_PRACTICE)retur
 once('function sharedCircusMenu(){', "function sharedCircusMenu(){if(PUBLIC_PRACTICE)return '';")
 once('window.__pilotTrainerFinished=function(R){', 'window.__pilotTrainerFinished=function(R){if(PUBLIC_PRACTICE)return;')
 once('async function publishPendingGhosts(){', 'async function publishPendingGhosts(){if(PUBLIC_PRACTICE)return;')
-once('window.__atriumView=function(art){', "window.__atriumView=function(art){if(PUBLIC_PRACTICE)return art+'<section class=\"panel\"><h2>The Atrium</h2><p>In Roman homes, patrons received their clients here. Peer tutoring and shared messages are available in the classroom edition.</p><p>Your Public Practice work stays on this device.</p></section>';")
+once('window.__atriumView=function(art){', "window.__atriumView=function(art){if(PUBLIC_PRACTICE)return art+'<section class=\"panel\"><h2>Ātrium</h2><p>In Roman homes, patrons received their clients here. Peer tutoring and shared messages are available in the classroom edition.</p><p>Your Public Practice work stays on this device.</p></section>';")
 once(' function decorate(){var main=', ' function decorate(){if(PUBLIC_PRACTICE)return;var main=')
 once('var h=_jpAT();if(promptedToday())return h;', 'var h=_jpAT();if(PUBLIC_PRACTICE||promptedToday())return h;')
 # Select fixed interface copy before learner values are inserted into markup.
 # A render-time replacement would also rewrite matching words in saved answers.
 prefix, public_ui = s.split('/* Browser-only learner mode.', 1)
 for old,new in {
+ 'Partner activity, written':'Independent activity, written',
+ 'Choose a partner (or two). Look at the practice words from the pronunciation section.':'Look at the practice words from the pronunciation section.',
+ 'The computer voice is an approximation, so listen to your teacher too.':'Use the computer voice as a rough guide and compare it with the pronunciation notes.',
+ 'trust your teacher’s ear first.':'use the pronunciation notes and self-check buttons to review your attempt.',
+ 'Ask your teacher if something seems off.':'If something seems off, compare your answer with the model and the relevant grammar notes.',
+ 'Read it with care, and talk with your teacher if you have questions.':'Read it with care. You can pause and return when you feel ready.',
+ 'Read it as a poet arguing with himself about heartbreak, and talk with your teacher if you have questions.':'Read it as a poet arguing with himself about heartbreak. You can pause and return when you feel ready.',
  'Your instructor can read it.':'Your translation stays on this device.',
  'Your answers save as you type, and your instructor can read them.':'Your answers save as you type on this device.',
  'Your work saves as you type, and your instructor reads it.':'Your work saves as you type on this device.',

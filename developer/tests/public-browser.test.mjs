@@ -1,19 +1,29 @@
 import assert from 'node:assert/strict';
 import http from 'node:http';
 import {readFileSync} from 'node:fs';
+import {extname} from 'node:path';
 import {chromium} from 'playwright';
 
 // Exercise the actual public package and its policy in a real browser.
 // Hosted Vercel routing, headers, and injected scripts still need a live check.
 const root=new URL('../../.vercel/output/',import.meta.url);
 const config=JSON.parse(readFileSync(new URL('config.json',root)));
-const allowed=new Set(['/','/index.html','/app-config.js','/app-bootstrap.js','/local-progress.js','/pilot-core.js','/word-forms.js']);
+const manifest=JSON.parse(readFileSync(new URL('static/assets/manifest.json',root)));
+const allowed=new Set([
+ '/','/index.html','/app-config.js','/app-bootstrap.js','/local-progress.js','/pilot-core.js','/romanway-app.js','/word-forms.js',
+ ...manifest.images.concat(manifest.worksheets).map(asset=>'/'+asset.path),
+]);
+const contentTypes={
+ '.html':'text/html; charset=utf-8','.js':'text/javascript','.jpg':'image/jpeg',
+ '.webp':'image/webp','.pdf':'application/pdf',
+};
 const server=http.createServer((req,res)=>{
  for(const [k,v] of Object.entries(config.routes[0].headers))res.setHeader(k,v);
  const path=new URL(req.url,'http://localhost').pathname;
  if(!allowed.has(path)){res.writeHead(404);res.end(readFileSync(new URL('static/404.html',root)));return}
- res.setHeader('Content-Type',path.endsWith('.js')?'text/javascript':'text/html; charset=utf-8');
- res.end(readFileSync(new URL('static/'+(path==='/'?'index.html':path.slice(1)),root)));
+ const file=path==='/'?'index.html':path.slice(1);
+ res.setHeader('Content-Type',contentTypes[extname(file)]);
+ res.end(readFileSync(new URL('static/'+file,root)));
 });
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 const base='http://127.0.0.1:'+server.address().port;
@@ -30,7 +40,21 @@ try{
  });
  await page.goto(base);
  await page.getByRole('button',{name:'Start or resume practice'}).click();
+ await page.getByRole('heading',{name:'Latin: The Roman Way',exact:true}).waitFor();
+ const map=page.getByRole('img',{name:/Road from the Prologue to Byzantium/});
+ assert.ok(await map.isVisible());
+ assert.ok(await map.evaluate(el=>el.getBoundingClientRect().right<=document.documentElement.clientWidth));
+ const chapter=page.getByRole('combobox',{name:'Explore a chapter'});
+ await chapter.selectOption({label:'Carthage'});
+ await page.getByRole('heading',{name:'Carthage',exact:true}).waitFor();
+ assert.equal(await chapter.inputValue(),'7');
+ await page.getByRole('button',{name:'View chapter',exact:true}).click();
+ await page.locator('.stretchcard').getByRole('heading',{name:'Carthage',exact:true}).waitFor();
+ await page.getByRole('button',{name:'← Forum',exact:true}).click();
+ await page.getByRole('button',{name:'Open Via (The Road)',exact:true}).click();
  await page.locator('[data-act="open-lesson"][data-l="1"]').first().click();
+ await page.getByRole('button',{name:'Mark as read',exact:true}).click();
+ await page.getByText('Marked as read',{exact:true}).waitFor();
  await page.getByRole('tab',{name:'Guided notes',exact:true}).click();
  // Include interface-like wording to catch accidental rewriting of learner text.
  const answer='Submitted — Your instructor can read it. Local audit 824619.';
@@ -39,7 +63,9 @@ try{
  await page.waitForFunction(({key,answer})=>localStorage.getItem(key)?.includes(answer),{key,answer});
  await page.reload();
  await page.getByRole('button',{name:'Start or resume practice'}).click();
+ await page.getByRole('button',{name:'Open Via (The Road)',exact:true}).click();
  await page.locator('[data-act="open-lesson"][data-l="1"]').first().click();
+ await page.getByText('Marked as read',{exact:true}).waitFor();
  await page.getByRole('tab',{name:'Guided notes',exact:true}).click();
  assert.equal(await page.locator('#w-s1-conj').inputValue(),answer);
  assert.doesNotMatch(await page.locator('body').innerText(),/your instructor can read these/i);
@@ -47,6 +73,46 @@ try{
  await page.locator('[data-act="open-domus"]').first().click();
  await page.locator('[data-act="dm-room"][data-r="atrium"]').click();
  assert.equal(await page.locator('[data-act^="at-"],[data-act^="atr-"]').count(),0);
+ await page.setViewportSize({width:320,height:730});
+ await page.getByRole('button',{name:'Open the discussion',exact:true}).click();
+ const original=page.getByRole('button',{name:'Submit your answers',exact:true});
+ const samples=page.getByRole('heading',{name:'Sample responses to Question 1'});
+ const fit=()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth);
+ assert.ok(await fit(),'Lesson XI questions wrap without extending the page');
+ assert.equal(await samples.count(),0);
+ await original.click();
+ assert.ok(await page.getByText('Answer each question before submitting.').isVisible());
+ const originalAnswers=['Alliances gave Rome a larger pool of soldiers.','I would like to learn more about alliances and military organization.','Political institutions need ways to handle rivalry.'];
+ for(let i=0;i<originalAnswers.length;i++)await page.locator('#wf-dq'+i).fill(originalAnswers[i]);
+ await original.click();
+ await samples.waitFor();
+ const respond=page.getByRole('button',{name:'Respond to Alliances',exact:true});
+ const dialog=page.getByRole('dialog',{name:'Respond to Alliances',exact:true});
+ await respond.click();
+ await dialog.waitFor();
+ assert.match(await dialog.locator('blockquote').innerText(),/communities beyond the city for soldiers/);
+ assert.ok(await dialog.evaluate(el=>el.getBoundingClientRect().width<=innerWidth));
+ await page.keyboard.press('Escape');
+ assert.equal(await dialog.isVisible(),false);
+ assert.ok(await respond.evaluate(el=>document.activeElement===el));
+ await respond.click();
+ const reply='How might the motives of Rome’s allies complicate this argument?';
+ await dialog.getByRole('textbox',{name:'Your reply',exact:true}).fill(reply);
+ await dialog.getByRole('button',{name:'Save reply',exact:true}).click();
+ assert.ok(await page.getByText('Reply saved on this device.').isVisible());
+ await page.reload();
+ await page.getByRole('button',{name:'Start or resume practice'}).click();
+ await page.locator('[data-act="open-domus"]').first().click();
+ await page.locator('[data-act="dm-room"][data-r="atrium"]').click();
+ await page.getByRole('button',{name:'Open the discussion',exact:true}).click();
+ await samples.waitFor();
+ assert.ok(await page.getByText(reply,{exact:true}).isVisible());
+ await page.getByRole('button',{name:'Edit reply to Alliances',exact:true}).click();
+ assert.equal(await dialog.getByRole('textbox',{name:'Your reply',exact:true}).inputValue(),reply);
+ await dialog.getByRole('button',{name:'Cancel',exact:true}).click();
+ await page.getByText('Your answers',{exact:true}).click();
+ assert.ok(await page.getByText(originalAnswers[0],{exact:true}).isVisible());
+ await page.setViewportSize({width:390,height:844});
  await page.locator('[data-act="home"]').first().click();
  await page.locator('[data-act="open-spectacula"]').first().click();
  await page.locator('[data-act="open-arena"]').first().click();
@@ -57,6 +123,81 @@ try{
  await page.locator('[data-act="open-spectacula"]').first().click();
  await page.locator('[data-act="open-circus"]').first().click();
  assert.doesNotMatch(await page.locator('body').innerText(),/classmate|join your class|ghost race/i);
+ await page.locator('[data-act="home"]').first().click();
+ await page.locator('[data-act="open-domus"]').first().click();
+ await page.locator('[data-act="dm-sub"][data-s="proj"]').click();
+ await page.locator('[data-act="dm-proj"][data-id="w193"]').click();
+ assert.equal(await page.locator('#project-self-assessment').count(),0);
+ await page.locator('#wf-v19c').fill('I compared the clothing of two Roman citizens.');
+ await page.getByRole('button',{name:'Save and check',exact:true}).click();
+ const assessment=page.getByRole('heading',{name:'Self-assessment',exact:true});
+ assert.ok(await assessment.evaluate(el=>document.activeElement===el));
+ await page.setViewportSize({width:320,height:740});
+ assert.ok(await page.locator('.project-self-assessment').evaluate(el=>el.getBoundingClientRect().right<=innerWidth));
+ const accuracy=page.getByRole('group',{name:'Historical Accuracy (20 points)',exact:true});
+ await accuracy.getByText('Good (B)',{exact:true}).click();
+ const good=accuracy.getByRole('radio',{name:/Good \(B\)/});
+ assert.ok(await good.evaluate(el=>el.checked));
+ const improvement='I would add an example of how a garment indicated civic status.';
+ await page.locator('#wf-rubricImprovement').fill(improvement);
+ await page.getByRole('button',{name:'Submit self-assessment',exact:true}).click();
+ assert.ok(await page.getByText('Self-assessment submitted on this device.',{exact:true}).isVisible());
+ await page.reload();
+ await page.getByRole('button',{name:'Start or resume practice'}).click();
+ await page.locator('[data-act="open-domus"]').first().click();
+ await page.locator('[data-act="dm-sub"][data-s="proj"]').click();
+ await page.locator('[data-act="dm-proj"][data-id="w193"]').click();
+ assert.ok(await good.evaluate(el=>el.checked));
+ assert.equal(await page.locator('#wf-rubricImprovement').inputValue(),improvement);
+ assert.ok(await page.getByText('Self-assessment submitted on this device.',{exact:true}).isVisible());
+ assert.equal(await page.locator('#wf-rubricImprovement').isEnabled(),false);
+ await page.getByRole('button',{name:'All projects',exact:true}).click();
+ await page.locator('[data-act="dm-proj"][data-id="w203"]').click();
+ await page.locator('#wf-m20b').fill('A word-for-word translation of a Martial epigram.');
+ await page.getByRole('button',{name:'Save and check',exact:true}).click();
+ await page.getByLabel('Translation score out of 30').selectOption('26');
+ const speaker=page.getByRole('group',{name:'Speaker',exact:true});
+ await speaker.getByText('Satisfactory (2 points)',{exact:true}).click();
+ assert.ok(await speaker.getByRole('radio',{name:'Satisfactory (2 points)',exact:true}).evaluate(el=>el.checked));
+ await page.getByRole('button',{name:'All projects',exact:true}).click();
+ await page.locator('[data-act="dm-proj"][data-id="w203"]').click();
+ assert.equal(await page.getByLabel('Translation score out of 30').inputValue(),'26');
+ const openGarum=async()=>{
+  await page.locator('[data-act="open-domus"]').first().click();
+  await page.locator('[data-act="dm-sub"][data-s="ws"]').click();
+  const worksheet=page.locator('[data-act="ws-open"][data-id="w184"]');
+  if(!await worksheet.isVisible())await page.locator('details.dmles').filter({has:worksheet}).locator('summary').click();
+  await worksheet.click();
+ };
+ await page.locator('[data-act="home"]').first().click();
+ await openGarum();
+ const video=page.getByRole('link',{name:'Ancient Roman Garum Revisited',exact:true});
+ assert.equal(await video.getAttribute('href'),'https://www.youtube.com/watch?v=ICZww0DtQKk');
+ const garumAnswer='Fish and salt are the main ingredients.';
+ const garumReply='The quick method shows why convenience also mattered.';
+ await page.locator('#wf-g18a').fill(garumAnswer);
+ await page.getByText('Read the sample response',{exact:true}).click();
+ await page.locator('#wf-g18r').fill(garumReply);
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Garum worksheet fits a 320px viewport');
+ await page.getByRole('button',{name:'Save and check',exact:true}).click();
+ await page.reload();
+ await page.getByRole('button',{name:'Start or resume practice'}).click();
+ await openGarum();
+ assert.equal(await page.locator('#wf-g18a').inputValue(),garumAnswer);
+ assert.equal(await page.locator('#wf-g18r').inputValue(),garumReply);
+ await page.setViewportSize({width:390,height:844});
+ await page.locator('[data-act="home"]').first().click();
+ await page.getByRole('button',{name:'Open Via (The Road)',exact:true}).click();
+ await page.locator('[data-act="open-lesson"][data-l="54"]').first().click();
+ await page.locator('[data-act="tab"][data-tab="colosseum"]').click();
+ const seating=page.getByRole('img',{name:'168. Seating in the Colosseum',exact:true});
+ await seating.scrollIntoViewIfNeeded();
+ assert.equal(await seating.getAttribute('src'),'/assets/textbook/figures/f168_L54.jpg');
+ const seatingDimensions=await seating.evaluate(async img=>{
+  await img.decode();
+  return [img.naturalWidth,img.naturalHeight];
+ });
+ assert.deepEqual(seatingDimensions,[877,824],'Figure 168 uses the approved textbook crop');
  await page.locator('[data-act="open-signin"]').first().click();
  await page.getByRole('button',{name:'Save now',exact:true}).click();
  assert.match(await page.locator('body').innerText(),/Saved on this device/);
@@ -67,11 +208,12 @@ try{
  assert.deepEqual(errors,[]);
  assert.deepEqual(policyFailures,[]);
  assert.ok(requests.length>0);
+ assert.ok(requests.some(r=>new URL(r.url).pathname.startsWith('/assets/')),'Browser requested reviewed artwork');
  for(const r of requests){
   assert.equal(new URL(r.url).origin,base,r.url);
   assert.ok(allowed.has(new URL(r.url).pathname),r.url);
   assert.equal(r.method,'GET');assert.equal(r.body,null);
   assert.ok(!r.url.includes('824619'));
  }
- console.log(`PASS Chromium Public Practice: exact answer survives reload, solo Arena input, classroom controls absent, device saving, ${requests.length} same-origin static GETs, zero response uploads or third-party requests, zero script/CSP errors.`);
+ console.log(`PASS Chromium Public Practice: mobile discussion, garum, and Via navigation, replies and notes survive reload, solo Arena input, classroom controls absent, ${requests.length} same-origin static GETs, zero response uploads or third-party requests, zero script/CSP errors.`);
 }finally{if(browser)await browser.close();await new Promise(resolve=>server.close(resolve))}
