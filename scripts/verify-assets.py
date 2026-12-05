@@ -26,7 +26,7 @@ expected_sprites = 'backdrops bears comp compi emb frames icons legacy misc mon 
 require({p for p in paths if p.startswith('assets/sprites/')} == {'assets/sprites/' + n + '.webp' for n in expected_sprites}, 'required sprite set differs')
 require({p for p in paths if p.startswith('assets/textbook/sheets/')} == {f'assets/textbook/sheets/sheet{i:02d}.jpg' for i in range(14)}, 'required textbook sheet set differs')
 figures = [p for p in paths if p.startswith('assets/textbook/figures/')]
-require(len(figures) == 218 and len(paths) == 260, 'expected 218 figures and 260 images')
+require(len(figures) == 218 and len(paths) == 261, 'expected 218 figures and 261 images')
 require(all(re.fullmatch(r'assets/textbook/figures/f\d+_L\d+\.jpg', p) for p in figures), 'invalid figure path')
 require(len({Path(p).name.split('_')[0] for p in figures}) == 218, 'duplicate figure keys')
 for e in entries:
@@ -63,7 +63,12 @@ if args.deployment:
     require(not re.search(r'/_blob/[0-9a-f]{32}', content) or (args.graphics_only and set(re.findall(r'/_blob/([0-9a-f]{32})', content)) <= set(unresolved)), 'unresolved legacy URL in deployment')
     require("im.src='/_blob/'+SHEETS[s]" not in content, 'legacy textbook loader in deployment')
     by_path = {e['path']: e for e in entries + worksheets}
-    for name in set(routes.values()) | set(worksheet_routes.values()) | {'assets/textbook/figures/f168_L54.jpg'}:
+    direct_lesson_images = {
+        'assets/textbook/figures/f168_L54.jpg',
+        'assets/textbook/figures/f198_L56.jpg',
+        'assets/textbook/lesson-vii-vespasian-altar.jpg',
+    }
+    for name in set(routes.values()) | set(worksheet_routes.values()) | direct_lesson_images:
         p = deploy / name
         require(p.is_file() and sha(p) == by_path[name]['sha256'], 'deployment missing or altered ' + name)
 print('PASS: verified 28 sprite sheets, 14 textbook sheets and 218 figures and six worksheet PDFs; ' + ('graphics-only; not release-ready' if args.graphics_only else 'release source ready'))
