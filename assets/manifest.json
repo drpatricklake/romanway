@@ -1820,6 +1820,13 @@
       "bytes": 49828,
       "width": 1700,
       "height": 495
+    },
+    {
+      "path": "assets/textbook/lesson-vii-vespasian-altar.jpg",
+      "sha256": "00518b7886de4164f6dce1a206584b09f8836a7517f3a2ba8dc551d4f26d965c",
+      "bytes": 365284,
+      "width": 1280,
+      "height": 1177
     }
   ],
   "legacy_image_routes": {
