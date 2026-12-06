@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           fetch-depth: 0
-      - name: Regenerate and verify the review build
+      - name: Regenerate and verify the audited charts
         run: |
           python3 developer/build.py
           node developer/tests/morphology-chart-colors.test.mjs

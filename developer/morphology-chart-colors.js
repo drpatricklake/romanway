@@ -1,7 +1,7 @@
 /* Apply textbook color cues to matching, previously unstyled paradigm cells. */
 (function () {
   var chartColors = __MORPHOLOGY_CHART_COLORS__;
-  var cells = /(<td\b[^>]*>)([^<>]+)(<\/td>)/gi;
+  var cells = /(<td\b[^>]*>(?:<span class="lat">(?:<b>)?)?)([^<>]+)(<\/td>|(?:<\/b>)?<\/span>[^]*?<\/td>)/gi;
   function colorTables(markup, lesson) {
     var forms = chartColors[lesson];
     if (!forms) return markup;

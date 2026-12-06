@@ -101,3 +101,20 @@ assert s.count(chart_end) == 1
 (repo / "index.html").write_text(
     s.replace(chart_end, "\n" + chart_source.replace("__MORPHOLOGY_CHART_COLORS__", chart_data) + chart_end, 1)
 )
+
+
+# Restore the irregular adverb table at its textbook position in Lesson XXXIII.
+import json
+s = (repo / "index.html").read_text()
+lesson_prefix = 'defineLesson({"n": 33,'
+lines = s.splitlines(keepends=True)
+matches = [i for i, line in enumerate(lines) if line.startswith(lesson_prefix)]
+assert len(matches) == 1
+line_number = matches[0]
+lesson = json.loads(lines[line_number].strip().removeprefix("defineLesson(").removesuffix(");"))
+anchor = '<p style="margin:.35em 0 .35em 0px">The ablative without a preposition'
+assert lesson["textHtml"].count(anchor) == 1
+adverb_table = (root / "lesson-xxxiii-irregular-adverbs.html").read_text().strip()
+lesson["textHtml"] = lesson["textHtml"].replace(anchor, adverb_table + anchor, 1)
+lines[line_number] = "defineLesson(" + json.dumps(lesson, ensure_ascii=False) + ");\n"
+(repo / "index.html").write_text("".join(lines))

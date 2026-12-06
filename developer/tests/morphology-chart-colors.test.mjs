@@ -22,6 +22,11 @@ for (const edition of ['classroom','public-practice']) {
     assert.match(p.markup(),expected,edition+' lesson '+lesson);
   }
 
+  action(p,'open-lesson',{l:'33'});
+  action(p,'tab',{tab:'text'});
+  assert.match(p.markup(),/Irregular adverb comparison/);
+  assert.match(p.markup(),/<span class="lat">diūtissimē<\/span>/);
+
   action(p,'open-lesson',{l:'18'});
   action(p,'charts-toggle');
   action(p,'chart-pick',{id:'conj3'});
