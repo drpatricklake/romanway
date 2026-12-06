@@ -88,3 +88,16 @@ runpy.run_path(str(root/'apply-forum-home.py'),run_name='__main__')
 
 # Apply the focused fixes from the owner’s Forum preview review.
 runpy.run_path(str(root/"apply-forum-audit.py"),run_name="__main__")
+
+# Retain the textbook’s morphology cues in Lesson XVIII and its Codex charts.
+runpy.run_path(str(root/"apply-lesson-xviii-charts.py"),run_name="__main__")
+
+# Restore color distinctions for the textbook forms verified during the chart audit.
+s = (repo / "index.html").read_text()
+chart_source = (root / "morphology-chart-colors.js").read_text()
+chart_data = (root / "morphology-chart-colors.json").read_text().strip()
+chart_end = "\nrender();\n})();\n</script>"
+assert s.count(chart_end) == 1
+(repo / "index.html").write_text(
+    s.replace(chart_end, "\n" + chart_source.replace("__MORPHOLOGY_CHART_COLORS__", chart_data) + chart_end, 1)
+)

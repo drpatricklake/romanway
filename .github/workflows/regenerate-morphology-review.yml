@@ -1,0 +1,28 @@
+name: Regenerate morphology review
+on:
+  push:
+    branches: [fix/morphology-chart-colors]
+    paths: ['.github/workflows/regenerate-morphology-review.yml']
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Regenerate and verify the review build
+        run: |
+          python3 developer/build.py
+          node developer/tests/morphology-chart-colors.test.mjs
+          python3 scripts/verify-assets.py --deployment .
+          git diff --check
+      - name: Commit the verified generated page to the review branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "Regenerate reviewed morphology charts"
+          git push origin HEAD:refs/heads/fix/morphology-chart-colors
