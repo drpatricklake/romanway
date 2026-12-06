@@ -7348,19 +7348,52 @@ var V3=[['bibō','bib','bib','bibō, bibere, bibī, _____','drink'],['cadō','ca
   };
   [['verberat','verb','whips'],['contundet','verb','will crush'],['ferōcēs','adj.','fierce'],['Calchās','noun','Calchas'],['Uticam','noun','Utica (acc.)'],['ōrātor','noun','orator'],['dīligentiā','noun','care, diligence'],['albās','adj.','white (acc. fem. pl.)'],['aperuit','verb','he opened']].forEach(function(a){LEX[strip(a[0])]=[a[0],a[1],a[2],'']});
 })();
+function chartForm18(stem,vowel,infix,ending){
+  return '<span class="cf lat"><span class="cs">'+stem+'</span>'+
+    (vowel?'<span class="cv">'+vowel+'</span>':'')+
+    (infix?'<span class="ci ce">'+infix+'</span>':'')+
+    (ending?'<span class="ce">'+ending+'</span>':'')+'</span>';
+}
+function chartKey18(){
+  return '<p class="cflegend"><span class="cs"><u>Stem</u></span> + '+
+    '<span class="cv">vowel</span> + <span class="ci ce">infix</span> + '+
+    '<span class="ce">ending</span></p>';
+}
+function chartForms18(){
+  var stem='mitt',perfect='mīs',g=g3(stem,perfect);
+  var presentEndings=[['ō','mus'],['s','tis'],['t','nt']];
+  var presentVowels=[['','i'],['i','i'],['i','u']];
+  var secondaryEndings=[['m','mus'],['s','tis'],['t','nt']];
+  function presentSystem(rows,vowel,ending){
+    return rows.map(function(row,i){return row.map(function(form,j){
+      var v=vowel[i][j],e=ending[i][j];
+      return chartForm18(stem,v,form.slice(stem.length+v.length,form.length-e.length),e);
+    })});
+  }
+  g.pres=presentSystem(g.pres,presentVowels,presentEndings);
+  g.imp=presentSystem(g.imp,[['ē','ē'],['ē','ē'],['ē','ē']],secondaryEndings);
+  g.fut=presentSystem(g.fut,[['',''],['',''],['','']],secondaryEndings);
+  ['perf','plup','fp'].forEach(function(tense){
+    g[tense]=g[tense].map(function(row){return row.map(function(form){
+      return chartForm18(perfect,'','',form.slice(perfect.length));
+    })});
+  });
+  g.impv=[chartForm18(stem,'e','',''),chartForm18(stem,'i','','te')];
+  return g;
+}
 function conjTbl(title,head,parts,g,ps){
   var P=['1','2','3'];
   var rows=g.map(function(r,i){return '<tr><td class="lat">'+r[0]+'</td><th scope="row">'+P[i]+'</th><td class="lat">'+r[1]+'</td></tr>'}).join('');
   return '<h3>'+title+'</h3><p class="note" style="margin:0 0 4px">'+head+'</p><div class="tablewrap"><table class="para"><thead><tr><th>Singular</th><th>Person</th><th>Plural</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
 }
 function tabText18(){
-  var P=function(t){return '<p>'+t+'</p>'},g=g3('mitt','mīs'),mp='<span class="lat">mittō, mittere, mīsī, missum</span> ‘send’';
+  var P=function(t){return '<p>'+t+'</p>'},g=chartForms18(),mp='<span class="lat">mittō, mittere, mīsī, missum</span> ‘send’';
   var fn=function(n,t){return '<p class="note"><sup>'+n+'</sup> '+t+'</p>'};
   var room=function(num,name,gloss,body){return '<div class="sec prose"><h3>'+num+' '+name+(gloss?': '+gloss:'')+'</h3>'+P(body)+'</div>'};
   return videoSlot('Video lecture for Lesson XVIII')+
   '<div class="sec prose"><h2>Third conjugation: active voice</h2>'+P('Unlike the first and second conjugations, which are characterized by a long <span class="lat">-ā-</span> and a long <span class="lat">-ē-</span> respectively, the third conjugation has a short characteristic vowel, a short <span class="lat">-e-</span>, as can be seen in the second principal part of a typical third conjugation verb like <span class="lat">mittō, mittere</span> ‘send’. The short <span class="lat">-e-</span> of the third conjugation is not as stable as a long vowel and thus undergoes many changes in the present tense especially. The personal endings, however, of all tenses are the same as those of the first and second conjugations. <span class="lat">-ba-</span> continues as the temporal infix for the imperfect, but instead of <span class="lat">-bi-</span> serving as the temporal infix for the future, the third conjugation features a vowel shift: <span class="lat">a</span> in the first person singular and <span class="lat">e</span> in all other forms.')+'</div>'+
-  '<div class="sec">'+conjTbl('Present active indicative',mp+'. I send, I am sending, I do send, etc.',0,g.pres)+conjTbl('Imperfect active indicative',mp+'. I was sending, I sent, I did send, etc.',0,g.imp)+conjTbl('Future active indicative',mp+'. I will send, etc.',0,g.fut)+
-  '<h3>Present active imperative</h3><div class="tablewrap"><table class="para"><thead><tr><th>Singular</th><th>Plural</th></tr></thead><tbody><tr><td class="lat">mitte</td><td class="lat">mittite</td></tr></tbody></table></div><p class="note">send!</p>'+
+  '<div class="sec">'+chartKey18()+conjTbl('Present active indicative',mp+'. I send, I am sending, I do send, etc.',0,g.pres)+conjTbl('Imperfect active indicative',mp+'. I was sending, I sent, I did send, etc.',0,g.imp)+conjTbl('Future active indicative',mp+'. I will send, etc.',0,g.fut)+
+  '<h3>Present active imperative</h3><div class="tablewrap"><table class="para"><thead><tr><th>Singular</th><th>Plural</th></tr></thead><tbody><tr><td class="lat">'+g.impv[0]+'</td><td class="lat">'+g.impv[1]+'</td></tr></tbody></table></div><p class="note">send!</p>'+
   P('The perfect system of the third conjugation is formed identically to that of the first and second conjugations:')+conjTbl('Perfect active indicative',mp+'. I have sent, I sent, I did send, etc.',0,g.perf)+conjTbl('Pluperfect active indicative','Perfect active stem + imperfect of <span class="lat">sum</span>. I had sent, etc.',0,g.plup)+conjTbl('Future perfect active indicative','Perfect active stem + future of <span class="lat">sum</span>.<sup>34</sup> I will have sent, etc.',0,g.fp)+fn(34,'The future of <span class="lat">sum</span> is used with the exception of the third person plural where <span class="lat">erint</span> is used rather than <span class="lat">erunt</span>.')+'</div>'+
   '<div class="sec prose"><div class="callout"><b>Pitfall to avoid</b><p style="margin:.4em 0">The second principal parts of the second and third conjugations have similar endings, distinguished only by the length of the <span class="lat">-e-</span>. A long <span class="lat">-ē-</span> is characteristic of the second conjugation; a short <span class="lat">-e-</span> of the third (compare the second conjugation <span class="lat">monēre</span> to the third conjugation <span class="lat">mittere</span>). Any possible confusion between these conjugations will be eliminated if the student remembers that second conjugation verbs always have an <span class="lat">e</span> preceding the <span class="lat">ō</span> of the first principal part.</p></div>'+
   '<div class="callout"><b>Pitfall to avoid</b><p style="margin:.4em 0"><span class="lat">Dūcō</span> and <span class="lat">dīcō</span> are irregular in the second person singular of the present active imperative. The <span class="lat">-e</span> is dropped from the ending: <span class="lat">dūc / dīc</span>. The verbs <span class="lat">faciō</span> ‘make, do’ and <span class="lat">ferō</span> ‘bear’, to be learned later, also drop the <span class="lat">-e</span> ending in the singular imperative: <span class="lat">fac / fer</span>.</p></div></div>'+
@@ -7526,7 +7559,7 @@ LREG[18]={
  },
  progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l18').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(18).s==='done',"vocab",["vocab"]),lessonPartStatus(sp('l18A')&&sp('l18B'),"group",[["l18A", "set"], ["l18B", "set"]]),lessonPartStatus(sp('l18X'),"group",[["l18X", "set"]]),lessonPartStatus(labDone('N')>=10,"lab",["N"],10),lessonPartStatus(nleState('nle18').done,"nle",["nle"]),lessonPartStatus(ladderStatus(18).s==='done',"ladder",["ladder"])];return summarizeLessonParts(parts,7)}
 };
-CHARTS.push({id:'conj3',lesson:18,title:'Third conjugation active (mittō)',html:function(){var g=g3('mitt','mīs');return conjTbl('Present','mittō, mittere, mīsī, missum',0,g.pres)+conjTbl('Imperfect','',0,g.imp)+conjTbl('Future','',0,g.fut)+conjTbl('Perfect','',0,g.perf)+conjTbl('Pluperfect','',0,g.plup)+conjTbl('Future perfect','',0,g.fp)}});
+CHARTS.push({id:'conj3',lesson:18,title:'Third conjugation active (mittō)',html:function(){var g=chartForms18();return chartKey18()+conjTbl('Present','mittō, mittere, mīsī, missum',0,g.pres)+conjTbl('Imperfect','',0,g.imp)+conjTbl('Future','',0,g.fut)+conjTbl('Perfect','',0,g.perf)+conjTbl('Pluperfect','',0,g.plup)+conjTbl('Future perfect','',0,g.fp)}});
 
 /* ================= Lesson XVII: review; reading: the Oath of the Horatii; Latin in use ================= */
 var IMG17={"nimes": "@IMG65@", "oath": "@IMG66@", "cesari": "@IMG67@", "bruni": "@IMG68@"};
@@ -18201,6 +18234,459 @@ function forumCircusStatus(){
     @media(max-width:340px){.nle-answer-grid{grid-template-columns:1fr}}
   `;
   document.head.appendChild(style);
+})();
+
+/* Apply textbook color cues to matching, previously unstyled paradigm cells. */
+(function () {
+  var chartColors = {
+  "1": {
+    "laudā": [["cs",4],["ce",1]],
+    "monē": [["cs",3],["ce",1]]
+  },
+  "7": {
+    "bonus": [["cs",5],["ce",2]],
+    "bona": [["cs",5],["ce",1]],
+    "bonum": [["cs",5],["ce",2]],
+    "bonī": [["cs",5],["ce",1]],
+    "bonae": [["cs",5],["ce",2]],
+    "bonō": [["cs",5],["ce",1]],
+    "bonam": [["cs",5],["ce",2]],
+    "bonā": [["cs",5],["ce",1]],
+    "bone": [["cs",5],["ce",1]],
+    "bonōrum": [["cs",5],["ce",4]],
+    "bonārum": [["cs",5],["ce",4]],
+    "bonīs": [["cs",5],["ce",2]],
+    "bonōs": [["cs",5],["ce",2]],
+    "bonās": [["cs",5],["ce",2]],
+    "miser": [["cs",5],["ce",2]],
+    "misera": [["cs",7],["ce",1]],
+    "miserum": [["cs",7],["ce",2]],
+    "miserī": [["cs",7],["ce",1]],
+    "miserae": [["cs",7],["ce",2]],
+    "miserō": [["cs",7],["ce",1]],
+    "miseram": [["cs",7],["ce",2]],
+    "miserā": [["cs",7],["ce",1]],
+    "miserōrum": [["cs",7],["ce",4]],
+    "miserārum": [["cs",7],["ce",4]],
+    "miserīs": [["cs",7],["ce",2]],
+    "miserōs": [["cs",7],["ce",2]],
+    "miserās": [["cs",7],["ce",2]],
+    "pulcher": [["cs",7],["ce",2]],
+    "pulchra": [["cs",8],["ce",1]],
+    "pulchrum": [["cs",8],["ce",2]],
+    "pulchrī": [["cs",8],["ce",1]],
+    "pulchrae": [["cs",8],["ce",2]],
+    "pulchrō": [["cs",8],["ce",1]],
+    "pulchram": [["cs",8],["ce",2]],
+    "pulchrā": [["cs",8],["ce",1]],
+    "pulchrōrum": [["cs",8],["ce",4]],
+    "pulchrārum": [["cs",8],["ce",4]],
+    "pulchrīs": [["cs",8],["ce",2]],
+    "pulchrōs": [["cs",8],["ce",2]],
+    "pulchrās": [["cs",8],["ce",2]]
+  },
+  "14": {
+    "īdem": [["ce",1],["cs",3]],
+    "eadem": [["ce",2],["cs",3]],
+    "idem": [["ce",1],["cs",3]],
+    "eaedem": [["ce",3],["cs",8]],
+    "eiusdem": [["ce",4],["cs",3]],
+    "eōrundem": [["ce",5],["cs",3]],
+    "eārundem": [["ce",5],["cs",3]],
+    "eīsdem": [["ce",3],["cs",3]],
+    "eundem": [["ce",3],["cs",5]],
+    "eandem": [["ce",3],["cs",3]],
+    "eōsdem": [["ce",3],["cs",3]],
+    "eāsdem": [["ce",3],["cs",3]],
+    "eōdem": [["ce",2],["cs",3]],
+    "eādem": [["ce",2],["cs",3]],
+    "ipse": [["cs",3],["ce",1]],
+    "ipsa": [["cs",3],["ce",1]],
+    "ipsī": [["cs",3],["ce",1]],
+    "ipsae": [["cs",3],["ce",2]],
+    "ipsīus": [["cs",3],["ce",3]],
+    "ipsōrum": [["cs",3],["ce",4]],
+    "ipsārum": [["cs",3],["ce",4]],
+    "ipsīs": [["cs",3],["ce",2]],
+    "ipsam": [["cs",3],["ce",2]],
+    "ipsōs": [["cs",3],["ce",2]],
+    "ipsās": [["cs",3],["ce",2]],
+    "ipsō": [["cs",3],["ce",1]],
+    "ipsā": [["cs",3],["ce",1]],
+    "iste": [["cs",3],["ce",1]],
+    "ista": [["cs",3],["ce",1]],
+    "istud": [["cs",3],["ce",2]],
+    "istī": [["cs",3],["ce",1]],
+    "istae": [["cs",3],["ce",2]],
+    "istīus": [["cs",3],["ce",3]],
+    "istōrum": [["cs",3],["ce",4]],
+    "istārum": [["cs",3],["ce",4]],
+    "istīs": [["cs",3],["ce",2]],
+    "istum": [["cs",3],["ce",2],["cs",1]],
+    "istam": [["cs",3],["ce",2]],
+    "istōs": [["cs",3],["ce",2]],
+    "istās": [["cs",3],["ce",2]],
+    "istō": [["cs",3],["ce",1]],
+    "istā": [["cs",3],["ce",1]]
+  },
+  "15": {
+    "clāmōrēs": [["cs",6],["ce",2]],
+    "clāmōris": [["cs",6],["ce",2]],
+    "clāmōrum": [["cs",6],["ce",2]],
+    "clāmōrī": [["cs",6],["ce",1]],
+    "clāmōribus": [["cs",6],["ce",4]],
+    "clāmōrem": [["cs",6],["ce",2]],
+    "clāmōre": [["cs",6],["ce",1]],
+    "cīvis": [["cs",3],["ce",2]],
+    "cīvēs": [["cs",3],["ce",2]],
+    "cīvium": [["cs",3],["ce",3]],
+    "cīvī": [["cs",3],["ce",1]],
+    "cīvibus": [["cs",3],["ce",4]],
+    "cīvem": [["cs",3],["ce",2]],
+    "cīve": [["cs",3],["ce",1]],
+    "urbēs": [["cs",3],["ce",2]],
+    "urbis": [["cs",3],["ce",2]],
+    "urbium": [["cs",3],["ce",3]],
+    "urbī": [["cs",3],["ce",1]],
+    "urbibus": [["cs",3],["ce",4]],
+    "urbem": [["cs",3],["ce",2]],
+    "urbe": [["cs",3],["ce",1]],
+    "clāmōrēs / -īs": [["cs",6],["ce",2],["cs",4],["ce",2]],
+    "cīvēs / -īs": [["cs",3],["ce",2],["cs",4],["ce",2]],
+    "urbēs / -īs": [["cs",3],["ce",2],["cs",4],["ce",2]]
+  },
+  "16": {
+    "corpora": [["cs",6],["ce",1]],
+    "corporis": [["cs",6],["ce",2]],
+    "corporum": [["cs",6],["ce",2]],
+    "corporī": [["cs",6],["ce",1]],
+    "corporibus": [["cs",6],["ce",4]],
+    "corpore": [["cs",6],["ce",1]],
+    "maria": [["cs",3],["ce",2]],
+    "animālia": [["cs",6],["ce",2]],
+    "maris": [["cs",3],["ce",2]],
+    "marium": [["cs",3],["ce",3]],
+    "animālis": [["cs",6],["ce",2]],
+    "animālium": [["cs",6],["ce",3]],
+    "marī": [["cs",3],["ce",1]],
+    "maribus": [["cs",3],["ce",4]],
+    "animālī": [["cs",6],["ce",1]],
+    "animālibus": [["cs",6],["ce",4]],
+    "vīrēs": [["cs",3],["ce",2]],
+    "vīrium": [["cs",3],["ce",3]],
+    "(vī)": [["cs",2],["ce",1],["cs",1]],
+    "vīribus": [["cs",3],["ce",4]],
+    "vim": [["cs",1],["ce",2]],
+    "vī": [["cs",1],["ce",1]]
+  },
+  "19": {
+    "mittor": [["cs",4],["cv",1],["ce",1]],
+    "mittimur": [["cs",4],["cv",1],["ce",3]],
+    "mitteris": [["cs",4],["cv",1],["ce",3]],
+    "mittiminī": [["cs",4],["cv",1],["ce",4]],
+    "mittitur": [["cs",4],["cv",1],["ce",3]],
+    "mittuntur": [["cs",4],["cv",1],["ce",4]],
+    "mittēbar": [["cs",4],["cv",1],["ce",3]],
+    "mittēbāmur": [["cs",4],["cv",1],["ce",5]],
+    "mittēbāris": [["cs",4],["cv",1],["ce",5]],
+    "mittēbāminī": [["cs",4],["cv",1],["ce",6]],
+    "mittēbātur": [["cs",4],["cv",1],["ce",5]],
+    "mittēbantur": [["cs",4],["cv",1],["ce",6]],
+    "mittar": [["cs",4],["ce",2]],
+    "mittēmur": [["cs",4],["ce",4]],
+    "mittēris": [["cs",4],["ce",4]],
+    "mittēminī": [["cs",4],["ce",5]],
+    "mittētur": [["cs",4],["ce",4]],
+    "mittentur": [["cs",4],["ce",5]],
+    "missus, -a, -um sum": [["cs",16],["ce",3]],
+    "missī, -ae, -a sumus": [["cs",15],["ce",5]],
+    "missus, -a, -um es": [["cs",16],["ce",2]],
+    "missī, -ae, -a estis": [["cs",15],["ce",5]],
+    "missus, -a, -um est": [["cs",16],["ce",3]],
+    "missī, -ae, -a sunt": [["cs",15],["ce",4]],
+    "missus, -a, -um eram": [["cs",16],["ce",4]],
+    "missī, -ae, -a erāmus": [["cs",15],["ce",6]],
+    "missus, -a, -um erās": [["cs",16],["ce",4]],
+    "missī, -ae, -a erātis": [["cs",15],["ce",6]],
+    "missus, -a, -um erat": [["cs",16],["ce",4]],
+    "missī, -ae, -a erant": [["cs",15],["ce",5]],
+    "missus, -a, -um erō": [["cs",16],["ce",3]],
+    "missī, -ae, -a erimus": [["cs",15],["ce",6]],
+    "missus, -a, -um eris": [["cs",16],["ce",4]],
+    "missī, -ae, -a eritis": [["cs",15],["ce",6]],
+    "missus, -a, -um erit": [["cs",16],["ce",4]],
+    "missī, -ae, -a erunt": [["cs",15],["ce",5]]
+  },
+  "20": {
+    "fortis": [["cs",4],["ce",2]],
+    "fortia": [["cs",4],["ce",2]],
+    "fortium": [["cs",4],["ce",3]],
+    "fortibus": [["cs",4],["ce",4]],
+    "fortem": [["cs",4],["ce",2]],
+    "veterēs": [["cs",7],["ce",2]],
+    "vetera": [["cs",5],["ce",1]],
+    "veterem": [["cs",5],["ce",2],["cs",2]]
+  },
+  "21": {
+    "quī": [["cs",2],["ce",1]],
+    "quae": [["cs",2],["ce",2]],
+    "quod": [["cs",2],["ce",2]],
+    "cuius": [["cs",2],["ce",3]],
+    "quōrum": [["cs",2],["ce",4]],
+    "quārum": [["cs",2],["ce",4]],
+    "cui": [["cs",2],["ce",1]],
+    "quibus": [["cs",2],["ce",4]],
+    "quem": [["cs",2],["ce",2],["cs",2]],
+    "quam": [["cs",2],["ce",2]],
+    "quōs": [["cs",2],["ce",2]],
+    "quās": [["cs",2],["ce",2]],
+    "quō": [["cs",2],["ce",1]],
+    "quā": [["cs",2],["ce",1]]
+  },
+  "22": {
+    "quis": [["cs",2],["ce",2]],
+    "quid": [["cs",2],["ce",2]],
+    "quī": [["cs",2],["ce",1]],
+    "quae": [["cs",2],["ce",2]],
+    "cuius": [["cs",2],["ce",3]],
+    "quōrum": [["cs",2],["ce",4]],
+    "quārum": [["cs",2],["ce",4]],
+    "cui": [["cs",2],["ce",1]],
+    "quibus": [["cs",2],["ce",4]],
+    "quōs": [["cs",2],["ce",2]],
+    "quās": [["cs",2],["ce",2]],
+    "quō": [["cs",2],["ce",1]],
+    "quod": [["cs",2],["ce",2]],
+    "quam": [["cs",2],["ce",2]],
+    "quā": [["cs",2],["ce",1]]
+  },
+  "23": {
+    "audiō": [["cs",3],["cv",1],["ce",1]],
+    "audīmus": [["cs",3],["cv",1],["ce",3]],
+    "audīs": [["cs",3],["cv",1],["ce",1]],
+    "audītis": [["cs",3],["cv",1],["ce",3]],
+    "audit": [["cs",3],["cv",1],["ce",1]],
+    "audiunt": [["cs",3],["cv",2],["ce",2]],
+    "audior": [["cs",3],["cv",2],["ce",1]],
+    "audīmur": [["cs",3],["cv",1],["ce",3]],
+    "audīris": [["cs",3],["cv",1],["ce",3]],
+    "audīminī": [["cs",3],["cv",1],["ce",4]],
+    "audītur": [["cs",3],["cv",1],["ce",3]],
+    "audiuntur": [["cs",3],["cv",2],["ce",4]],
+    "audiēbam": [["cs",3],["cv",2],["ce",3]],
+    "audiēbāmus": [["cs",3],["cv",2],["ce",5]],
+    "audiēbās": [["cs",3],["cv",2],["ce",3]],
+    "audiēbātis": [["cs",3],["cv",2],["ce",5]],
+    "audiēbat": [["cs",3],["cv",2],["ce",3]],
+    "audiēbant": [["cs",3],["cv",2],["ce",4]],
+    "audiēbar": [["cs",3],["cv",2],["ce",3]],
+    "audiēbāmur": [["cs",3],["cv",2],["ce",5]],
+    "audiēbāris": [["cs",3],["cv",2],["ce",5]],
+    "audiēbāminī": [["cs",3],["cv",2],["ce",6]],
+    "audiēbātur": [["cs",3],["cv",2],["ce",5]],
+    "audiēbantur": [["cs",3],["cv",2],["ce",6]],
+    "audiam": [["cs",3],["cv",1],["ce",2]],
+    "audiēmus": [["cs",3],["cv",1],["ce",4]],
+    "audiēs": [["cs",3],["cv",1],["ce",2]],
+    "audiētis": [["cs",3],["cv",1],["ce",4]],
+    "audiet": [["cs",3],["cv",1],["ce",2]],
+    "audient": [["cs",3],["cv",1],["ce",3]],
+    "audiar": [["cs",3],["cv",1],["ce",2]],
+    "audiēmur": [["cs",3],["cv",1],["ce",4]],
+    "audiēris": [["cs",3],["cv",1],["ce",4]],
+    "audiēminī": [["cs",3],["cv",1],["ce",5]],
+    "audiētur": [["cs",3],["cv",1],["ce",4]],
+    "audientur": [["cs",3],["cv",1],["ce",5]],
+    "audī": [["cs",3],["cv",1]],
+    "audīte": [["cs",3],["cv",1],["ce",2]],
+    "audīvī": [["cs",5],["ce",1]],
+    "audīvimus": [["cs",5],["ce",4]],
+    "audīvistī": [["cs",5],["ce",4]],
+    "audīvistis": [["cs",5],["ce",5]],
+    "audīvit": [["cs",5],["ce",2]],
+    "audīvērunt": [["cs",5],["ce",5]],
+    "audītus, -a, -um sum": [["cs",17],["ce",3]],
+    "audītī, -ae, -a sumus": [["cs",16],["ce",5]],
+    "audītus, -a, -um es": [["cs",17],["ce",2]],
+    "audītī, -ae, -a estis": [["cs",16],["ce",5]],
+    "audītus, -a, -um est": [["cs",17],["ce",3]],
+    "audītī, -ae, -a sunt": [["cs",16],["ce",4]],
+    "audīveram": [["cs",5],["ce",4]],
+    "audīverāmus": [["cs",5],["ce",6]],
+    "audīverās": [["cs",5],["ce",4]],
+    "audīverātis": [["cs",5],["ce",6]],
+    "audīverat": [["cs",5],["ce",4]],
+    "audīverant": [["cs",5],["ce",5]],
+    "audītus, -a, -um eram": [["cs",17],["ce",4]],
+    "audītī, -ae, -a erāmus": [["cs",16],["ce",6]],
+    "audītus, -a, -um erās": [["cs",17],["ce",4]],
+    "audītī, -ae, -a erātis": [["cs",16],["ce",6]],
+    "audītus, -a, -um erat": [["cs",17],["ce",4]],
+    "audītī, -ae, -a erant": [["cs",16],["ce",5]],
+    "audīverō": [["cs",5],["ce",3]],
+    "audīverimus": [["cs",5],["ce",6]],
+    "audīveris": [["cs",5],["ce",4]],
+    "audīveritis": [["cs",5],["ce",6]],
+    "audīverit": [["cs",5],["ce",4]],
+    "audīverint": [["cs",5],["ce",5]],
+    "audītus, -a, -um erō": [["cs",17],["ce",3]],
+    "audītī, -ae, -a erimus": [["cs",16],["ce",6]],
+    "audītus, -a, -um eris": [["cs",17],["ce",4]],
+    "audītī, -ae, -a eritis": [["cs",16],["ce",6]],
+    "audītus, -a, -um erit": [["cs",17],["ce",4]],
+    "audītī, -ae, -a erunt": [["cs",16],["ce",5]]
+  },
+  "25": {
+    "capiō": [["cs",3],["cv",1],["ce",1]],
+    "capimus": [["cs",3],["cv",1],["ce",3]],
+    "capis": [["cs",3],["cv",1],["ce",1]],
+    "capitis": [["cs",3],["cv",1],["ce",3]],
+    "capit": [["cs",3],["cv",1],["ce",1]],
+    "capiunt": [["cs",3],["cv",2],["ce",2]],
+    "capior": [["cs",4],["cv",1],["ce",1]],
+    "capimur": [["cs",3],["cv",1],["ce",3]],
+    "caperis": [["cs",3],["cv",1],["ce",3]],
+    "capiminī": [["cs",3],["cv",1],["ce",4]],
+    "capitur": [["cs",3],["cv",1],["ce",3]],
+    "capiuntur": [["cs",3],["cv",2],["ce",4]],
+    "capiēbam": [["cs",3],["cv",2],["ce",3]],
+    "capiēbāmus": [["cs",3],["cv",2],["ce",5]],
+    "capiēbās": [["cs",3],["cv",2],["ce",3]],
+    "capiēbātis": [["cs",3],["cv",2],["ce",5]],
+    "capiēbat": [["cs",3],["cv",2],["ce",3]],
+    "capiēbant": [["cs",3],["cv",2],["ce",4]],
+    "capiēbar": [["cs",3],["cv",2],["ce",3]],
+    "capiēbāmur": [["cs",3],["cv",2],["ce",5]],
+    "capiēbāris": [["cs",3],["cv",2],["ce",5]],
+    "capiēbāminī": [["cs",3],["cv",2],["ce",6]],
+    "capiēbātur": [["cs",3],["cv",2],["ce",5]],
+    "capiēbantur": [["cs",3],["cv",2],["ce",6]],
+    "capiam": [["cs",3],["cv",1],["ce",2]],
+    "capiēmus": [["cs",3],["cv",1],["ce",4]],
+    "capiēs": [["cs",3],["cv",1],["ce",2]],
+    "capiētis": [["cs",3],["cv",1],["ce",4]],
+    "capiet": [["cs",3],["cv",1],["ce",2]],
+    "capient": [["cs",3],["cv",1],["ce",3]],
+    "capiar": [["cs",3],["cv",1],["ce",2]],
+    "capiēmur": [["cs",3],["cv",1],["ce",4]],
+    "capiēris": [["cs",3],["cv",1],["ce",4]],
+    "capiēminī": [["cs",3],["cv",1],["ce",5]],
+    "capiētur": [["cs",3],["cv",1],["ce",4]],
+    "capientur": [["cs",3],["cv",1],["ce",5]],
+    "cape": [["cs",3],["cv",1]],
+    "capite": [["cs",3],["cv",1],["ce",2]],
+    "cēpī": [["cs",3],["ce",1]],
+    "cēpimus": [["cs",3],["ce",4]],
+    "cēpistī": [["cs",3],["ce",4]],
+    "cēpistis": [["cs",3],["ce",5]],
+    "cēpit": [["cs",3],["ce",2]],
+    "cēpērunt": [["cs",3],["ce",5]],
+    "captus, -a, -um sum": [["cs",16],["ce",3]],
+    "captī, -ae, -a sumus": [["cs",15],["ce",5]],
+    "captus, -a, -um es": [["cs",16],["ce",2]],
+    "captī, -ae, -a estis": [["cs",15],["ce",5]],
+    "captus, -a, -um est": [["cs",16],["ce",3]],
+    "captī, -ae, -a sunt": [["cs",15],["ce",4]],
+    "cēperam": [["cs",3],["ce",4]],
+    "cēperāmus": [["cs",3],["ce",6]],
+    "cēperās": [["cs",3],["ce",4]],
+    "cēperātis": [["cs",3],["ce",6]],
+    "cēperat": [["cs",3],["ce",4]],
+    "cēperant": [["cs",3],["ce",5]],
+    "captus, -a, -um eram": [["cs",16],["ce",4]],
+    "captī, -ae, -a erāmus": [["cs",15],["ce",6]],
+    "captus, -a, -um erās": [["cs",16],["ce",4]],
+    "captī, -ae, -a erātis": [["cs",15],["ce",6]],
+    "captus, -a, -um erat": [["cs",16],["ce",4]],
+    "captī, -ae, -a erant": [["cs",15],["ce",5]],
+    "cēperō": [["cs",3],["ce",3]],
+    "cēperimus": [["cs",3],["ce",6]],
+    "cēperis": [["cs",3],["ce",4]],
+    "cēperitis": [["cs",3],["ce",6]],
+    "cēperit": [["cs",3],["ce",4]],
+    "cēperint": [["cs",3],["ce",5]],
+    "captus, -a, -um erō": [["cs",16],["ce",3]],
+    "captī, -ae, -a erimus": [["cs",15],["ce",6]],
+    "captus, -a, -um eris": [["cs",16],["ce",4]],
+    "captī, -ae, -a eritis": [["cs",15],["ce",6]],
+    "captus, -a, -um erit": [["cs",16],["ce",4]],
+    "captī, -ae, -a erunt": [["cs",15],["ce",5]]
+  },
+  "26": {
+    "mittēns": [["cs",4],["cv",1],["ce",2]],
+    "mittentēs": [["cs",4],["cv",1],["ce",4]],
+    "mittentia": [["cs",4],["cv",1],["ce",4]],
+    "mittentis": [["cs",4],["cv",1],["ce",4]],
+    "mittentium": [["cs",4],["cv",1],["ce",5]],
+    "mittentī": [["cs",4],["cv",1],["ce",3]],
+    "mittentibus": [["cs",4],["cv",1],["ce",6]],
+    "mittentem": [["cs",4],["cv",1],["ce",4]],
+    "mittentēs / -īs": [["cs",4],["cv",1],["ce",4],["cs",4],["ce",2]],
+    "mittente / -ī": [["cs",4],["cv",1],["ce",3],["cs",4],["ce",1]]
+  },
+  "28": {
+    "cornua": [["cs",4],["ce",2]],
+    "impetuum": [["cs",5],["ce",3]],
+    "cornūs": [["cs",4],["ce",2],["cs",2]],
+    "cornuum": [["cs",4],["ce",3]],
+    "impetuī": [["cs",5],["ce",2],["cs",2]],
+    "impetibus": [["cs",5],["ce",4]],
+    "cornibus": [["cs",4],["ce",4]],
+    "impetum": [["cs",5],["ce",2],["cs",2]],
+    "impetū": [["cs",5],["ce",1],["cs",2]],
+    "domuum": [["cs",3],["ce",3]],
+    "domuī": [["cs",3],["ce",2],["cs",2]],
+    "domibus": [["cs",3],["ce",4]],
+    "domum": [["cs",3],["ce",2],["cs",2]],
+    "domōs": [["cs",3],["ce",2]],
+    "domō": [["cs",3],["ce",1],["cs",2]],
+    "reī": [["cs",1],["ce",2],["cs",2]],
+    "rērum": [["cs",1],["ce",4]],
+    "rēbus": [["cs",1],["ce",4]],
+    "rem": [["cs",1],["ce",2],["cs",2]],
+    "rē": [["cs",1],["ce",1],["cs",2]]
+  },
+  "31": {
+    "fortius": [["cs",4],["cv",3]],
+    "fortiōrēs": [["cs",6],["cv",3],["ce",2]],
+    "fortiōra": [["cs",4],["cv",3],["ce",1]],
+    "fortiōrem": [["cs",4],["cv",3],["ce",2],["cs",2]]
+  }
+};
+  var cells = /(<td\b[^>]*>)([^<>]+)(<\/td>)/gi;
+  function colorTables(markup, lesson) {
+    var forms = chartColors[lesson];
+    if (!forms) return markup;
+    return markup.replace(/<table\b[^>]*>[\s\S]*?<\/table>/gi, function (table) {
+      var hits = new Set();
+      var colored = table.replace(cells, function (cell, before, word, after) {
+        var key = word.normalize('NFC').toLowerCase();
+        if (!Object.prototype.hasOwnProperty.call(forms, key)) return cell;
+        var parts = forms[key];
+        if (parts.reduce(function (sum, part) { return sum + part[1]; }, 0) !== word.length) return cell;
+        hits.add(key);
+        var offset = 0;
+        var spans = parts.map(function (part) {
+          var start = offset;
+          offset += part[1];
+          return '<span class="' + part[0] + '">' + word.slice(start, offset) + '</span>';
+        });
+        return before + '<span class="cf">' + spans.join('') + '</span>' + after;
+      });
+      return hits.size >= 2 ? colored : table;
+    });
+  }
+
+  var renderLesson = screenLesson;
+  screenLesson = function () {
+    var html = renderLesson();
+    return V.tab === 'text' ? colorTables(html, V.lesson) : html;
+  };
+  CHARTS.forEach(function (chart) {
+    if (!chartColors[chart.lesson]) return;
+    var renderChart = chart.html;
+    chart.html = function () { return colorTables(renderChart(), chart.lesson); };
+  });
 })();
 
 render();
