@@ -88,3 +88,6 @@ runpy.run_path(str(root/'apply-forum-home.py'),run_name='__main__')
 
 # Apply the focused fixes from the owner’s Forum preview review.
 runpy.run_path(str(root/"apply-forum-audit.py"),run_name="__main__")
+
+# Apply the author's historical accuracy review to both editions.
+runpy.run_path(str(root / 'apply-history-audit.py'), run_name='__main__')
