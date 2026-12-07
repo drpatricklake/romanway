@@ -64,3 +64,35 @@ runpy.run_path(str(repo / "scripts/apply-assets.py"), run_name="__main__")
 runpy.run_path(str(repo/'scripts/apply-assets.py'),run_name='__main__')
 runpy.run_path(str(root/'apply-avatar-ux.py'),run_name='__main__')
 runpy.run_path(str(root/'apply-persona-continuity.py'),run_name='__main__')
+# Retain the textbook’s morphology cues in Lesson XVIII and its Codex charts.
+runpy.run_path(str(root/"apply-lesson-xviii-charts.py"),run_name="__main__")
+
+# Restore color distinctions for the textbook forms verified during the chart audit.
+s = (repo / "index.html").read_text()
+chart_source = (root / "morphology-chart-colors.js").read_text()
+chart_data = (root / "morphology-chart-colors.json").read_text().strip()
+chart_end = "\nrender();\n})();\n</script>"
+assert s.count(chart_end) == 1
+(repo / "index.html").write_text(
+    s.replace(chart_end, "\n" + chart_source.replace("__MORPHOLOGY_CHART_COLORS__", chart_data) + chart_end, 1)
+)
+
+
+# Restore the irregular adverb table at its textbook position in Lesson XXXIII.
+import json
+s = (repo / "index.html").read_text()
+lesson_prefix = 'defineLesson({"n": 33,'
+lines = s.splitlines(keepends=True)
+matches = [i for i, line in enumerate(lines) if line.startswith(lesson_prefix)]
+assert len(matches) == 1
+line_number = matches[0]
+lesson = json.loads(lines[line_number].strip().removeprefix("defineLesson(").removesuffix(");"))
+anchor = '<p style="margin:.35em 0 .35em 0px">The ablative without a preposition'
+assert lesson["textHtml"].count(anchor) == 1
+adverb_table = (root / "lesson-xxxiii-irregular-adverbs.html").read_text().strip()
+lesson["textHtml"] = lesson["textHtml"].replace(anchor, adverb_table + anchor, 1)
+lines[line_number] = "defineLesson(" + json.dumps(lesson, ensure_ascii=False) + ");\n"
+(repo / "index.html").write_text("".join(lines))
+
+# Apply the author's historical accuracy review to both editions.
+runpy.run_path(str(root / 'apply-history-audit.py'), run_name='__main__')
