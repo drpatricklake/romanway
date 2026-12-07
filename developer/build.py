@@ -118,3 +118,6 @@ adverb_table = (root / "lesson-xxxiii-irregular-adverbs.html").read_text().strip
 lesson["textHtml"] = lesson["textHtml"].replace(anchor, adverb_table + anchor, 1)
 lines[line_number] = "defineLesson(" + json.dumps(lesson, ensure_ascii=False) + ");\n"
 (repo / "index.html").write_text("".join(lines))
+
+# Apply the author's historical accuracy review to both editions.
+runpy.run_path(str(root / 'apply-history-audit.py'), run_name='__main__')
