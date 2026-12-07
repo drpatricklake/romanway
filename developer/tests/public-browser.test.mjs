@@ -41,6 +41,22 @@ try{
  await page.goto(base);
  await page.getByRole('button',{name:'Start or resume practice'}).click();
  await page.getByRole('heading',{name:'Latin: The Roman Way',exact:true}).waitFor();
+ await page.getByRole('button',{name:'Open Via (The Road)',exact:true}).click();
+ await page.locator('[data-act="open-lesson"][data-l="18"]').first().click();
+ const imperfect=page.locator('.cf').filter({hasText:'mittēbam'}).first();
+ await imperfect.waitFor();
+ for(const width of [390,1280]){
+  await page.setViewportSize({width,height:844});
+  const parts=await imperfect.evaluate(form=>Array.from(form.children,part=>[part.textContent,getComputedStyle(part).color]));
+  assert.deepEqual(parts.map(part=>part[0]),['mitt','ē','ba','m']);
+  assert.notEqual(parts[0][1],parts[1][1]);
+  assert.notEqual(parts[1][1],parts[2][1]);
+  assert.equal(parts[2][1],parts[3][1]);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'The Lesson XVIII chart fits the viewport');
+ }
+ await page.setViewportSize({width:390,height:844});
+ await page.locator('[data-act="home"]').first().click();
+
  const map=page.getByRole('img',{name:/Road from the Prologue to Byzantium/});
  assert.ok(await map.isVisible());
  assert.ok(await map.evaluate(el=>el.getBoundingClientRect().right<=document.documentElement.clientWidth));
