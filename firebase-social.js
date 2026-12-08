@@ -129,5 +129,36 @@ export function createSocial(db,identity){
   if(!res.ok)throw Object.assign(new Error(body.error||'Rewards could not be updated.'),{status:res.status});
   ensure();return body;
  }
- return {settle,db:bridge,user:{id:async()=>uid,canEdit:role,isOwner:async()=>uid==='ZU5goPmM28X40rVridJLtZ9JcBu2',async profiles(ids){if(!await role()){const s=await getDocs(collection(db,`${ROOT}/classmates`));ensure();return Object.fromEntries(s.docs.filter(d=>ids.includes(d.id)).map(d=>[d.id,{name:d.data().alias}]));}const s=await getDocs(collection(db,`${ROOT}/members`));ensure();return Object.fromEntries(s.docs.filter(d=>ids.includes(d.id)).map(d=>[d.id,{name:d.data().displayName}]));}},role};
+ const discussionPath='lessonDiscussions/lesson-xi';
+ const discussion={
+  async read(){
+   ensure();
+   const canModerate=await role();
+   const posts=collection(db,`${ROOT}/${discussionPath}/posts`);
+   const [thread,snapshot]=await Promise.all([
+    getDoc(classRef(discussionPath)),getDocs(canModerate?posts:query(posts,where('hidden','==',false)))
+   ]);
+   ensure();
+   return {open:thread.data()?.open===true,canModerate,posts:snapshot.docs.map(d=>({id:d.id,...d.data(),createdAt:millis(d.data().createdAt)})).sort((a,b)=>a.createdAt-b.createdAt)};
+  },
+  async setOpen(open){
+   ensure();
+   await setDoc(classRef(discussionPath),{open,updatedAt:serverTimestamp()});
+   ensure();
+  },
+  async post(text,parent=''){
+   ensure();
+   const teacher=await role();
+   const post=doc(collection(db,`${ROOT}/${discussionPath}/posts`));
+   await setDoc(post,{author:uid,teacher,text:text.trim(),parent,createdAt:serverTimestamp(),hidden:false});
+   ensure();
+   return post.id;
+  },
+  async moderate(id,hidden){
+   ensure();
+   await setDoc(classRef(`${discussionPath}/posts/${id}`),{hidden},{merge:true});
+   ensure();
+  }
+ };
+ return {settle,discussion,db:bridge,user:{id:async()=>uid,canEdit:role,isOwner:async()=>uid==='ZU5goPmM28X40rVridJLtZ9JcBu2',async profiles(ids){if(!await role()){const s=await getDocs(collection(db,`${ROOT}/classmates`));ensure();return Object.fromEntries(s.docs.filter(d=>ids.includes(d.id)).map(d=>[d.id,{name:d.data().alias}]));}const s=await getDocs(collection(db,`${ROOT}/members`));ensure();return Object.fromEntries(s.docs.filter(d=>ids.includes(d.id)).map(d=>[d.id,{name:d.data().displayName}]));}},role};
 }

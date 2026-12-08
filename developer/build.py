@@ -96,3 +96,13 @@ lines[line_number] = "defineLesson(" + json.dumps(lesson, ensure_ascii=False) + 
 
 # Apply the author's historical accuracy review to both editions.
 runpy.run_path(str(root / 'apply-history-audit.py'), run_name='__main__')
+
+# Connect the teacher-led Lesson XI discussion to the Classroom Atrium.
+s = (repo / "index.html").read_text()
+replace_once(
+    "if(DM.room==='atrium')return h+atrium()+'</main>';",
+    "if(DM.room==='atrium')return h+atrium()+window.__classDiscussion()+'</main>';",
+)
+discussion = (root / "classroom-discussion.js").read_text()
+replace_once(chart_end, "\n" + discussion + chart_end)
+(repo / "index.html").write_text(s)

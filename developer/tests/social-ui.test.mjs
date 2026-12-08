@@ -86,6 +86,56 @@ assert.equal(AT.err,'','A save failure does not replace the reply form with a lo
 action(p,'at-send',{u:'friend',a:'test'});await settle();
 assert.equal(AT.reply,null,'A successful retry clears the submitted draft');
 assert.equal(AT.docs.player.replies.filter(r=>r.ask==='test').length,1);
+// Exercise the Classroom discussion through the Ātrium UI. The separate
+// Firestore emulator test covers the corresponding permission checks.
+const classPosts=[];
+let postingOpen=false, teacherView=true;
+social.user.profiles=async()=>({player:{name:'Test student'}});
+social.discussion={
+  read:async()=>({open:postingOpen,canModerate:teacherView,posts:classPosts.filter(post=>teacherView||!post.hidden)}),
+  setOpen:async open=>{postingOpen=open},
+  post:async(text,parent)=>{classPosts.push({id:'post'+classPosts.length,author:'player',teacher:teacherView,text,parent,hidden:false})},
+  moderate:async(id,hidden)=>{classPosts.find(post=>post.id===id).hidden=hidden}
+};
+const watchClassroom=()=>()=>{};
+p.context.RomanWayData.classroom={
+  now:()=>Date.now(),syncClock:async()=>{},profile:async()=>{},
+  watchAssignments:watchClassroom,watchClassmates:watchClassroom,
+  watchRooms:watchClassroom,watchGhosts:watchClassroom,watchResults:watchClassroom,
+  publishGhost:async()=>{}
+};
+const classroomAuth=p.context.RomanWayAuthApp;
+classroomAuth.databaseHooks.access({teacher:false,member:{status:'active'},classInfo:{threshold:80}});
+classroomAuth.databaseReady();
+action(p,'open-domus',{r:'atrium'});await settle();
+assert.match(p.markup(),/Lesson XI class discussion/);
+await action(p,'class-discussion-load');
+assert.match(p.markup(),/Closed for posting/);
+await action(p,'class-discussion-toggle');
+assert.match(p.markup(),/Open for replies/);
+p.input('class-discussion-draft','Rome could draw on its allies for soldiers.');
+assert.equal(classPosts.length,0,'Typing a draft never posts to the class');
+await action(p,'class-discussion-post');
+assert.match(p.markup(),/Rome could draw on its allies for soldiers/);
+teacherView=false;
+await action(p,'class-discussion-load');
+assert.doesNotMatch(p.markup(),/data-act="class-discussion-toggle"/);
+action(p,'class-discussion-reply',{id:'post0'});
+assert.match(p.markup(),/<blockquote[^>]*>Rome could draw on its allies for soldiers/);
+p.input('class-discussion-draft','What did the allies gain in return?');
+await action(p,'class-discussion-post');
+assert.equal(classPosts[1].parent,'post0');
+teacherView=true;
+await action(p,'class-discussion-load');
+await action(p,'class-discussion-moderate',{id:'post1',hidden:'true'});
+assert.match(p.markup(),/>Hidden</);
+await action(p,'class-discussion-toggle');
+teacherView=false;
+await action(p,'class-discussion-load');
+assert.doesNotMatch(p.markup(),/What did the allies gain in return|data-act="class-discussion-post"/);
+assert.match(p.markup(),/Rome could draw on its allies for soldiers/);
+console.log('PASS Classroom Lesson XI UI: private drafting, posting, replies, teacher controls, and closed thread.');
+
 own.asks=[{id:'late',lesson:1,q:'A pending reward request',to:'all',open:true}];
 let lateStarted=false;social.settle=()=>{lateStarted=true;return new Promise(resolve=>{finishRewards=resolve})};
 action(p,'at-refresh');await settle();
