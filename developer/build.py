@@ -106,3 +106,7 @@ replace_once(
 discussion = (root / "classroom-discussion.js").read_text()
 replace_once(chart_end, "\n" + discussion + chart_end)
 (repo / "index.html").write_text(s)
+
+# Render assigned readings and open course projects within the Tablīnum.
+runpy.run_path(str(root / 'apply-bibliotheca-options.py'), run_name='__main__')
+runpy.run_path(str(root / 'apply-tablinum-projects.py'), run_name='__main__')
