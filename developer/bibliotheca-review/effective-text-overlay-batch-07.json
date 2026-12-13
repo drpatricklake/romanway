@@ -1,0 +1,368 @@
+{
+  "status": "Approval overlay for effective-text assembly, not final text or runtime activation",
+  "decisionRefs": [
+    "https://github.com/drpatricklake/romanway/issues/22#issuecomment-7680267181"
+  ],
+  "precedence": "Apply this Drepana override to Batch VI proposedLines and question 8; retain original baseline and all other Batch VI proposals. VII proposedLines supersede baseline for final assembly only. Pending VII edited-token review, assessments and glosses. Do not infer approval for Batch X.",
+  "drepanaOverride": {
+    "id": "rs32",
+    "base": "contextual-review-batch-06.json",
+    "line": 6,
+    "old": "Classis Rōmāna maior erat quam classis Poenōrum, sed Poenī Rōmānōs vīcērunt.",
+    "approved": "Classis Poenōrum celerior erat quam classis Rōmāna; Poenī Rōmānōs vīcērunt.",
+    "assessmentPatch": {
+      "zeroBasedIndex": 7,
+      "old": [
+        "grammar",
+        "<u>Maior … quam</u> (line 6) means",
+        "larger than",
+        "the largest of",
+        "as large as",
+        "very large",
+        "Answer supported by the passage in context. Latin: maior erat quam"
+      ],
+      "replacement": [
+        "grammar",
+        "<u>Celerior … quam</u> (line 6) means",
+        "faster than",
+        "the fastest of",
+        "as fast as",
+        "very fast",
+        "Answer supported by the passage in context. Latin: celerior erat quam"
+      ],
+      "status": "revised local question checked against approved line; final NLE reconciliation pending"
+    }
+  },
+  "records": {
+    "rs37": {
+      "id": "rs37",
+      "L": 37,
+      "title": "The Women and the Oppian Law",
+      "baselineLines": [
+        "Post bellum Pūnicum Rōmānae fēminae dīvitēs erant, sed lēx Oppia plūs quam semunciam aurī et vestem variī colōris eīs vetābat.",
+        "Cōnsul Catō, vir sevērus, lēgem dēfendēbat.",
+        "Fēminae tamen domōs suās relīquērunt et sē in viīs urbis collocāvērunt.",
+        "Etiam ad Forum vēnērunt et iānuās magistrātuum obsidēbant.",
+        "“Cūr,” inquiunt, “vestēs pulchrās habēre nōn possumus?”",
+        "Catō īrātus: “Fēminae in pūblicum currunt et virōs suōs in Forō appellant!”",
+        "Multōs diēs Rōmānī dē lēge disputābant.",
+        "Tandem lēx abrogāta est: fēminae iterum vestēs pulchrās habēbant."
+      ],
+      "proposedLines": [
+        "Post bellum Pūnicum Rōma flōrēbat, sed lēx Oppia fēminās vetābat plūs quam semunciam aurī habēre aut vestem versicolōrem gerere.",
+        "Cōnsul Catō, vir sevērus, lēgem dēfendēbat.",
+        "Fēminae tamen domōs suās relīquērunt et sē in viīs urbis collocāvērunt.",
+        "Etiam ad Forum vēnērunt et iānuās duōrum tribūnōrum plēbis obsidēbant.",
+        "“Cūr,” inquiunt, “vestēs pulchrās habēre nōn possumus?”",
+        "Catō īrātus: “Fēminae in pūblicum currunt et virōs suōs in Forō appellant!”",
+        "Diū Rōmānī dē lēge disputābant.",
+        "Tandem lēx abrogāta est: fēminae iterum vestēs pulchrās habēbant."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Livy, Ab Urbe Condita 34.1–8",
+      "notes": [
+        "Dialogue lines 5–6 reconstructed; identify in introduction. Carriage restriction belongs in introduction, not graded passage comprehension.",
+        "Check l.6 elliptical Catō īrātus; add speech verb only as editorial copyedit after review.",
+        "semuncia, versicolor, vetō with accusative + infinitive; revise gold restriction and door-target questions; keep reflexives."
+      ],
+      "approval": "author-approved principal direction; preferred optional wording staged for final audit, not runtime",
+      "assessmentStatus": "pending reconciliation",
+      "glossStatus": "pending effective token review"
+    },
+    "rs38": {
+      "id": "rs38",
+      "L": 38,
+      "title": "Verres and the Goddess of Segesta",
+      "baselineLines": [
+        "Verrēs, praetor Siciliae, statuās pulcherrimās amābat.",
+        "Ā Segestānīs statuam Diānae petere cōnstituit; Scīpiō enim post Carthāginem dēlētam eam statuam Segestānīs reddiderat.",
+        "“Mihi placet hanc statuam habēre,” inquit Verrēs. “Dā mihi eam!”",
+        "Segestānī Scīpiōnem magnopere honōrābant et respondērunt: “Nōn licet! Scīpiō ipse hanc statuam nōbīs dedit.”",
+        "Verrēs īrātus magistrātūs Segestānōrum multōs diēs vexāvit.",
+        "Tandem Segestānī, quod timēbant, statuam ex oppidō portāre cōnstituērunt.",
+        "Fēminae puerīque flēbant et statuam odōribus ungēbant.",
+        "Posteā Cicerō Verrem dē hāc iniūriā accūsāvit."
+      ],
+      "proposedLines": [
+        "Verrēs, praetor Siciliae, statuās pulcherrimās amābat.",
+        "Ā Segestānīs statuam Diānae petere cōnstituit; Scīpiō enim post Carthāginem dēlētam eam statuam Segestānīs reddiderat.",
+        "“Mihi placet hanc statuam habēre,” inquit Verrēs. “Dā mihi eam!”",
+        "Segestānī Scīpiōnem magnopere honōrābant et respondērunt: “Nōn licet! Scīpiō ipse hanc statuam nōbīs dedit.”",
+        "Verrēs īrātus magistrātūs Segestānōrum multōs diēs vexāvit.",
+        "Tandem Segestānī, quod timēbant, iussīs Verris pārēre cōnstituērunt.",
+        "Mātrōnae virginēsque flēbant et statuam odōribus ungēbant.",
+        "Posteā Cicerō Verrem dē hāc iniūriā accūsāvit."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Cicero, In Verrem 2.4.72–83",
+      "notes": [
+        "pāreō with dative iussīs: gloss the construction as a preview of LI; do not grade its case before formal instruction.",
+        "Identify Scipio Aemilianus and external workers in introduction; do not ask who physically removed statue unless added to Latin.",
+        "Verify Verrēs/Verris quantities and name spelling against chosen edition."
+      ],
+      "approval": "author-approved principal direction; preferred optional wording staged for final audit, not runtime",
+      "assessmentStatus": "pending reconciliation",
+      "glossStatus": "pending effective token review"
+    },
+    "rs39": {
+      "id": "rs39",
+      "L": 39,
+      "title": "Tiberius Gracchus and the Wild Beasts",
+      "baselineLines": [
+        "Tiberius Gracchus, tribūnus plēbis, in Forō ōrātiōnem habēbat.",
+        "Multī Rōmānī agrōs nōn habēbant; dīvitēs terram pūblicam tenēbant.",
+        "“Ferae,” inquit Tiberius, “quae in Ītaliā vīvunt, cubīlia habent.",
+        "Virī autem, quī prō Ītaliā pugnant et moriuntur, āerem et lūcem sōlam habent.",
+        "Sine domō, sine tēctō cum līberīs uxōribusque errant.",
+        "Dīcunt sē esse dominōs orbis terrārum, sed nūllam glaebam suam habent.”",
+        "Plēbs clāmāvit; dīvitēs Tiberium ōdērunt.",
+        "Tiberius putābat lēgem agrāriam plēbem iuvātūram esse.",
+        "Paucīs post mēnsibus ā manū virōrum cui Scīpiō Nāsīca praeerat interfectus est."
+      ],
+      "proposedLines": [
+        "Tiberius Gracchus, tribūnus plēbis, ad populum ōrātiōnem habēbat.",
+        "Multī Rōmānī agrōs nōn habēbant; dīvitēs terram pūblicam tenēbant.",
+        "“Ferae,” inquit Tiberius, “quae in Ītaliā vīvunt, cubīlia habent.",
+        "Virī autem, quī prō Ītaliā pugnant et moriuntur, nihil habent nisi āerem et lūcem.",
+        "Sine domō, sine tēctō cum līberīs uxōribusque errant.",
+        "Dīcunt sē esse dominōs orbis terrārum, sed nūllam glaebam suam habent.”",
+        "Multī Tiberium laudābant; multī ex dīvitibus eī inimīcī erant.",
+        "Tiberius putābat lēgem agrāriam plēbem iuvātūram esse.",
+        "Eōdem annō ā manū virōrum cui Scīpiō Nāsīca praeerat interfectus est."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      },
+      "source": "Plutarch, Tiberius Gracchus 9, 19",
+      "notes": [
+        "moriuntur deponent preview (XLIX); praesum + dative preview (LI), antecedent cui = manū.",
+        "Future active infinitive iuvātūram esse and reflexive ACI sē appropriate at XXXIX. Review rhetorical metaphor, not claimed location or immediate reaction."
+      ],
+      "approval": "author-approved principal direction; preferred optional wording staged for final audit, not runtime",
+      "assessmentStatus": "pending reconciliation",
+      "glossStatus": "pending effective token review"
+    },
+    "rs40": {
+      "id": "rs40",
+      "L": 40,
+      "title": "Jugurtha Leaves Rome",
+      "baselineLines": [
+        "Iugurtha, rēx Numidiae, Rōmam vēnerat; multōs senātōrēs pecūniā corrūperat.",
+        "Sed senātus eum ex urbe īre iussit.",
+        "Ille Rōmā exiit et saepe respiciēbat.",
+        "Tum, ut aiunt, “Ō urbem vēnālem,” inquit, “et mātūrē peritūram, sī ēmptōrem invēnerit!”",
+        "Ita Iugurtha in Āfricam rediit, et bellum cum Rōmānīs iterum incēpit.",
+        "Itaque Rōmānī prīmum Metellum, deinde Marium, in Numidiam mīsērunt.",
+        "Posteā Iugurtha ā Bocchō, socerō suō, Sullae trāditus est.",
+        "Rōmam ductus est et in carcere periit."
+      ],
+      "proposedLines": [
+        "Iugurtha, rēx Numidiae, Rōmam vēnerat; multōs Rōmānōs pecūniā corrūperat.",
+        "Rōmae etiam Massīvam, alterum Numidam, necārī iussit.",
+        "Sed senātus eum ex Ītaliā exīre iussit.",
+        "Ille Rōmā exiit et saepe respiciēbat.",
+        "Tum, ut aiunt, “Ō urbem vēnālem,” inquit, “et mātūrē peritūram, sī ēmptōrem invēnerit!”",
+        "Ita Iugurtha in Āfricam rediit, et bellum cum Rōmānīs renovātum est.",
+        "Itaque Rōmānī prīmum Metellum, deinde Marium, in Numidiam mīsērunt.",
+        "Posteā Iugurtha ā Bocchō, socerō suō, Sullae trāditus est.",
+        "Rōmam ductus est et in carcere periit."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6,
+        "6": 7,
+        "7": 8,
+        "8": 9
+      },
+      "source": "Sallust, Bellum Iugurthinum 35–36, 43, 73, 113–114; Plutarch, Marius 12",
+      "notes": [
+        "Massiva addition working default, approved direction includes context; quote untouched.",
+        "invēnerit best read as future perfect indicative in recast direct speech, formally ambiguous with perfect subjunctive; no forced-choice item without context. Conditions taught LIII; future participle gloss if necessary.",
+        "Line insertion requires explicit old-to-new mapping for all questions."
+      ],
+      "approval": "author-approved principal direction; preferred optional wording staged for final audit, not runtime",
+      "assessmentStatus": "pending reconciliation",
+      "glossStatus": "pending effective token review"
+    },
+    "rs41": {
+      "id": "rs41",
+      "L": 41,
+      "title": "Spartacus and the Kitchen Knives",
+      "baselineLines": [
+        "Spartacus, Thrāx, gladiātor erat in lūdō Lentulī Batiātī, prope Capuam.",
+        "Aliquis dīxit: “Quisque nostrum mortem in arēnā exspectat. Cūr nōn fugimus?”",
+        "Multī cōnsilium laudāvērunt, sed quisque timēbat.",
+        "In culīnā gladiātōrēs aliquid ferrī invēnērunt: cultrōs et verua.",
+        "Cultrōs portābant et ē lūdō fūgērunt; septuāgintā ferē erant.",
+        "In viā plaustrum arma gladiātōria vehēns vīdērunt et arma cēpērunt.",
+        "Spartacus dux creātus est, quod fortissimus et sapientissimus erat.",
+        "Aliī servī ad eum vēnērunt, et mox ingēns exercitus erat; quisquis in Ītaliā erat, eum timēbat."
+      ],
+      "proposedLines": [
+        "Spartacus, Thrāx, gladiātor erat in lūdō Lentulī Batiātī, Capuae.",
+        "Aliquis dīxit: “Quisque nostrum mortem in arēnā exspectat. Cūr nōn fugimus?”",
+        "Multī cōnsilium laudāvērunt, sed quisque timēbat.",
+        "In culīnā gladiātōrēs aliquid ferrī invēnērunt: cultrōs et verua.",
+        "Cultrōs portābant et ē lūdō fūgērunt; septuāgintā octō erant.",
+        "In viā plaustrum arma gladiātōria vehēns vīdērunt et arma cēpērunt.",
+        "Trēs ducēs creātī sunt; Spartacus prīmus erat.",
+        "Aliī servī ad eum vēnērunt, et mox ingēns exercitus erat; multī Rōmānī eum timēbant."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Plutarch, Crassus 8–9",
+      "notes": [
+        "78 is preferred working default rather than separately confirmed decision; attribute to Plutarch, other accounts differ.",
+        "Capuae locative; preserve aliquis, quisque, aliquid, aliī; remove any question testing deleted quisquis or sole leadership. Dialogue reconstructed."
+      ],
+      "approval": "author-approved principal direction; preferred optional wording staged for final audit, not runtime",
+      "assessmentStatus": "pending reconciliation",
+      "glossStatus": "pending effective token review"
+    },
+    "rs42": {
+      "id": "rs42",
+      "L": 42,
+      "title": "Caesar and the Statue of Alexander",
+      "baselineLines": [
+        "Iūlius Caesar, quaestor in Hispāniā ulteriōre, Gādēs vēnit.",
+        "Ibi in templō Herculis statuam Alexandrī Magnī vīdit.",
+        "Caesar diū statuam spectāvit et suspīrāvit.",
+        "“Alexander,” inquit, “in mea aetāte tōtum orbem terrārum vīcerat; ego nihil magnae fāmae fēcī.”",
+        "Mūnus suum ante tempus relinquere cupiēbat; veniam petīvit et Rōmam rediit, quod māiōra facere cupiēbat.",
+        "Rōmae iterum honōrēs et glōriam petīvit.",
+        "Posteā cum Pompēiō et Crassō foedus fēcit, quod “Triumvirātus Prīmus” appellātur.",
+        "Ita ille, quī in Hispāniā suspīrāverat, ūnus ex tribus potentissimīs virīs in urbe factus est."
+      ],
+      "proposedLines": [
+        "Iūlius Caesar, quaestor in Hispāniā ulteriōre, Gādēs vēnit.",
+        "Ibi in templō Herculis statuam Alexandrī Magnī vīdit.",
+        "Caesar diū statuam spectāvit et suspīrāvit.",
+        "Caesar putābat Alexandrum iam tōtum orbem terrārum vīcisse, sē autem nihil memorābile fēcisse.",
+        "Veniam petīvit, quod Rōmae māiōra facere cupiēbat.",
+        "Rōmam rediit et ibi iterum honōrēs et glōriam petīvit.",
+        "Posteā cum Pompēiō et Crassō foedus fēcit, quod “Triumvirātus Prīmus” appellātur.",
+        "Ita ille, quī in Hispāniā suspīrāverat, ūnus ex tribus potentissimīs virīs in urbe factus est."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Suetonius, Divus Iulius 7, 19",
+      "notes": [
+        "l.6 is dependent connective copyedit to preserve eventual return from the preferred l.5; not claim immediate discharge.",
+        "Explain modern First Triumvirate label, rhetoric of world conquest; test ACI contrast and perfect infinitives."
+      ],
+      "approval": "author-approved principal direction; preferred optional wording staged for final audit, not runtime",
+      "assessmentStatus": "pending reconciliation",
+      "glossStatus": "pending effective token review"
+    },
+    "gt42": {
+      "id": "gt42",
+      "L": 42,
+      "title": "Gate: Caesar and the Pirates, as a Slave Tells It",
+      "baselineLines": [
+        "Servus sum Caesaris. Caesar iuvenis erat.",
+        "Ad īnsulam Rhodum nāvigābāmus; Caesar ibi artem ōrātōriam discere cupiēbat.",
+        "Subitō nāvēs pīrātārum nōs cēpērunt.",
+        "Pīrātae, quī Cilicēs erant, vīgintī talenta prō Caesare postulāvērunt.",
+        "Caesar rīsit et dīxit sē plūris esse. “Quīnquāgintā talenta prō mē accipiētis,” inquit.",
+        "Mē et aliōs servōs ad urbēs maritimās mīsit; pecūniam portāre dēbēbāmus.",
+        "Duodēquadrāgintā diēs inter pīrātās mānsit. Cum eīs lūdēbat, et ōrātiōnēs aliquās eīs recitābat.",
+        "“Ego vōs in crucem agam!” inquit, rīdēns.",
+        "Pīrātae putābant eum iocum facere. Quīdam rīsit.",
+        "Ubi pecūnia vēnit, Caesar līber erat et ad Mīlētum nāvigāvit.",
+        "Ibi nāvēs parāvit et ad pīrātās rediit.",
+        "Eōs cēpit et in Asiam dūxit; ibi in crucem ēgit.",
+        "Mīsericordiae causā, prīmum eōs gladiō necāvit; deinde corpora in cruce fixit.",
+        "Ego omnia vīdī, sed nēmō mē rogāvit.",
+        "Servus sum; nōn iocum sed vērum vīdī: Caesar dīxit, et fēcit."
+      ],
+      "proposedLines": [
+        "Servus sum Caesaris. Caesar iuvenis erat.",
+        "Ad īnsulam Rhodum nāvigābāmus; Caesar ibi artem ōrātōriam discere cupiēbat.",
+        "Subitō nāvēs pīrātārum nōs cēpērunt.",
+        "Pīrātae, quī Cilicēs erant, vīgintī talenta prō Caesare postulāvērunt.",
+        "Caesar rīsit et dīxit sē plūris esse. “Quīnquāgintā talenta prō mē accipiētis,” inquit.",
+        "Mē et aliōs servōs ad urbēs maritimās mīsit; pecūniam colligere dēbēbāmus.",
+        "Duodēquadrāgintā diēs inter pīrātās mānsit. Cum eīs lūdēbat, et ōrātiōnēs aliquās eīs recitābat.",
+        "“Ego vōs in crucem agam!” inquit, rīdēns.",
+        "Pīrātae putābant eum iocum facere. Quīdam rīsit.",
+        "Ubi pecūnia vēnit, Caesar līber erat et ad Mīlētum nāvigāvit.",
+        "Ibi nāvēs parāvit et ad pīrātās rediit.",
+        "Eōs cēpit et Pergamum dūxit; ibi poenās dedērunt.",
+        "Caesar eōs ante supplicium necārī iussit.",
+        "Ego omnia vīdī, sed nēmō mē rogāvit.",
+        "Servus sum; nōn iocum sed vērum vīdī: Caesar dīxit, et fēcit."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15
+      },
+      "source": "Suetonius, Divus Iulius 4, 74.1; Plutarch, Caesar 1–2",
+      "notes": [
+        "Pergamum and neutral punishment are preferred working defaults, optional detail; preserve fictional narrator and final contrast.",
+        "Suetonius' interpretation belongs in introduction, not narrator's voice. 38 days follows Plutarch, not exact Suetonius figure.",
+        "Do not ask whether Caesar was merciful as historical fact; preserve Gate IDs, requirements and rewards."
+      ],
+      "approval": "author-approved principal direction; preferred optional wording staged for final audit, not runtime",
+      "assessmentStatus": "pending reconciliation",
+      "glossStatus": "pending effective token review"
+    }
+  }
+}
