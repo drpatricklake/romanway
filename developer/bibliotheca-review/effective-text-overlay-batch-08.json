@@ -1,0 +1,352 @@
+{
+  "status": "Approved-direction Batch VIII effective text; not runtime or release-ready",
+  "decisionRefs": [
+    "https://github.com/drpatricklake/romanway/issues/22#issuecomment-7680439238",
+    "editorial-decisions-batch-08.md"
+  ],
+  "precedence": "Apply preferred Batch VIII proposed wording; retain immutable baseline. All line counts retained. Exact proper-name quantities and final glosses/questions pending.",
+  "records": {
+    "rs43": {
+      "id": "rs43",
+      "L": 43,
+      "title": "Cicero Goes into Exile",
+      "baselineLines": [
+        "Cicerō, quod cōnsul coniūrātiōnem Catilīnae dētēxerat, ā Clōdiō in exilium missus est.",
+        "Clōdius lēgem tulerat contrā eōs quī cīvēs sine iūdiciō necāvērunt; domus Cicerōnis ab inimīcīs incēnsa est.",
+        "Cicerō per Ītaliam Brundisium iter fēcit, tristis et sōlus.",
+        "Ad Atticum, amīcum fidēlissimum, scrīpsit: “Quid faciam? Quō eam? Ubi sim?",
+        "Nesciō quid agam; nesciō quōmodo vīvam. Mors mihi optima vidētur.”",
+        "Postquam Cicerō in Graeciam nāvigāvit, Clōdius domum eius dēlēvit et in eōdem locō templum Lībertātis dēdicāvit.",
+        "Sed post sēdecim mēnsēs senātus Cicerōnem revocāvit.",
+        "Ille Rōmam laetissimus rediit; populus eum per viās salūtābat."
+      ],
+      "proposedLines": [
+        "Cicerō cōnsul coniūrātiōnem Catilīnae dētēxerat; nōnnūllōs coniūrātōrēs sine iūdiciō necārī iusserat.",
+        "Clōdius lēgem tulerat contrā eōs quī cīvēs Rōmānōs sine iūdiciō necāverant.",
+        "Cicerō itaque per Ītaliam Brundisium iter fēcit, tristis et sōlus.",
+        "Ad Atticum, amīcum fidēlissimum, scrīpsit: “Quid faciam? Quō eam? Ubi maneam?",
+        "Nesciō quid agam; nesciō quōmodo vīvam. Animus meus miser est.”",
+        "Postquam Cicerō ex Ītaliā discessit, Clōdius domum eius dēlēvit et in eōdem locō templum Lībertātis dēdicāvit.",
+        "Sed sextō decimō mēnse Cicerō in patriam revocātus est.",
+        "Ille Rōmam laetissimus rediit; populus eum per viās salūtābat."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Adapted from Cicero, Epistulae ad Atticum 3 (58 B.C.) and Plutarch, Cicero 31–33",
+      "notes": [
+        "Reconstructed questions explicitly not verbatim Cicero; preserve deliberative versus indirect question distinction. Ferō (tulerat) preview XLVIII. No premature scoring.",
+        "Update all causal, chronology, shrine and final-speech questions."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged, final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    },
+    "rs44": {
+      "id": "rs44",
+      "L": 44,
+      "title": "Caesar Faces a Mutiny",
+      "effectiveTitle": "Panic at Vesontio",
+      "baselineLines": [
+        "Caesar cum exercitū ad Vesontiōnem, oppidum Gallicum, vēnit.",
+        "Ibi mīlitēs dē Germānīs multa ā Gallīs audiērunt: hominēs ingentī corpore et incrēdibilī virtūte erant.",
+        "Tantus timor omnem exercitum occupāvit ut multī flērent et testāmenta scrīberent.",
+        "Caesar centuriōnēs convocāvit et ōrātiōnem habuit: “Cūr dē meā virtūte aut dē vestrā dīligentiā dēspērātis?",
+        "Sī nēmō alius veniet, tamen cum decimā legiōne sōlā ībō; ea legiō mea cohors praetōria erit.”",
+        "Decima legiō Caesarī grātiās ēgit; reliquae legiōnēs, ut timōrem dēpōnerent, tribūnōs ad Caesarem mīsērunt.",
+        "Quārtā vigiliā Caesar castra mōvit, ut Ariovistum, rēgem Germānōrum, ante hiemem vinceret.",
+        "Ita ōrātiō ducis timōrem sustulit."
+      ],
+      "proposedLines": [
+        "Caesar cum exercitū ad Vesontiōnem, oppidum Gallicum, vēnit.",
+        "Ibi mīlitēs dē Germānīs multa ā Gallīs mercātōribusque audiērunt: hominēs ingentī corpore et incrēdibilī virtūte erant.",
+        "Tantus timor omnem exercitum occupāvit ut multī flērent et testāmenta scrīberent.",
+        "Caesar centuriōnēs convocāvit et ōrātiōnem habuit: “Cūr dē vestrā virtūte aut dē meā dīligentiā dēspērātis?",
+        "Sī cēterī manēbunt, tamen cum decimā legiōne sōlā ībō; ea legiō mea cohors praetōria erit.”",
+        "Mīlitēs decimae legiōnis Caesarī grātiās ēgērunt; reliquae legiōnēs tribūnōs ad Caesarem mīsērunt ut dīcerent sē ad bellum parātās esse.",
+        "Caesar castra mōvit ut ad hostēs pervenīret.",
+        "Ita ōrātiō ducis timōrem sustulit."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Adapted from Caesar, de Bello Gallico 1.39–41",
+      "notes": [
+        "Preferred title Panic at Vesontio; same ID. Use simpler approved-direction l.6 with dīcerent. Parātās agrees with reliquae legiōnēs; purpose versus result.",
+        "Update possessive answer, legion response, removed Ariovistus/winter details; conditional preview."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged, final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    },
+    "rs45": {
+      "id": "rs45",
+      "L": 45,
+      "title": "Vercingetorix Surrenders",
+      "baselineLines": [
+        "Post proelium Alesiae, Vercingetorīx, dux Gallōrum, sē Caesarī dēdere cōnstituit.",
+        "Ut Plūtarchus nārrat, optimīs armīs indūtus equum ascendit et circum tribūnal Caesaris equitāvit.",
+        "Deinde dēscendit, arma ad Caesaris pedēs iēcit, et in terrā sēdit.",
+        "Diū tacēbat; nēmō verbum dīxit.",
+        "Caesar eum vincīre et in carcerem dūcī iussit.",
+        "Sex annōs in carcere Rōmānō Vercingetorīx mānsit.",
+        "Tandem Caesar, dum triumphum agit, Vercingetorīgem per urbem dūxit.",
+        "Postquam triumphus fīnītus est, Gallus necātus est; sīc dux Gallōrum periit."
+      ],
+      "proposedLines": [
+        "Post clādem apud Alesiam, Vercingetorīx, dux Gallōrum, sē Caesarī dēdere cōnstituit.",
+        "Ut Plūtarchus nārrat, optimīs armīs indūtus equum ascendit et circum tribūnal Caesaris equitāvit.",
+        "Deinde dēscendit, arma dēposuit et ad pedēs Caesaris sēdit.",
+        "Ibi immōtus mānsit.",
+        "Caesar eum custōdīrī iussit.",
+        "Sex ferē annōs captīvus mānsit.",
+        "Tandem in triumphō Caesaris Rōmae ductus est.",
+        "Posteā Gallus necātus est; sīc dux Gallōrum periit."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Adapted from Caesar, de Bello Gallico 7.89, and Plutarch, Caesar 27",
+      "effectiveSource": "Adapted from Caesar, de Bello Gallico 7.89, Plutarch, Caesar 27, and Cassius Dio 40.41, 43.19",
+      "notes": [
+        "Preferred eight-line version; preserve Plutarch attribution and add Dio. Baseline vincīre active conflicts with intended passive; replaced by custōdīrī.",
+        "No specific prison, universal silence or precise six-year duration item."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged, final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    },
+    "gt45": {
+      "id": "gt45",
+      "L": 45,
+      "title": "Gate: Alesia and the Woman of the Mandubii",
+      "baselineLines": [
+        "Mandubiī sumus, cīvēs Alesiae. Ego, mulier pauper, cum parvō fīliō in oppidō habitābam.",
+        "Cum Caesar oppidum obsidēret, Vercingetorīx nōs ex oppidō expulit nē cibus dēficeret.",
+        "Itaque nōs, mulierēs līberīque, per portās ēiectī sumus.",
+        "Ad mūnītiōnēs Rōmānōrum vēnimus ut cibum acciperēmus.",
+        "Dum nōs ibi stāmus, mīlitēs Rōmānī nōs vidēbant sed in castra nōn admittēbant.",
+        "Caesar custōdēs in vallō posuerat nē quis nōs admitteret.",
+        "Tam multī erāmus ut locus inter castra et oppidum plēnus esset.",
+        "Diū inter duōs exercitūs stetimus, et nēmō nōbīs cibum dedit.",
+        "Fīlius meus, “Māter,” inquit, “domum eāmus!”",
+        "“Domus nostra nōn iam est,” respondī.",
+        "Vidēbam quōmodo fīlius meus pallidus fieret.",
+        "Nesciēbam cūr Vercingetorīx nōs ēiēcisset.",
+        "Posteā audīvī Vercingetorīcem sē Caesarī dēdidisse nē plūrēs perīrent.",
+        "Vercingetorīx ad Caesarem vēnit et arma dēposuit.",
+        "Caesar captīvōs mīlitibus dedit, ūnum cuique."
+      ],
+      "proposedLines": [
+        "Mandubiī sumus, cīvēs Alesiae. Ego, mulier pauper, cum parvō fīliō in oppidō habitābam.",
+        "Cum Caesar oppidum obsidēret, Gallī nōs ex oppidō expulērunt nē cibus dēficeret.",
+        "Itaque nōs, mulierēs līberīque, per portās ēiectī sumus.",
+        "Ad mūnītiōnēs Rōmānōrum vēnimus ut cibum acciperēmus.",
+        "Rōmānōs ōrābāmus: “Accipite nōs ut servōs et cibum date!”",
+        "Caesar custōdēs in vallō posuerat; nōs in castra nōn admittēbāmur.",
+        "Tam multī erāmus ut locus inter castra et oppidum plēnus esset.",
+        "Diū inter duōs exercitūs stetimus, et nēmō nōbīs cibum dedit.",
+        "Fīlius meus, “Māter,” inquit, “domum redīre cupiō!”",
+        "“Domum redīre nōn possumus,” respondī.",
+        "Vidēbam fīlium meum pallēre.",
+        "Nesciēbam quid malī fēcissemus.",
+        "Posteā audīvī Vercingetorīcem sē Caesarī dēdidisse.",
+        "Multōs captīvōs Caesar mīlitibus dedit.",
+        "Quid nōbīs accidet? Nesciō."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15
+      },
+      "source": "Fictional narrator; adapted from Caesar, De Bello Gallico 7.78",
+      "notes": [
+        "Retain preferred glossed circumstantial cum preview, direct plea, fictional narrator and unresolved fate; no premature hortatory/fīō/indirect command grading.",
+        "Question anchors revised for collective decision, plea and refusal, pluperfect subjunctive and uncertainty. Preserve gates/rewards."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged, final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    },
+    "rs46": {
+      "id": "rs46",
+      "L": 46,
+      "title": "Cato Chooses Death",
+      "baselineLines": [
+        "Post pugnam Thapsī, Catō Uticēnsis in urbe Utica manēbat.",
+        "Cum fīliō et amīcīs dīxit: “Caesar vincit. Nōlīte timēre; nōlīte dēspērāre!",
+        "Vōs ad nāvēs īte, sed ego Caesaris clēmentiam nōn petam. Mālō morī quam servus esse.”",
+        "Vesperī cēnāvit cum amīcīs et dē lībertāte disputāvit.",
+        "Deinde in cubiculum iit et librum Platōnis dē animā lēgit.",
+        "Catō Caesaris veniam petere nōluit. Eā nocte mortuus est.",
+        "Caesar, ubi hoc audīvit, “Ō Catō,” inquit, “invideō tibi mortem tuam!”"
+      ],
+      "proposedLines": [
+        "Post pugnam apud Thapsum, Catō Uticēnsis Uticae manēbat.",
+        "Fīliō et amīcīs dīxit: “Caesar vincit. Nōlīte timēre; nōlīte dēspērāre!",
+        "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hic manēre quam fugere.”",
+        "Vesperī cēnāvit cum amīcīs et dē lībertāte disputāvit.",
+        "Deinde in cubiculum iit et librum Platōnis dē animā lēgit.",
+        "Catō Caesaris veniam petere nōluit; posteā sibi mortem conscīvit.",
+        "Caesar, ubi hoc audīvit, ut aiunt, “Ō Catō,” inquit, “invideō tibi mortem tuam; mē enim tibi parcere nōluistī.”"
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      },
+      "source": "Adapted from Plutarch, Cato Minor 66–72",
+      "notes": [
+        "Reconstructed speech; keep mālō practice as choice to remain. Explicit non-graphic death; no endorsement. Gloss invideō/parcō (LI) and deponent mortuus where relevant to earlier baseline only.",
+        "Revise Cato speech and Caesar's reported response; no graphic/procedural questions."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged, final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    },
+    "rs47": {
+      "id": "rs47",
+      "L": 47,
+      "title": "The Ides of March",
+      "baselineLines": [
+        "Spūrinna, haruspex, Caesarem monuit: “Cavē perīculum Īdibus Mārtiīs!”",
+        "Etiam Calpurnia, uxor Caesaris, noctū somnium terribile vīderat; nōlēbat Caesarem domō exīre.",
+        "Caesar tamen in cūriam Pompēiī īre cōnstituit.",
+        "Per viam Spūrinnam vīdit et rīdēns dīxit: “Īdūs Mārtiae vēnērunt!”",
+        "“Vēnērunt,” respondit haruspex, “sed nōndum abiērunt.”",
+        "In cūriā coniūrātī eum circumstetērunt; quīdam, quī rēgem timēbant, pugiōnēs strīnxērunt.",
+        "Caesar tribus et vīgintī vulneribus necātus est.",
+        "Posteā multī dīxērunt: “Prōdigia mortem ducis praedīxērunt.”"
+      ],
+      "proposedLines": [
+        "Spurinna, haruspex, Caesarem monuit: “Cavē perīculum Īdibus Mārtiīs!”",
+        "Etiam Calpurnia, uxor Caesaris, noctū somnium terribile vīderat; nōlēbat Caesarem domō exīre.",
+        "Caesar tamen in cūriam Pompēiī īre cōnstituit.",
+        "Eō diē Spurinnam vīdit et rīdēns dīxit: “Īdūs Mārtiae vēnērunt!”",
+        "“Vēnērunt,” respondit haruspex, “sed nōndum abiērunt.”",
+        "Coniūrātī Caesarem occīdērunt; multī enim putābant eum rēgem esse velle.",
+        "Ita Caesar Īdibus Mārtiīs necātus est.",
+        "Posteā multī crēdidērunt prōdigia mortem ducis praedīxisse."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Adapted from Suetonius, Divus Iulius 81, and Valerius Maximus 8.11.2",
+      "notes": [
+        "Neutral encounter location, indirect statement of political motive and interpretation of omens. Spurinna quantities unresolved, spelling without unverified macron.",
+        "Remove wound count and location questions; retain temporal ablative and reported belief."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged, final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    },
+    "gt47": {
+      "id": "gt47",
+      "L": 47,
+      "title": "Gate: The Ides of March, as Calpurnia Tells It",
+      "baselineLines": [
+        "Calpurnia sum, uxor Caesaris. Nocte ante Īdūs Mārtiās somnium terribile vīdī.",
+        "Caesarem in sinū meō morientem vīdī, et ūnā cum eō domus nostra cecidit.",
+        "Māne Caesarem rogāvī, “Nōlī hodiē exīre, marīte!",
+        "Tot praesāgia fuērunt ut animus meus perterritus sit.”",
+        "Haruspex Spurinna dīxerat perīculum in Īdibus Mārtiīs esse.",
+        "Caesar tamen, “Nōlō timidus vidērī,” inquit.",
+        "“Quid Rōmānī dīcent sī domī manēbō propter somnium mulieris?”",
+        "Ego eum retinēbam. Rogābam, “Maneāmus domī hodiē!”",
+        "Sed Dēcimus Brūtus, amīcus Caesaris, domum vēnit ut eum ad Cūriam dūceret.",
+        "Brūtus eum dēridēbat et dīcēbat sē mīrārī cūr uxōris verbīs crēderet.",
+        "Caesar, cum haec audīvisset, ex domō exiit.",
+        "Ego in domō mānsī et exspectābam dum nūntius venīret.",
+        "Mox servus ad mē cucurrit et, “Caesar in Cūriā occīsus est,” inquit.",
+        "Tum vīdī somnium meum vērum esse.",
+        "Corpus Caesaris ad domum nostram ferunt."
+      ],
+      "proposedLines": [
+        "Calpurnia sum, uxor Caesaris. Nocte ante Īdūs Mārtiās somnium terribile vīdī.",
+        "Fastīgium domūs nostrae cadere et Caesarem in sinū meō morientem vīdī.",
+        "Māne Caesarem rogāvī: “Nōlī hodiē exīre, marīte!",
+        "Tot praesāgia sunt ut magnopere timeam.”",
+        "Haruspex Spurinna dīxerat perīculum Īdibus Mārtiīs esse.",
+        "Caesar tamen, “Nōlō timidus vidērī,” inquit.",
+        "“Quid Rōmānī dīcent sī domī manēbō propter somnium mulieris?”",
+        "Ego eum retinēbam. Rogābam, “Maneāmus domī hodiē!”",
+        "Sed Dēcimus Brūtus, amīcus Caesaris, domum vēnit ut eum ad cūriam dūceret.",
+        "Brūtus Caesarem rogāvit cūr propter somnium meum domī manēre vellet.",
+        "Caesar, postquam haec audīvit, ex domō exiit.",
+        "Ego domī mānsī et exspectābam dum nūntius venīret.",
+        "Mox servus ad mē cucurrit et “Caesar in cūriā occīsus est,” inquit.",
+        "Tum dē somniō meō cōgitābam.",
+        "Corpus Caesaris domum portāvērunt."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15
+      },
+      "source": "Fictional narrator; based on ancient accounts of Calpurnia’s dream",
+      "notes": [
+        "Preserve preferred 15-line draft and fictional perspective. Fastīgium as pediment, morientem deponent preview; postquam rather than cum; dum + subjunctive anticipated event.",
+        "No unglossed deponent or ferō scoring. Preserve Temple of Divus Iulius gate/reward."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged, final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    }
+  }
+}
