@@ -4,7 +4,8 @@
   "notes": [
     "Markdown emphasis and article hyperlink preserved; escaped paste markup normalized. No new substantive edits. Gate I Allecto retained in narrative, not inserted into author's introduction.",
     "Owner states no introductions after scroll 15 edited; do not infer all first 15 present or approved. Seven earlier slots absent from this attachment; recover prior approved text by ID, not ordinal.",
-    "13 December 2026: owner explicitly supplied final prose for ordinals 1–5. Only escaped paste artifact after memorem iram normalized to a space; no substantive or stylistic changes. Earlier eight approved entries preserved; 12 and 15 still unrecovered/unapproved; 16–54 draft file remains separate."
+    "13 December 2026: owner explicitly supplied final prose for ordinals 1–5. Only escaped paste artifact after memorem iram normalized to a space; no substantive or stylistic changes. Earlier eight approved entries preserved; 12 and 15 still unrecovered/unapproved; 16–54 draft file remains separate.",
+    "13 December 2026: owner supplied final prose for rs21 (ordinal 12) and rs25 (ordinal 15), completing first fifteen. Preserve prose verbatim, including Markdown emphasis and apostrophes. Source metadata supplied by editor, not part of author's prose."
   ],
   "records": [
     {
@@ -123,7 +124,11 @@
       "id": "rs21",
       "ordinal": 12,
       "title": "The Poppy Heads at Gabii",
-      "status": "Earlier draft introduction reported; exact prose and explicit approval not recovered"
+      "status": "author-approved assembled",
+      "source": "Livy, Ab Urbe Condita 1.53–54",
+      "paragraphs": [
+        "The Romans attributed to their last king, Tarquinius Superbus, many of the qualities that the Greeks had traditionally associated with tyrants. Among these was a particular ingenuity in the removal of political opponents. Unable to take the neighboring city of Gabii by force of arms, Tarquin resorted to deception, sending his son Sextus to the city under the pretense that the young man had himself become a victim of his father's cruelty. Sextus so successfully ingratiated himself with the inhabitants of Gabii that they eventually entrusted him with considerable authority in the state. Having thus acquired the confidence of the people, Sextus sent a messenger to his father to ascertain what he should do next. Tarquin's instructions, as Livy tells the story, were delivered without the utterance of a single word. The reader may recognize in the conduct of Sextus something of the character of the man whose treatment of Lucretia would eventually cause the downfall of the Roman monarchy."
+      ]
     },
     {
       "id": "rs22",
@@ -149,7 +154,11 @@
       "id": "rs25",
       "ordinal": 15,
       "title": "Cloelia and the Etruscan King",
-      "status": "Earlier draft introduction reported; exact prose and explicit approval not recovered"
+      "status": "author-approved assembled",
+      "source": "Livy, Ab Urbe Condita 2.13",
+      "paragraphs": [
+        "As you have likely observed, the Romans were particularly fond of stories in which an individual, by some extraordinary act of courage, secured the safety or preserved the dignity of the entire community. Although most protagonists in such stories were men, the war with Lars Porsenna furnished the Romans with a particularly celebrated example of feminine *virtūs*. As you have read in Lesson XXV, Cloelia, one of the hostages entrusted to the Etruscan king, led her companions in a daring escape across the Tiber. Of considerable interest in Livy's account is the conduct of Porsenna himself, who, despite having been twice humiliated by Roman men, was sufficiently generous to acknowledge that the courage of a young Roman lady surpassed that of either of them. The story also illustrates the occasionally difficult relationship between two qualities particularly esteemed by the Romans: *virtūs*, courage or excellence, and *fidēs*, good faith."
+      ]
     },
     {
       "id": "rs26",
