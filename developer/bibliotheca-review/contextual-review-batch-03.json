@@ -1,0 +1,1019 @@
+{
+  "status": "Batch III editorial overlay, not final; proposals and assessment drafts keyed to proposedLines; revalidate after owner decisions. All original inventory lines remain unchanged.",
+  "canonicalPageSha": "79de19f3ea9984e92854feaf5e1a998dc94ab1ce",
+  "baselineContextualReviewed": 1031,
+  "legend": "N nominative, G genitive, D dative, A accusative, B ablative, V vocative; s singular p plural; m masculine f feminine n neuter; pres present impf imperfect pf perfect plup pluperfect fut future; A active P passive; PPP perfect passive participle; DO direct object. See contextual-audit-batch-03.csv.",
+  "records": {
+    "rs13": {
+      "id": "rs13",
+      "L": 13,
+      "title": "The Shepherd Faustulus",
+      "baselineLines": [
+        "Faustulus, pāstor rēgis, prope flūmen Tiberim cum ovibus ambulābat.",
+        "Subitō lupam magnam vīdit; illa lupa duōs parvōs puerōs lactābat.",
+        "Hī puerī nōn flēbant, sed laetī erant; lupa eīs nōn nocēbat.",
+        "Faustulus lupam spectābat et stupēbat.",
+        "Tum lupa discessit; Faustulus puerōs ad casam suam portāvit.",
+        "Ibi fēmina eius, Acca Lārentia, puerōs magnā cum dīligentiā servābat.",
+        "Puerī Rōmulus et Remus appellātī sunt.",
+        "Illī puerī ā Faustulō et Lārentiā ēducātī sunt. Validī erant.",
+        "Posteā Rōmulus Rōmam condidit; fāma eius magna est.",
+        "Multī tamen Lārentiam ipsam lupam appellātam esse dīcunt. Ita, ut Līvius nārrat, aliī lupae, aliī mulierī salūtem puerōrum tribuunt."
+      ],
+      "proposedLines": [
+        "Faustulus, pāstor rēgis, prope flūmen Tiberim cum ovibus ambulābat.",
+        "Fortūnā lupam magnam vīdit; illa lupa duōs parvōs puerōs lactābat.",
+        "Hī puerī nōn flēbant, sed laetī erant; lupa eīs nōn nocēbat.",
+        "Faustulus lupam spectābat et stupēbat.",
+        "Tum lupa discessit; Faustulus puerōs ad casam suam portāvit.",
+        "Ibi fēmina eius, Acca Lārentia, puerōs magnā cum dīligentiā servābat.",
+        "Puerī Rōmulus et Remus appellātī sunt.",
+        "Illī puerī ā Faustulō et Lārentiā ēducātī sunt. Validī erant.",
+        "Posteā Rōmulus Rōmam condidit; fāma eius magna est.",
+        "Multī tamen Lārentiam ipsam lupam appellātam esse dīcunt. Ita, ut Līvius nārrat, aliī lupae, aliī mulierī salūtem puerōrum tribuunt."
+      ],
+      "q": [
+        [
+          "read",
+          "Who is Faustulus (line 1)?",
+          "a shepherd near the Tiber",
+          "a king of Alba",
+          "a Roman consul",
+          "a priest of Mars",
+          "Faustulus, pāstor rēgis, prope flūmen Tiberim ... ambulābat."
+        ],
+        [
+          "read",
+          "What does he see (line 2)?",
+          "a she-wolf with two small boys",
+          "a flock of sheep",
+          "an army",
+          "a ship on the river",
+          "Lupam magnam … duōs parvōs puerōs."
+        ],
+        [
+          "grammar",
+          "<u>Illa lupa</u> (line 2) uses the demonstrative",
+          "ille, “that”",
+          "hic, “this”",
+          "is, “he”",
+          "īdem, “the same”",
+          "Illa is the feminine nominative singular of ille."
+        ],
+        [
+          "grammar",
+          "<u>Hī puerī</u> (line 3) means",
+          "these boys",
+          "those boys",
+          "his boys",
+          "the same boys",
+          "Hī is the masculine nominative plural of hic."
+        ],
+        [
+          "read",
+          "How are the boys (line 3)?",
+          "They are happy and not crying.",
+          "They are crying loudly.",
+          "They are ill.",
+          "They are asleep.",
+          "Nōn flēbant, sed laetī erant."
+        ],
+        [
+          "read",
+          "<u>Eīs</u> in line 3 refers to",
+          "the boys",
+          "the wolf",
+          "Faustulus",
+          "the sheep",
+          "Eīs is dative plural of is, referring to Hī puerī; noceō takes a dative. The student identifies the referent, not a later verb construction."
+        ],
+        [
+          "read",
+          "What does Faustulus do after the wolf leaves (line 5)?",
+          "He carries the boys to his house.",
+          "He chases the wolf.",
+          "He leaves the boys.",
+          "He calls the king.",
+          "Puerōs ad casam suam portāvit."
+        ],
+        [
+          "grammar",
+          "<u>Portāvit</u> (line 5) is",
+          "a perfect active: “carried”",
+          "an imperfect: “was carrying”",
+          "a future: “will carry”",
+          "a present: “carries”",
+          "The perfect ending -āvit."
+        ],
+        [
+          "read",
+          "Who takes care of the boys (line 6)?",
+          "Faustulus’ wife, Acca Larentia",
+          "the wolf",
+          "the king",
+          "a priestess",
+          "Fēmina eius, Acca Lārentia ... servābat."
+        ],
+        [
+          "grammar",
+          "<u>Appellātī sunt</u> (line 7) means",
+          "they were named",
+          "they named",
+          "they will be named",
+          "they call",
+          "The perfect passive."
+        ],
+        [
+          "read",
+          "What are the boys’ names (line 7)?",
+          "Romulus and Remus",
+          "Numa and Ancus",
+          "Aeneas and Iulus",
+          "Hector and Paris",
+          "Puerī Rōmulus et Remus."
+        ],
+        [
+          "read",
+          "What two explanations does the final line (10) give for the boys’ survival?",
+          "Some credit the she-wolf, others a woman.",
+          "Both credit Faustulus alone.",
+          "Both say the boys rescued themselves.",
+          "Some credit the king, others the river.",
+          "Aliī lupae, aliī mulierī salūtem puerōrum tribuunt. Read with the introduction and phrase gloss; no indirect statement morphology is required."
+        ]
+      ],
+      "originalAssessmentCount": 12,
+      "edits": [
+        {
+          "line": 2,
+          "from": "Subitō",
+          "to": "Fortūnā",
+          "reason": "XIII core reading uses Fortūnā lupa eōs audīvit; retains accidental discovery; earlier owner-approved preference where appropriate",
+          "status": "approved lexical preference applied"
+        }
+      ],
+      "glossDraftByLine": [
+        [
+          1,
+          "rēgis: of the king; flūmen Tiberim: the river Tiber; ovibus: sheep (ablative plural)."
+        ],
+        [
+          2,
+          "lactābat: was nursing; duo: two (accusative duōs)."
+        ],
+        [
+          3,
+          "nocēbat (+ dative eīs): was harming them."
+        ],
+        [
+          5,
+          "discessit: went away; suam: his own."
+        ],
+        [
+          9,
+          "condidit: founded."
+        ],
+        [
+          10,
+          "Lārentiam ipsam lupam appellātam esse: that Larentia herself was called a lupa (a she-wolf or a woman of ill repute); dīcunt: say; aliī ... aliī: some ... others; lupae ... mulierī: to the she-wolf ... to the woman; salūtem puerōrum: the boys’ safety; tribuunt: attribute."
+        ]
+      ],
+      "status": "Contextual baseline complete; proposed wording, gloss and assessment overlay, not runtime-ready",
+      "notes": [
+        "Preserve last line EXACTLY; indirect statement, intensive pronoun, dative recipients and later vocabulary need phrase-level support rather than premature grading.",
+        "XIII core reading explicitly annotates pāstor and ēducātī sunt; repeats fēmina eius, Lārentia, magnā cum dīligentiā, validī, flēbant, lupa. Verify gloss for exact form vs. merely prior encounter. Lesson V explicitly annotates stupet."
+      ]
+    },
+    "rs15": {
+      "id": "rs15",
+      "L": 15,
+      "title": "Numa and the Nymph Egeria",
+      "baselineLines": [
+        "Post Rōmulī mortem, cīvēs Rōmānī rēgem novum nōn habēbant.",
+        "Numa Pompilius, vir sapiēns et pius, in Sabīnīs habitābat.",
+        "Rōmānī lēgātōs ad Numam mīsērunt: “Tū,” inquiunt, “rēx noster erīs!”",
+        "Numa nōn laetus erat; ille pācem amābat, nōn bellum.",
+        "Tandem tamen Rōmam vēnit et rēx factus est.",
+        "In silvā Numa cum nymphā Ēgeriā multa verba habēbat, ut ferunt; Ēgeria, dea pulchra, eum multa dē deīs docēbat.",
+        "Numa templa aedificāvit et sacerdōtēs creāvit; cīvēs deōs timēbant et amābant.",
+        "Per multōs annōs pāx erat; Iānus clausus erat.",
+        "Numae virtūs et amor pācis Rōmam servāvērunt."
+      ],
+      "proposedLines": [
+        "Post Rōmulī mortem, cīvēs Rōmānī rēgem novum nōn habēbant.",
+        "Numa Pompilius, vir sapiēns et pius, in Sabīnīs habitābat.",
+        "Rōmānī lēgātōs ad Numam mīsērunt: “Tū,” inquiunt, “rēx noster erīs!”",
+        "Numa nōn laetus erat; ille pācem amābat, nōn bellum.",
+        "Tandem tamen Rōmam vēnit et rēx factus est.",
+        "In silvā Numa cum nymphā Ēgeriā multa verba habēbat, ut ferunt; Ēgeria, dea pulchra, eum multa dē deīs docēbat.",
+        "Numa templa aedificāvit et sacerdōtēs creāvit; cīvēs deōs timēbant et amābant.",
+        "Per multōs annōs pāx erat; Iānus clausus erat.",
+        "Numae virtūs et amor pācis Rōmam servāvērunt."
+      ],
+      "q": [
+        [
+          "read",
+          "What problem do the Romans have (line 1)?",
+          "They have no king.",
+          "They have no army.",
+          "They have no food.",
+          "They have no temple.",
+          "Rēgem novum nōn habēbant."
+        ],
+        [
+          "read",
+          "What kind of man is Numa (line 2)?",
+          "wise and dutiful",
+          "cruel and proud",
+          "poor and sick",
+          "young and warlike",
+          "Vir sapiēns et pius."
+        ],
+        [
+          "grammar",
+          "<u>Rōmulī mortem</u> (line 1) means",
+          "Romulus’ death",
+          "Romulus is dead",
+          "the death of Rome",
+          "Romulus kills",
+          "Rōmulī is the genitive: “of Romulus.”"
+        ],
+        [
+          "read",
+          "Whom do the Romans send to Numa (line 3)?",
+          "envoys",
+          "soldiers",
+          "slaves",
+          "priests",
+          "Lēgātōs ad Numam mīsērunt."
+        ],
+        [
+          "grammar",
+          "<u>Rēx noster erīs</u> (line 3) means",
+          "you will be our king",
+          "you are our king",
+          "you were our king",
+          "be our king!",
+          "Erīs is the future of sum."
+        ],
+        [
+          "read",
+          "What does Numa love (line 4)?",
+          "peace",
+          "war",
+          "gold",
+          "hunting",
+          "Ille pācem amābat."
+        ],
+        [
+          "grammar",
+          "<u>Pācem</u> (line 4) is",
+          "an accusative singular, direct object",
+          "a genitive",
+          "a nominative",
+          "an ablative",
+          "Pācem: third-declension accusative singular."
+        ],
+        [
+          "read",
+          "Who teaches Numa about the gods (line 6)?",
+          "the nymph Egeria",
+          "a priest of Jupiter",
+          "Romulus’ ghost",
+          "the Sabines",
+          "Ēgeria … eum multa dē deīs docēbat."
+        ],
+        [
+          "grammar",
+          "<u>Cum nymphā</u> (line 6) is",
+          "an ablative of accompaniment",
+          "an ablative of means",
+          "an accusative of place",
+          "a dative",
+          "Cum + the ablative: with."
+        ],
+        [
+          "read",
+          "What does Numa do for religion (line 7)?",
+          "He builds temples and creates priests.",
+          "He destroys the temples.",
+          "He fights the gods.",
+          "He closes the Forum.",
+          "Templa aedificāvit et sacerdōtēs creāvit."
+        ],
+        [
+          "read",
+          "What does the closed Temple of Janus mean (line 8)?",
+          "a time of peace",
+          "a time of war",
+          "a time of plague",
+          "a time of famine",
+          "Per multōs annōs pāx erat."
+        ],
+        [
+          "grammar",
+          "<u>Amor pācis</u> (line 9) means",
+          "love of peace",
+          "peace loves",
+          "peace is love",
+          "by love and peace",
+          "Pācis is the genitive singular of pāx, dependent on amor. The label objective genitive may be supplied in feedback, not required for the key."
+        ]
+      ],
+      "originalAssessmentCount": 12,
+      "edits": [],
+      "glossDraftByLine": [
+        [
+          1,
+          "mortem: death (accusative)."
+        ],
+        [
+          2,
+          "sapiēns: wise; pius: dutiful, pious; in Sabīnīs: among the Sabines."
+        ],
+        [
+          3,
+          "lēgātōs: envoys; mīsērunt: sent; inquiunt: they say."
+        ],
+        [
+          5,
+          "vēnit: came; rēx factus est: became king."
+        ],
+        [
+          6,
+          "nymphā Ēgeriā: the nymph Egeria; multa verba habēbat: had many conversations; ut ferunt: as they say; eum multa ... docēbat: taught him many things."
+        ],
+        [
+          7,
+          "aedificāvit: built; sacerdōtēs: priests; creāvit: appointed."
+        ],
+        [
+          8,
+          "Iānus clausus erat: the shrine/gates of Janus were closed."
+        ],
+        [
+          9,
+          "amor pācis: love of peace."
+        ]
+      ],
+      "status": "Contextual baseline complete; proposed wording, gloss and assessment overlay, not runtime-ready",
+      "notes": [
+        "Keep multa verba habēbat as explicitly approved. Gloss ut ferunt as a phrase 'as they say' (ferō later). Retain sapiēns, pius; third-declension adjective form is preview only.",
+        "Iānus clausus erat is metonymy (shrine/gates of Janus closed); textbook appendix describes closed gates during peace. Prefer retaining this historically established image; no claim Janus the god literally closed."
+      ]
+    },
+    "rs16": {
+      "id": "rs16",
+      "L": 16,
+      "title": "Numa and the Shield from Heaven",
+      "baselineLines": [
+        "Propter pestilentiam magnam multī cīvēs in Ītaliā morbō necātī sunt.",
+        "Numa deōs ōrābat: “Ō Iuppiter, iuvā Rōmānōs!”",
+        "Subitō ē caelō scūtum parvum, ancīle, cecidit.",
+        "Numa: “Hoc scūtum est mūnus deōrum! Rōmam servābit.”",
+        "Sed Numa timēbat; fūrēs enim scūtum rapere poterant.",
+        "Itaque Mamurius, faber sapiēns, ūndecim scūta similia fēcit.",
+        "Duodecim scūta servābantur; nēmō scūtum vērum ā cēterīs distinguere poterat.",
+        "Post hoc tempus pestilentia cessāvit; sacerdōtēs, Sāliī appellātī, scūta cum carminibus portābant."
+      ],
+      "proposedLines": [
+        "Propter pestilentiam magnam multī cīvēs in Ītaliā morbō necātī sunt.",
+        "Numa deōs ōrābat: “Ō Iuppiter, iuvā Rōmānōs!”",
+        "Subitō ē caelō scūtum parvum, ancīle, cecidit.",
+        "Numa: “Hoc scūtum est mūnus deōrum! Rōmam servābit.”",
+        "Sed Numa timēbat; fūrēs enim scūtum rapere poterant.",
+        "Itaque Mamurius, faber sapiēns, ūndecim scūta similia fēcit.",
+        "Duodecim scūta servābantur; nēmō scūtum vērum ā cēterīs distinguere poterat.",
+        "Post hoc tempus pestilentia cessāvit; sacerdōtēs, Saliī appellātī, scūta cum carminibus portābant."
+      ],
+      "q": [
+        [
+          "read",
+          "What is the problem in line 1?",
+          "a plague",
+          "a war",
+          "a famine",
+          "a flood",
+          "Propter pestilentiam magnam ... morbō necātī sunt."
+        ],
+        [
+          "grammar",
+          "<u>Propter pestilentiam</u> (line 1) expresses",
+          "cause",
+          "purpose",
+          "place",
+          "time",
+          "Propter + the accusative: “because of.”"
+        ],
+        [
+          "grammar",
+          "<u>Morbō</u> (line 1) is",
+          "an ablative of cause: “of disease”",
+          "a nominative",
+          "a genitive",
+          "a dative",
+          "The ablative expresses cause."
+        ],
+        [
+          "read",
+          "To whom does Numa pray (line 2)?",
+          "Jupiter",
+          "Mars",
+          "Janus",
+          "Egeria",
+          "Ō Iuppiter."
+        ],
+        [
+          "grammar",
+          "<u>Iuvā</u> (line 2) is",
+          "an imperative: “Help!”",
+          "a future: “he will help”",
+          "a noun: “help”",
+          "an infinitive: “to help”",
+          "The singular imperative of iuvō."
+        ],
+        [
+          "read",
+          "What falls from the sky (line 3)?",
+          "a small shield",
+          "a stone",
+          "a sword",
+          "a star",
+          "Ē caelō scūtum parvum cecidit."
+        ],
+        [
+          "grammar",
+          "<u>Mūnus</u> (line 4) is",
+          "a neuter noun: “gift”",
+          "a masculine noun",
+          "a verb",
+          "an adjective",
+          "Mūnus, mūneris n., is third declension neuter."
+        ],
+        [
+          "read",
+          "Why does Numa fear (line 5)?",
+          "Thieves might steal the shield.",
+          "Jupiter is angry.",
+          "The plague has returned.",
+          "The shield is cursed.",
+          "Fūrēs enim scūtum rapere poterant."
+        ],
+        [
+          "read",
+          "What does Mamurius do (line 6)?",
+          "He makes eleven copies.",
+          "He sells the shield.",
+          "He breaks the shield.",
+          "He hides the shield underground.",
+          "Ūndecim scūta similia fēcit."
+        ],
+        [
+          "read",
+          "How many shields are there in the end (line 7)?",
+          "twelve",
+          "eleven",
+          "one",
+          "twenty",
+          "Duodecim scūta."
+        ],
+        [
+          "read",
+          "What happens to the plague (line 8)?",
+          "It stops.",
+          "It grows worse.",
+          "It reaches Rome.",
+          "It is forgotten.",
+          "Pestilentia cessāvit."
+        ],
+        [
+          "read",
+          "Who carries the shields with songs (line 8)?",
+          "the Salii, priests of Mars",
+          "the Vestal Virgins",
+          "the consuls",
+          "the Senate",
+          "Sacerdōtēs, Saliī appellātī, scūta cum carminibus portābant."
+        ]
+      ],
+      "originalAssessmentCount": 12,
+      "edits": [
+        {
+          "line": 8,
+          "from": "Sāliī",
+          "to": "Saliī",
+          "reason": "Lewis & Short Sălĭi: first a short; nominative plural ending -ī long.",
+          "status": "quantity correction proposed"
+        }
+      ],
+      "glossDraftByLine": [
+        [
+          1,
+          "pestilentiam: plague; morbō: from disease (ablative of cause)."
+        ],
+        [
+          2,
+          "ōrābat: was praying to."
+        ],
+        [
+          3,
+          "scūtum: shield; ancīle: the sacred shield; cecidit: fell."
+        ],
+        [
+          4,
+          "mūnus: gift (neuter noun)."
+        ],
+        [
+          5,
+          "fūrēs: thieves (XIII textbook gloss); rapere: to steal."
+        ],
+        [
+          6,
+          "faber: craftsman; ūndecim: eleven; similia: alike; fēcit: made."
+        ],
+        [
+          7,
+          "duodecim: twelve; nēmō: no one; cēterīs: the others; distinguere: distinguish."
+        ],
+        [
+          8,
+          "pestilentia cessāvit: the plague ended; Saliī: Salii, priests of Mars; carminibus: songs."
+        ]
+      ],
+      "status": "Contextual baseline complete; proposed wording, gloss and assessment overlay, not runtime-ready",
+      "notes": [
+        "Retain rapere per author. Preserve numbers: eleven replicas, twelve shields altogether. Gloss rapere as steal rather than test third-conjugation -iō early.",
+        "Plutarch Numa 13 says plague ceased immediately, attesting heavenly origin before replicas were made; Ovid Fasti 3 describes Jupiter's promise and descent, Mamurius's workmanship and Salii. Present placement 'Post hoc tempus' after replicas is misleading. Propose move pestilentia cessāvit to line 4 after the speech, removing opening clause of line 8; keep baseline for review pending decision. If approved, q11 line reference changes from 8 to 4."
+      ]
+    },
+    "rs17": {
+      "id": "rs17",
+      "L": 17,
+      "title": "The Sibyl’s Books",
+      "baselineLines": [
+        "Tarquinius Superbus, rēx Rōmānus, in rēgiā sedēbat.",
+        "Subitō anus ad rēgem ambulāvit et novem librōs portābat.",
+        "“Hōs librōs,” inquit, “tibi vendō. In hīs librīs fāta Rōmae sunt.”",
+        "Rēx rīsit: “Pretium nimis magnum est!”",
+        "Anus trēs librōs in ignem iēcit et: “Nunc sex librōs habeō,” inquit; “pretium idem est.”",
+        "Rēx iterum rīsit; anus alterōs trēs librōs combussit.",
+        "“Trēs librī sōlī manent,” inquit anus, “et pretium idem est.”",
+        "Rēx tōtum pretium dedit, sed anus statim discessit et numquam iterum vīsa est.",
+        "Librī in Capitōliō servābantur; Rōmānī, in magnīs perīculīs, librōs ex senātūs cōnsultō adībant."
+      ],
+      "proposedLines": [
+        "Tarquinius Superbus, rēx Rōmānus, in rēgiā sedēbat.",
+        "Subitō anus ad rēgem ambulāvit et novem librōs portābat.",
+        "“Hōs librōs,” inquit, “tibi vendō. In hīs librīs fāta Rōmae sunt.”",
+        "Rēx rīsit: “Pretium magnum est!”",
+        "Anus trēs librōs in ignem iēcit et: “Nunc sex librōs habeō,” inquit; “pretium idem est.”",
+        "Rēx iterum rīsit; anus alterōs trēs librōs combussit.",
+        "“Trēs librī sōlī manent,” inquit anus, “et pretium idem est.”",
+        "Rēx tōtum pretium dedit, sed anus statim discessit et numquam iterum vīsa est.",
+        "Librī in Capitōliō servābantur; Rōmānī, in magnīs perīculīs, librōs ex senātūs cōnsultō adībant."
+      ],
+      "q": [
+        [
+          "read",
+          "Who is sitting in the palace (line 1)?",
+          "King Tarquinius Superbus",
+          "the Sibyl",
+          "an augur",
+          "a Vestal Virgin",
+          "Tarquinius Superbus … sedēbat."
+        ],
+        [
+          "read",
+          "What does the old woman bring (line 2)?",
+          "nine books",
+          "a sword",
+          "a crown",
+          "a child",
+          "Novem librōs portābat."
+        ],
+        [
+          "grammar",
+          "<u>Hōs librōs</u> (line 3) uses the demonstrative",
+          "hic, “this”",
+          "ille, “that”",
+          "īdem, “the same”",
+          "ipse, “himself”",
+          "Hōs is the masculine accusative plural of hic."
+        ],
+        [
+          "read",
+          "What do the books contain (line 3)?",
+          "the destinies of Rome",
+          "recipes",
+          "laws about farming",
+          "songs",
+          "Fāta Rōmae."
+        ],
+        [
+          "read",
+          "Why does the king laugh (line 4)?",
+          "The price is too high.",
+          "The books are old.",
+          "The woman is rude.",
+          "He cannot read.",
+          "Pretium magnum est!"
+        ],
+        [
+          "grammar",
+          "<u>Pretium idem est</u> (line 5) means",
+          "the price is the same",
+          "the price is higher",
+          "the price is lower",
+          "the price is unknown",
+          "Īdem: “the same.”"
+        ],
+        [
+          "read",
+          "What does the old woman do in line 5?",
+          "She burns three of the books.",
+          "She sells three books.",
+          "She gives away three books.",
+          "She hides three books.",
+          "Trēs librōs in ignem iēcit."
+        ],
+        [
+          "read",
+          "How many books remain after line 6?",
+          "three",
+          "six",
+          "nine",
+          "none",
+          "Trēs librī sōlī manent."
+        ],
+        [
+          "grammar",
+          "<u>Alterōs trēs librōs</u> (line 6) is",
+          "an accusative plural phrase: “three more books”",
+          "a nominative plural",
+          "a genitive plural",
+          "an ablative plural",
+          "Alterōs agrees with librōs."
+        ],
+        [
+          "read",
+          "What does the king finally do (line 8)?",
+          "He pays the full price.",
+          "He refuses to buy the books.",
+          "He burns the remaining books.",
+          "He sends the woman to the Senate.",
+          "Rēx tōtum pretium dedit."
+        ],
+        [
+          "read",
+          "When do the Romans consult the books (line 9)?",
+          "In great danger, by decree of the Senate.",
+          "Every day at sunrise.",
+          "Only when a new king is crowned.",
+          "Whenever an ordinary citizen asks.",
+          "In magnīs perīculīs ... ex senātūs cōnsultō adībant."
+        ],
+        [
+          "read",
+          "What happens to the woman (line 8)?",
+          "She leaves and is never seen again.",
+          "She becomes queen.",
+          "She is arrested.",
+          "She stays in Rome.",
+          "Anus statim discessit et numquam iterum vīsa est."
+        ]
+      ],
+      "originalAssessmentCount": 12,
+      "edits": [
+        {
+          "line": 4,
+          "from": "nimis ",
+          "to": "",
+          "reason": "Owner previously accepted omission of unnecessary adverb; large price conveys point.",
+          "status": "approved lexical preference applied"
+        }
+      ],
+      "glossDraftByLine": [
+        [
+          1,
+          "rēgiā: palace."
+        ],
+        [
+          2,
+          "anus: old woman; novem: nine."
+        ],
+        [
+          3,
+          "vendō: I sell; fāta: destinies."
+        ],
+        [
+          4,
+          "pretium: price; rīsit: laughed."
+        ],
+        [
+          5,
+          "trēs: three; ignem: fire; iēcit: threw; sex: six."
+        ],
+        [
+          6,
+          "alterōs: another; combussit: burned."
+        ],
+        [
+          7,
+          "sōlī: alone, only."
+        ],
+        [
+          8,
+          "tōtum: whole; numquam: never; vīsa est: was seen."
+        ],
+        [
+          9,
+          "Capitōliō: Capitol; ex senātūs cōnsultō: by decree of the Senate; adībant: consulted (literally went to)."
+        ]
+      ],
+      "status": "Contextual baseline complete; proposed wording, gloss and assessment overlay, not runtime-ready",
+      "notes": [
+        "Keep anus 'old woman', culturally significant and explicitly requested. Gellius 1.19 supports repeated offer and disappearance, without augur dialogue. Retain ex senātūs cōnsultō as a historical formula, gloss whole phrase. Adībant later eō compound: consult/approach; do not assess its inflection. Distinguish liber, librī (book) from līber (free)."
+      ]
+    },
+    "gt17": {
+      "id": "gt17",
+      "L": 17,
+      "title": "Gate: Alba Longa and the Horatii",
+      "baselineLines": [
+        "Pater sum Horātiōrum. Trēs fīliōs et ūnam fīliam habēbam.",
+        "Rōma et Alba bellum gerēbant; itaque rēx Tullus et Mettius Fufētius, dux Albānus, trēs frātrēs ex utrāque parte vocāvērunt.",
+        "Fīliī meī, trēs Horātiī, prō Rōmā pugnāvērunt; Cūriātiī, trēs quoque frātrēs, prō Albā.",
+        "Fīlia mea ūnum ex Cūriātiīs amābat; sponsa eius erat.",
+        "Postquam pugna incēpit, duo ex fīliīs meīs necātī sunt.",
+        "Tum tertius, Horātius, fūgit. Cūriātiī, quī vulnerātī erant, lentē ambulābant.",
+        "Ubi Horātius eōs sēparātōs vīdit, ūnum post alterum aggressus est et necāvit.",
+        "Ita Magnum erat gaudium Rōmae propter virtūtem fīliī meī.",
+        "Fīlius meus ad urbem ambulāvit cum spoliīs frātrum Cūriātiōrum.",
+        "Ante portam sorōrem vīdit. Ea vestem sponsī in spoliīs vīdit et flēvit.",
+        "Fīlius īrātus est quod soror hostem flēbat; eam gladiō necāvit!",
+        "Cīvēs fīlium meum ad iūdicium vocāvērunt, sed ego prō fīliō verba fēcī, et populus eum līberāvit.",
+        "Duo fīliī meī et fīlia mea necātī sunt; ūnus fīlius servātus est.",
+        "Rōma victrīx est; cūr ego nōn laetus sum?"
+      ],
+      "proposedLines": [
+        "Pater sum Horātiōrum. Trēs fīliōs et ūnam fīliam habēbam.",
+        "Rōma et Alba bellum gerēbant; itaque rēx Tullus et Mettius Fufētius, dux Albānus, trēs frātrēs ex utrāque parte vocāvērunt.",
+        "Fīliī meī, trēs Horātiī, prō Rōmā pugnāvērunt; Cūriātiī, trēs quoque frātrēs, prō Albā.",
+        "Fīlia mea ūnum ex Cūriātiīs amābat; sponsa eius erat.",
+        "Postquam pugna incēpit, duo ex fīliīs meīs necātī sunt.",
+        "Tum tertius, Horātius, fūgit. Cūriātiī vulnerātī erant et lentē ambulābant.",
+        "Ubi Horātius eōs sēparātōs vīdit, ūnum post alterum oppugnāvit et necāvit.",
+        "Ita magnum erat gaudium Rōmae propter virtūtem fīlī meī.",
+        "Fīlius meus ad urbem ambulāvit cum spoliīs frātrum Cūriātiōrum.",
+        "Ante portam sorōrem vīdit. Ea vestem sponsī in spoliīs vīdit et flēvit.",
+        "Fīlius īrātus est quod soror hostem flēbat; eam gladiō necāvit!",
+        "Cīvēs fīlium meum ad iūdicium vocāvērunt, sed ego prō fīliō verba fēcī, et populus eum līberāvit.",
+        "Duo fīliī meī et fīlia mea necātī sunt; ūnus fīlius servātus est.",
+        "Rōma victrīx est; cūr ego nōn laetus sum?"
+      ],
+      "q": [
+        [
+          "read",
+          "Who tells this story (line 1)?",
+          "the father of the Horatii",
+          "King Tullus",
+          "Mettius Fufetius",
+          "a Curiatius",
+          "Pater sum Horātiōrum."
+        ],
+        [
+          "read",
+          "What do the Roman and Alban leaders do (line 2)?",
+          "Call three brothers from each side.",
+          "Choose a new king.",
+          "Invite the Etruscans to rule.",
+          "Order everyone to flee.",
+          "Trēs frātrēs ex utrāque parte vocāvērunt."
+        ],
+        [
+          "grammar",
+          "<u>Postquam pugna incēpit</u> (line 5) means",
+          "After the fight began",
+          "Because the fight began",
+          "Although the fight began",
+          "If the fight begins",
+          "Postquam + the perfect: “after.”"
+        ],
+        [
+          "grammar",
+          "<u>Duo ex fīliīs meīs necātī sunt</u> (line 5) means",
+          "Two of my sons were killed",
+          "Two of my sons killed",
+          "I killed two sons",
+          "Two sons will be killed",
+          "Perfect passive."
+        ],
+        [
+          "read",
+          "How does Horatius win (lines 6 and 7)?",
+          "He flees, and then kills the wounded Curiatii one after another.",
+          "He fights all three at once.",
+          "The Curiatii surrender.",
+          "Alba retreats.",
+          "Fūgit ... ūnum post alterum oppugnāvit et necāvit."
+        ],
+        [
+          "grammar",
+          "<u>Propter virtūtem fīliī meī</u> (line 8) means",
+          "because of my son’s courage",
+          "without my son's courage",
+          "against my son's courage",
+          "before my son's courage",
+          "Propter + the accusative: “because of.”"
+        ],
+        [
+          "grammar",
+          "<u>Fīlius īrātus est quod soror hostem flēbat</u> (line 11) means",
+          "My son was angry because his sister was weeping for an enemy",
+          "My son was angry with his sister’s enemy",
+          "His sister was angry because my son wept",
+          "My son wept because his sister was angry",
+          "Quod: “because.”"
+        ],
+        [
+          "read",
+          "What happens to the sister (lines 10 and 11)?",
+          "Horatius kills her with his sword.",
+          "She is married to Horatius.",
+          "She is sent to Alba.",
+          "She kills Horatius.",
+          "Eam gladiō necāvit!"
+        ],
+        [
+          "read",
+          "How is the surviving son saved (line 12)?",
+          "His father speaks for him, and the people acquit him.",
+          "He flees to Alba.",
+          "The king cancels the trial before it begins.",
+          "The Curiatii testify for him.",
+          "Ego prō fīliō verba fēcī, et populus eum līberāvit."
+        ],
+        [
+          "deriv",
+          "The English word “victory” comes from Latin victōria, from the verb meaning",
+          "conquer",
+          "weave",
+          "see",
+          "carry",
+          "Vincō, vincere, vīcī, victum."
+        ]
+      ],
+      "originalAssessmentCount": 10,
+      "edits": [
+        {
+          "line": 7,
+          "from": "aggressus est",
+          "to": "oppugnāvit",
+          "reason": "Known Lesson XII verb avoids deponent (XLIX); canonical earlier wording also uses oppugnāvit.",
+          "status": "proposed author review"
+        },
+        {
+          "line": 6,
+          "from": "Cūriātiī, quī vulnerātī erant, lentē ambulābant.",
+          "to": "Cūriātiī vulnerātī erant et lentē ambulābant.",
+          "reason": "Avoid relative clause (XXI) before XVII; retain pluperfect passive/result state.",
+          "status": "proposed author review"
+        },
+        {
+          "line": 8,
+          "from": "Ita Magnum",
+          "to": "Ita magnum",
+          "reason": "Mid-sentence capitalization error.",
+          "status": "copyedit"
+        },
+        {
+          "line": 8,
+          "from": "fīliī",
+          "to": "fīlī",
+          "reason": "Contracted genitive consistent with textbook fīlius, fīlī; not nominative plural.",
+          "status": "textbook convention proposed"
+        }
+      ],
+      "glossDraftByLine": [
+        [
+          1,
+          "Horātiōrum: of the Horatii; trēs: three; ūnam: one."
+        ],
+        [
+          2,
+          "bellum gerēbant: were waging war; dux: leader; ex utrāque parte: from each side."
+        ],
+        [
+          3,
+          "quoque: also."
+        ],
+        [
+          4,
+          "sponsa eius: his betrothed."
+        ],
+        [
+          5,
+          "postquam: after; incēpit: began."
+        ],
+        [
+          6,
+          "vulnerātī erant: had been wounded; lentē: slowly."
+        ],
+        [
+          7,
+          "eōs sēparātōs vīdit: saw them separated; ūnum post alterum: one after another."
+        ],
+        [
+          8,
+          "magnum erat gaudium Rōmae: Rome had great joy; propter virtūtem: because of courage."
+        ],
+        [
+          9,
+          "spoliīs: spoils (arms stripped from the dead); frātrum: of the brothers."
+        ],
+        [
+          10,
+          "vestem sponsī: garment of her betrothed; flēvit: wept."
+        ],
+        [
+          11,
+          "īrātus est: was angry; hostem: an enemy."
+        ],
+        [
+          12,
+          "iūdicium: trial; prō fīliō verba fēcī: I spoke on behalf of my son; līberāvit: freed/acquitted."
+        ],
+        [
+          14,
+          "victrīx: victorious."
+        ]
+      ],
+      "status": "Contextual baseline complete; proposed wording, gloss and assessment overlay, not runtime-ready",
+      "notes": [
+        "Preserve father’s first-person perspective, contrast between military victory and family grief, both stones, monument, reward and close threshold.",
+        "Corrected Volume I places Oath in XVII (TOC and lesson heading); earlier PDF XVI label conflicts. Canonical index.html SHA 79de19f3ea9984e92854feaf5e1a998dc94ab1ce line 10694 inserts gate tab directly into Lesson XVII; no core completion check within gateBody or tab injection. Bibliotheca unlocked(r) at 12794 uses lessonComplete(r.L) in sequence mode; lessonComplete at 12782 excludes ladder parts if present but can still count gate. Verify actual UI routing, required reading completion, sequence, instructor-assigned access and no same-lesson deadlock in both editions. Approved intro wording avoids lesson-number discrepancy; proposed requirement core Oath completion before Gate in sequential mode, but preserve teacher/free-access overrides. Do not silently change policy.",
+        "Core textbook XVII Oath repeats Horātiī, Cūriātiī, Tullus, Mettius, duo, trēs, vulnerantur, necāvit and gaudium. Names not automatically lexical glosses; use targeted help for unfamiliar case forms. Livy 1.26 father defends son and people acquit; revised line 12 restores public role."
+      ]
+    }
+  },
+  "priorTextbookEvidence": [
+    {
+      "file": "Latin-Volume-I-Corrected.docx",
+      "lines": "6258–6261, 6292–6295",
+      "note": "XIII Romulus and Remus: exact vocabulary recurrence, annotations pāstor and ēducātī sunt; fūrēs gloss. Full proof of all prior forms still pending."
+    },
+    {
+      "file": "Latin-Volume-I-Corrected.docx",
+      "lines": "245, 7562, 7693–7714",
+      "note": "Oath is Lesson XVII, core narrative uses related vocabulary and names. Earlier PDF discrepancy not resolved across versions."
+    },
+    {
+      "file": "Latin-Volume-I-Corrected.docx",
+      "lines": "7453–7454, 10712–10714",
+      "note": "Numa cultural background and temple of Janus, gates closed in peace."
+    }
+  ],
+  "sourceChecks": [
+    {
+      "source": "Livy 1.4, 1.18–21, 1.24–26",
+      "url": "https://classicsincontext.org/read/livy-1/",
+      "note": "Faustulus and Larentia; Numa's religious institutions; father defends son."
+    },
+    {
+      "source": "Livy 1.26",
+      "url": "https://www.ancienttexts.org/library/latinlibrary/livy/liv.1.html",
+      "note": "People absolve Horatius; father argues daughter justly killed. Narrative compresses trial procedure."
+    },
+    {
+      "source": "Plutarch Numa 13",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Numa%2A.html",
+      "note": "Immediate cessation of plague; eleven replicas."
+    },
+    {
+      "source": "Ovid Fasti 3",
+      "url": "https://ftp.theoi.com/Text/OvidFasti3.html",
+      "note": "Ancile and Mamurius; alternative emphasis."
+    },
+    {
+      "source": "Gellius 1.19",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Gellius/1%2A.html",
+      "note": "Nine, six, three, same price; no augur consultation."
+    },
+    {
+      "source": "Lewis & Short Salii",
+      "url": "https://cld.bbaw.de/lemma/lat/Salii",
+      "note": "Short a; change Sāliī to Saliī."
+    },
+    {
+      "source": "Lewis & Short Egeria",
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n15309/",
+      "note": "Ēgeria first vowel long."
+    }
+  ],
+  "limitations": [
+    "Glosses are line-level draft suggestions, not complete token-keyed runtime maps or final pruning.",
+    "Compare final NLESETS after audited override layer; base canonical assessment arrays extracted here, not executed. No browser test. Some previously overridden questions refreshed by proposed text; reconcile preconditions.",
+    "No approved Gate I reception change inferred from user's introduction attachment.",
+    "Proper-name and quantity proof not exhaustive; use source-based checks."
+  ]
+}
