@@ -9,7 +9,7 @@
         "fēmina"
       ],
       "priorEncounterProof": "Lesson III formal vocabulary fēmina = woman, wife; V reading lines 14–19 Venus says erō tua fēmina; amō tē, rīdet, Graecī, fīlius etc. explicitly glossed. No lexical gloss for fēmina. Keep name/case help only as required.",
-      "glossReview": "Remove fēmina from gloss and reword line 2 note; no automatic gloss based solely on later formal lesson for tē, rīdeō, Graecus or magnus; determine need by contextual morphology.",
+      "glossReview": "Remove fēmina from gloss and reword line 2 note; no automatic gloss based solely on later formal lesson for tē, rīdeō, Graecus or magnus; determine need by contextual morphology. Specifically V's annotated Graecī, tē, rīdet and magnae constitute documented prior encounters. Keep grammatical support for forms such as vocatives or unintroduced declensions as necessary.",
       "effectiveLines": [
         "Graecī Trōiam dēlēre parant. Hector, fīlius Priamī, ad portās urbis properat.",
         "Ibi Andromacha, fēmina Hectoris, cum fīliō stat. Lacrimat et marītum vocat:",
@@ -52,6 +52,12 @@
           "line": 7,
           "from": "ruunt",
           "to": "properant"
+        },
+        {
+          "line": 8,
+          "from": "Māgnā",
+          "to": "Magnā",
+          "reason": "Matches textbook magnus convention; V reading gloss magnae and IX magnam attest unmarked first a."
         }
       ],
       "approvedGloss": {
@@ -69,9 +75,10 @@
         "Ulixēs multōs diēs labōrat; tandem dormit. Nautae saccum spectant:",
         "“Ulixēs aurum argentumque habet; nōbīs autem pecūnia nōn est!”",
         "Saccus ā nautīs aperītur; statim ē saccō properant ventī.",
-        "Māgnā tempestāte Graecī ad īnsulam Aeolī reportantur.",
+        "Magnā tempestāte Graecī ad īnsulam Aeolī reportantur.",
         "Patria iam prope erat; nunc nōn prope est."
-      ]
+      ],
+      "glossReview": "Remove stale quantity and ruunt in line 7/8 notes; do not gloss properant or magnā. Keep tempestāte for VIII; its annotated textbook occurrence is IX, after VIII unlock."
     }
   },
   "records": {
@@ -251,12 +258,6 @@
           "his own",
           ""
         ],
-        "inquit": [
-          "inquam (defective)",
-          "",
-          "says; previously annotated IX",
-          ""
-        ],
         "cūr": [
           "cūr (adv.)",
           "",
@@ -347,7 +348,7 @@
         ],
         [
           4,
-          "inquit: says (IX core reading); cūr: why."
+          "cūr: why."
         ],
         [
           5,
@@ -1032,7 +1033,10 @@
           "Trōiānōs in rēgiā magnā salūtat."
         ],
         "note": "Latinus receives the Trojan embassy in Aeneid 7.148–285, not Aeneas in person. Keep exact approved introduction, other-side stone, Aeneas reflection, rewards and unlock unaffected."
-      }
+      },
+      "pruningEvidence": [
+        "IX core reading uses Iūnō, Troiānīs and deus and explicitly teaches Aenēās/Aenēae/Aenēān/Aenēā; no automatic name-form gloss for these. Inquit explicitly glossed IX; rēx, vir, rēgis and unfamiliar plural arma remain provisional pending exact prior checks."
+      ]
     }
   },
   "sourceChecks": [
