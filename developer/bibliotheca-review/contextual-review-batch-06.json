@@ -53,7 +53,7 @@
       ],
       "proposedLines": [
         "Dārēus, rēx Persārum, ab Alexandrō victus, per Āsiam fugiēbat.",
-        "Bēssus, satrapa suus, eum vīnxit et in plaustrō trahēbat.",
+        "Bēssus, satrapa rēgis, eum vīnxit et in plaustrō trahēbat.",
         "Alexander Dārēum sequēbātur; mīlitēs Alexandrī ad plaustrum vēnērunt.",
         "Mīlitēs Macedonēs in plaustrō rēgem invēnērunt; multa vulnera habēbat.",
         "Dārēus aquam petiit; Polystratus, mīles, aquam frīgidam eī dedit.",
@@ -180,7 +180,7 @@
         ],
         [
           2,
-          "Bēssus: Bessus; satrapa, -ae m. provincial governor; suus: his (Darius's, intended referent here); vīnxit from vinciō, vincīre, vīnxī, vīnctum: bound; plaustrum, -ī n. wagon."
+          "Bēssus: Bessus; satrapa, -ae m. provincial governor; rēgis: of the king; vīnxit from vinciō, vincīre, vīnxī, vīnctum: bound; plaustrum, -ī n. wagon."
         ],
         [
           3,
@@ -212,7 +212,8 @@
         ]
       ],
       "editorialNotes": [
-        "Plutarch Alexander 43 explicitly has Darius thank Alexander for kindness to mother, wife and children; choose uxōrem rather than potentially ambiguous fēminam. Preserve owner-approved vestem suam super corpus rēgis posuit exactly. Clarify arrival order: advance soldiers reach him before Alexander. Restore vīnxit and Āsiam. Keep deponent sequēbātur and mortuus est as glossed earlier preview; do not test unintroduced morphology. Burial wording is a simplified synthesis, not a direct quote. Curtius citation retained but his full Latin not checked in this pass."
+        "Plutarch Alexander 43 explicitly has Darius thank Alexander for kindness to mother, wife and children; choose uxōrem rather than potentially ambiguous fēminam. Preserve owner-approved vestem suam super corpus rēgis posuit exactly. Clarify arrival order: advance soldiers reach him before Alexander. Restore vīnxit and Āsiam. Keep deponent sequēbātur and mortuus est as glossed earlier preview; do not test unintroduced morphology. Burial wording is a simplified synthesis, not a direct quote. Curtius citation retained but his full Latin not checked in this pass.",
+        "Replace satrapa suus with satrapa rēgis: the possessive would ordinarily refer back to Bessus, the local subject, rather than Darius. Keep approved vestem suam exactly."
       ]
     },
     "rs32": {
@@ -627,7 +628,7 @@
         ],
         [
           "grammar",
-          "<u>Anulōs aureōs</u> (line 5) means",
+          "<u>Ānulōs aureōs</u> (line 5) means",
           "golden rings",
           "gold coins",
           "golden helmets",
@@ -1154,11 +1155,11 @@
         ],
         [
           "grammar",
-          "<u>Fāmēs erat gravior quam gladius</u> (line 3) means",
-          "Hunger was heavier than the sword",
-          "Hunger was as heavy as the sword",
-          "Hunger was the heaviest of swords",
-          "The sword was heavier than hunger",
+          "<u>Famēs erat gravior quam gladius</u> (line 3) means",
+          "Hunger was more grievous than the sword.",
+          "Hunger was as grievous as the sword.",
+          "Hunger was the heaviest of swords.",
+          "The sword was more grievous than hunger.",
           "Answer supported by the passage in context. Latin: Famēs erat gravior quam gladius"
         ],
         [
