@@ -74,6 +74,44 @@ function audit(read){
  return {csv:out.join("\n")+"\n",summary:{positions:seen.size,formalStatus:stats,annotationEvidencePositions:annotated,explicitPreviewFlagPositions:preview,normalizedAliasOccurrences:aliases,distinctExceptionLemmas:Object.keys(exceptions).length,perReading:per,exceptions:Object.entries(exceptions).map(([lemma,x])=>({lemma,...x})).sort((a,b)=>b.count-a.count||a.lemma.localeCompare(b.lemma))}};
 }
 const read=n=>readFileSync(new URL(n,import.meta.url),'utf8');
-const result=audit(read);
+function reviewAudit(result){
+ const parseCSV=l=>[...l.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map(m=>m[1].replace(/""/g,'"'));
+ const q=s=>'"'+String(s??"").replace(/"/g,'""')+'"';
+ const lines=result.csv.trimEnd().split("\n"),header=lines.shift(),rows=lines.map(parseCSV);
+ const formalStatus={},perReading={},exceptions={};let explicitPreviewFlagPositions=0,annotationEvidencePositions=0,corrections=0,subjectFalsePositives=0;
+ const fold=s=>s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
+ const manualQuis=new Set(["rs21:5","rs22:4","rs22:6","gt24:3","gt24:13"]);
+ for(const f of rows){
+ const [id,Ls,line,pos,surface,parse,lemma]=f,L=+Ls,p=parse.slice(parse.indexOf(":")+1).toLowerCase(),k=fold(lemma);
+ if(f.length!==16)throw Error("Invalid row");
+ const prev=f.slice(7,16).join("\u0000");
+ const assign=(n,note)=>{f[7]=n<=L?"assigned by unlock lesson":"assigned later";f[8]=String(n);f[11]=note;};
+ if(k==="in"&&f[10].includes("Volume I:525"))assign(5,"Workbook lists I and V without allocating the senses; conservatively use V for this cross-reference; formal place/motion V.");
+ if(k==="graecus"&&f[7]==="sense/lesson review")assign(11,"Substantival Greek explicitly listed XI; adjective VII; earlier exact annotated Greek in V, and adjective-as-noun grammar VII.");
+ if(k==="amicus"&&f[7]==="sense/lesson review")assign(6,"Contextually reviewed noun 'friend' (VI), not adjective 'friendly' (XX).");
+ if(k==="quis"&&f[7]==="sense/lesson review"&&manualQuis.has(`${id}:${line}`))assign(22,"Contextually verified direct interrogative; indefinite sense XLI distinct.");
+ if(k==="ut"&&f[7]==="sense/lesson review")assign(56,"Contextually verified indicative 'as' in attributed/reported narrative; workbook's indicative as/like LVI.");
+ if(k==="adeo"&&id==="rs17"&&line==="9"&&surface==="adībant")assign(40,"Verb adīre 'go to/consult', XL; not degree adverb XLIV.");
+ if(k==="ubi"&&f[7]==="sense/lesson review"){
+  if(/temporal/.test(p))assign(14,"Temporal conjunction 'when', XIV.");
+  else if(/interrog|relative/.test(p))assign(1,"Locative adverb 'where' assigned I; interrogative/relative use revisited XXII.");
+ }
+ if(k==="quo"&&f[7]==="sense/lesson review")assign(22,"Same directional adverb gloss in XXII and XL; earlier assignment XXII.");
+ let flags=f[14]?f[14].split(" | "):[];
+ const trueSubj=/(?:\bsubj(?:unctive)?\b|subjunctive|\b(?:pres|impf|perf|plup|fut)\.?subj\b)/.test(p);
+ if(!trueSubj&&flags.includes("subjunctive (L43)")){flags=flags.filter(x=>x!=="subjunctive (L43)"&&x!=="perfect/pluperfect subjunctive (L45)");subjectFalsePositives++;}
+ if(trueSubj&&!/\b(?:plup|perf|pluperfect|perfect)\b/.test(p))flags=flags.filter(x=>x!=="perfect/pluperfect subjunctive (L45)");
+ if(k==="quis"&&manualQuis.has(`${id}:${line}`)&&L<22&&!flags.includes("interrogative pronoun/adjective (L22)"))flags.push("interrogative pronoun/adjective (L22)");
+ f[14]=flags.join(" | ");
+ const ev=!!f[13];
+ f[15]=flags.length?"construction/preview review; do not auto-grade":f[7]==="assigned by unlock lesson"?"lexically assigned; verify sense and form before pruning":ev?"prior encounter candidate; verify contextual transfer":"lexical/annotation review; retain support pending verification";
+ if(prev!==f.slice(7,16).join("\u0000"))corrections++;
+ formalStatus[f[7]]=(formalStatus[f[7]]??0)+1;perReading[id]??={};perReading[id][f[7]]=(perReading[id][f[7]]??0)+1;
+ if(f[7]!=="assigned by unlock lesson"){exceptions[lemma]??={count:0,statuses:{},earliestUnlock:L};const x=exceptions[lemma];x.count++;x.statuses[f[7]]=(x.statuses[f[7]]??0)+1;x.earliestUnlock=Math.min(x.earliestUnlock,L);}
+ if(flags.length)explicitPreviewFlagPositions++;if(ev)annotationEvidencePositions++;
+ }
+ return {csv:[header,...rows.map(f=>f.map(q).join(","))].join("\n")+"\n",summary:{...result.summary,formalStatus,annotationEvidencePositions,explicitPreviewFlagPositions,distinctExceptionLemmas:Object.keys(exceptions).length,perReading,exceptions:Object.entries(exceptions).map(([lemma,x])=>({lemma,...x})).sort((a,b)=>b.count-a.count||a.lemma.localeCompare(b.lemma)),reviewCorrections:corrections,subjectFalsePositivesRemoved:subjectFalsePositives}};
+}
+const result=reviewAudit(audit(read));
 if(process.argv.includes('--write')){writeFileSync(new URL('phase-d-token-vocabulary-audit.csv',import.meta.url),result.csv);writeFileSync(new URL('phase-d-vocabulary-summary.json',import.meta.url),JSON.stringify(result.summary,null,2)+'\n');}else if(read('phase-d-token-vocabulary-audit.csv')!==result.csv)throw Error('Audit map differs');
 console.log(JSON.stringify({positions:result.summary.positions,formalStatus:result.summary.formalStatus},null,2));
