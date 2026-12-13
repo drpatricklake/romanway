@@ -181,7 +181,8 @@
       "status": "Contextual baseline complete; proposed wording, gloss and assessment overlay, not runtime-ready",
       "notes": [
         "Preserve last line EXACTLY; indirect statement, intensive pronoun, dative recipients and later vocabulary need phrase-level support rather than premature grading.",
-        "XIII core reading explicitly annotates pāstor and ēducātī sunt; repeats fēmina eius, Lārentia, magnā cum dīligentiā, validī, flēbant, lupa. Verify gloss for exact form vs. merely prior encounter. Lesson V explicitly annotates stupet."
+        "XIII core reading explicitly annotates pāstor and ēducātī sunt; repeats fēmina eius, Lārentia, magnā cum dīligentiā, validī, flēbant, lupa. Verify gloss for exact form vs. merely prior encounter. Lesson V explicitly annotates stupet.",
+        "Lesson XIII reading has Fēmina eius and fūrēs; no new gloss for fēmina, magnā cum dīligentiā, validī if contextual familiarity confirmed. Use Fortūnā rather than Subitō, as previously approved. No change to approved final sentence."
       ]
     },
     "rs15": {
@@ -544,7 +545,13 @@
       "notes": [
         "Retain rapere per author. Preserve numbers: eleven replicas, twelve shields altogether. Gloss rapere as steal rather than test third-conjugation -iō early.",
         "Plutarch Numa 13 says plague ceased immediately, attesting heavenly origin before replicas were made; Ovid Fasti 3 describes Jupiter's promise and descent, Mamurius's workmanship and Salii. Present placement 'Post hoc tempus' after replicas is misleading. Propose move pestilentia cessāvit to line 4 after the speech, removing opening clause of line 8; keep baseline for review pending decision. If approved, q11 line reference changes from 8 to 4."
-      ]
+      ],
+      "pendingSourceFidelityEdit": {
+        "line4": "Numa: “Hoc scūtum est mūnus deōrum! Rōmam servābit.” Pestilentia statim cessāvit.",
+        "line8": "Sacerdōtēs, Saliī appellātī, scūta cum carminibus portābant.",
+        "q11Line": 4,
+        "note": "Plutarch Numa 13, immediate cessation after shield's descent, not after copies. Author approval required; move gloss for plague ending as well."
+      }
     },
     "rs17": {
       "id": "rs17",
@@ -766,7 +773,7 @@
         "Ita magnum erat gaudium Rōmae propter virtūtem fīlī meī.",
         "Fīlius meus ad urbem ambulāvit cum spoliīs frātrum Cūriātiōrum.",
         "Ante portam sorōrem vīdit. Ea vestem sponsī in spoliīs vīdit et flēvit.",
-        "Fīlius īrātus est quod soror hostem flēbat; eam gladiō necāvit!",
+        "Fīlius īrātus erat quod soror hostem flēbat; eam gladiō necāvit!",
         "Cīvēs fīlium meum ad iūdicium vocāvērunt, sed ego prō fīliō verba fēcī, et populus eum līberāvit.",
         "Duo fīliī meī et fīlia mea necātī sunt; ūnus fīlius servātus est.",
         "Rōma victrīx est; cūr ego nōn laetus sum?"
@@ -819,7 +826,7 @@
         ],
         [
           "grammar",
-          "<u>Propter virtūtem fīliī meī</u> (line 8) means",
+          "<u>Propter virtūtem fīlī meī</u> (line 8) means",
           "because of my son’s courage",
           "without my son's courage",
           "against my son's courage",
@@ -828,7 +835,7 @@
         ],
         [
           "grammar",
-          "<u>Fīlius īrātus est quod soror hostem flēbat</u> (line 11) means",
+          "<u>Fīlius īrātus erat quod soror hostem flēbat</u> (line 11) means",
           "My son was angry because his sister was weeping for an enemy",
           "My son was angry with his sister’s enemy",
           "His sister was angry because my son wept",
@@ -845,6 +852,15 @@
           "Eam gladiō necāvit!"
         ],
         [
+          "hist",
+          "Alba Longa was said to have been founded by",
+          "Ascanius, the son of Aeneas",
+          "Romulus",
+          "Tullus",
+          "Mettius Fufetius",
+          "Livy 1.3; the author-approved introduction states this."
+        ],
+        [
           "read",
           "How is the surviving son saved (line 12)?",
           "His father speaks for him, and the people acquit him.",
@@ -852,15 +868,6 @@
           "The king cancels the trial before it begins.",
           "The Curiatii testify for him.",
           "Ego prō fīliō verba fēcī, et populus eum līberāvit."
-        ],
-        [
-          "deriv",
-          "The English word “victory” comes from Latin victōria, from the verb meaning",
-          "conquer",
-          "weave",
-          "see",
-          "carry",
-          "Vincō, vincere, vīcī, victum."
         ]
       ],
       "originalAssessmentCount": 10,
@@ -892,6 +899,13 @@
           "to": "fīlī",
           "reason": "Contracted genitive consistent with textbook fīlius, fīlī; not nominative plural.",
           "status": "textbook convention proposed"
+        },
+        {
+          "line": 11,
+          "from": "īrātus est",
+          "to": "īrātus erat",
+          "reason": "Predicate adjective with imperfect sum fits the past narrative and explicit English key; avoids treating present est as a past-tense verb.",
+          "status": "proposed author review"
         }
       ],
       "glossDraftByLine": [
@@ -937,7 +951,7 @@
         ],
         [
           11,
-          "īrātus est: was angry; hostem: an enemy."
+          "īrātus erat: was angry; hostem: an enemy."
         ],
         [
           12,
@@ -952,7 +966,8 @@
       "notes": [
         "Preserve father’s first-person perspective, contrast between military victory and family grief, both stones, monument, reward and close threshold.",
         "Corrected Volume I places Oath in XVII (TOC and lesson heading); earlier PDF XVI label conflicts. Canonical index.html SHA 79de19f3ea9984e92854feaf5e1a998dc94ab1ce line 10694 inserts gate tab directly into Lesson XVII; no core completion check within gateBody or tab injection. Bibliotheca unlocked(r) at 12794 uses lessonComplete(r.L) in sequence mode; lessonComplete at 12782 excludes ladder parts if present but can still count gate. Verify actual UI routing, required reading completion, sequence, instructor-assigned access and no same-lesson deadlock in both editions. Approved intro wording avoids lesson-number discrepancy; proposed requirement core Oath completion before Gate in sequential mode, but preserve teacher/free-access overrides. Do not silently change policy.",
-        "Core textbook XVII Oath repeats Horātiī, Cūriātiī, Tullus, Mettius, duo, trēs, vulnerantur, necāvit and gaudium. Names not automatically lexical glosses; use targeted help for unfamiliar case forms. Livy 1.26 father defends son and people acquit; revised line 12 restores public role."
+        "Core textbook XVII Oath repeats Horātiī, Cūriātiī, Tullus, Mettius, duo, trēs, vulnerantur, necāvit and gaudium. Names not automatically lexical glosses; use targeted help for unfamiliar case forms. Livy 1.26 father defends son and people acquit; revised line 12 restores public role.",
+        "Retain original history question on Alba Longa, replace unrelated victory etymology item with trial comprehension (q10). This is a proposed pedagogical change, not an approved key."
       ]
     }
   },
