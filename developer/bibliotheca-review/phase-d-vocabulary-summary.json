@@ -1,0 +1,6800 @@
+{
+  "positions": 5147,
+  "formalStatus": {
+    "sense/lesson review": 49,
+    "no numbered headword match": 1131,
+    "assigned by unlock lesson": 3430,
+    "assigned later": 511,
+    "undated workbook note only": 26
+  },
+  "annotationEvidencePositions": 593,
+  "explicitPreviewFlagPositions": 214,
+  "normalizedAliasOccurrences": 55,
+  "distinctExceptionLemmas": 809,
+  "perReading": {
+    "rs7": {
+      "sense/lesson review": 1,
+      "no numbered headword match": 23,
+      "assigned by unlock lesson": 40,
+      "assigned later": 25
+    },
+    "rs8": {
+      "no numbered headword match": 27,
+      "assigned later": 28,
+      "assigned by unlock lesson": 24,
+      "sense/lesson review": 1,
+      "undated workbook note only": 1
+    },
+    "rs6": {
+      "no numbered headword match": 17,
+      "assigned later": 18,
+      "assigned by unlock lesson": 47,
+      "sense/lesson review": 3
+    },
+    "rs9": {
+      "no numbered headword match": 22,
+      "assigned by unlock lesson": 41,
+      "assigned later": 16
+    },
+    "rs10": {
+      "no numbered headword match": 22,
+      "assigned by unlock lesson": 31,
+      "assigned later": 27,
+      "sense/lesson review": 3
+    },
+    "gt10": {
+      "no numbered headword match": 29,
+      "assigned by unlock lesson": 65,
+      "assigned later": 13
+    },
+    "rs13": {
+      "no numbered headword match": 28,
+      "assigned later": 17,
+      "assigned by unlock lesson": 51,
+      "sense/lesson review": 1
+    },
+    "rs15": {
+      "assigned by unlock lesson": 61,
+      "no numbered headword match": 15,
+      "assigned later": 12,
+      "undated workbook note only": 1,
+      "sense/lesson review": 1
+    },
+    "rs16": {
+      "assigned by unlock lesson": 30,
+      "no numbered headword match": 21,
+      "assigned later": 17
+    },
+    "rs17": {
+      "no numbered headword match": 15,
+      "assigned later": 21,
+      "assigned by unlock lesson": 54,
+      "sense/lesson review": 1
+    },
+    "gt17": {
+      "assigned by unlock lesson": 103,
+      "no numbered headword match": 23,
+      "assigned later": 29,
+      "sense/lesson review": 1
+    },
+    "rs21": {
+      "no numbered headword match": 19,
+      "assigned later": 34,
+      "assigned by unlock lesson": 56,
+      "sense/lesson review": 1
+    },
+    "rs22": {
+      "assigned by unlock lesson": 50,
+      "no numbered headword match": 24,
+      "assigned later": 20,
+      "sense/lesson review": 2,
+      "undated workbook note only": 1
+    },
+    "gt24": {
+      "assigned by unlock lesson": 78,
+      "no numbered headword match": 19,
+      "assigned later": 9,
+      "sense/lesson review": 2
+    },
+    "rs25": {
+      "assigned by unlock lesson": 71,
+      "no numbered headword match": 24,
+      "assigned later": 21,
+      "undated workbook note only": 6
+    },
+    "rs26": {
+      "assigned later": 23,
+      "assigned by unlock lesson": 53,
+      "no numbered headword match": 30
+    },
+    "rs29": {
+      "assigned by unlock lesson": 50,
+      "no numbered headword match": 22,
+      "assigned later": 9,
+      "undated workbook note only": 1,
+      "sense/lesson review": 1
+    },
+    "rs28": {
+      "assigned by unlock lesson": 56,
+      "no numbered headword match": 12,
+      "assigned later": 9
+    },
+    "rs-manlius": {
+      "assigned by unlock lesson": 102,
+      "no numbered headword match": 41,
+      "assigned later": 27
+    },
+    "rs30": {
+      "no numbered headword match": 18,
+      "assigned by unlock lesson": 70,
+      "sense/lesson review": 2,
+      "undated workbook note only": 1,
+      "assigned later": 5
+    },
+    "gt30": {
+      "assigned later": 13,
+      "assigned by unlock lesson": 96,
+      "no numbered headword match": 19,
+      "sense/lesson review": 2
+    },
+    "rs31": {
+      "no numbered headword match": 25,
+      "assigned by unlock lesson": 68,
+      "assigned later": 7,
+      "sense/lesson review": 1
+    },
+    "rs32": {
+      "no numbered headword match": 12,
+      "assigned by unlock lesson": 42,
+      "assigned later": 11
+    },
+    "rs33": {
+      "no numbered headword match": 18,
+      "assigned by unlock lesson": 61,
+      "assigned later": 4,
+      "undated workbook note only": 1
+    },
+    "rs34": {
+      "assigned by unlock lesson": 60,
+      "no numbered headword match": 22,
+      "assigned later": 8
+    },
+    "rs35": {
+      "no numbered headword match": 11,
+      "assigned by unlock lesson": 52,
+      "assigned later": 6
+    },
+    "rs36": {
+      "no numbered headword match": 19,
+      "assigned by unlock lesson": 49,
+      "assigned later": 5
+    },
+    "gt36": {
+      "assigned by unlock lesson": 96,
+      "no numbered headword match": 19,
+      "assigned later": 7,
+      "sense/lesson review": 2
+    },
+    "rs37": {
+      "assigned by unlock lesson": 59,
+      "no numbered headword match": 15,
+      "assigned later": 5
+    },
+    "rs38": {
+      "no numbered headword match": 32,
+      "assigned by unlock lesson": 36,
+      "assigned later": 5,
+      "undated workbook note only": 1
+    },
+    "rs39": {
+      "no numbered headword match": 13,
+      "assigned by unlock lesson": 67,
+      "assigned later": 5,
+      "undated workbook note only": 1
+    },
+    "rs40": {
+      "no numbered headword match": 20,
+      "assigned by unlock lesson": 49,
+      "assigned later": 8,
+      "sense/lesson review": 1
+    },
+    "rs41": {
+      "no numbered headword match": 17,
+      "assigned by unlock lesson": 58
+    },
+    "rs42": {
+      "no numbered headword match": 19,
+      "assigned by unlock lesson": 52,
+      "assigned later": 6
+    },
+    "gt42": {
+      "assigned by unlock lesson": 100,
+      "no numbered headword match": 20,
+      "assigned later": 9,
+      "sense/lesson review": 1
+    },
+    "rs43": {
+      "no numbered headword match": 16,
+      "assigned by unlock lesson": 64,
+      "assigned later": 3,
+      "undated workbook note only": 1,
+      "sense/lesson review": 3
+    },
+    "rs44": {
+      "assigned by unlock lesson": 83,
+      "no numbered headword match": 12,
+      "assigned later": 1
+    },
+    "rs45": {
+      "assigned by unlock lesson": 48,
+      "no numbered headword match": 10,
+      "assigned later": 1,
+      "sense/lesson review": 1
+    },
+    "gt45": {
+      "no numbered headword match": 15,
+      "assigned by unlock lesson": 95,
+      "assigned later": 4,
+      "undated workbook note only": 1
+    },
+    "rs46": {
+      "assigned by unlock lesson": 49,
+      "no numbered headword match": 18,
+      "sense/lesson review": 4,
+      "assigned later": 6
+    },
+    "rs47": {
+      "no numbered headword match": 19,
+      "assigned by unlock lesson": 46,
+      "assigned later": 1
+    },
+    "gt47": {
+      "no numbered headword match": 24,
+      "assigned by unlock lesson": 95,
+      "assigned later": 2,
+      "sense/lesson review": 1
+    },
+    "rs48": {
+      "no numbered headword match": 22,
+      "assigned by unlock lesson": 57,
+      "assigned later": 2,
+      "sense/lesson review": 2
+    },
+    "rs49": {
+      "assigned by unlock lesson": 62,
+      "no numbered headword match": 23,
+      "assigned later": 3
+    },
+    "rs50": {
+      "no numbered headword match": 30,
+      "assigned by unlock lesson": 54,
+      "sense/lesson review": 1,
+      "assigned later": 1
+    },
+    "rs51": {
+      "no numbered headword match": 19,
+      "assigned by unlock lesson": 36,
+      "assigned later": 1
+    },
+    "rs52": {
+      "no numbered headword match": 23,
+      "assigned by unlock lesson": 58,
+      "sense/lesson review": 2,
+      "undated workbook note only": 3
+    },
+    "gt52": {
+      "no numbered headword match": 31,
+      "assigned by unlock lesson": 113,
+      "assigned later": 4,
+      "sense/lesson review": 1
+    },
+    "rs53": {
+      "no numbered headword match": 10,
+      "assigned by unlock lesson": 55,
+      "assigned later": 3,
+      "undated workbook note only": 3
+    },
+    "ld54": {
+      "assigned by unlock lesson": 91,
+      "no numbered headword match": 25,
+      "undated workbook note only": 1,
+      "sense/lesson review": 1
+    },
+    "ld55": {
+      "no numbered headword match": 22,
+      "assigned by unlock lesson": 86,
+      "sense/lesson review": 2
+    },
+    "ld56": {
+      "assigned by unlock lesson": 79,
+      "no numbered headword match": 30,
+      "sense/lesson review": 2,
+      "undated workbook note only": 2
+    },
+    "ld57": {
+      "no numbered headword match": 33,
+      "assigned by unlock lesson": 61,
+      "sense/lesson review": 2
+    },
+    "gt57": {
+      "assigned by unlock lesson": 120,
+      "no numbered headword match": 17,
+      "undated workbook note only": 1
+    }
+  },
+  "exceptions": [
+    {
+      "lemma": "inquam",
+      "count": 34,
+      "statuses": {
+        "assigned later": 34
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "ut",
+      "count": 17,
+      "statuses": {
+        "sense/lesson review": 15,
+        "assigned later": 2
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "nārrō",
+      "count": 16,
+      "statuses": {
+        "no numbered headword match": 16
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "amīcus",
+      "count": 14,
+      "statuses": {
+        "sense/lesson review": 14
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "pyrrhus",
+      "count": 13,
+      "statuses": {
+        "no numbered headword match": 13
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "aenēās",
+      "count": 12,
+      "statuses": {
+        "no numbered headword match": 12
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "alexander",
+      "count": 12,
+      "statuses": {
+        "no numbered headword match": 12
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "elephantus",
+      "count": 12,
+      "statuses": {
+        "no numbered headword match": 12
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "scīpiō",
+      "count": 12,
+      "statuses": {
+        "no numbered headword match": 12
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "hannibal",
+      "count": 11,
+      "statuses": {
+        "no numbered headword match": 11
+      },
+      "earliestUnlock": 33
+    },
+    {
+      "lemma": "cicerō",
+      "count": 10,
+      "statuses": {
+        "no numbered headword match": 10
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "cōnsul",
+      "count": 10,
+      "statuses": {
+        "assigned later": 10
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "petō",
+      "count": 10,
+      "statuses": {
+        "assigned later": 10
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "scūtum",
+      "count": 10,
+      "statuses": {
+        "no numbered headword match": 10
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "statua",
+      "count": 10,
+      "statuses": {
+        "no numbered headword match": 10
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "suus",
+      "count": 10,
+      "statuses": {
+        "assigned later": 10
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "hector",
+      "count": 9,
+      "statuses": {
+        "no numbered headword match": 9
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "numa",
+      "count": 9,
+      "statuses": {
+        "no numbered headword match": 9
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "ō",
+      "count": 9,
+      "statuses": {
+        "no numbered headword match": 9
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "ita",
+      "count": 8,
+      "statuses": {
+        "assigned later": 8
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "pereō",
+      "count": 8,
+      "statuses": {
+        "assigned later": 8
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "ubi",
+      "count": 8,
+      "statuses": {
+        "sense/lesson review": 8
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "catō",
+      "count": 7,
+      "statuses": {
+        "no numbered headword match": 7
+      },
+      "earliestUnlock": 35
+    },
+    {
+      "lemma": "euryalus",
+      "count": 7,
+      "statuses": {
+        "no numbered headword match": 7
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "hostis",
+      "count": 7,
+      "statuses": {
+        "assigned later": 7
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "ibi",
+      "count": 7,
+      "statuses": {
+        "assigned later": 7
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "iuppiter",
+      "count": 7,
+      "statuses": {
+        "no numbered headword match": 7
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "lupa",
+      "count": 7,
+      "statuses": {
+        "no numbered headword match": 7
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "rēx",
+      "count": 7,
+      "statuses": {
+        "assigned later": 7
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "sī",
+      "count": 7,
+      "statuses": {
+        "assigned later": 7
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "somnium",
+      "count": 7,
+      "statuses": {
+        "no numbered headword match": 7
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "subitō",
+      "count": 7,
+      "statuses": {
+        "assigned later": 7
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "trēs",
+      "count": 7,
+      "statuses": {
+        "assigned later": 7
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "achillēs",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "alius",
+      "count": 6,
+      "statuses": {
+        "assigned later": 6
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "brūtus",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "claudius",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "cloelia",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "creō",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "disputō",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "faciō",
+      "count": 6,
+      "statuses": {
+        "assigned later": 6
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "hiātus",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 28
+    },
+    {
+      "lemma": "horātius",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "ingēns",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "iuvenis",
+      "count": 6,
+      "statuses": {
+        "assigned later": 6
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "mānlius",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "nerō",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "pater",
+      "count": 6,
+      "statuses": {
+        "assigned later": 6
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "plīnius",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "prō",
+      "count": 6,
+      "statuses": {
+        "assigned later": 6
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "rīdeō",
+      "count": 6,
+      "statuses": {
+        "assigned later": 6
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "saccus",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "senātus",
+      "count": 6,
+      "statuses": {
+        "assigned later": 6
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "tarquinius",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "tiberis",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "trōiānus",
+      "count": 6,
+      "statuses": {
+        "no numbered headword match": 6
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "tum",
+      "count": 6,
+      "statuses": {
+        "assigned later": 6
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "ūnus",
+      "count": 6,
+      "statuses": {
+        "assigned later": 6
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "anus",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "autem",
+      "count": 5,
+      "statuses": {
+        "assigned later": 5
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "cōnstantīnus",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "cūr",
+      "count": 5,
+      "statuses": {
+        "assigned later": 5
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "dārēus",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "dictātor",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "duo",
+      "count": 5,
+      "statuses": {
+        "assigned later": 5
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "exercitus",
+      "count": 5,
+      "statuses": {
+        "assigned later": 5
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "galea",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "graecus",
+      "count": 5,
+      "statuses": {
+        "sense/lesson review": 5
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "īdūs",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "iterum",
+      "count": 5,
+      "statuses": {
+        "assigned later": 5
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "mārtius",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "mulier",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "octāviānus",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "pāx",
+      "count": 5,
+      "statuses": {
+        "assigned later": 5
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "pīrāta",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "poenus",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "porsenna",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "priamus",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "prīmus",
+      "count": 5,
+      "statuses": {
+        "assigned later": 5
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "pugna",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "quīnctius",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "quis",
+      "count": 5,
+      "statuses": {
+        "sense/lesson review": 5
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "segestānus",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "sextus",
+      "count": 5,
+      "statuses": {
+        "assigned later": 5
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "turnus",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "ulixēs",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "verrēs",
+      "count": 5,
+      "statuses": {
+        "no numbered headword match": 5
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "vestis",
+      "count": 5,
+      "statuses": {
+        "assigned later": 5
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "virgō",
+      "count": 5,
+      "statuses": {
+        "undated workbook note only": 5
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "alter",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "antōnius",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "baculum",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "capitōlium",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "claudō",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "cūria",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "dīdō",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "diēs",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "fabricius",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "faustulus",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "haruspex",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 28
+    },
+    {
+      "lemma": "iōsēphus",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "īrātus",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "itaque",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "lacrimō",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "marītus",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "morior",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "necō",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "nīsus",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "orior",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "ōsculor",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "plaustrum",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "posteā",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "pretium",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "rutulī",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "spolium",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "tandem",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "tiberius",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "tribūnus",
+      "count": 4,
+      "statuses": {
+        "no numbered headword match": 4
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "veniō",
+      "count": 4,
+      "statuses": {
+        "assigned later": 4
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "aeolus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "andromacha",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "arma",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "aureus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "avunculus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "calpurnia",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "chrīstiānus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "cleopātra",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "cūriātiī",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "ego",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "eō",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "etrūscus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "fīcus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 35
+    },
+    {
+      "lemma": "fugiō",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "fūria",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "hispānia",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "honor",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "iarbās",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "inter",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "intrō",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "ipse",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "is",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "iūdicium",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "iugurtha",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "iūnō",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "lactantius",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "lārentia",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "latīnus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "lāvīnia",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "līvius",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "mandātum",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "memor",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "modius",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "nasidiēnus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "noctū",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "obses",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "obsideō",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "pestilentia",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "plūtarchus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "postrīdiē",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "pullus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "quoque",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "ratis",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 33
+    },
+    {
+      "lemma": "redeō",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "rēgia",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "retineō",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "rōmulus",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "scrīptor",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "senātor",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "spurinna",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "summus",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "super",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "superbus",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "tantum",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "tegō",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 33
+    },
+    {
+      "lemma": "toga",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "trōia",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "tū",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "venia",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "ventus",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "verbum",
+      "count": 3,
+      "statuses": {
+        "assigned later": 3
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "vergilius",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "victor",
+      "count": 3,
+      "statuses": {
+        "no numbered headword match": 3
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "aegrōtō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "aegyptus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "aequī",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "agrippīna",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "aiō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "alba",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "alesia",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "aliquandō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "ānser",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "apollō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "ascendō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "aulaeum",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "aurēlius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "cadō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "campānia",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 53
+    },
+    {
+      "lemma": "cantō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "capiō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "cārus",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "celebrō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "centuriō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "certāmen",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "classis",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "clōdius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "coclēs",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "collum",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "colō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "conscīscō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "convocō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "corpus",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "culter",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "curtius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 28
+    },
+    {
+      "lemma": "custōs",
+      "count": 2,
+      "statuses": {
+        "undated workbook note only": 2
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "danuvius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "dēdō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "dēscrībō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "dēspērō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "discēdō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "dormiō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "ēgeria",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "enim",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "ēpīrus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "eques",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "excipiō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "fābula",
+      "count": 2,
+      "statuses": {
+        "undated workbook note only": 2
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "famēs",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "ferō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "fidēs",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "flamma",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "fulmen",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "fungus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "gabī",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "gabiī",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "gladiātor",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "herennius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "horātiī",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "iaciō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "imber",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "incendium",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "induō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "intellegō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "iocus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "īra",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "iūlius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "iussum",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "lectīca",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "lentē",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "līctor",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "ligneus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "littera",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 53
+    },
+    {
+      "lemma": "lītus",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "lūcius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "magō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "malum",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "māter",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "maxentius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "mercurius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "mittō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "mūcius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "nēmō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "noceō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "nōnnūllus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "novem",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "numidia",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "occīdō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "ōrāculum",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "orbis",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "ōrō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "parātus",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "pars",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "pius",
+      "count": 2,
+      "statuses": {
+        "undated workbook note only": 2
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "plēnus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "polystratus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "pompēius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "provocō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "proximus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "pūblicus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "quadus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "quasi",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "quōmodo",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "recēns",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 35
+    },
+    {
+      "lemma": "recitō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "redūcō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "rēgnō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "reportō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "rīdiculus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "sacerdōs",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "salvus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "sapiēns",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "sciō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "sē",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "sepeliō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "sevērus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "sex",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "sicilia",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "silius",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "sōlum",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "sōlus",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "spartacus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "statim",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "suspīrō",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "talentum",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "tamen",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "tantus",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "tarentīnus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "terribilis",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "timeō",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "timor",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "torquātus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "tristis",
+      "count": 2,
+      "statuses": {
+        "undated workbook note only": 2
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "triumphus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "troia",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "vercingetorīx",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "versus",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "vērus",
+      "count": 2,
+      "statuses": {
+        "assigned later": 2
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "vigil",
+      "count": 2,
+      "statuses": {
+        "no numbered headword match": 2
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "abdicō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "abrogō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "absum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "acca",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "accūsō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "acervus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "actium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "adeō",
+      "count": 1,
+      "statuses": {
+        "sense/lesson review": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "adhūc",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "admittō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "adsum",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "aegrē",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "aegyptius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "aemiliānus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "āēr",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "aetās",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "afficiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "āfricānus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "agger",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "agmen",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "agrārius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "agrestis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "āla",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "ālātus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "albānus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "alexandrēa",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "aliēnus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "aliter",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "allectō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "ambō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "an",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "ancīle",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "angustiae",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "anima",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "aniō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "antiochus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "antīquus",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "antium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "antōnīnus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "anxius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 53
+    },
+    {
+      "lemma": "aper",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "aperiō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "apocolocyntōsis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "appareō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "arēna",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "armō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 28
+    },
+    {
+      "lemma": "asculum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "āter",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "atticus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "audiō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "augur",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "augustus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "aurēliānus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "auspicium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "batiātus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "benignē",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "bēssus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "bestia",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "bis",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 53
+    },
+    {
+      "lemma": "bocchus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "bōs",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "brennus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "brevitās",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "brundisium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "caelestis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "caelum",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "camillus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "canis",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "cannēnsis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "capua",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "caput",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "carcer",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "carmen",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "castra",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "catilīna",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "causa",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "cavum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "cavus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "celeriter",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "cēnō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "certē",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "cessō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "cēterus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "cilix",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "cincinnātus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "circumflectō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "circumveniō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "circus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "cīvitās",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "clāmō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "colligō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "collocō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "columna",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "comburō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "commūnis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "complector",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "concēdō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "concordia",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "condō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "coniūrātiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "coniūrātor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "coniūrātus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "cōnsentiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "cōnstituō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "cōnsultum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "contendō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "convīva",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "corrumpō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "crassus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "crēdō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "crux",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "cubiculum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "cubīle",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "culīna",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "cum",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "cunctor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "cupiō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "cūriātius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "custōdiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "damnō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "dēcidō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "decimus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "dēcutiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "dēdicō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "dēficiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "dēiciō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "dēligō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "delphī",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "dēmōlior",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "dēnique",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "dēnsus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "dēpōnō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "dērīdeō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "dēsiliō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "dētegō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "dētrahō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "diāna",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "dīcō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "dictātūra",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "dīmittō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "diō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "disciplīna",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "distinguō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "dolus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "domus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "dōnum",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "drepana",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "duodecim",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "duodēquadrāgintā",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "dūrō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "ecce",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "ēducō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "effundō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "ēiciō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "eleazār",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "ēmptor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "ephesus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "equitō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "etiam",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "excidium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "excitō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "explēō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "explicō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "expōnō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "exsilium",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "extrā",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "faber",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "facinus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "factum",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "falsus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "fastīgium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "fateor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "fātum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "figūra",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "fīniō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "fīō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "flāvius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "flōreō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "flūmen",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "foedus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "frāter",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "frūstrā",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "fufētius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "fundānius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "fundō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "fūr",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "gabīnus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "gādēs",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "gaetūlī",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 9
+    },
+    {
+      "lemma": "gāius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "gallicus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "genū",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "gerō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "gladiātōrius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "glaeba",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "glōria",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "gothus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "gracchus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "grandō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "gustō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "hannō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "hasdrubal",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "haud",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "herculēs",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "hīc",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "hierosolyma",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "homēricus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "homērus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "homō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "honōrō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "hūmānus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "iam",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "iāniculum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "iānus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "igitur",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "illūstrō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "imāgō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "immemor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "immōtus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "imperium",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "imperō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "impetrō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "impōnō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "imprūdēns",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "incipiō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "incolumis",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "incrēdibilis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "inde",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "ineō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "īnferus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "iniūria",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "iniussū",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "integer",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "intendō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "invideō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "invītō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "iocor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "italicus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "iūdaeus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "iussus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "lactō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "lacus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 28
+    },
+    {
+      "lemma": "lanx",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "lātē",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "latebra",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "latium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "lentulus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "lepidus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "līberō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "licinius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "locus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 28
+    },
+    {
+      "lemma": "lūdō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "macedō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "maecēnās",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "magistrātus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "magnus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "magus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "maiestās",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "mālō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "mamurius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "mandō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "mandubius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "māne",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "mānliānus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "manus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "maritimus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "marius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "masada",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "massīva",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "mātrōna",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "mātūrē",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "mediōlānum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "memorābilis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "mercātor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "metellus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "mettius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "meus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "mīles",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "mīlētus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "mīlitāris",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "mīror",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "mīsēnum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "mortālis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "mulvius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "mūnītiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "nāsīca",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "nātālis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "neāpolis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "nesciō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "nisi",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "nōbilis",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "nōlō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "nōmen",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "nōtō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "numerōsus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "numida",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "nūper",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "nūtō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "nympha",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "obsidiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "occupō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "occurrō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "odor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "operārius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "oppius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "oppugnō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "optimus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 28
+    },
+    {
+      "lemma": "ōrātōrius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "ōrdō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "oriēns",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "ōs",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "ōsculum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "ovis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "palleō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "palmyra",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "pālus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "papāver",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "parcō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "parēns",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "pāreō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "pāstor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "patina",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "paucus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "pauper",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "pergamum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "permittō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "persae",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "philippicae",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "piscis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "placeō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "plācō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "platō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "plēbs",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "poena",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "pompilius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "pōnō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "popillius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "porrigō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "poscō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "post",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "postulō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "potēns",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "potestās",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "praedīcō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "praesāgium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "praesum",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 39
+    },
+    {
+      "lemma": "praetor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "praetōrius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "precor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "premō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "prex",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "prīmō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "prīmōrēs",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "prīmum",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "prōcēdō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "procul",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "prōdigium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "prōferō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "prōscrībō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "prōverbium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "ptolemaeus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "pūblius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 32
+    },
+    {
+      "lemma": "pulvis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "pūnicus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "quaestor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "queror",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 53
+    },
+    {
+      "lemma": "quīdam",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "quiēscō",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "quīn",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "quō",
+      "count": 1,
+      "statuses": {
+        "sense/lesson review": 1
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "quondam",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 35
+    },
+    {
+      "lemma": "rācilia",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "rapiō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "rector",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 33
+    },
+    {
+      "lemma": "recūsō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "reddō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "religiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "religiōsē",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "remittō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "remus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "renovō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "reprehendō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "reprimō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "rēs",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "respiciō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "respōnsum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "revocō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 43
+    },
+    {
+      "lemma": "rhodanus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 33
+    },
+    {
+      "lemma": "rhodus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "rīpa",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 33
+    },
+    {
+      "lemma": "rīsus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "rōstra",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 48
+    },
+    {
+      "lemma": "rūpēs",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "sabīnī",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 15
+    },
+    {
+      "lemma": "saevus",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "saliī",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "saliō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 28
+    },
+    {
+      "lemma": "salūs",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "satrapa",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "secundum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "sēcūrus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 53
+    },
+    {
+      "lemma": "semel",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 53
+    },
+    {
+      "lemma": "semuncia",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "seneca",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "senex",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "sentiō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "sēparō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "sepulcrum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "sequor",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "sērpō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "serva",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 36
+    },
+    {
+      "lemma": "silentium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "similis",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "singulāris",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "sinus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "siris",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 30
+    },
+    {
+      "lemma": "sitis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 56
+    },
+    {
+      "lemma": "socer",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "somnus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "sonus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "sors",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 22
+    },
+    {
+      "lemma": "spātium",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 35
+    },
+    {
+      "lemma": "spēs",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "sponsa",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "sponsus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "stirps",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "stupeō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "sufficiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "suī",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "sulla",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "superstes",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "supersum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 54
+    },
+    {
+      "lemma": "supplicium",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "tacitus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "tam",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 35
+    },
+    {
+      "lemma": "tamquam",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 33
+    },
+    {
+      "lemma": "tēlum",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "tempestās",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 8
+    },
+    {
+      "lemma": "tenebrae",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "tergum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 33
+    },
+    {
+      "lemma": "tertius",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "testāmentum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "thapsus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "thrāx",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "timidus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 47
+    },
+    {
+      "lemma": "titus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "togātus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "torquis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 29
+    },
+    {
+      "lemma": "tōtus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "trānō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 25
+    },
+    {
+      "lemma": "trānseō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 21
+    },
+    {
+      "lemma": "trānsversus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "tremō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 55
+    },
+    {
+      "lemma": "tribūnal",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "tribuō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 13
+    },
+    {
+      "lemma": "triumvirātus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "tullus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "ulterior",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 42
+    },
+    {
+      "lemma": "ultimus",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "ūnā",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 49
+    },
+    {
+      "lemma": "ūndecim",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 16
+    },
+    {
+      "lemma": "unguō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "ūnicus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 26
+    },
+    {
+      "lemma": "urbs",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 6
+    },
+    {
+      "lemma": "uterque",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "utica",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "uticēnsis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "utrum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 52
+    },
+    {
+      "lemma": "uxor",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "vae",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 27
+    },
+    {
+      "lemma": "valētūdō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 53
+    },
+    {
+      "lemma": "vallum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 45
+    },
+    {
+      "lemma": "varius",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 50
+    },
+    {
+      "lemma": "vās",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 7
+    },
+    {
+      "lemma": "vāstō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 24
+    },
+    {
+      "lemma": "vel",
+      "count": 1,
+      "statuses": {
+        "undated workbook note only": 1
+      },
+      "earliestUnlock": 53
+    },
+    {
+      "lemma": "vēnālis",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 40
+    },
+    {
+      "lemma": "vendō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "veneror",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 51
+    },
+    {
+      "lemma": "versicolor",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 37
+    },
+    {
+      "lemma": "verū",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 41
+    },
+    {
+      "lemma": "vesontiō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 44
+    },
+    {
+      "lemma": "vesperī",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 46
+    },
+    {
+      "lemma": "vestibulum",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 34
+    },
+    {
+      "lemma": "vexō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 38
+    },
+    {
+      "lemma": "victrīx",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 17
+    },
+    {
+      "lemma": "vinciō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 31
+    },
+    {
+      "lemma": "vindicō",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "vir",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "volō",
+      "count": 1,
+      "statuses": {
+        "assigned later": 1
+      },
+      "earliestUnlock": 10
+    },
+    {
+      "lemma": "x",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 57
+    },
+    {
+      "lemma": "zephyrus",
+      "count": 1,
+      "statuses": {
+        "no numbered headword match": 1
+      },
+      "earliestUnlock": 8
+    }
+  ]
+}
