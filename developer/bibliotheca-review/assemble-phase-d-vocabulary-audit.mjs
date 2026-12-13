@@ -112,6 +112,19 @@ function reviewAudit(result){
  }
  return {csv:[header,...rows.map(f=>f.map(q).join(","))].join("\n")+"\n",summary:{...result.summary,formalStatus,annotationEvidencePositions,explicitPreviewFlagPositions,distinctExceptionLemmas:Object.keys(exceptions).length,perReading,exceptions:Object.entries(exceptions).map(([lemma,x])=>({lemma,...x})).sort((a,b)=>b.count-a.count||a.lemma.localeCompare(b.lemma)),reviewCorrections:corrections,subjectFalsePositivesRemoved:subjectFalsePositives}};
 }
-const result=reviewAudit(audit(read));
+function finalizeGrammarFlags(result){
+ const f=l=>[...l.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map(m=>m[1].replace(/""/g,'"'));
+ const q=s=>'"'+String(s??"").replace(/"/g,'""')+'"';
+ const lines=result.csv.trimEnd().split("\n"),header=lines.shift(),rows=lines.map(f);let removed=0,flagCount=0,assignedFlagged=0;
+ for(const x of rows){
+   const p=x[5].slice(x[5].indexOf(":")+1).toLowerCase(),flags=x[14]?x[14].split(" | "):[];
+   const mood=/subjunctive|\b(?:pres|impf|perf|plup|fut|present|imperfect|perfect|pluperfect)(?:[. -]?(?:act|pass|dep|active|passive))*[. -]?subj\b/.test(p);
+   if(!mood&&flags.includes("subjunctive (L43)")){x[14]=flags.filter(z=>z!=="subjunctive (L43)"&&z!=="perfect/pluperfect subjunctive (L45)").join(" | ");removed++;}
+   x[15]=x[14]?"construction/preview review; do not auto-grade":x[7]==="assigned by unlock lesson"?"lexically assigned; verify sense and form before pruning":x[13]?"prior encounter candidate; verify contextual transfer":"lexical/annotation review; retain support pending verification";
+   if(x[14]){flagCount++;if(x[7]==="assigned by unlock lesson")assignedFlagged++;}
+ }
+ return {csv:[header,...rows.map(x=>x.map(q).join(","))].join("\n")+"\n",summary:{...result.summary,explicitPreviewFlagPositions:flagCount,assignedPreviewFlagPositions:assignedFlagged,additionalAbbreviatedSubjectFalseFlagsRemoved:removed}};
+}
+const result=finalizeGrammarFlags(reviewAudit(audit(read)));
 if(process.argv.includes('--write')){writeFileSync(new URL('phase-d-token-vocabulary-audit.csv',import.meta.url),result.csv);writeFileSync(new URL('phase-d-vocabulary-summary.json',import.meta.url),JSON.stringify(result.summary,null,2)+'\n');}else if(read('phase-d-token-vocabulary-audit.csv')!==result.csv)throw Error('Audit map differs');
 console.log(JSON.stringify({positions:result.summary.positions,formalStatus:result.summary.formalStatus},null,2));
