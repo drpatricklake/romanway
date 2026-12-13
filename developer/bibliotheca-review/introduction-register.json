@@ -1,40 +1,61 @@
 {
-  "status": "Author-approved prose assembled from Pasted markdown(4).md, including final acceptance paragraph and accepted prior editorial substitutions; not yet runtime integrated.",
+  "status": "Author-approved introductions assembled from owner submissions; not yet runtime integrated.",
   "source": "Owner attachment 2026-12-13",
   "notes": [
     "Markdown emphasis and article hyperlink preserved; escaped paste markup normalized. No new substantive edits. Gate I Allecto retained in narrative, not inserted into author's introduction.",
-    "Owner states no introductions after scroll 15 edited; do not infer all first 15 present or approved. Seven earlier slots absent from this attachment; recover prior approved text by ID, not ordinal."
+    "Owner states no introductions after scroll 15 edited; do not infer all first 15 present or approved. Seven earlier slots absent from this attachment; recover prior approved text by ID, not ordinal.",
+    "13 December 2026: owner explicitly supplied final prose for ordinals 1–5. Only escaped paste artifact after memorem iram normalized to a space; no substantive or stylistic changes. Earlier eight approved entries preserved; 12 and 15 still unrecovered/unapproved; 16–54 draft file remains separate."
   ],
   "records": [
     {
       "id": "rs7",
       "ordinal": 1,
       "title": "Hector and Andromache",
-      "status": "Prior assistant identified owner's rewritten versions as authoritative; exact prose still unrecovered"
+      "status": "author-approved assembled",
+      "source": "Homer, Iliad 6.390–502",
+      "paragraphs": [
+        "The Bronze Age Greek warriors of Homer’s *Iliad* are overwhelmingly concerned with the acquisition of glory on the battlefield. In the sixth book of the poem, however, Homer temporarily removes the greatest Trojan warrior from the battlefield, Hector, and presents him as a husband and father. His wife, Andromache, has good reason to be less enthusiastic about the heroic ideal than the men who subscribe to it. Her conversation with Hector brings into conflict a complex of obligations that the ancient world, no less than our own, was sometimes unable to reconcile: what a man owes to his family, his community, and himself. In the story to follow, the brief appearance of the couple’s infant son, Astyanax, is one of the most poignant moments in ancient epic poetry."
+      ]
     },
     {
       "id": "rs8",
       "ordinal": 2,
       "title": "Achilles and the Two Jars",
-      "status": "Prior assistant identified owner's rewritten versions as authoritative; exact prose still unrecovered"
+      "status": "author-approved assembled",
+      "source": "Homer, Iliad 24.477–595",
+      "paragraphs": [
+        "Homer’s *Iliad* quite literally begins with the anger of Achilles: the epic’s first word, in fact, is *menin*, a Greek word that the Roman poet Vergil accurately rendered as *memorem iram*, “mindful anger,” in Latin. The *Iliad* concludes, then, somewhat surprisingly, not with the fall of Troy but with an act of reconciliation – a release of Achilles’s *menin*. Priam, the aged king of Troy, bravely — or perhaps rashly —ventures into the enemy Greek camp to visit the tent of Achilles. Priam is there as a supplicant to appeal for the return of his son’s body. Upon entry, the aged king clasps Achilles’s knees and kisses the \"terrible, man-killing hands\" that slaughtered Hector, as well as many of his other sons. Achilles is moved and recognizes in Priam the suffering his own father, Peleus, will experience in mourning over his son’s inevitable death on the plains of Troy. To console Priam, Achilles tells a myth to explain the unequal distribution of happiness and misery among men. It is worth considering that this reflection upon the human condition comes from a man who, despite being the son of a goddess and the greatest warrior of his generation, has proved remarkably incapable of securing his own happiness."
+      ]
     },
     {
       "id": "rs6",
       "ordinal": 3,
       "title": "Ulysses and the Bag of Winds",
-      "status": "Prior assistant identified owner's rewritten versions as authoritative; exact prose still unrecovered"
+      "status": "author-approved assembled",
+      "source": "Homer, Odyssey 10.1–79; compare 1.32–34",
+      "paragraphs": [
+        "Of the many obstacles that Ulysses encounters on his many-turning journey home from Troy, not all are the work of monsters or vindictive gods. Some, as Zeus himself claims in Book 1 of Homer’s *Odyssey,* are the work of the men themselves: “For shame, how the mortals blame the gods! They claim their sufferings come from us, when really their sufferings extend beyond all measure from their own recklessness.” Having escaped the island of the Cyclopes, Ulysses arrives at the island of Aeolus, to whom Zeus has entrusted control of the winds. The episode that follows raises the very question about theodicy that Zeus raises, and one that will recur throughout the *Odyssey*: to what extent are the sufferings of men attributable to the gods, and to what extent are they the consequences of their own folly?"
+      ]
     },
     {
       "id": "rs9",
       "ordinal": 4,
       "title": "Dido and Iarbas",
-      "status": "Prior assistant identified owner's rewritten versions as authoritative; exact prose still unrecovered"
+      "status": "author-approved assembled",
+      "source": "Vergil, Aeneid 4.196–294",
+      "paragraphs": [
+        "Readers of Vergil’s *Aeneid* are understandably inclined to regard the tragic affair of Dido and Aeneas as a matter principally concerning the two lovers. Their brief union, however, engendered political considerations as well as romantic ones. Dido, like Helen before her, entertained many unsuccessful suitors, among them Iarbas, a North African king and, according to Vergil, an exceptionally pious son of Jupiter. Iarbas was naturally displeased to discover that the queen who had rejected his advances had proved considerably more receptive to a foreigner. Being rather better connected than the ordinary disappointed suitor, he takes his complaint directly to the king of the gods."
+      ]
     },
     {
       "id": "rs10",
       "ordinal": 5,
       "title": "Nisus and Euryalus",
-      "status": "Prior assistant identified owner's rewritten versions as authoritative; exact prose still unrecovered"
+      "status": "author-approved assembled",
+      "source": "Vergil, Aeneid 9.176–449",
+      "paragraphs": [
+        "Among the many warriors who populate the *Aeneid* are two young Trojans, Nisus and Euryalus, whose fame derives less from their military accomplishments than from their devotion to one another. During the absence of Aeneas from the Trojan camp, Nisus and Euryalus undertake a dangerous nighttime expedition behind enemy lines. Their adventure recalls the daring nocturnal raid of Diomedes and Ulysses on the Thracian King Rhesus’s forces in the tenth book of the *Iliad*, though Vergil brings his episode to a very different conclusion. In the ancient epic tradition, courage and loyalty are qualities that can secure immortality through song. They are not, however, guarantees of survival."
+      ]
     },
     {
       "id": "gt10",
