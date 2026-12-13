@@ -1,35 +1,31 @@
 {
   "positions": 5147,
   "formalStatus": {
-    "sense/lesson review": 49,
+    "assigned later": 530,
     "no numbered headword match": 1131,
-    "assigned by unlock lesson": 3430,
-    "assigned later": 511,
+    "assigned by unlock lesson": 3460,
     "undated workbook note only": 26
   },
   "annotationEvidencePositions": 593,
-  "explicitPreviewFlagPositions": 214,
+  "explicitPreviewFlagPositions": 141,
   "normalizedAliasOccurrences": 55,
-  "distinctExceptionLemmas": 809,
+  "distinctExceptionLemmas": 806,
   "perReading": {
     "rs7": {
-      "sense/lesson review": 1,
+      "assigned later": 26,
       "no numbered headword match": 23,
-      "assigned by unlock lesson": 40,
-      "assigned later": 25
+      "assigned by unlock lesson": 40
     },
     "rs8": {
       "no numbered headword match": 27,
-      "assigned later": 28,
+      "assigned later": 29,
       "assigned by unlock lesson": 24,
-      "sense/lesson review": 1,
       "undated workbook note only": 1
     },
     "rs6": {
       "no numbered headword match": 17,
-      "assigned later": 18,
-      "assigned by unlock lesson": 47,
-      "sense/lesson review": 3
+      "assigned later": 21,
+      "assigned by unlock lesson": 47
     },
     "rs9": {
       "no numbered headword match": 22,
@@ -38,9 +34,8 @@
     },
     "rs10": {
       "no numbered headword match": 22,
-      "assigned by unlock lesson": 31,
-      "assigned later": 27,
-      "sense/lesson review": 3
+      "assigned by unlock lesson": 34,
+      "assigned later": 27
     },
     "gt10": {
       "no numbered headword match": 29,
@@ -49,16 +44,14 @@
     },
     "rs13": {
       "no numbered headword match": 28,
-      "assigned later": 17,
-      "assigned by unlock lesson": 51,
-      "sense/lesson review": 1
+      "assigned later": 18,
+      "assigned by unlock lesson": 51
     },
     "rs15": {
       "assigned by unlock lesson": 61,
       "no numbered headword match": 15,
-      "assigned later": 12,
-      "undated workbook note only": 1,
-      "sense/lesson review": 1
+      "assigned later": 13,
+      "undated workbook note only": 1
     },
     "rs16": {
       "assigned by unlock lesson": 30,
@@ -67,34 +60,29 @@
     },
     "rs17": {
       "no numbered headword match": 15,
-      "assigned later": 21,
-      "assigned by unlock lesson": 54,
-      "sense/lesson review": 1
+      "assigned later": 22,
+      "assigned by unlock lesson": 54
     },
     "gt17": {
-      "assigned by unlock lesson": 103,
+      "assigned by unlock lesson": 104,
       "no numbered headword match": 23,
-      "assigned later": 29,
-      "sense/lesson review": 1
+      "assigned later": 29
     },
     "rs21": {
       "no numbered headword match": 19,
-      "assigned later": 34,
-      "assigned by unlock lesson": 56,
-      "sense/lesson review": 1
+      "assigned later": 35,
+      "assigned by unlock lesson": 56
     },
     "rs22": {
-      "assigned by unlock lesson": 50,
+      "assigned by unlock lesson": 52,
       "no numbered headword match": 24,
       "assigned later": 20,
-      "sense/lesson review": 2,
       "undated workbook note only": 1
     },
     "gt24": {
-      "assigned by unlock lesson": 78,
+      "assigned by unlock lesson": 80,
       "no numbered headword match": 19,
-      "assigned later": 9,
-      "sense/lesson review": 2
+      "assigned later": 9
     },
     "rs25": {
       "assigned by unlock lesson": 71,
@@ -110,9 +98,8 @@
     "rs29": {
       "assigned by unlock lesson": 50,
       "no numbered headword match": 22,
-      "assigned later": 9,
-      "undated workbook note only": 1,
-      "sense/lesson review": 1
+      "assigned later": 10,
+      "undated workbook note only": 1
     },
     "rs28": {
       "assigned by unlock lesson": 56,
@@ -126,22 +113,19 @@
     },
     "rs30": {
       "no numbered headword match": 18,
-      "assigned by unlock lesson": 70,
-      "sense/lesson review": 2,
+      "assigned by unlock lesson": 72,
       "undated workbook note only": 1,
       "assigned later": 5
     },
     "gt30": {
       "assigned later": 13,
-      "assigned by unlock lesson": 96,
-      "no numbered headword match": 19,
-      "sense/lesson review": 2
+      "assigned by unlock lesson": 98,
+      "no numbered headword match": 19
     },
     "rs31": {
       "no numbered headword match": 25,
-      "assigned by unlock lesson": 68,
-      "assigned later": 7,
-      "sense/lesson review": 1
+      "assigned by unlock lesson": 69,
+      "assigned later": 7
     },
     "rs32": {
       "no numbered headword match": 12,
@@ -170,10 +154,9 @@
       "assigned later": 5
     },
     "gt36": {
-      "assigned by unlock lesson": 96,
+      "assigned by unlock lesson": 97,
       "no numbered headword match": 19,
-      "assigned later": 7,
-      "sense/lesson review": 2
+      "assigned later": 8
     },
     "rs37": {
       "assigned by unlock lesson": 59,
@@ -195,8 +178,7 @@
     "rs40": {
       "no numbered headword match": 20,
       "assigned by unlock lesson": 49,
-      "assigned later": 8,
-      "sense/lesson review": 1
+      "assigned later": 9
     },
     "rs41": {
       "no numbered headword match": 17,
@@ -208,17 +190,15 @@
       "assigned later": 6
     },
     "gt42": {
-      "assigned by unlock lesson": 100,
+      "assigned by unlock lesson": 101,
       "no numbered headword match": 20,
-      "assigned later": 9,
-      "sense/lesson review": 1
+      "assigned later": 9
     },
     "rs43": {
       "no numbered headword match": 16,
-      "assigned by unlock lesson": 64,
+      "assigned by unlock lesson": 67,
       "assigned later": 3,
-      "undated workbook note only": 1,
-      "sense/lesson review": 3
+      "undated workbook note only": 1
     },
     "rs44": {
       "assigned by unlock lesson": 83,
@@ -228,8 +208,7 @@
     "rs45": {
       "assigned by unlock lesson": 48,
       "no numbered headword match": 10,
-      "assigned later": 1,
-      "sense/lesson review": 1
+      "assigned later": 2
     },
     "gt45": {
       "no numbered headword match": 15,
@@ -238,10 +217,9 @@
       "undated workbook note only": 1
     },
     "rs46": {
-      "assigned by unlock lesson": 49,
+      "assigned by unlock lesson": 52,
       "no numbered headword match": 18,
-      "sense/lesson review": 4,
-      "assigned later": 6
+      "assigned later": 7
     },
     "rs47": {
       "no numbered headword match": 19,
@@ -250,15 +228,13 @@
     },
     "gt47": {
       "no numbered headword match": 24,
-      "assigned by unlock lesson": 95,
-      "assigned later": 2,
-      "sense/lesson review": 1
+      "assigned by unlock lesson": 96,
+      "assigned later": 2
     },
     "rs48": {
       "no numbered headword match": 22,
-      "assigned by unlock lesson": 57,
-      "assigned later": 2,
-      "sense/lesson review": 2
+      "assigned by unlock lesson": 58,
+      "assigned later": 3
     },
     "rs49": {
       "assigned by unlock lesson": 62,
@@ -267,8 +243,7 @@
     },
     "rs50": {
       "no numbered headword match": 30,
-      "assigned by unlock lesson": 54,
-      "sense/lesson review": 1,
+      "assigned by unlock lesson": 55,
       "assigned later": 1
     },
     "rs51": {
@@ -279,14 +254,13 @@
     "rs52": {
       "no numbered headword match": 23,
       "assigned by unlock lesson": 58,
-      "sense/lesson review": 2,
+      "assigned later": 2,
       "undated workbook note only": 3
     },
     "gt52": {
       "no numbered headword match": 31,
       "assigned by unlock lesson": 113,
-      "assigned later": 4,
-      "sense/lesson review": 1
+      "assigned later": 5
     },
     "rs53": {
       "no numbered headword match": 10,
@@ -298,23 +272,20 @@
       "assigned by unlock lesson": 91,
       "no numbered headword match": 25,
       "undated workbook note only": 1,
-      "sense/lesson review": 1
+      "assigned later": 1
     },
     "ld55": {
       "no numbered headword match": 22,
-      "assigned by unlock lesson": 86,
-      "sense/lesson review": 2
+      "assigned by unlock lesson": 88
     },
     "ld56": {
-      "assigned by unlock lesson": 79,
+      "assigned by unlock lesson": 81,
       "no numbered headword match": 30,
-      "sense/lesson review": 2,
       "undated workbook note only": 2
     },
     "ld57": {
       "no numbered headword match": 33,
-      "assigned by unlock lesson": 61,
-      "sense/lesson review": 2
+      "assigned by unlock lesson": 63
     },
     "gt57": {
       "assigned by unlock lesson": 120,
@@ -332,15 +303,6 @@
       "earliestUnlock": 6
     },
     {
-      "lemma": "ut",
-      "count": 17,
-      "statuses": {
-        "sense/lesson review": 15,
-        "assigned later": 2
-      },
-      "earliestUnlock": 13
-    },
-    {
       "lemma": "nārrō",
       "count": 16,
       "statuses": {
@@ -349,12 +311,12 @@
       "earliestUnlock": 13
     },
     {
-      "lemma": "amīcus",
+      "lemma": "ut",
       "count": 14,
       "statuses": {
-        "sense/lesson review": 14
+        "assigned later": 14
       },
-      "earliestUnlock": 10
+      "earliestUnlock": 13
     },
     {
       "lemma": "pyrrhus",
@@ -491,14 +453,6 @@
         "assigned later": 8
       },
       "earliestUnlock": 30
-    },
-    {
-      "lemma": "ubi",
-      "count": 8,
-      "statuses": {
-        "sense/lesson review": 8
-      },
-      "earliestUnlock": 17
     },
     {
       "lemma": "catō",
@@ -864,7 +818,7 @@
       "lemma": "graecus",
       "count": 5,
       "statuses": {
-        "sense/lesson review": 5
+        "assigned later": 5
       },
       "earliestUnlock": 6
     },
@@ -971,14 +925,6 @@
         "no numbered headword match": 5
       },
       "earliestUnlock": 26
-    },
-    {
-      "lemma": "quis",
-      "count": 5,
-      "statuses": {
-        "sense/lesson review": 5
-      },
-      "earliestUnlock": 21
     },
     {
       "lemma": "segestānus",
@@ -2920,7 +2866,7 @@
       "lemma": "adeō",
       "count": 1,
       "statuses": {
-        "sense/lesson review": 1
+        "assigned later": 1
       },
       "earliestUnlock": 17
     },
@@ -5813,12 +5759,12 @@
       "earliestUnlock": 56
     },
     {
-      "lemma": "quō",
+      "lemma": "quis",
       "count": 1,
       "statuses": {
-        "sense/lesson review": 1
+        "assigned later": 1
       },
-      "earliestUnlock": 43
+      "earliestUnlock": 21
     },
     {
       "lemma": "quondam",
@@ -6796,5 +6742,7 @@
       },
       "earliestUnlock": 8
     }
-  ]
+  ],
+  "reviewCorrections": 238,
+  "subjectFalsePositivesRemoved": 75
 }
