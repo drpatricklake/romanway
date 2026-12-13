@@ -1,0 +1,695 @@
+{
+  "status": "Batch IV editorial overlay; proposed text and aligned assessment review, not runtime or author approved.",
+  "baselineContextualReviewed": 1468,
+  "sourceChecks": [
+    {
+      "url": "https://classicsincontext.org/read/livy-1/",
+      "cite": "Livy 1.53–56, 1.60"
+    },
+    {
+      "url": "https://classicsincontext.org/read/livy-2/",
+      "cite": "Livy 2.10–13"
+    },
+    {
+      "url": "https://adfonteslibrary.org/work-livy-history-1-10",
+      "cite": "Livy 1.56.9–13; 2.13.6–11"
+    },
+    {
+      "url": "https://alatius.com/ls/index.php?id=17643",
+      "cite": "Lewis & Short, fămes"
+    }
+  ],
+  "records": {
+    "rs21": {
+      "id": "rs21",
+      "L": 21,
+      "title": "The Poppy Heads at Gabii",
+      "baselineLines": [
+        "Tarquinius Superbus, cum Gabiōs armīs expugnāre nōn posset, dolō urbem expugnāre cupiēbat.",
+        "Sextus Tarquinius, fīlius rēgis, ad Gabiōs fūgit et dē malīs factīs patris nārrāvit.",
+        "“Pater meus,” inquit, “nōn sōlum hostibus sed etiam līberīs suīs nocet. Apud vōs salūtem petō.”",
+        "Gabīnī verbīs iuvenis crēdidērunt. Mox Sextus tantam apud eōs auctōritātem habēbat ut prīnceps urbis esset.",
+        "Tum nūntium Rōmam ad patrem mīsit: “Quid nunc facere dēbeō?”",
+        "Rēx nūntiō nihil respondit. In hortum trānsiit, ibique summōrum papāverum capita baculō dēcussit.",
+        "Nūntius, respōnsum exspectāns, tandem Gabiōs rediit et Sextō omnia nārrāvit.",
+        "Sextus tacita patris mandāta intellēxit. Prīmōrēs cīvitātis aliōs necāvit, aliōs in exsilium ēgit. Ita Gabī sine proeliō in potestātem Tarquiniī vēnērunt."
+      ],
+      "proposedLines": [
+        "Tarquinius Superbus Gabiōs armīs expugnāre nōn potuit; itaque dolō urbem expugnāre cupiēbat.",
+        "Sextus Tarquinius, fīlius rēgis, ad Gabiōs fūgit et dē malīs factīs patris nārrāvit.",
+        "“Pater meus,” inquit, “nōn sōlum hostibus sed etiam līberīs suīs nocet. Apud vōs salūtem petō.”",
+        "Gabīnī verbīs iuvenis crēdidērunt. Mox Sextus apud eōs magnam auctōritātem habēbat et prīnceps urbis erat.",
+        "Tum nūntium Rōmam ad patrem mīsit: “Quid nunc facere dēbeō?”",
+        "Rēx nūntiō nihil respondit. In hortum trānsiit, ibique summōrum papāverum capita baculō dēcussit.",
+        "Nūntius respōnsum frūstrā exspectāvit, tandem Gabiōs rediit et Sextō omnia nārrāvit.",
+        "Sextus tacita patris mandāta intellēxit. Prīmōrēs cīvitātis aliōs necāvit, aliōs in exsilium ēgit. Ita Gabī sine proeliō in potestātem Tarquiniī vēnērunt."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Why does Tarquin resort to deception? (line 1)",
+          "He cannot capture Gabii by force",
+          "He wants to leave Rome",
+          "His son has defeated him",
+          "He has no garden",
+          "The opening contrasts force and deception. Latin: Gabiōs armīs expugnāre nōn potuit"
+        ],
+        [
+          "read",
+          "Whose alleged wrongdoing does Sextus describe? (line 2)",
+          "His father's",
+          "The Gabinians'",
+          "Brutus's",
+          "The messenger's",
+          "Sextus claims to be a victim of his father. Latin: dē malīs factīs patris"
+        ],
+        [
+          "grammar",
+          "What is the case of hostibus with nocet? (line 3)",
+          "Dative",
+          "Accusative",
+          "Nominative",
+          "Genitive",
+          "Noceō takes a dative object; this is supplied in the annotation. Latin: hostibus"
+        ],
+        [
+          "read",
+          "How do the Gabinians initially respond to Sextus? (line 4)",
+          "Trust his words",
+          "Expel him",
+          "Capture Tarquin",
+          "Ask Rome for help",
+          "They believe his claims. Latin: Gabīnī verbīs iuvenis crēdidērunt"
+        ],
+        [
+          "read",
+          "Why is a messenger sent to Rome? (line 5)",
+          "To ask what Sextus should do next",
+          "To buy poppies",
+          "To declare war",
+          "To surrender Sextus",
+          "The direct question asks for instruction. Latin: Quid nunc facere dēbeō?"
+        ],
+        [
+          "read",
+          "How does Tarquin answer? (line 6)",
+          "He strikes off the tallest poppy heads",
+          "He gives a written reply",
+          "He orders the messenger to return at once",
+          "He says he will surrender",
+          "His actions replace spoken instructions. Latin: summōrum papāverum capita baculō dēcussit"
+        ],
+        [
+          "grammar",
+          "What does baculō express? (line 6)",
+          "Means or instrument",
+          "Personal agent",
+          "Place to which",
+          "Direct object",
+          "The ablative indicates the instrument. Latin: baculō"
+        ],
+        [
+          "read",
+          "What does the messenger report? (line 7)",
+          "Everything he has observed",
+          "A written command",
+          "The king's spoken speech",
+          "Nothing at all",
+          "He reports the event to Sextus. Latin: Sextō omnia nārrāvit"
+        ],
+        [
+          "read",
+          "How does Sextus interpret the gesture? (line 8)",
+          "As instructions against the leading citizens",
+          "As advice to cultivate a garden",
+          "As a demand to return to Rome",
+          "As a sign that the war is over",
+          "The symbolic action guides his conduct. Latin: Prīmōrēs cīvitātis aliōs necāvit"
+        ],
+        [
+          "read",
+          "What ultimately happens to Gabii? (line 8)",
+          "It comes under Tarquin's control without battle",
+          "It conquers Rome",
+          "It remains independent",
+          "It elects Brutus king",
+          "Deception succeeds where force failed. Latin: sine proeliō in potestātem Tarquiniī vēnērunt"
+        ]
+      ],
+      "glossDraftByLine": [
+        [
+          1,
+          "Gabiōs: Gabii; armīs: by force of arms; dolō: by deception; cupiēbat: wished."
+        ],
+        [
+          2,
+          "fūgit: fled; malīs factīs: evil deeds."
+        ],
+        [
+          3,
+          "nōn sōlum … sed etiam: not only … but also; līberīs suīs: his own children; nocet: harms (takes dative); petō: seek."
+        ],
+        [
+          4,
+          "Gabīnī: inhabitants of Gabii; verbīs … crēdidērunt: believed the words (crēdō + dative); auctōritātem: influence; prīnceps: leader."
+        ],
+        [
+          5,
+          "nūntium Rōmam: messenger to Rome; facere: do."
+        ],
+        [
+          6,
+          "trānsiit: entered; ibique: and there; summōrum papāverum capita: heads of the tallest poppies; baculō: with a stick; dēcussit: struck off."
+        ],
+        [
+          7,
+          "respōnsum: reply; frūstrā: in vain; rediit: returned."
+        ],
+        [
+          8,
+          "tacita patris mandāta: father's unspoken instructions; prīmōrēs cīvitātis: leading citizens; aliōs … aliōs: some … others; in exsilium ēgit: drove into exile; in potestātem … vēnērunt: came under the control of."
+        ]
+      ],
+      "notes": [
+        "Remove premature subjunctives and participle; preserve approved noceō + dative and literary poppy phrase, gloss the superlative. Check Gabii spelling/quantity. Livy 1.53–54 supports narrative."
+      ]
+    },
+    "rs22": {
+      "id": "rs22",
+      "L": 22,
+      "title": "Brutus at Delphi",
+      "baselineLines": [
+        "Fīliī Tarquiniī ad Delphōs īre cōnstituērunt; ibi erat templum Apollinis.",
+        "Cum eīs ībat Brūtus, quem omnēs stultum appellābant.",
+        "Brūtus Apollinī baculum ligneum dōnum dedit; baculum aureum in baculō ligneō cavō cēlāverat.",
+        "Fīliī Tarquiniī ōrāculum rogāvērunt: “Quis post patrem nostrum Rōmae rēgnābit?”",
+        "Ōrāculum respondit: “Imperium Rōmae habēbit quī vestrum prīmus mātrī ōsculum dederit.”",
+        "Fīliī inter sē rogāvērunt: “Quis prīmus mātrem ōsculābitur? Cūr nōn sortem iacimus?”",
+        "Sed Brūtus, aliter verba deī interpretātus, simulāvit sē cecidisse et terram ōsculātus est.",
+        "“Terra,” inquit, “commūnis māter omnium mortālium est!”",
+        "Posteā Brūtus Rōmānōs līberāvit et ūnus ex prīmīs cōnsulibus factus est."
+      ],
+      "proposedLines": [
+        "Fīliī Tarquiniī ad Delphōs īre cōnstituērunt; ibi erat templum Apollinis.",
+        "Cum eīs ībat Brūtus, quem omnēs stultum appellābant.",
+        "Brūtus Apollinī baculum ligneum dōnum dedit; baculum aureum in baculō ligneō cavō cēlāverat.",
+        "Fīliī Tarquiniī ōrāculum rogāvērunt: “Quis post patrem nostrum Rōmae rēgnābit?”",
+        "Ōrāculum respondit: “Imperium Rōmae habēbit quī vestrum prīmus mātrī ōsculum dederit.”",
+        "Fīliī inter sē rogāvērunt: “Quis prīmus mātrem ōsculābitur? Cūr nōn sortem iacimus?”",
+        "Sed Brūtus verba deī aliter intellēxit; in terram quasi imprūdēns cecidit et terram ōsculātus est.",
+        "“Terra,” inquit, “commūnis māter omnium mortālium est!”",
+        "Posteā Brūtus Rōmānōs līberāvit et ūnus ex prīmīs cōnsulibus factus est."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Where do the king’s sons go (line 1)?",
+          "to Delphi",
+          "to Carthage",
+          "to Athens",
+          "to Troy",
+          "Ad Delphōs."
+        ],
+        [
+          "grammar",
+          "<u>Quis</u> (line 4) is",
+          "an interrogative pronoun: “who?”",
+          "a relative pronoun: “who”",
+          "an indefinite: “anyone”",
+          "a verb",
+          "Quis asks a question."
+        ],
+        [
+          "read",
+          "Whom does everyone call foolish (line 2)?",
+          "Brutus",
+          "Apollo",
+          "the king’s sons",
+          "the oracle",
+          "Quem omnēs stultum appellābant."
+        ],
+        [
+          "read",
+          "What gift does Brutus carry to Apollo (line 3)?",
+          "A wooden staff containing a golden one.",
+          "a golden crown",
+          "a sword",
+          "a basket of grain",
+          "Baculum ligneum dōnum dedit; baculum aureum in baculō ligneō cavō cēlāverat."
+        ],
+        [
+          "read",
+          "What do the princes ask the oracle (line 4)?",
+          "who will rule Rome after their father",
+          "who will win a war",
+          "where to build a temple",
+          "when to marry",
+          "Quis post patrem nostrum Rōmae rēgnābit?"
+        ],
+        [
+          "grammar",
+          "<u>Rēgnābit</u> (line 4) means",
+          "will reign",
+          "was reigning",
+          "has reigned",
+          "reigns",
+          "Future active indicative; Rōmae is glossed as ‘at Rome’."
+        ],
+        [
+          "read",
+          "What does the oracle say (line 5)?",
+          "The first to kiss his mother will rule Rome.",
+          "The oldest son will rule Rome.",
+          "No one will rule Rome.",
+          "The first to reach Rome will rule it.",
+          "Imperium Rōmae habēbit quī vestrum prīmus mātrī ōsculum dederit."
+        ],
+        [
+          "grammar",
+          "<u>Quī</u> (line 5) introduces",
+          "a relative clause: ‘the one who’",
+          "a direct question",
+          "an imperative",
+          "a negative command",
+          "Quī is the nominative singular relative pronoun."
+        ],
+        [
+          "grammar",
+          "<u>Cūr nōn sortem iacimus?</u> (line 6) is",
+          "a question: “Why don’t we cast lots?”",
+          "a command",
+          "a statement",
+          "a wish",
+          "Cūr introduces a question."
+        ],
+        [
+          "read",
+          "How does Brutus interpret the oracle (line 7)?",
+          "He kisses the earth.",
+          "He kisses his mother.",
+          "He goes home.",
+          "He asks the princes.",
+          "Terram ōsculātus est."
+        ],
+        [
+          "read",
+          "Why does Brutus kiss the earth (line 8)?",
+          "Earth is the mother of all people.",
+          "He has fallen ill.",
+          "He is thanking Apollo.",
+          "He is tired.",
+          "Terra … commūnis māter omnium mortālium est."
+        ],
+        [
+          "read",
+          "What does Brutus become (line 9)?",
+          "one of Rome’s first consuls",
+          "the king of Rome",
+          "a priest of Apollo",
+          "an exile",
+          "Ūnus ex prīmīs cōnsulibus factus est."
+        ]
+      ],
+      "glossDraftByLine": [
+        [
+          1,
+          "Delphōs: Delphi; īre cōnstituērunt: decided to go; Apollinis: of Apollo."
+        ],
+        [
+          2,
+          "cum eīs ībat: he was going with them; quem … stultum appellābant: whom … called foolish."
+        ],
+        [
+          3,
+          "baculum ligneum: wooden staff; aureum: golden; cavō: hollow; cēlāverat: had concealed."
+        ],
+        [
+          4,
+          "ōrāculum: oracle; Rōmae: at Rome."
+        ],
+        [
+          5,
+          "imperium: sovereign power; quī vestrum: the one of you who; ōsculum dederit: will have given a kiss."
+        ],
+        [
+          6,
+          "inter sē: among themselves; ōsculābitur: will kiss; sortem iacimus: cast a lot."
+        ],
+        [
+          7,
+          "aliter: differently; intellēxit: understood; quasi imprūdēns: as though unwittingly; ōsculātus est: kissed."
+        ],
+        [
+          8,
+          "commūnis: common; mortālium: mortals."
+        ],
+        [
+          9,
+          "ūnus ex prīmīs cōnsulibus: one of the first consuls; factus est: was made."
+        ]
+      ],
+      "notes": [
+        "Preserve author-approved intro; golden rod inside wooden staff; remove premature indirect statement and participle; retain kiss with deponent phrase gloss. Locative and partitive glossed, not assessed. Source label should include Livy 1.60 for consuls."
+      ]
+    },
+    "gt24": {
+      "id": "gt24",
+      "L": 24,
+      "title": "Gate: The Etruscans, and a Farmer in the Siege",
+      "baselineLines": [
+        "Agricola sum, quī prope Iāniculum habitō.",
+        "Hostēs veniunt! Porsenna, rēx Etrūscōrum, cum magnō exercitū adest.",
+        "Quis eum timēre nōn potest? Etrūscī, quōs multī Rōmānī timent, agrōs nostrōs vāstant.",
+        "Ego cum uxōre et līberīs in urbem fugiō; bovēs, quōs habeō, ante mē agō.",
+        "Omnēs agricolae in urbem veniunt, et urbs plēna est.",
+        "Cibī nōn satis est; quid edēmus?",
+        "Ūnus vir, Horātius Coclēs, in ponte stat et hostēs prohibet.",
+        "Pōns frangitur, et Horātius in Tiberim dēsiluit; nunc natat.",
+        "Sed Porsenna obsidiōnem nōn dīmittit.",
+        "Fāmēs urbem premit; fīlius meus aegrōtat.",
+        "Ego, quī agricola sum, sine cibō mortem timeō.",
+        "Iuvenis quīdam, Mūcius, patrēs vocat et dīcit: “Ad castra hostium ambulābō!”",
+        "Quis eum retinet?"
+      ],
+      "proposedLines": [
+        "Agricola sum, quī prope Iāniculum habitō.",
+        "Hostēs veniunt! Porsenna, rēx Etrūscōrum, cum magnō exercitū adest.",
+        "Quis eum timēre nōn potest? Etrūscī, quōs multī Rōmānī timent, agrōs nostrōs vāstant.",
+        "Ego cum uxōre et līberīs in urbem fugiō; bovēs, quōs habeō, ante mē agō.",
+        "Omnēs agricolae in urbem veniunt, et urbs plēna est.",
+        "Cibus nōn sufficit; quid edēmus?",
+        "Ūnus vir, Horātius Coclēs, in ponte stat et hostēs prohibet.",
+        "Pōns frangitur, et Horātius in Tiberim dēsiluit; nunc natat.",
+        "Sed Porsenna obsidiōnem nōn dīmittit.",
+        "Famēs urbem premit; fīlius meus aegrōtat.",
+        "Ego, quī agricola sum, sine cibō mortem timeō.",
+        "Iuvenis quīdam, Mūcius, patrēs vocat et dīcit: “Ad castra hostium ambulābō!”",
+        "Quis eum retinet?"
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Who tells this story (line 1)?",
+          "a farmer who lives near the Janiculum",
+          "King Porsenna",
+          "Horatius Cocles",
+          "a senator",
+          "Agricola sum."
+        ],
+        [
+          "grammar",
+          "<u>Etrūscī, quōs multī Rōmānī timent</u> (line 3): <i>quōs</i> refers to",
+          "the Etruscans",
+          "the Romans",
+          "the farmers",
+          "the oxen",
+          "Quōs agrees with Etrūscī in gender and number; accusative as object of timent."
+        ],
+        [
+          "grammar",
+          "<u>Quis eum timēre nōn potest?</u> (line 3) is",
+          "a question: “Who cannot fear him?”",
+          "a command",
+          "a wish",
+          "a statement of fact",
+          "Quis introduces a question."
+        ],
+        [
+          "read",
+          "Where do the farmers go when the Etruscans come (lines 4 and 5)?",
+          "into the city",
+          "across the river to Etruria",
+          "into the mountains",
+          "to the Janiculum",
+          "In urbem fugiō … in urbem veniunt."
+        ],
+        [
+          "read",
+          "Why is the city in trouble (lines 6 and 10)?",
+          "There is not enough food.",
+          "There is no water.",
+          "The walls have fallen.",
+          "The gods are angry.",
+          "Cibus nōn sufficit; famēs urbem premit."
+        ],
+        [
+          "grammar",
+          "<u>Quid edēmus?</u> (line 6) means",
+          "What shall we eat?",
+          "What did we eat?",
+          "Who ate it?",
+          "What is eaten?",
+          "Edēmus means ‘we shall eat’; supply unfamiliar verb gloss."
+        ],
+        [
+          "read",
+          "What happens to the bridge (line 8)?",
+          "It is broken, and Horatius leaps into the Tiber and swims.",
+          "It is burned.",
+          "It is guarded by Porsenna.",
+          "It is crossed by the Etruscans.",
+          "Pōns frangitur, et Horātius in Tiberim dēsiluit; nunc natat."
+        ],
+        [
+          "read",
+          "What does the young man Mucius announce (line 12)?",
+          "that he will walk to the enemy’s camp",
+          "that he will leave Rome",
+          "that he will become king",
+          "that he will open the gates",
+          "Ad castra hostium ambulābō!"
+        ],
+        [
+          "hist",
+          "Porsenna, king of the Etruscans, marched on Rome in order to",
+          "restore the exiled king Tarquin",
+          "conquer Latium",
+          "free the slaves",
+          "capture Horatius",
+          "Livy 2.9."
+        ],
+        [
+          "deriv",
+          "What does the element agri- in agriculture refer to?",
+          "fields",
+          "soldiers",
+          "ships",
+          "priests",
+          "Ager, agrī means field; agriculture comes from agrī cultūra, not directly from agricola."
+        ]
+      ],
+      "glossDraftByLine": [
+        [
+          1,
+          "Iāniculum: Janiculum."
+        ],
+        [
+          2,
+          "Porsenna: Etruscan king; exercitū: with an army; adest: is here."
+        ],
+        [
+          3,
+          "vāstant: lay waste."
+        ],
+        [
+          4,
+          "bovēs: cattle; agō: drive."
+        ],
+        [
+          6,
+          "sufficit: is enough; edēmus: we shall eat."
+        ],
+        [
+          7,
+          "Coclēs: Cocles; ponte: bridge; prohibet: holds back."
+        ],
+        [
+          8,
+          "frangitur: is broken; dēsiluit: jumped down; natat: swims."
+        ],
+        [
+          9,
+          "obsidiōnem: siege; dīmittit: gives up."
+        ],
+        [
+          10,
+          "famēs: hunger; premit: oppresses; aegrōtat: is ill."
+        ],
+        [
+          12,
+          "quīdam: a certain; patrēs: senators."
+        ],
+        [
+          13,
+          "retinet: holds back."
+        ]
+      ],
+      "notes": [
+        "Preserve author-approved introduction, farmer perspective, stone and reward. Avoid premature partitive genitive; correct short a in famēs (Lewis & Short). Correct false agriculture etymology. Livy 2.10–12 supports flight, cattle, scarcity and Mucius consulting Senate."
+      ]
+    },
+    "rs25": {
+      "id": "rs25",
+      "L": 25,
+      "title": "Cloelia and the Etruscan King",
+      "baselineLines": [
+        "Pāce cum Porsennā factā, Rōmānī obsidēs rēgī Etrūscōrum dedērunt. Inter obsidēs erat puella, Cloelia nōmine, ēgregiā virtūte.",
+        "Cum castra hostium haud procul ā Tiberī essent, Cloelia cōnsilium iniit. “Cūr,” inquit, “apud hostēs manēmus? Patria nostra trāns flūmen est!”",
+        "Dux agminis virginum facta, Cloelia inter tēla hostium Tiberim trānāvit, virginēsque omnēs incolumēs Rōmam redūxit.",
+        "Porsenna prīmō īrā incēnsus est; deinde virtūtem puellae mīrātus est.",
+        "“Hoc factum,” inquit, “Coclitis Mūciīque factīs maius est. Sed fidem servāre dēbētis, Rōmānī. Cloeliam mihi reddite!”",
+        "Rōmānī, fidem servāre cupientēs, Cloeliam ad rēgem remīsērunt. Porsenna autem puellam laudāvit et partem obsidum eī dedit.",
+        "Cloelia puerōs aetāte minimōs lēgit et sēcum Rōmam redūxit.",
+        "Rōmānī tantam in virgine virtūtem novō genere honōris celebrāvērunt: in summā Sacrā Viā statua virginis in equō posita est."
+      ],
+      "proposedLines": [
+        "Rōmānī cum Porsennā pācem fēcērunt et obsidēs rēgī Etrūscōrum dedērunt. Inter obsidēs erat puella, Cloelia nōmine, ēgregiā virtūte.",
+        "Castra hostium haud procul ā Tiberī erant. Cloelia cōnsilium iniit. “Cūr,” inquit, “apud hostēs manēmus? Patria nostra trāns flūmen est!”",
+        "Cloelia, dux agminis virginum, inter tēla hostium Tiberim trānāvit, virginēsque omnēs incolumēs Rōmam redūxit.",
+        "Porsenna prīmō īrātus erat; deinde virtūtem puellae laudāvit.",
+        "“Hoc factum,” inquit, “Coclitis Mūciīque factīs maius est. Sed fidem servāre dēbētis, Rōmānī. Cloeliam mihi reddite!”",
+        "Rōmānī fidem servāre cupiēbant; itaque Cloeliam ad rēgem remīsērunt. Porsenna autem puellam laudāvit et partem obsidum eī dedit.",
+        "Cloelia puerōs aetāte minimōs lēgit et sēcum Rōmam redūxit.",
+        "Rōmānī tantam in virgine virtūtem novō genere honōris celebrāvērunt: in summā Sacrā Viā statua virginis in equō posita est."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Why are Roman hostages with Porsenna? (line 1)",
+          "Peace has been made with him",
+          "Rome is celebrating a festival",
+          "They have enlisted as soldiers",
+          "They are visiting their families",
+          "Porsenna and Rome made peace, then Rome gave hostages. Latin: Rōmānī cum Porsennā pācem fēcērunt"
+        ],
+        [
+          "read",
+          "What quality distinguishes Cloelia? (line 1)",
+          "Outstanding courage",
+          "Great wealth",
+          "Skill in farming",
+          "Royal birth",
+          "The ablative phrase describes her character. Latin: ēgregiā virtūte"
+        ],
+        [
+          "read",
+          "Where does Cloelia say their homeland lies? (line 2)",
+          "Across the river",
+          "Beyond the sea",
+          "In Etruria",
+          "In the camp",
+          "The river separates them from home. Latin: Patria nostra trāns flūmen est"
+        ],
+        [
+          "read",
+          "How does Cloelia bring the maidens to safety? (line 3)",
+          "She leads them across the Tiber",
+          "She obtains a boat from Rome",
+          "She negotiates with the guards",
+          "She waits for a Roman army",
+          "The episode recounts their daring swim. Latin: Tiberim trānāvit"
+        ],
+        [
+          "grammar",
+          "What case is virginum in dux agminis virginum? (line 3)",
+          "Genitive plural",
+          "Dative singular",
+          "Accusative plural",
+          "Ablative singular",
+          "It identifies the maidens composing the band. Latin: virginum"
+        ],
+        [
+          "read",
+          "How does Porsenna's reaction change? (line 4)",
+          "From anger to admiration",
+          "From joy to fear",
+          "From pity to contempt",
+          "From indifference to anger",
+          "Deinde marks the change of attitude. Latin: deinde virtūtem puellae laudāvit"
+        ],
+        [
+          "read",
+          "Why does Porsenna ask Rome to return Cloelia? (line 5)",
+          "The Romans must honor their agreement",
+          "He wants to attack Rome again",
+          "He denies her courage",
+          "He has lost his own daughter",
+          "Fidēs is central to the agreement. Latin: fidem servāre dēbētis"
+        ],
+        [
+          "read",
+          "How do the Romans respond? (line 6)",
+          "Send Cloelia back to the king",
+          "Declare war",
+          "Keep all hostages",
+          "Refuse to answer",
+          "They honor the agreement. Latin: Cloeliam ad rēgem remīsērunt"
+        ],
+        [
+          "read",
+          "Whom does Cloelia choose to return with her? (line 7)",
+          "The youngest boys",
+          "The oldest men",
+          "The Etruscan guards",
+          "Only her own family",
+          "She chooses the youngest. Latin: puerōs aetāte minimōs lēgit"
+        ],
+        [
+          "read",
+          "What honor does Rome give her? (line 8)",
+          "An equestrian statue",
+          "A consulship",
+          "A crown of gold",
+          "A new temple",
+          "Her honor is a statue on horseback. Latin: statua virginis in equō posita est"
+        ]
+      ],
+      "glossDraftByLine": [
+        [
+          1,
+          "obsidēs: hostages; nōmine: by name; ēgregiā virtūte: of outstanding courage."
+        ],
+        [
+          2,
+          "haud procul: not far; cōnsilium iniit: formed a plan; trāns flūmen: across the river."
+        ],
+        [
+          3,
+          "dux agminis virginum: leader of the band of maidens; tēla: missiles; Tiberim trānāvit: swam across the Tiber; incolumēs: unharmed; redūxit: led back."
+        ],
+        [
+          4,
+          "īrātus: angry; deinde: then."
+        ],
+        [
+          5,
+          "Coclitis Mūciīque factīs maius: greater than the deeds of Cocles and Mucius; fidem servāre: keep faith; reddite: give back."
+        ],
+        [
+          6,
+          "remīsērunt: sent back; partem obsidum: some of the hostages."
+        ],
+        [
+          7,
+          "aetāte minimōs: youngest in age; sēcum: with herself."
+        ],
+        [
+          8,
+          "novō genere honōris: with a new kind of honor; in summā Sacrā Viā: at the upper end of the Sacred Way; statua virginis in equō: statue of the maiden on horseback."
+        ]
+      ],
+      "notes": [
+        "Remove premature ablative absolute, circumstantial cum, participles and deponent where ordinary forms suffice. Retain meaningful comparison with gloss. Livy 2.13 says prepubescent hostages, not necessarily youngest boys: verify author’s XXV core before final."
+      ]
+    }
+  },
+  "limitations": [
+    "Prior textbook encounters and final quantity checks not fully verified; no changes to approved introductions.",
+    "Line-level gloss drafts, not runtime maps. Reindex and reparse revised surfaces; reconcile audited NLE overrides before activation.",
+    "No runtime regression or deployment."
+  ]
+}
