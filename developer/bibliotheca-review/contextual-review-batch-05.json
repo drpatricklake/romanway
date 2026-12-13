@@ -1,0 +1,1108 @@
+{
+  "status": "Batch V editorial overlay; proposed text and aligned assessment review, not runtime or author approved.",
+  "baselineContextualReviewed": 2140,
+  "sourceChecks": [
+    {
+      "url": "https://adfonteslibrary.org/work-livy-history-1-10",
+      "cite": "Livy 3.26–29, 5.47–49, 7.6, 7.9–10, 8.7"
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pyrrhus*.html",
+      "cite": "Plutarch Pyrrhus 16–17, 20–21"
+    },
+    {
+      "url": "https://alatius.com/ls/index.php?l=elephantus",
+      "cite": "Lewis & Short, elephantus"
+    },
+    {
+      "url": "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Alat.ls.perseus-eng2-n15980/",
+      "cite": "Lewis & Short, Ēpīrus"
+    }
+  ],
+  "records": {
+    "rs26": {
+      "id": "rs26",
+      "L": 26,
+      "title": "Cincinnatus and the Plow",
+      "baselineLines": [
+        "Exercitus Rōmānus ab Aequīs in angustiīs clausus erat, neque cōnsul mīlitēs suōs servāre poterat. Patrēs igitur Lūcium Quīnctium Cincinnātum dictātōrem dīcī iussērunt.",
+        "Spēs ūnica imperiī Rōmānī agrum parvum trāns Tiberim colēbat.",
+        "Lēgātī senātūs ad agrum vēnērunt. Ibi Quīnctium operī agrestī intentum invēnērunt.",
+        "“Togam indue, Lūcī Quīnctī,” inquiunt, “et mandāta senātūs audī.”",
+        "Quīnctius, reī novae causam nesciēns, Rāciliam uxōrem togam ē casā prōferre iussit.",
+        "Togātum eum lēgātī dictātōrem salūtāvērunt et perīculum exercitūs exposuērunt.",
+        "Quīnctius statim Rōmam vēnit. Novō exercitū parātō, ad hostēs profectus est. Aequīs victīs, cōnsulem mīlitēsque Rōmānōs līberāvit.",
+        "Sextō decimō diē dictātūrā sē abdicāvit, quamquam sex mēnsēs summum imperium habēre poterat.",
+        "Ad agrum suum rediit."
+      ],
+      "proposedLines": [
+        "Exercitus Rōmānus ab Aequīs in angustiīs clausus erat, neque cōnsul mīlitēs suōs servāre poterat. Patrēs igitur Lūcium Quīnctium Cincinnātum dictātōrem creāvērunt.",
+        "Spēs ūnica imperiī Rōmānī agrum parvum trāns Tiberim colēbat.",
+        "Lēgātī senātūs ad agrum vēnērunt. Ibi Quīnctium operī agrestī intentum invēnērunt.",
+        "“Togam indue, Lūcī Quīnctī,” inquiunt, “et mandāta senātūs audī.”",
+        "Quīnctius, reī novae causam nesciēns, Rāciliam uxōrem togam ē casā prōferre iussit.",
+        "Togātum eum lēgātī dictātōrem salūtāvērunt et perīculum exercitūs exposuērunt.",
+        "Quīnctius statim Rōmam vēnit. Novum exercitum parāvit et ad hostēs contendit. Aequōs vīcit et cōnsulem mīlitēsque Rōmānōs līberāvit.",
+        "Sextō decimō diē dictātūrā sē abdicāvit, quamquam sex mēnsēs summum imperium habēre poterat.",
+        "Ad agrum suum rediit."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Why is a dictator needed (line 1)",
+          "The Roman army is trapped",
+          "Rome lacks farmers",
+          "The Senate wants to abolish the Republic",
+          "The Aequi request peace",
+          "Answer supported by the quoted wording in context. Latin: in angustiīs clausus erat"
+        ],
+        [
+          "read",
+          "What is Cincinnatus doing (line 2)",
+          "Cultivating a small field",
+          "Commanding an army",
+          "Speaking in the Forum",
+          "Buying a toga",
+          "Answer supported by the quoted wording in context. Latin: agrum parvum trāns Tiberim colēbat"
+        ],
+        [
+          "read",
+          "Who comes to the field (line 3)",
+          "The Senate's envoys",
+          "The defeated Aequi",
+          "His soldiers",
+          "Roman merchants",
+          "Answer supported by the quoted wording in context. Latin: Lēgātī senātūs ad agrum vēnērunt"
+        ],
+        [
+          "read",
+          "What do the envoys tell him to put on (line 4)",
+          "His toga",
+          "His armor",
+          "His sandals",
+          "His crown",
+          "Answer supported by the quoted wording in context. Latin: Togam indue"
+        ],
+        [
+          "read",
+          "Who brings the toga from the house (line 5)",
+          "Racilia, his wife",
+          "A Roman consul",
+          "A messenger",
+          "A captured soldier",
+          "Answer supported by the quoted wording in context. Latin: Rāciliam uxōrem"
+        ],
+        [
+          "grammar",
+          "What is the case of Rāciliam after iussit (line 5)",
+          "Accusative",
+          "Nominative",
+          "Dative",
+          "Ablative",
+          "Answer supported by the quoted wording in context. Latin: Rāciliam"
+        ],
+        [
+          "read",
+          "How do the envoys greet Cincinnatus (line 6)",
+          "As dictator",
+          "As king",
+          "As farmer only",
+          "As consul",
+          "Answer supported by the quoted wording in context. Latin: dictātōrem salūtāvērunt"
+        ],
+        [
+          "read",
+          "Whom does Cincinnatus rescue (line 7)",
+          "The consul and the Roman soldiers",
+          "The envoys",
+          "The inhabitants of Gabii",
+          "The Etruscan king",
+          "Answer supported by the quoted wording in context. Latin: cōnsulem mīlitēsque Rōmānōs līberāvit"
+        ],
+        [
+          "read",
+          "When does he relinquish the dictatorship (line 8)",
+          "On the sixteenth day",
+          "After six months",
+          "After a year",
+          "Before leaving his farm",
+          "Answer supported by the quoted wording in context. Latin: Sextō decimō diē dictātūrā sē abdicāvit"
+        ],
+        [
+          "read",
+          "Where does he return (line 9)",
+          "His field",
+          "The Senate",
+          "The Aequi's camp",
+          "A royal palace",
+          "Answer supported by the quoted wording in context. Latin: Ad agrum suum rediit"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "exercitus, -ūs m. army (fourth declension, formal lesson XXVIII); Aequī, -ōrum m. pl. Aequi; in angustiīs: in a confined place; dictātōrem creāvērunt: appointed (him) dictator."
+        ],
+        [
+          2,
+          "spēs ūnica imperiī Rōmānī: the sole hope of Roman power; colō: cultivate."
+        ],
+        [
+          3,
+          "senātūs: of the Senate; operī agrestī intentum: absorbed in farm work (dative with intentus)."
+        ],
+        [
+          4,
+          "induō: put on; Lūcī Quīnctī: direct address; mandātum: instruction."
+        ],
+        [
+          5,
+          "reī novae causam nesciēns: not knowing the reason for the unusual event; Rācilia: Racilia; prōferre: bring out."
+        ],
+        [
+          6,
+          "togātum: wearing a toga; exposuērunt: explained; exercitūs: of the army."
+        ],
+        [
+          7,
+          "contendit: hurried; Aequōs: the Aequi."
+        ],
+        [
+          8,
+          "sextō decimō diē: on the sixteenth day; dictātūrā sē abdicāvit: resigned the dictatorship; sex mēnsēs: for six months; summum imperium: supreme power."
+        ],
+        [
+          9,
+          "rediit: returned (redeō)."
+        ]
+      ],
+      "editorialNotes": [
+        "Avoid passive infinitive and ablative absolutes before XXIX; the latter are not needed to convey Livy's sequence. Preserve the participial focus on intentum, nesciēns and togātum.",
+        "Livy 3.26.6–12, 3.29.7–9 supports the appointment, toga, rescue and sixteenth-day resignation. Quīnctius is the spelling used in this draft."
+      ]
+    },
+    "rs29": {
+      "id": "rs29",
+      "L": 27,
+      "title": "The Gauls and the Geese of Juno",
+      "baselineLines": [
+        "Urbe captā, Gallī Capitōlium oppugnābant.",
+        "Rōmānī in Capitōliō erant; dux eōrum erat Mānlius.",
+        "Nocte Gallī, nūllō sonō factō, per saxa ascendēbant.",
+        "Nec custōdēs nec canēs hostēs sēnsērunt; ānserēs autem Iūnōnī sacrī clāmōre ālīsque excitāvērunt Mānlium.",
+        "Mānlius, clāmōre audītō, ē somnō surrēxit et prīmum Gallum dē mūrō dēiēcit.",
+        "Ita Capitōlium ab ānseribus servātum est.",
+        "Posteā Gallī aurum ā Rōmānīs accēpērunt; Brennus, dux Gallōrum, gladium in lancem iēcit et: “Vae victīs!” inquit.",
+        "Sed, ut Līvius nārrat, Camillus, dictātor Rōmānus, cum exercitū vēnit et Gallōs fugāvit."
+      ],
+      "proposedLines": [
+        "Postquam urbem cēpērunt, Gallī Capitōlium oppugnābant.",
+        "Rōmānī in Capitōliō erant; dux eōrum erat Mānlius.",
+        "Nocte Gallī sine sonō per saxa ascendēbant.",
+        "Nec custōdēs nec canēs hostēs sēnsērunt; ānserēs autem Iūnōnī sacrī clāmōre ālīsque excitāvērunt Mānlium.",
+        "Mānlius clāmōrem audīvit, ē somnō surrēxit et prīmum Gallum dē rūpe dēiēcit.",
+        "Ita Capitōlium ab ānseribus servātum est.",
+        "Posteā Rōmānī aurum Gallīs dare dēbēbant; Brennus, dux Gallōrum, gladium in lancem iēcit et: “Vae victīs!” inquit.",
+        "Sed, ut Līvius nārrat, Camillus, dictātor Rōmānus, cum exercitū vēnit et Gallōs fugāvit."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "What do the Gauls do after taking the city (line 1)",
+          "They attack the Capitol.",
+          "They sail away.",
+          "They burn the Capitol.",
+          "They rebuild Rome.",
+          "Answer supported by the quoted wording in context. Latin: Gallī Capitōlium oppugnābant"
+        ],
+        [
+          "grammar",
+          "<u>Postquam urbem cēpērunt</u>  means (line 1)",
+          "After they captured the city",
+          "Before they captured the city",
+          "While the city was capturing them",
+          "Because the city will capture them",
+          "Postquam introduces a completed action, here with a perfect indicative. Latin: Postquam urbem cēpērunt"
+        ],
+        [
+          "read",
+          "Who commands the Romans on the Capitol (line 2)",
+          "Manlius",
+          "Camillus",
+          "Brennus",
+          "Cicero",
+          "Answer supported by the quoted wording in context. Latin: dux eōrum erat Mānlius"
+        ],
+        [
+          "grammar",
+          "<u>Sine sonō</u>  means (line 3)",
+          "Without a sound",
+          "With a sound",
+          "Toward a sound",
+          "After a sound",
+          "Sine takes the ablative. Latin: sine sonō"
+        ],
+        [
+          "read",
+          "Which animals fail to warn the Romans (line 4)",
+          "the dogs",
+          "the geese",
+          "the horses",
+          "the sheep",
+          "Answer supported by the quoted wording in context. Latin: nec canēs hostēs sēnsērunt"
+        ],
+        [
+          "read",
+          "Which animals sound the alarm (line 4)",
+          "geese sacred to Juno",
+          "dogs of Mars",
+          "owls of Minerva",
+          "horses of Neptune",
+          "Answer supported by the quoted wording in context. Latin: ānserēs autem Iūnōnī sacrī"
+        ],
+        [
+          "grammar",
+          "<u>Audīvit</u>  is (line 5)",
+          "Perfect active indicative, third person singular",
+          "Imperfect active indicative",
+          "Present passive indicative",
+          "Future active indicative",
+          "Manlius heard the alarm. Latin: audīvit"
+        ],
+        [
+          "read",
+          "What does Manlius do (line 5)",
+          "He throws the first Gaul off the cliff.",
+          "He surrenders.",
+          "He sleeps.",
+          "He opens the gates.",
+          "Answer supported by the quoted wording in context. Latin: prīmum Gallum dē rūpe dēiēcit"
+        ],
+        [
+          "grammar",
+          "<u>Ab ānseribus</u>  is (line 6)",
+          "an ablative of personal agent: “by the geese”",
+          "an ablative of means",
+          "an accusative",
+          "a dative",
+          "Answer supported by the quoted wording in context. Latin: ab ānseribus"
+        ],
+        [
+          "read",
+          "What had the Romans agreed to give the Gauls (line 7)",
+          "Gold",
+          "Horses",
+          "Food",
+          "The Capitol",
+          "Dēbēbant describes the obligation, not a completed payment. Latin: Rōmānī aurum Gallīs dare dēbēbant"
+        ],
+        [
+          "read",
+          "What does Brennus say (line 7)",
+          "Woe to the conquered!",
+          "Peace to Rome!",
+          "Glory to the victors!",
+          "Rome will fall!",
+          "Answer supported by the quoted wording in context. Latin: Vae victīs"
+        ],
+        [
+          "read",
+          "Who drives the Gauls out (line 8)",
+          "Camillus",
+          "Manlius",
+          "Cicero",
+          "Horatius",
+          "Answer supported by the quoted wording in context. Latin: Camillus, dictātor Rōmānus, cum exercitū vēnit et Gallōs fugāvit"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "Capitōlium, -ī n. Capitol; oppugnābant: were attacking."
+        ],
+        [
+          2,
+          "Mānlius: Marcus Manlius, defender of the Capitol."
+        ],
+        [
+          3,
+          "nocte: at night; sonus: sound; saxum: rock."
+        ],
+        [
+          4,
+          "custōs: guard; canis: dog; sēnsērunt: noticed; ānser, -eris m. goose; Iūnōnī sacrī: sacred to Juno; āla: wing (here the beating of wings)."
+        ],
+        [
+          5,
+          "surrēxit: rose; rūpēs, -is f. cliff; dēiēcit: threw down."
+        ],
+        [
+          6,
+          "ab ānseribus: by the geese."
+        ],
+        [
+          7,
+          "Brennus: Gallic leader; lanx, lancis f. scale pan; vae + dative: woe to; victīs: the defeated."
+        ],
+        [
+          8,
+          "ut Līvius nārrat: as Livy relates; Camillus: Roman dictator."
+        ]
+      ],
+      "editorialNotes": [
+        "XXVII precedes formal ablative absolute at XXIX. Replace three premature absolutes; assess postquam + perfect, sine + ablative, and the perfect of audīre instead.",
+        "Livy 5.47.3–5 supports the guards/dogs and sacred geese, including noise of wings; 5.48–49 has the ransom arranged and weighing interrupted in Livy's account. Distinguish this tradition from other historical accounts. Dē rūpe better reflects the rocky ascent."
+      ]
+    },
+    "rs28": {
+      "id": "rs28",
+      "L": 28,
+      "title": "Marcus Curtius",
+      "baselineLines": [
+        "In Forō Rōmānō magnus hiātus subitō apertus est; omnēs cīvēs timēbant.",
+        "Haruspicēs respondērunt: “Rēs optima Rōmae in hiātum iacienda est.”",
+        "Cīvēs hiātum terrā explēre cōnābantur; hiātus tamen nōn claudēbātur.",
+        "Mārcus Curtius, iuvenis fortis, quī armātus erat, clāmāvit: “Quae rēs est optima Rōmae?",
+        "Quid Rōmānō maius bonum est quam arma virtūsque? Spēs urbis in manibus nostrīs est!”",
+        "Mārcus equum ascendit et in hiātum saluit.",
+        "Statim hiātus clausus est; Mārcus numquam rediit, sed fāma eius manet.",
+        "Locus ille Lacus Curtius ad hunc diem appellātur."
+      ],
+      "proposedLines": [
+        "In Forō Rōmānō magnus hiātus subitō apertus est; omnēs cīvēs timēbant.",
+        "Haruspicēs respondērunt: “In hiātum iacite rem optimam Rōmae.”",
+        "Cīvēs terram in hiātum iaciēbant; hiātus tamen nōn claudēbātur.",
+        "Mārcus Curtius, iuvenis fortis, quī armātus erat, clāmāvit: “Quae rēs est optima Rōmae?",
+        "Nōnne arma et virtūs? Spēs urbis in manibus nostrīs est!”",
+        "Mārcus equum ascendit et in hiātum saluit.",
+        "Statim hiātus clausus est; Mārcus numquam rediit, sed fāma eius manet.",
+        "Locus ille Lacus Curtius ad hunc diem appellātur."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Where does the chasm open (line 1)",
+          "in the Roman Forum",
+          "in the Tiber",
+          "at the Capitol",
+          "in a temple",
+          "Answer supported by the quoted wording in context. Latin: In Forō Rōmānō"
+        ],
+        [
+          "grammar",
+          "<u>Hiātus</u>  is a (line 1)",
+          "fourth-declension noun",
+          "second-declension noun",
+          "third-declension noun",
+          "fifth-declension noun",
+          "Answer supported by the quoted wording in context. Latin: hiātus"
+        ],
+        [
+          "read",
+          "What do the haruspices tell the Romans to do (line 2)",
+          "Throw Rome’s best thing into the chasm",
+          "Fill the chasm with soldiers",
+          "Abandon the Forum",
+          "Build a temple",
+          "Iacite is a plural command. Latin: In hiātum iacite rem optimam Rōmae"
+        ],
+        [
+          "grammar",
+          "<u>Rem</u>  is (line 2)",
+          "Accusative singular of a fifth-declension noun",
+          "A fourth-declension noun",
+          "A verb",
+          "An adverb",
+          "Rēs, reī f.; here the object of iacite. Latin: rem"
+        ],
+        [
+          "read",
+          "What do the citizens throw into the chasm (line 3)",
+          "Earth",
+          "Soldiers",
+          "Animals",
+          "Books",
+          "Terram is the direct object of iaciēbant. Latin: Cīvēs terram in hiātum iaciēbant"
+        ],
+        [
+          "read",
+          "What is the result of their gifts (line 3)",
+          "The chasm does not close.",
+          "The chasm closes.",
+          "The chasm grows smaller.",
+          "The Forum floods.",
+          "Answer supported by the quoted wording in context. Latin: hiātus tamen nōn claudēbātur"
+        ],
+        [
+          "read",
+          "What does Curtius say is Rome’s best thing (line 5)",
+          "arms and courage",
+          "gold",
+          "the Senate",
+          "the Tiber",
+          "Answer supported by the quoted wording in context. Latin: arma et virtūs"
+        ],
+        [
+          "grammar",
+          "<u>In manibus nostrīs</u>  means (line 5)",
+          "in our hands",
+          "by our hands",
+          "of our hands",
+          "to our hands",
+          "Answer supported by the quoted wording in context. Latin: in manibus nostrīs"
+        ],
+        [
+          "read",
+          "What does Curtius do (line 6)",
+          "He rides his horse into the chasm.",
+          "He throws his armor away.",
+          "He prays to Jupiter.",
+          "He runs away.",
+          "Answer supported by the quoted wording in context. Latin: equum ascendit et in hiātum saluit"
+        ],
+        [
+          "read",
+          "What happens to the chasm (line 7)",
+          "It closes at once.",
+          "It grows larger.",
+          "It fills with water.",
+          "It remains open.",
+          "Answer supported by the quoted wording in context. Latin: Statim hiātus clausus est"
+        ],
+        [
+          "grammar",
+          "<u>Fāma eius</u>  means (line 7)",
+          "his fame",
+          "her fame",
+          "their fame",
+          "the fame of them",
+          "Answer supported by the quoted wording in context. Latin: fāma eius"
+        ],
+        [
+          "read",
+          "What is the place still called (line 8)",
+          "Lacus Curtius",
+          "the Capitoline",
+          "Via Sacra",
+          "Forum Boarium",
+          "Answer supported by the quoted wording in context. Latin: Lacus Curtius"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "hiātus, -ūs m. chasm; apertus est: opened."
+        ],
+        [
+          2,
+          "haruspex, -icis m. diviner; rem optimam Rōmae: Rome's best thing (optimus = best; comparison formally taught later)."
+        ],
+        [
+          3,
+          "terram iaciēbant: were throwing earth; claudēbātur: was being closed."
+        ],
+        [
+          4,
+          "armātus: armed; quae rēs: what thing?"
+        ],
+        [
+          5,
+          "nōnne: surely …?; virtūs: courage; manibus: hands (fourth declension)."
+        ],
+        [
+          6,
+          "ascendit: mounted; saluit: leapt."
+        ],
+        [
+          7,
+          "clausus est: closed; rediit: returned; eius: his."
+        ],
+        [
+          8,
+          "lacus, -ūs m. lake, pool; ad hunc diem: to this day."
+        ]
+      ],
+      "editorialNotes": [
+        "Replace gerundive of obligation (LV), unpreviewed finite deponent cōnābantur, and comparative syntax (XXXI) with taught constructions. Keep optimus as glossed lexical expression of the oracle (formal comparison XXXII). Livy 7.6.1–6 describes the unsuccessful effort to fill the chasm with earth, oracle and sacrifice; he acknowledges uncertainty about its origin."
+      ]
+    },
+    "rs-manlius": {
+      "id": "rs-manlius",
+      "L": 29,
+      "title": "Titus Manlius Torquatus",
+      "baselineLines": [
+        "Gallus ingentī corpore in ponte super Aniēnem stābat et Rōmānōs ad singulāre certāmen provocābat.",
+        "“Veniat,” inquit, “fortissimus Rōmānōrum!”",
+        "Diū nēmō prōcessit. Tandem Titus Mānlius, iuvenis nōbilis, ad dictātōrem vēnit.",
+        "“Iniussū tuō,” inquit, “numquam contrā hostem pugnābō. Sed, sī tū probās, huic Gallō occurram.”",
+        "Dictātor iuvenī potestātem pugnandī dedit.",
+        "Gallus corpore multō maior erat; Mānlius autem animō nōn minor. Rōmānus hostem interfēcit. Torquem ex collō hostis dētrāxit et suō collō imposuit.",
+        "Ex hōc factō Torquātus appellātus est.",
+        "Multīs annīs post, Mānlius Torquātus cōnsul bellum contrā Latīnōs gerēbat. Cōnsul omnibus mīlitibus interdīxit nē quis extrā ōrdinem cum hoste pugnāret.",
+        "Fīlius autem cōnsulis, ab hoste ad certāmen provocātus, immemor mandātōrum patris, cum eō pugnāvit.",
+        "Hoste victō, iuvenis spolia ad patrem portāvit.",
+        "“Ut omnēs,” inquit, “mē vērē tuum fīlium esse sciant, haec spolia tibi afferō.”",
+        "Cōnsul, fīliō vīsō, exercitum convocāvit.",
+        "“Tū,” inquit, “neque imperium cōnsulis neque maiestātem patris veritus es. Virtūtem tuam laudō, sed disciplīnam mīlitārem servāre dēbeō.”",
+        "Tum līctōrī imperāvit: “Ī, līctor, dēligā ad pālum.”",
+        "Ita fīlius iussū patris necātus est. Inde apud Rōmānōs Mānliāna imperia in prōverbium vēnērunt."
+      ],
+      "proposedLines": [
+        "Gallus ingentī corpore in ponte super Aniēnem stābat et Rōmānōs ad singulāre certāmen provocābat.",
+        "“Ō Rōmānī,” inquit, “mittite ad mē virum fortem!”",
+        "Diū nēmō prōcessit. Tandem Titus Mānlius, iuvenis nōbilis, ad dictātōrem vēnit.",
+        "“Iniussū tuō,” inquit, “numquam contrā hostem pugnābō. Sed, sī tū probās, huic Gallō occurram.”",
+        "Dictātor iuvenī id permisit.",
+        "Gallus ingēns erat; Mānlius autem fortis erat. Rōmānus hostem interfēcit. Torquem ex collō hostis dētrāxit et suō collō imposuit.",
+        "Ex hōc factō Torquātus appellātus est.",
+        "Multīs annīs post, Mānlius Torquātus cōnsul bellum contrā Latīnōs gerēbat. Cōnsul omnibus mīlitibus mandāvit: “Extrā ōrdinem nōn pugnābitis.”",
+        "Fīlius autem cōnsulis, ab hoste ad certāmen provocātus, immemor mandātōrum patris, cum eō pugnāvit.",
+        "Hoste victō, iuvenis spolia ad patrem portāvit.",
+        "“Pater,” inquit, “ecce spolia hostis! Nunc omnēs sciunt: tuus fīlius sum!”",
+        "Cōnsul, fīliō vīsō, exercitum convocāvit.",
+        "“Tū,” inquit, “neque imperium cōnsulis neque maiestātem patris timuistī. Virtūtem tuam laudō, sed disciplīnam mīlitārem servāre dēbeō.”",
+        "Tum līctōrī imperāvit: “Ī, līctor, dēligā ad pālum.”",
+        "Ita fīlius iussū patris necātus est. Inde apud Rōmānōs Mānliāna imperia in prōverbium vēnērunt."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "What does the Gaul challenge the Romans to do (line 1)",
+          "Send a champion for single combat",
+          "Surrender their camp",
+          "Give him a necklace",
+          "Choose a new consul",
+          "Answer supported by the quoted wording in context. Latin: ad singulāre certāmen provocābat"
+        ],
+        [
+          "read",
+          "What does Manlius promise his commander (line 4)",
+          "Never to fight without his orders",
+          "Always to avoid danger",
+          "To fight without permission",
+          "To return to Rome",
+          "Answer supported by the quoted wording in context. Latin: Iniussū tuō"
+        ],
+        [
+          "read",
+          "What does the dictator permit (line 5)",
+          "Manlius to confront the Gaul",
+          "Manlius to return home",
+          "The Gaul to join the Romans",
+          "The soldiers to leave the ranks",
+          "Id refers to Manlius’s request in the previous line. Latin: id permisit"
+        ],
+        [
+          "read",
+          "What is the contrast between the fighters (line 6)",
+          "The Gaul is enormous; Manlius is brave",
+          "Manlius is enormous; the Gaul is brave",
+          "Both are afraid",
+          "Both are Roman citizens",
+          "The clauses contrast size and courage. Latin: Gallus ingēns erat; Mānlius autem fortis erat"
+        ],
+        [
+          "read",
+          "What name does Manlius earn (line 7)",
+          "Torquatus",
+          "Scaevola",
+          "Cocles",
+          "Africanus",
+          "Answer supported by the quoted wording in context. Latin: Torquātus appellātus est"
+        ],
+        [
+          "read",
+          "What does Manlius later forbid (line 8)",
+          "Combat outside the ranks",
+          "Returning to camp",
+          "Speaking to the consul",
+          "Wearing a neck-ring",
+          "The future indicative expresses a direct order. Latin: Extrā ōrdinem nōn pugnābitis"
+        ],
+        [
+          "read",
+          "How does the son behave (line 9)",
+          "He fights despite his father's orders",
+          "He refuses a challenge",
+          "He asks his father's permission first",
+          "He becomes dictator",
+          "Answer supported by the quoted wording in context. Latin: immemor mandātōrum patris"
+        ],
+        [
+          "read",
+          "What does the son bring to his father (line 10)",
+          "Spoils",
+          "A letter",
+          "A plow",
+          "A shield from heaven",
+          "Answer supported by the quoted wording in context. Latin: iuvenis spolia ad patrem portāvit"
+        ],
+        [
+          "read",
+          "What does the father say he must preserve (line 13)",
+          "Military discipline",
+          "The son's possessions",
+          "The peace treaty",
+          "His family's wealth",
+          "Answer supported by the quoted wording in context. Latin: disciplīnam mīlitārem servāre dēbeō"
+        ],
+        [
+          "read",
+          "What expression becomes proverbial (line 15)",
+          "Mānliāna imperia",
+          "Vae victīs",
+          "Carthāgō dēlenda est",
+          "Ō urbem vēnālem",
+          "Answer supported by the quoted wording in context. Latin: Mānliāna imperia"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "ingentī corpore: of enormous size; Aniēnem: the Anio River; singulāre certāmen: single combat; provocābat: challenged."
+        ],
+        [
+          2,
+          "mittite: send (plural command)."
+        ],
+        [
+          3,
+          "prōcessit: came forward; iuvenis nōbilis: young nobleman."
+        ],
+        [
+          4,
+          "iniussū tuō: without your command; huic Gallō occurram: I shall confront this Gaul (dative with occurrō)."
+        ],
+        [
+          5,
+          "id permisit: permitted that (i.e. the proposed combat)."
+        ],
+        [
+          6,
+          "ingēns: enormous; torquem: neck-ring; dētrāxit: took off; suō collō: on his own neck (dative with imposuit)."
+        ],
+        [
+          7,
+          "Torquātus: named from the neck-ring."
+        ],
+        [
+          8,
+          "extrā ōrdinem: outside the ranks; nōn pugnābitis: you shall not fight (direct order in the future)."
+        ],
+        [
+          9,
+          "immemor mandātōrum patris: unmindful of his father's orders."
+        ],
+        [
+          10,
+          "hoste victō: after the enemy was defeated (ablative absolute); spolia: spoils."
+        ],
+        [
+          11,
+          "ecce: look!; spolia hostis: the enemy's spoils."
+        ],
+        [
+          12,
+          "fīliō vīsō: after seeing his son (ablative absolute)."
+        ],
+        [
+          13,
+          "maiestās: dignity, authority; timuistī: you feared/respected; disciplīna mīlitāris: military discipline."
+        ],
+        [
+          14,
+          "ī: go! (irregular imperative, glossed preview); līctor: lictor; dēligā ad pālum: bind him to the stake."
+        ],
+        [
+          15,
+          "iussū patris: by his father's order; Mānliāna imperia: Manlian commands; in prōverbium vēnērunt: became proverbial."
+        ]
+      ],
+      "editorialNotes": [
+        "Remove jussive subjunctive, gerund, comparison, indirect prohibition, purpose clause, indirect statement and finite deponent before formal instruction. Keep the source's final direct command Ī, līctor, dēligā ad pālum as an explicitly glossed preview of eō; no assessment of untaught morphology.",
+        "Livy 7.9–10, 8.7.1–22: the two single combats and the contrast in obedience are retained; the dialogue is adapted, not a verbatim quotation except the final command. Manlius' fatherly conflict should remain in the introduction, not be flattened into a celebration of punishment."
+      ]
+    },
+    "rs30": {
+      "id": "rs30",
+      "L": 30,
+      "title": "A Pyrrhic Victory",
+      "baselineLines": [
+        "Pyrrhus, rēx Ēpīrī, cum ēlephantīs et magnō exercitū in Ītaliam vēnit; Tarentīnī eum vocāverant.",
+        "Prope Asculum Rōmānōs vīcit, sed multōs mīlitēs āmīsit.",
+        "Amīcī eum laudābant: “Victor es, rēx!”",
+        "Pyrrhus, quī in castrīs sedēbat, tristis erat: “Sī Rōmānōs iterum vīcerimus, perībimus!",
+        "Amīcōs meōs, ducēs et mīlitēs optimōs, āmīsī; Rōmānī autem semper novōs mīlitēs habent.”",
+        "Ante hanc pugnam Rōmānī Fabricium, lēgātum fortem, ad Pyrrhum mīsērunt.",
+        "Pyrrhus eī magnum aurum obtulit, sed Fabricius aurum nōn accēpit.",
+        "Tum Pyrrhus ēlephantum post aulaeum cēlāvit; subitō ēlephantus clāmāvit, sed Fabricius nōn timuit.",
+        "Pyrrhus dīxit: “Hic vir nōn aurō, nōn timōre vincitur.”"
+      ],
+      "proposedLines": [
+        "Pyrrhus, rēx Ēpīrī, cum elephantīs et magnō exercitū in Ītaliam vēnit; Tarentīnī eum vocāverant.",
+        "Prope Asculum Rōmānōs vīcit, sed multōs mīlitēs āmīsit.",
+        "Amīcī eum laudābant: “Victor es, rēx!”",
+        "Pyrrhus, quī in castrīs sedēbat, tristis erat: “Sī Rōmānōs iterum vīcerimus, perībimus!",
+        "Amīcōs meōs, ducēs et mīlitēs fortēs, āmīsī; Rōmānī autem semper novōs mīlitēs habent.”",
+        "Ante hanc pugnam Rōmānī Fabricium, lēgātum fortem, ad Pyrrhum mīsērunt.",
+        "Pyrrhus eī multum aurum dedit, sed Fabricius aurum nōn accēpit.",
+        "Tum Pyrrhus elephantum post aulaeum cēlāvit; subitō elephantus clāmāvit, sed Fabricius nōn timuit.",
+        "Pyrrhus dīxit: “Hic vir nōn aurō, nōn timōre vincitur.”"
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Why does Pyrrhus come to Italy (line 1)",
+          "The people of Tarentum had called him.",
+          "The Romans had invited him.",
+          "He wanted to see Rome.",
+          "Hannibal ordered it.",
+          "Answer supported by the quoted wording in context. Latin: Tarentīnī eum vocāverant"
+        ],
+        [
+          "grammar",
+          "<u>Vocāverant</u>  is (line 1)",
+          "a pluperfect: “had called”",
+          "a perfect: “called”",
+          "an imperfect: “were calling”",
+          "a future: “will call”",
+          "Answer supported by the quoted wording in context. Latin: vocāverant"
+        ],
+        [
+          "read",
+          "What happens at Asculum (line 2)",
+          "Pyrrhus wins but loses many soldiers.",
+          "Pyrrhus loses.",
+          "The Romans surrender.",
+          "There is no battle.",
+          "Answer supported by the quoted wording in context. Latin: Rōmānōs vīcit, sed multōs mīlitēs āmīsit"
+        ],
+        [
+          "read",
+          "What do his friends say (line 3)",
+          "“You are the winner!”",
+          "“You are defeated!”",
+          "“You are the king of Rome!”",
+          "“We must flee!”",
+          "Answer supported by the quoted wording in context. Latin: Victor es, rēx"
+        ],
+        [
+          "grammar",
+          "<u>Perībimus</u>  is (line 4)",
+          "a future: “we shall perish”",
+          "a perfect: “we perished”",
+          "a present: “we perish”",
+          "an imperfect: “we were perishing”",
+          "Answer supported by the quoted wording in context. Latin: perībimus"
+        ],
+        [
+          "read",
+          "Why is Pyrrhus sad (line 5)",
+          "He has lost friends, leaders and brave soldiers",
+          "He has lost the war",
+          "He is ill",
+          "He has lost the elephants",
+          "Āmīsī is first-person perfect. Latin: Amīcōs meōs, ducēs et mīlitēs fortēs, āmīsī"
+        ],
+        [
+          "read",
+          "The Romans, he says , always have (line 5)",
+          "new soldiers",
+          "old soldiers",
+          "many elephants",
+          "a king",
+          "Answer supported by the quoted wording in context. Latin: Rōmānī autem semper novōs mīlitēs habent"
+        ],
+        [
+          "read",
+          "Whom do the Romans send to Pyrrhus (line 6)",
+          "Fabricius, a brave envoy",
+          "Cicero",
+          "Manlius",
+          "Camillus",
+          "Answer supported by the quoted wording in context. Latin: Fabricium, lēgātum fortem"
+        ],
+        [
+          "read",
+          "What does Fabricius do with the gold (line 7)",
+          "He refuses it.",
+          "He takes it.",
+          "He hides it.",
+          "He gives it to a friend.",
+          "Answer supported by the quoted wording in context. Latin: aurum nōn accēpit"
+        ],
+        [
+          "read",
+          "What trick does Pyrrhus try (line 8)",
+          "He hides an elephant behind a curtain.",
+          "He hides soldiers behind a curtain.",
+          "He sends a false letter.",
+          "He poisons the wine.",
+          "Answer supported by the quoted wording in context. Latin: elephantum post aulaeum cēlāvit"
+        ],
+        [
+          "read",
+          "How does Fabricius react to the elephant (line 8)",
+          "He is not afraid.",
+          "He runs away.",
+          "He screams.",
+          "He faints.",
+          "Answer supported by the quoted wording in context. Latin: Fabricius nōn timuit"
+        ],
+        [
+          "grammar",
+          "<u>Nōn aurō, nōn timōre</u>  are (line 9)",
+          "ablatives of means: “neither by gold nor by fear”",
+          "accusatives of place",
+          "genitives",
+          "datives",
+          "Answer supported by the quoted wording in context. Latin: nōn aurō, nōn timōre"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "Ēpīrus, -ī f. Epirus; elephantus, -ī m. elephant; Tarentīnī: people of Tarentum."
+        ],
+        [
+          2,
+          "Asculum: Asculum in Italy; āmittō: lose."
+        ],
+        [
+          3,
+          "victor: victor, winner; rēx: direct address."
+        ],
+        [
+          4,
+          "vīcerimus: we shall have won (future perfect); perībimus: we shall perish (pereō, glossed)."
+        ],
+        [
+          5,
+          "ducēs: leaders; fortēs: brave."
+        ],
+        [
+          6,
+          "ante hanc pugnam: before this battle; Fabricius: Roman envoy."
+        ],
+        [
+          7,
+          "dedit: gave/offered; nōn accēpit: refused (did not accept)."
+        ],
+        [
+          8,
+          "aulaeum: curtain; cēlāvit: hid."
+        ],
+        [
+          9,
+          "aurō, timōre: by gold, by fear (ablatives of means)."
+        ]
+      ],
+      "editorialNotes": [
+        "Correct short initial e of elephantus (Lewis & Short); standardize second-declension elephantus, -ī m.; Ēpīrus is feminine. Prefer dedit to premature irregular offerō, though 'offered' is the idiomatic contextual sense of the attempted gift. Replace untaught irregular superlative optimōs with fortēs; retain conditional and pereō with gloss (simple indicative conditional preview approved; eō formal XL).",
+        "Plutarch Pyrrhus 20–21 places Fabricius' embassy before Asculum. Preserve the supplied chronology signal Ante hanc pugnam. Asculum has divergent ancient accounts."
+      ]
+    },
+    "gt30": {
+      "id": "gt30",
+      "L": 30,
+      "title": "Gate: Pyrrhus and the Elephants",
+      "baselineLines": [
+        "Eques Rōmānus sum, nōmine Gāius.",
+        "Pyrrhus, rēx Ēpīrī, ā Tarentīnīs vocātus, cum exercitū in Ītaliam vēnit.",
+        "Nōs, Rōmānī, ad flūmen Sirim contrā eum castra posuimus.",
+        "Prīmō diē, hostibus in aciē stantibus, nōs impetum fēcimus.",
+        "Diū pugnābāmus; neque nōs neque hostēs fugiēbāmus.",
+        "Subitō, ēlephantīs in aciem missīs, equī nostrī bestiās numquam vīsās timentēs fūgērunt.",
+        "Ego quoque equum retinēre nōn potuī; equus meus, timōre captus, in flūmen cucurrit.",
+        "Multī Rōmānī, quī in aciē manēbant, ab ēlephantīs oppressī sunt.",
+        "Pyrrhus victor erat, sed multōs amīcōs āmīserat.",
+        "Annō proximō Pyrrhus iterum Rōmānōs vīcit; mortuōs amīcōs vidēns, “Sī iterum ita vincēmus,” inquit, “perībimus.”",
+        "Ante hanc pugnam Fabricius, lēgātus Rōmānus, aurum Pyrrhī recūsāvit.",
+        "Rōmānī numquam pācem fēcērunt, hoste in Ītaliā manente.",
+        "Tandem Pyrrhus, Ītaliā relictā, in Siciliam nāvigāvit.",
+        "Ego tamen, quī equum āmīseram, domum pedibus ambulāvī."
+      ],
+      "proposedLines": [
+        "Eques Rōmānus sum, nōmine Gāius.",
+        "Pyrrhus, rēx Ēpīrī, ā Tarentīnīs vocātus, cum exercitū in Ītaliam vēnit.",
+        "Nōs, Rōmānī, ad flūmen Sirim contrā eum castra posuimus.",
+        "Prīmō diē, hostibus in aciē stantibus, nōs impetum fēcimus.",
+        "Diū pugnābāmus; neque nōs neque hostēs fugam petēbāmus.",
+        "Subitō, elephantīs in aciem missīs, equī nostrī bestiās numquam vīsās timentēs fūgērunt.",
+        "Ego quoque equum retinēre nōn potuī; equus meus, timōre captus, in flūmen cucurrit.",
+        "Multī Rōmānī, quī in aciē manēbant, ab elephantīs oppressī sunt.",
+        "Pyrrhus victor erat, sed multōs amīcōs āmīserat.",
+        "Annō proximō Pyrrhus iterum Rōmānōs vīcit; mortuōs amīcōs vidēns, “Sī iterum ita vīcerimus,” inquit, “perībimus.”",
+        "Ante hanc pugnam Fabricius, lēgātus Rōmānus, aurum Pyrrhī recūsāvit.",
+        "Rōmānī numquam pācem fēcērunt, hoste in Ītaliā manente.",
+        "Tandem Pyrrhus, Ītaliā relictā, in Siciliam nāvigāvit.",
+        "Ego tamen, quī equum āmīseram, domum pedibus ambulāvī."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Who tells this story (line 1)",
+          "a Roman cavalryman",
+          "King Pyrrhus",
+          "Fabricius",
+          "a Greek of Tarentum",
+          "Answer supported by the quoted wording in context. Latin: Eques Rōmānus sum"
+        ],
+        [
+          "read",
+          "Why does Pyrrhus come to Italy (line 2)",
+          "The people of Tarentum called him.",
+          "He wished to conquer Gaul.",
+          "Rome had insulted his mother.",
+          "He was exiled from Epirus.",
+          "Answer supported by the quoted wording in context. Latin: ā Tarentīnīs vocātus"
+        ],
+        [
+          "grammar",
+          "<u>Hostibus in aciē stantibus</u>  is an ablative absolute meaning (line 4)",
+          "while the enemy stood in the battle line",
+          "because the enemy stood there",
+          "if the enemy stands",
+          "after the enemy was driven off",
+          "Answer supported by the quoted wording in context. Latin: hostibus in aciē stantibus"
+        ],
+        [
+          "grammar",
+          "<u>Elephantīs in aciem missīs</u>  means (line 6)",
+          "When the elephants had been sent into the battle line",
+          "The elephants sending a battle line",
+          "Sending the elephants into battle",
+          "The elephants will be sent",
+          "Perfect passive participle in an ablative absolute. Latin: elephantīs in aciem missīs"
+        ],
+        [
+          "read",
+          "Why do the Roman horses flee (line 6)",
+          "They have never seen elephants.",
+          "They are wounded.",
+          "They are hungry.",
+          "They hear a trumpet.",
+          "Answer supported by the quoted wording in context. Latin: bestiās numquam vīsās timentēs"
+        ],
+        [
+          "read",
+          "Who wins this battle (line 9)",
+          "Pyrrhus, at a great cost",
+          "the Romans",
+          "no one",
+          "Tarentum",
+          "Answer supported by the quoted wording in context. Latin: Pyrrhus victor erat, sed multōs amīcōs āmīserat"
+        ],
+        [
+          "grammar",
+          "<u>Sī iterum ita vīcerimus, perībimus</u>  means (line 10)",
+          "If we win again in this way, we shall perish",
+          "If we win again, we will be saved",
+          "We won in this way and perished",
+          "Let us win again and perish",
+          "Future perfect in the condition and future in the conclusion; perībimus is glossed. Latin: Sī iterum ita vīcerimus"
+        ],
+        [
+          "grammar",
+          "<u>Hoste in Ītaliā manente</u>  means (line 12)",
+          "while the enemy remained in Italy",
+          "the enemy having stayed in Italy",
+          "after the enemy had gone",
+          "because the enemy was in Italy",
+          "Answer supported by the quoted wording in context. Latin: hoste in Ītaliā manente"
+        ],
+        [
+          "hist",
+          "Which detail in the passage illustrates a Pyrrhic victory (line 9)",
+          "Pyrrhus wins but has lost many friends",
+          "Pyrrhus loses without fighting",
+          "The Romans surrender peacefully",
+          "Both armies avoid casualties",
+          "Victory brings heavy personal cost. Latin: Pyrrhus victor erat, sed multōs amīcōs āmīserat"
+        ],
+        [
+          "deriv",
+          "The English word elephant is related to which Latin word (line 6)",
+          "Elephantus",
+          "Aciēs",
+          "Bestia",
+          "Equus",
+          "Elephantus is the Latin noun for elephant. Latin: elephantīs"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "eques, equitis m. cavalryman; nōmine: by name."
+        ],
+        [
+          2,
+          "Ēpīrus, -ī f. Epirus; Tarentīnī: people of Tarentum."
+        ],
+        [
+          3,
+          "Siris: river near Heraclea; castra posuimus: pitched camp."
+        ],
+        [
+          4,
+          "aciēs, -ēī f. battle line; hostibus … stantibus: while the enemy stood; impetum facere: attack."
+        ],
+        [
+          5,
+          "fugam petere: seek flight, flee."
+        ],
+        [
+          6,
+          "elephantus, -ī m. elephant; elephantīs … missīs: when the elephants had been sent; bestiās numquam vīsās: beasts never seen before."
+        ],
+        [
+          7,
+          "retinēre: hold back; timōre captus: seized by fear; cucurrit: ran."
+        ],
+        [
+          8,
+          "oppressī sunt: were crushed."
+        ],
+        [
+          9,
+          "āmīserat: had lost."
+        ],
+        [
+          10,
+          "annō proximō: the following year; mortuōs amīcōs: dead friends; vīcerimus: shall have won; perībimus: shall perish."
+        ],
+        [
+          11,
+          "ante hanc pugnam: before this battle; recūsāvit: refused."
+        ],
+        [
+          12,
+          "hoste … manente: while the enemy remained."
+        ],
+        [
+          13,
+          "Ītaliā relictā: after leaving Italy."
+        ],
+        [
+          14,
+          "domum: homeward; pedibus: on foot."
+        ]
+      ],
+      "editorialNotes": [
+        "Correct elephantus quantities and agreement of first/third person in the coordinated clause (first-person plural possible with inclusive subject, but rewrite for clarity; original fugiēbāmus is not intrinsically ungrammatical). Retain ablative absolutes, now taught XXIX. Future perfect conditional harmonizes with rs30; pereō glossed. Narrator and his personal events are fictional framing, not attested testimony.",
+        "Plutarch Pyrrhus 16–17, 20–21: Heraclea on the Siris, elephants and horse panic, costly victories, Fabricius and Sicily. The cavalryman's personal escape is a fictional device. Do not alter gate unlock, reward, stone, or introduction."
+      ]
+    }
+  },
+  "limitations": [
+    "Vocabulary candidate inventory not final verification; full prior annotated textbook encounter check, final vowel-quantity review, final token-level glosses and edited-token parses pending.",
+    "Preserve approved introductions, gate perspective and all runtime behavior. Existing 8 draft assessment file and status tracker are unchanged, with overlay precedence to be reconciled at assembly.",
+    "Original canonical questions recovered for rs29, rs28, rs30, gt30; existing draft questions preserved where applicable. Structural and evidence alignment only, not application or grading tests."
+  ]
+}
