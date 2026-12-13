@@ -1,0 +1,1292 @@
+{
+  "status": "Batch VI editorial overlay; proposed text and aligned assessment review, not runtime or author approved.",
+  "baselineContextualReviewed": 2744,
+  "sourceChecks": [
+    {
+      "url": "https://lexundria.com/plut_alex/43/prr",
+      "cite": "Plutarch Alexander 43"
+    },
+    {
+      "url": "https://dcc.dickinson.edu/nepos-text-cicero-de-natura-deorum-appius-claudius-pulcher-sacred-chickens",
+      "cite": "Cicero De Natura Deorum 2.7"
+    },
+    {
+      "url": "https://classicsincontext.org/read/livy-21/",
+      "cite": "Livy 21.28"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_23",
+      "cite": "Livy 23.11–13"
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/15*.html",
+      "cite": "Pliny NH 15.74–75"
+    },
+    {
+      "url": "https://markbwilson.com/pages/Livy_33-39.html",
+      "cite": "Livy 35.14"
+    },
+    {
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/38*.html",
+      "cite": "Polybius 38.21–22"
+    },
+    {
+      "url": "https://www.livius.org/sources/content/appian/appian-the-punic-wars/appian-the-punic-wars-26",
+      "cite": "Appian Punica 128–132 (26; check adjacent sections at final source proof)"
+    }
+  ],
+  "records": {
+    "rs31": {
+      "id": "rs31",
+      "L": 31,
+      "title": "The Death of Darius",
+      "baselineLines": [
+        "Dārēus, rēx Persārum, ab Alexandrō victus, per Asiam fugiēbat.",
+        "Bēssus, satrapa suus, eum vinxit et in plaustrō trahēbat.",
+        "Alexander Dārēum sequēbātur et prope plaustrum vēnit.",
+        "Mīlitēs Macedonēs in plaustrō rēgem invēnērunt; multa vulnera habēbat.",
+        "Dārēus aquam petiit; Polystratus, mīles, aquam frīgidam eī dedit.",
+        "“Hoc,” inquit Dārēus, “est maximum malum meum: tibi praemium dare nōn possum, sed Alexander tibi praemium dabit.”",
+        "“Dīcite Alexandrō: ego eī grātiās agō, quod mātrem, fēminam, līberōsque meōs servāvit.”",
+        "Dextram Polystratō dedit: “Per tē Alexandrō dextram dō.”",
+        "Brevī tempore Dārēus mortuus est; Alexander, ubi vīdit, vestem suam super corpus rēgis posuit et eum magnō honōre sepelīvit."
+      ],
+      "proposedLines": [
+        "Dārēus, rēx Persārum, ab Alexandrō victus, per Āsiam fugiēbat.",
+        "Bēssus, satrapa suus, eum vīnxit et in plaustrō trahēbat.",
+        "Alexander Dārēum sequēbātur; mīlitēs Alexandrī ad plaustrum vēnērunt.",
+        "Mīlitēs Macedonēs in plaustrō rēgem invēnērunt; multa vulnera habēbat.",
+        "Dārēus aquam petiit; Polystratus, mīles, aquam frīgidam eī dedit.",
+        "“Hoc,” inquit Dārēus, “est maximum malum meum: tibi praemium dare nōn possum, sed Alexander tibi praemium dabit.”",
+        "“Dīcite Alexandrō: ego eī grātiās agō, quod mātrem, uxōrem līberōsque meōs servāvit.”",
+        "Dextram Polystratō dedit: “Per tē Alexandrō dextram dō.”",
+        "Brevī tempore Dārēus mortuus est; Alexander, ubi corpus vīdit, vestem suam super corpus rēgis posuit et eum magnō honōre sepelīvit."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "What has happened to Darius (line 1)?",
+          "He was defeated by Alexander and is fleeing.",
+          "He has defeated Alexander.",
+          "He has become Alexander’s ally.",
+          "He has retired.",
+          "Answer supported by the passage in context. Latin: ab Alexandrō victus"
+        ],
+        [
+          "read",
+          "What did Bessus do (line 2)?",
+          "He bound the king and dragged him in a wagon.",
+          "He crowned the king.",
+          "He killed Alexander.",
+          "He gave the king gold.",
+          "Answer supported by the passage in context. Latin: eum vīnxit et in plaustrō trahēbat"
+        ],
+        [
+          "read",
+          "Who pursues Darius (line 3)?",
+          "Alexander",
+          "Bessus",
+          "Polystratus",
+          "the Romans",
+          "Answer supported by the passage in context. Latin: Alexander Dārēum sequēbātur"
+        ],
+        [
+          "grammar",
+          "<u>Victus</u> (line 1) is",
+          "a perfect passive participle: “having been conquered”",
+          "a present participle",
+          "a noun",
+          "an adverb",
+          "Answer supported by the passage in context. Latin: victus"
+        ],
+        [
+          "read",
+          "In what condition do the soldiers find the king (line 4)?",
+          "badly wounded",
+          "asleep",
+          "drunk",
+          "dead",
+          "Answer supported by the passage in context. Latin: multa vulnera habēbat"
+        ],
+        [
+          "read",
+          "What does Darius ask for (line 5)?",
+          "water",
+          "wine",
+          "a doctor",
+          "a sword",
+          "Answer supported by the passage in context. Latin: aquam petiit"
+        ],
+        [
+          "grammar",
+          "<u>Maximum malum</u> (line 6) uses",
+          "a superlative adjective: “the greatest evil”",
+          "a comparative adjective",
+          "a positive adjective",
+          "an adverb",
+          "Answer supported by the passage in context. Latin: maximum malum"
+        ],
+        [
+          "read",
+          "What does Darius say he cannot do (line 6)?",
+          "repay the soldier’s kindness",
+          "speak",
+          "move",
+          "forgive Bessus",
+          "Answer supported by the passage in context. Latin: tibi praemium dare nōn possum"
+        ],
+        [
+          "read",
+          "For what does Darius thank Alexander (line 7)?",
+          "Preserving his mother, wife and children",
+          "Giving him a crown",
+          "Defeating his troops",
+          "Punishing Polystratus",
+          "Answer supported by the passage in context. Latin: mātrem, uxōrem līberōsque meōs servāvit"
+        ],
+        [
+          "grammar",
+          "<u>Meōs</u> (line 7) agrees directly with",
+          "līberōs",
+          "mātrem",
+          "Alexandrō",
+          "ego",
+          "Answer supported by the passage in context. Latin: līberōsque meōs"
+        ],
+        [
+          "read",
+          "How does Alexander honor Darius (line 9)?",
+          "He covers the body with his own cloak and buries him with honor.",
+          "He leaves the body.",
+          "He burns the wagon.",
+          "He takes the crown.",
+          "Answer supported by the passage in context. Latin: vestem suam super corpus rēgis posuit et eum magnō honōre sepelīvit"
+        ],
+        [
+          "read",
+          "The passage presents Alexander as",
+          "merciful to a defeated enemy",
+          "cruel to the Persians",
+          "afraid of Darius",
+          "indifferent",
+          "Answer supported by the passage in context. Latin: magnō honōre sepelīvit"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "Dārēus, -ī m. Darius; Persae, -ārum m. pl. Persians; Āsia: Asia; victus: having been conquered (PPP of vincō)."
+        ],
+        [
+          2,
+          "Bēssus: Bessus; satrapa, -ae m. provincial governor; suus: his (Darius's, intended referent here); vīnxit from vinciō, vincīre, vīnxī, vīnctum: bound; plaustrum, -ī n. wagon."
+        ],
+        [
+          3,
+          "sequēbātur: was following (sequor, deponent, preview); plaustrum: wagon."
+        ],
+        [
+          4,
+          "Macedonēs: Macedonians; multa vulnera habēbat: he had many wounds."
+        ],
+        [
+          5,
+          "Polystratus: Polystratus; frīgidus: cold; eī: to him."
+        ],
+        [
+          6,
+          "maximum malum: greatest misfortune; praemium dare: give a reward; inquit: said."
+        ],
+        [
+          7,
+          "grātiās agere + dative: thank; uxōrem: wife; līberōs: children."
+        ],
+        [
+          8,
+          "dextram dare: give one's right hand (pledge); per tē: through you."
+        ],
+        [
+          9,
+          "brevī tempore: within a short time; mortuus est: died (morior, deponent); vestem suam: his own cloak; magnō honōre: with great honor; sepeliō: bury."
+        ]
+      ],
+      "editorialNotes": [
+        "Plutarch Alexander 43 explicitly has Darius thank Alexander for kindness to mother, wife and children; choose uxōrem rather than potentially ambiguous fēminam. Preserve owner-approved vestem suam super corpus rēgis posuit exactly. Clarify arrival order: advance soldiers reach him before Alexander. Restore vīnxit and Āsiam. Keep deponent sequēbātur and mortuus est as glossed earlier preview; do not test unintroduced morphology. Burial wording is a simplified synthesis, not a direct quote. Curtius citation retained but his full Latin not checked in this pass."
+      ]
+    },
+    "rs32": {
+      "id": "rs32",
+      "L": 32,
+      "title": "The Sacred Chickens",
+      "baselineLines": [
+        "Pūblius Claudius Pulcher, cōnsul Rōmānus, ad Drepana nāvēs Poenōrum petēbat.",
+        "Ante proelium auspicium capiēbat: pullī sacrī cibum nōn ēdēbant.",
+        "Augurēs “Cavē, cōnsul!” inquiunt. “Dī proelium nōn probant.”",
+        "Pulcher, vir superbissimus, rīsit et pullōs in mare iacī iussit.",
+        "“Sī edere nōlunt,” inquit, “bibant!”",
+        "Classis Rōmāna maior erat quam classis Poenōrum, sed Poenī Rōmānōs vīcērunt.",
+        "Plūrimae nāvēs Rōmānae captae sunt aut dēlētae sunt.",
+        "Pulcher, nōn pullī, damnātus est."
+      ],
+      "proposedLines": [
+        "Pūblius Claudius Pulcher, cōnsul Rōmānus, ad Drepana nāvēs Poenōrum petēbat.",
+        "Ante proelium auspicium capiēbat: pullī sacrī cibum nōn ēdēbant.",
+        "Augurēs “Cavē, cōnsul!” inquiunt. “Dī proelium nōn probant.”",
+        "Pulcher, vir superbissimus, rīsit et pullōs in mare iacī iussit.",
+        "“Sī edere nōlunt,” inquit, “bibant!”",
+        "Classis Rōmāna maior erat quam classis Poenōrum, sed Poenī Rōmānōs vīcērunt.",
+        "Plūrimae nāvēs Rōmānae captae sunt aut dēlētae sunt.",
+        "Pulcher, nōn pullī, damnātus est."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Where was the battle fought (line 1)?",
+          "near Drepana in Sicily",
+          "near Cannae in Italy",
+          "at Alesia in Gaul",
+          "outside Rome",
+          "Answer supported by the passage in context. Latin: ad Drepana"
+        ],
+        [
+          "read",
+          "What did the sacred chickens do (line 2)?",
+          "They refused to eat.",
+          "They ate eagerly.",
+          "They flew away.",
+          "They attacked the consul.",
+          "Answer supported by the passage in context. Latin: pullī sacrī cibum nōn ēdēbant"
+        ],
+        [
+          "grammar",
+          "In line 3, <u>Cavē</u> is",
+          "an imperative meaning “beware”",
+          "a noun meaning “cave”",
+          "a perfect verb meaning “he took care”",
+          "an adverb meaning “carefully”",
+          "Answer supported by the passage in context. Latin: Cavē"
+        ],
+        [
+          "read",
+          "Why did the augurs warn the consul (line 3)?",
+          "The gods did not approve of the battle.",
+          "The chickens were sick.",
+          "The Carthaginians were stronger.",
+          "The ships were not ready.",
+          "Answer supported by the passage in context. Latin: Dī proelium nōn probant"
+        ],
+        [
+          "grammar",
+          "<u>Superbissimus</u> (line 4) is",
+          "a superlative adjective, “very proud”",
+          "a comparative adjective, “prouder”",
+          "a positive adjective, “proud”",
+          "a superlative adverb, “most proudly”",
+          "Answer supported by the passage in context. Latin: superbissimus"
+        ],
+        [
+          "read",
+          "What did Pulcher order (line 4)?",
+          "that the chickens be thrown into the sea",
+          "that the augurs be punished",
+          "that the fleet wait",
+          "that the chickens be fed",
+          "Answer supported by the passage in context. Latin: pullōs in mare iacī iussit"
+        ],
+        [
+          "read",
+          "What is Pulcher's reply (line 5)?",
+          "If they are unwilling to eat, let them drink!",
+          "If they eat, let us fight!",
+          "If they drink, let us leave!",
+          "Let the soldiers eat!",
+          "Answer supported by the passage in context. Latin: Sī edere nōlunt"
+        ],
+        [
+          "grammar",
+          "<u>Maior … quam</u> (line 6) means",
+          "larger than",
+          "the largest of",
+          "as large as",
+          "very large",
+          "Answer supported by the passage in context. Latin: maior erat quam"
+        ],
+        [
+          "read",
+          "Which fleet is victorious (line 6)?",
+          "The Carthaginian fleet",
+          "The Roman fleet",
+          "Neither fleet",
+          "The Greek fleet",
+          "Answer supported by the passage in context. Latin: Poenī Rōmānōs vīcērunt"
+        ],
+        [
+          "read",
+          "What happened to the Roman fleet (line 7)?",
+          "Most of the ships were captured or destroyed.",
+          "It sailed home safely.",
+          "It captured Carthage.",
+          "It joined the Carthaginians.",
+          "Answer supported by the passage in context. Latin: Plūrimae nāvēs Rōmānae captae sunt aut dēlētae sunt"
+        ],
+        [
+          "grammar",
+          "<u>Plūrimae</u> (line 7) means",
+          "very many",
+          "more",
+          "too many",
+          "no",
+          "Answer supported by the passage in context. Latin: Plūrimae"
+        ],
+        [
+          "read",
+          "Who was condemned in the end (line 8)?",
+          "Pulcher",
+          "the chickens",
+          "the augurs",
+          "the Carthaginians",
+          "Answer supported by the passage in context. Latin: Pulcher, nōn pullī, damnātus est"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "Drepana: Drepana, western Sicily; Poenī: Carthaginians."
+        ],
+        [
+          2,
+          "auspicium capere: take the auspices; pullī sacrī: sacred chickens; edō: eat."
+        ],
+        [
+          3,
+          "augur: interpreter of omens; inquiunt: say; Dī: gods."
+        ],
+        [
+          4,
+          "pullōs in mare iacī iussit: ordered the chickens to be thrown into the sea (phrase preview)."
+        ],
+        [
+          5,
+          "Sī edere nōlunt, bibant!: If they are unwilling to eat, let them drink! (nōlō and jussive subjunctive, preview)."
+        ],
+        [
+          6,
+          "classis, -is f. fleet; maior quam: larger than."
+        ],
+        [
+          7,
+          "plūrimae: very many/most; captae sunt: were captured."
+        ],
+        [
+          8,
+          "damnātus est: was condemned; Pulcher/pullī wordplay."
+        ]
+      ],
+      "editorialNotes": [
+        "Preserve exact owner-approved Sī edere nōlunt, bibant! as a phrase preview (nōlō XLVI; jussive subjunctive XLVI). Gloss passive infinitive after iussit; no test requiring its later formal classification. Cicero Nat. D. 2.7 supports the omen, joke and defeat; the augurs' direct speech and fleet comparison are adaptation details, not direct quotations. Check fleet sizes and Valerius Maximus text at final proof."
+      ]
+    },
+    "rs33": {
+      "id": "rs33",
+      "L": 33,
+      "title": "Elephants on the Rhône",
+      "baselineLines": [
+        "Hannibal ad flūmen Rhodanum vēnerat; multī elephantī cum exercitū erant.",
+        "Flūmen lātum erat et magna erat vīs flūminis; elephantī aquam magnopere timēbant.",
+        "Hannibal ratēs magnās parāvit et eās terrā tēxit; elephantī enim in terrā ambulāre, nōn in aquā nāvigāre, volēbant.",
+        "Elephantī per ratem tamquam per viam ambulābant.",
+        "Ratēs lentē trāns flūmen trahēbantur, sed aliī elephantī aquam vīdērunt et ācriter clāmāvērunt.",
+        "Quīdam in flūmen cecidērunt, et rectōrēs ē tergīs elephantōrum cecidērunt.",
+        "Elephantī tamen in imō flūmine stābant et proboscidēs super aquam tenēbant.",
+        "Tandem ad alteram rīpam pervēnērunt."
+      ],
+      "proposedLines": [
+        "Hannibal ad flūmen Rhodanum vēnerat; multī elephantī cum exercitū erant.",
+        "Flūmen lātum erat et magna erat vīs flūminis; elephantī aquam magnopere timēbant.",
+        "Hannibal ratēs magnās parāvit et eās terrā tēxit; elephantī enim in terrā sine timōre ambulābant.",
+        "Elephantī per ratem tamquam per viam ambulābant.",
+        "Ratēs lentē trāns flūmen trahēbantur, sed elephantī aquam vīdērunt et ācriter clāmāvērunt.",
+        "Aliī in flūmen cecidērunt, et rectōrēs ē tergīs elephantōrum cecidērunt.",
+        "Elephantī tamen propter pondus suum in flūmine nōn periērunt; loca minus alta petēbant.",
+        "Tandem ad alteram rīpam pervēnērunt."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Where do the events take place (line 1)?",
+          "at the Rhône River",
+          "in the Alps",
+          "at Cannae",
+          "at the Tiber",
+          "Answer supported by the passage in context. Latin: ad flūmen Rhodanum"
+        ],
+        [
+          "read",
+          "Why were the elephants afraid (line 2)?",
+          "They feared the water.",
+          "They saw Roman soldiers.",
+          "They were hungry.",
+          "They were chained.",
+          "Answer supported by the passage in context. Latin: elephantī aquam magnopere timēbant"
+        ],
+        [
+          "grammar",
+          "<u>Magnopere</u> (line 2) modifies",
+          "timēbant",
+          "aquam",
+          "elephantī",
+          "flūminis",
+          "Answer supported by the passage in context. Latin: magnopere timēbant"
+        ],
+        [
+          "read",
+          "What did Hannibal do with the rafts (line 3)?",
+          "He covered them with soil.",
+          "He painted them.",
+          "He set them on fire.",
+          "He sold them.",
+          "Answer supported by the passage in context. Latin: eās terrā tēxit"
+        ],
+        [
+          "read",
+          "Why did Hannibal cover the rafts with earth (line 3)?",
+          "The elephants walked on land without fear.",
+          "The soldiers wanted to sleep on them.",
+          "The rafts were too light.",
+          "The Romans could not see them.",
+          "Answer supported by the passage in context. Latin: in terrā sine timōre ambulābant"
+        ],
+        [
+          "read",
+          "How do the elephants walk across the raft (line 4)?",
+          "As if across a road",
+          "As if swimming",
+          "With their drivers in the water",
+          "In a circle",
+          "Answer supported by the passage in context. Latin: per ratem tamquam per viam ambulābant"
+        ],
+        [
+          "grammar",
+          "<u>Lentē</u> (line 5) means",
+          "slowly",
+          "slow",
+          "slower",
+          "soon",
+          "Answer supported by the passage in context. Latin: lentē"
+        ],
+        [
+          "read",
+          "What frightened some of the elephants (line 5)?",
+          "seeing the water",
+          "the sound of trumpets",
+          "the Roman army",
+          "the sight of the Alps",
+          "Answer supported by the passage in context. Latin: elephantī aquam vīdērunt et ācriter clāmāvērunt"
+        ],
+        [
+          "read",
+          "What happened to some elephants and their drivers (line 6)?",
+          "Some elephants fell into the river, and drivers fell from their backs.",
+          "All elephants refused to enter the rafts.",
+          "The drivers remained safely on land.",
+          "The elephants climbed onto the shore immediately.",
+          "Answer supported by the passage in context. Latin: Aliī in flūmen cecidērunt, et rectōrēs ē tergīs elephantōrum cecidērunt"
+        ],
+        [
+          "read",
+          "How did the elephants make their way out of the river (line 7)?",
+          "They sought shallower places.",
+          "They swam on their backs.",
+          "They climbed onto rafts.",
+          "They were pulled by sailors.",
+          "Answer supported by the passage in context. Latin: loca minus alta petēbant"
+        ],
+        [
+          "grammar",
+          "<u>Minus alta</u> (line 7) means",
+          "less deep",
+          "very deep",
+          "deepest",
+          "as deep",
+          "Answer supported by the passage in context. Latin: loca minus alta"
+        ],
+        [
+          "read",
+          "The best title for the passage is",
+          "Hannibal Moves His Elephants Across a River",
+          "The Death of the Elephants",
+          "A Roman Victory on the Rhône",
+          "The Treaty of Hannibal",
+          "Answer supported by the passage in context. Latin: ad alteram rīpam pervēnērunt"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "Rhodanus: Rhône; elephantus, -ī m. elephant."
+        ],
+        [
+          2,
+          "vīs flūminis: force of the river; magnopere: greatly."
+        ],
+        [
+          3,
+          "ratis, -is f. raft; terrā tēxit: covered with earth; sine timōre: without fear."
+        ],
+        [
+          4,
+          "tamquam: just as; per ratem: across a raft."
+        ],
+        [
+          5,
+          "lentē: slowly; trahēbantur: were being pulled; ācriter: fiercely."
+        ],
+        [
+          6,
+          "rector, -ōris m. driver; tergum, -ī n. back."
+        ],
+        [
+          7,
+          "pondus, ponderis n. weight; suum: their own; periērunt: perished (pereō, preview); loca minus alta: shallower places."
+        ],
+        [
+          8,
+          "tandem: finally; rīpa, -ae f. bank."
+        ]
+      ],
+      "editorialNotes": [
+        "Livy 21.28 presents alternative accounts and prefers the rafts; the source says elephants tossed off riders and found shallows, not that they held trunks above the water. Prefer source detail to invented trunk detail. Remove premature volēbant (XLVI) and quīdam (XXXV) from proposed text. Preserve appropriate XXXIII adverbs; gloss pereō and reflexive suum as preview. Use same elephantus lemma as Batch V."
+      ]
+    },
+    "rs34": {
+      "id": "rs34",
+      "L": 34,
+      "title": "The Rings of Cannae",
+      "baselineLines": [
+        "Post pugnam Cannēnsem, Hannibal frātrem Magōnem Carthāginem mīsit.",
+        "Magō in senātum vēnit et dē victōriā nārrāvit.",
+        "“In ūnā pugnā,” inquit, “ferē quīnquāgintā mīlia Rōmānōrum cecidērunt.",
+        "Nōs autem octō mīlia mīlitum āmīsimus.”",
+        "Deinde anulōs aureōs in vestibulō cūriae effūdit.",
+        "Tantus acervus erat ut senātōrēs diū tacitī spectārent.",
+        "Quot anulī erant? Scrīptōrēs nōn cōnsentiunt: aliī “trēs modiī et dīmidium,” aliī “ūnus modius” dīcunt.",
+        "Hannō tamen rogāvit: “Sī Hannibal tantam victōriam reportāvit, cūr adhūc pecūniam et mīlitēs petit?”",
+        "Hannibal tamen Rōmam nōn oppugnāvit, et bellum multōs annōs dūrāvit."
+      ],
+      "proposedLines": [
+        "Post pugnam Cannēnsem, Hannibal frātrem Magōnem Carthāginem mīsit.",
+        "Magō in senātum vēnit et dē victōriā nārrāvit.",
+        "“Cum sex ducibus Rōmānīs,” inquit, “in Ītaliā pugnāvimus.",
+        "Quattuor ex hīs ducibus cōnsulēs erant.”",
+        "Deinde ānulōs aureōs in vestibulō cūriae effūdit. Hōs ānulōs equitēs Rōmānī gerēbant.",
+        "Senātōrēs magnum acervum laetī spectābant.",
+        "Quot modiōs ānulī explēbant? Scrīptōrēs nōn cōnsentiunt: aliī “plūs quam trēs modiōs,” aliī “nōn plūs quam ūnum modium” dīcunt.",
+        "Hannō tamen rogāvit: “Sī Hannibal tantam victōriam reportāvit, cūr adhūc pecūniam et mīlitēs petit?”",
+        "Hannibal tamen Rōmam numquam cēpit, et bellum multōs annōs dūrāvit."
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Who is Mago (line 1)?",
+          "Hannibal’s brother",
+          "a Roman general",
+          "a Carthaginian senator",
+          "an elephant driver",
+          "Answer supported by the passage in context. Latin: frātrem Magōnem"
+        ],
+        [
+          "read",
+          "Where does Mago go (line 2)?",
+          "to the Carthaginian senate",
+          "to Rome",
+          "to the Alps",
+          "to Cannae",
+          "Answer supported by the passage in context. Latin: in senātum vēnit"
+        ],
+        [
+          "read",
+          "According to Mago, how many Roman commanders had they fought (line 3)?",
+          "Six",
+          "Four",
+          "Three",
+          "One",
+          "Answer supported by the passage in context. Latin: Cum sex ducibus Rōmānīs"
+        ],
+        [
+          "read",
+          "How many of these commanders were consuls (line 4)?",
+          "Four",
+          "Six",
+          "Three",
+          "Two",
+          "Answer supported by the passage in context. Latin: Quattuor ex hīs ducibus cōnsulēs erant"
+        ],
+        [
+          "grammar",
+          "<u>Anulōs aureōs</u> (line 5) means",
+          "golden rings",
+          "gold coins",
+          "golden helmets",
+          "golden eagles",
+          "Answer supported by the passage in context. Latin: ānulōs aureōs"
+        ],
+        [
+          "read",
+          "Where were the rings poured out (line 5)?",
+          "in the entrance hall of the senate house",
+          "on the battlefield",
+          "at the harbor",
+          "in Hannibal’s tent",
+          "Answer supported by the passage in context. Latin: in vestibulō cūriae"
+        ],
+        [
+          "read",
+          "Who had worn the golden rings (line 5)?",
+          "Roman knights",
+          "Carthaginian sailors",
+          "Carthaginian senators",
+          "Hannibal's elephants",
+          "Answer supported by the passage in context. Latin: Hōs ānulōs equitēs Rōmānī gerēbant"
+        ],
+        [
+          "read",
+          "How did the senators react (line 6)?",
+          "They looked at the pile with delight.",
+          "They refused to look.",
+          "They left the room.",
+          "They sold the rings.",
+          "Answer supported by the passage in context. Latin: Senātōrēs magnum acervum laetī spectābant"
+        ],
+        [
+          "grammar",
+          "<u>Laetī</u> (line 6) describes",
+          "senātōrēs",
+          "acervum",
+          "Magō",
+          "ānulōs",
+          "Answer supported by the passage in context. Latin: Senātōrēs magnum acervum laetī spectābant"
+        ],
+        [
+          "read",
+          "What do the writers disagree about (line 7)?",
+          "How many measures the rings filled",
+          "Who won the battle",
+          "When the battle took place",
+          "Where Mago stood",
+          "Answer supported by the passage in context. Latin: Scrīptōrēs nōn cōnsentiunt"
+        ],
+        [
+          "read",
+          "What is Hanno's objection (line 8)?",
+          "If Hannibal has won so great a victory, why does he still ask for money and troops?",
+          "Why has Hannibal sent so much gold?",
+          "Why have the Romans surrendered?",
+          "Why has Mago returned to Italy?",
+          "Answer supported by the passage in context. Latin: cūr adhūc pecūniam et mīlitēs petit"
+        ],
+        [
+          "read",
+          "What happened after Cannae (line 9)?",
+          "Hannibal never captured Rome, and the war lasted many years.",
+          "Hannibal captured Rome.",
+          "Hannibal went home immediately.",
+          "The Romans made peace at once.",
+          "Answer supported by the passage in context. Latin: Rōmam numquam cēpit, et bellum multōs annōs dūrāvit"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "Cannēnsis, -e: of Cannae; Magō, -ōnis m. Mago; Carthāginem: to Carthage (place name)."
+        ],
+        [
+          2,
+          "in senātum: into the Senate; nārrāvit: reported."
+        ],
+        [
+          3,
+          "sex: six; dux, ducis m. commander; cum sex ducibus: with/against six commanders (in context)."
+        ],
+        [
+          4,
+          "quattuor: four; ex hīs ducibus: of these commanders (ex + ablative)."
+        ],
+        [
+          5,
+          "ānulus, -ī m. ring; aureus: golden; vestibulum: entrance hall; cūria: senate house; effūdit: poured out; equitēs: knights; gerēbant: wore."
+        ],
+        [
+          6,
+          "acervus, -ī m. heap; laetī: delighted."
+        ],
+        [
+          7,
+          "modius, -ī m. dry measure (about 8.7 liters); explēbant: filled; plūs quam: more than; nōn plūs quam: no more than; cōnsentiunt: agree."
+        ],
+        [
+          8,
+          "reportāvit: won; adhūc: still; sī + indicative: if (preview); Hanno: Carthaginian politician."
+        ],
+        [
+          9,
+          "numquam: never; multōs annōs: for many years (duration); dūrāvit: lasted."
+        ]
+      ],
+      "editorialNotes": [
+        "Livy 23.11–13 gives Mago's cumulative and partisan account, not the single-battle casualty figures in the baseline; replace the two unsourced figures with the six commanders and four consuls explicitly reported. Retain numeral practice with quot, sex, quattuor, trēs and ūnum. Roman equites wore the rings; source describes general delight, not silent astonishment. Remove premature result clause and genitive of the whole; quantify modii directly. Livy says more than three modii in one tradition and no more than one in the more credible account, not exactly three and a half. Avoid categorical claim that Hannibal never attacked Rome (he approached in 211); he never captured it. Add source-specific question for Hanno's skepticism."
+      ]
+    },
+    "rs35": {
+      "id": "rs35",
+      "L": 35,
+      "title": "Cato and the Fig",
+      "baselineLines": [
+        "Catō Maior, senātor senex, Carthāginem ōderat.",
+        "Quondam in senātum vēnit et fīcum recentem in togā habēbat.",
+        "“Quid novī?” inquit. “Quandō haec fīcus ex arbore lecta est?”",
+        "Senātōrēs nōn respondērunt; nēmō scīvit.",
+        "“Haec fīcus,” inquit Catō, “tertiō abhinc diē Carthāgine lecta est.",
+        "Quantum spatiī inter Carthāginem et Rōmam est? Nōn plūs trium diērum iter!",
+        "Hostis tam prope est, et nōs satis cūrae nōn habēmus.”",
+        "Hoc verbum Rōmānī memoriā tenent: “Carthāgō dēlenda est!”"
+      ],
+      "proposedLines": [
+        "Catō Maior, senātor senex, Carthāginem ōderat.",
+        "Quondam in senātum vēnit et fīcum recentem in togā habēbat.",
+        "“Quid novī?” inquit. “Quandō haec fīcus ex arbore lecta est?”",
+        "“Recēns est,” respondērunt senātōrēs.",
+        "“Haec fīcus,” inquit Catō, “tertium ante diem Carthāgine lecta est.",
+        "Quantum spatiī inter Carthāginem et Rōmam est? Iter trium diērum tantum!",
+        "Hostis tam prope est, et nōs satis cūrae nōn habēmus.”",
+        "Haec verba Rōmānī memoriā tenent: “Carthāgō dēlenda est!”"
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "How did Cato feel about Carthage (line 1)?",
+          "He hated it.",
+          "He admired it.",
+          "He had never heard of it.",
+          "He had often visited it.",
+          "Answer supported by the passage in context. Latin: Carthāginem ōderat"
+        ],
+        [
+          "read",
+          "What did Cato bring into the Senate (line 2)?",
+          "a fresh fig",
+          "a Carthaginian sword",
+          "a letter",
+          "a map",
+          "Answer supported by the passage in context. Latin: fīcum recentem"
+        ],
+        [
+          "grammar",
+          "<u>Quid novī</u> (line 3) means",
+          "What news?",
+          "What new person?",
+          "Why new?",
+          "How new?",
+          "Answer supported by the passage in context. Latin: Quid novī"
+        ],
+        [
+          "read",
+          "What does Cato ask the senators (line 3)?",
+          "When the fig was picked from the tree",
+          "Who sent the fig",
+          "How much the fig cost",
+          "When the fig was eaten",
+          "Answer supported by the passage in context. Latin: Quandō haec fīcus ex arbore lecta est"
+        ],
+        [
+          "read",
+          "How do the senators respond (line 4)?",
+          "They say it is fresh.",
+          "No one knows anything about it.",
+          "They say it is rotten.",
+          "They eat it.",
+          "Answer supported by the passage in context. Latin: Recēns est"
+        ],
+        [
+          "read",
+          "Where was the fig picked (line 5)?",
+          "at Carthage",
+          "in Rome",
+          "in Sicily",
+          "in Spain",
+          "Answer supported by the passage in context. Latin: Carthāgine lecta est"
+        ],
+        [
+          "read",
+          "How long ago was the fig picked (line 5)?",
+          "three days ago",
+          "three years ago",
+          "yesterday",
+          "three hours ago",
+          "Answer supported by the passage in context. Latin: tertium ante diem"
+        ],
+        [
+          "grammar",
+          "<u>Quantum spatiī</u> (line 6) means",
+          "how much distance",
+          "how many spaces",
+          "what kind of space",
+          "which place",
+          "Answer supported by the passage in context. Latin: Quantum spatiī"
+        ],
+        [
+          "grammar",
+          "In <u>trium diērum</u> (line 6), <u>trium</u> is",
+          "genitive plural of trēs",
+          "nominative plural",
+          "ablative plural",
+          "accusative plural",
+          "Answer supported by the passage in context. Latin: Iter trium diērum tantum"
+        ],
+        [
+          "read",
+          "Cato’s point in line 7 is that",
+          "Carthage is a close enemy and Romans are not careful enough",
+          "Carthage is far away",
+          "the figs are cheap",
+          "Romans are too careful",
+          "Answer supported by the passage in context. Latin: Hostis tam prope est"
+        ],
+        [
+          "grammar",
+          "<u>Satis cūrae</u> (line 7) means",
+          "enough care",
+          "a satisfying cure",
+          "the care of satisfaction",
+          "too little worry",
+          "Answer supported by the passage in context. Latin: satis cūrae"
+        ],
+        [
+          "read",
+          "The famous words in line 8 mean",
+          "Carthage must be destroyed.",
+          "Carthage is a fine city.",
+          "Carthage is near.",
+          "Carthage will win.",
+          "Answer supported by the passage in context. Latin: Carthāgō dēlenda est"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "Catō Maior: Cato the Elder; ōderat: hated (pluperfect form, imperfect meaning)."
+        ],
+        [
+          2,
+          "fīcus, -ūs f. fig (second-declension variants also attested); recēns, recentis: fresh; toga: toga."
+        ],
+        [
+          3,
+          "quid novī: what news? (partitive); ex arbore lecta est: was picked from the tree."
+        ],
+        [
+          4,
+          "recēns: fresh/recent."
+        ],
+        [
+          5,
+          "tertium ante diem: three days ago; Carthāgine: from/at Carthage (here place of picking, at Carthage)."
+        ],
+        [
+          6,
+          "quantum spatiī: how much distance; iter trium diērum: a journey of three days (genitive of measure); tantum: only."
+        ],
+        [
+          7,
+          "satis cūrae: enough care (partitive)."
+        ],
+        [
+          8,
+          "memoriā tenent: retain in memory; Carthāgō dēlenda est: Carthage must be destroyed (gerundive of obligation, later LV)."
+        ]
+      ],
+      "editorialNotes": [
+        "Pliny NH 15.74–75: senators agreed the fig was fresh; Cato says tertium ante diem. Restore the response and source expression. Retain partitive genitives quid novī, quantum spatiī, satis cūrae; trium diērum is genitive of measure with iter, not the same construction. Retain celebrated Carthāgō dēlenda est as a glossed preview of gerundive obligation (formal LV), not as an unglossed grammar question. Three-day distance is Cato's rhetorical inference; not a universal sailing-time claim."
+      ]
+    },
+    "rs36": {
+      "id": "rs36",
+      "L": 36,
+      "title": "Hannibal and Scipio at Ephesus",
+      "baselineLines": [
+        "Hannibal, post bellum, ad Antiochum rēgem Ephesum fūgit.",
+        "Ibi etiam Scīpiō Āfricānus, lēgātus Rōmānus, erat.",
+        "Hannibal et Scīpiō multās hōrās dē bellīs disputābant.",
+        "Scīpiō “Quis, Hannibal,” inquit, “maximus imperātor erat?”",
+        "“Alexander Magnus,” respondit Hannibal, “quod parvā manū plūrimōs exercitūs vīcit.",
+        "Secundus Pyrrhus erat; prīmus castra pōnere docuit.”",
+        "Scīpiō rīdēns “Quem tertium?” rogāvit.",
+        "“Mē ipsum,” respondit Hannibal.",
+        "Scīpiō rīdēns rogāvit: “Quid dīcerēs, sī mē vīcissēs?”",
+        "“Tum,” respondit Hannibal, “mē ante Alexandrum et Pyrrhum pōnerem.”"
+      ],
+      "proposedLines": [
+        "Hannibal, post bellum, ad Antiochum rēgem Ephesum fūgit.",
+        "Ibi etiam Scīpiō Āfricānus, lēgātus Rōmānus, erat.",
+        "Hannibal et Scīpiō multās hōrās dē bellīs disputābant.",
+        "Scīpiō “Quis, Hannibal,” inquit, “maximus imperātor erat?”",
+        "“Alexander Magnus,” respondit Hannibal, “quod parvā manū plūrimōs exercitūs vīcit.",
+        "Secundus Pyrrhus erat; prīmus castra pōnere docuit.”",
+        "Scīpiō rīdēns “Quem tertium?” rogāvit.",
+        "“Mē ipsum,” respondit Hannibal.",
+        "Scīpiō rīdēns rogāvit: “Quid dīcerēs, sī mē vīcissēs?”",
+        "“Tum,” respondit Hannibal, “mē ante Alexandrum et Pyrrhum pōnerem.”"
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Where does Hannibal go after the war (line 1)?",
+          "to King Antiochus at Ephesus",
+          "to Rome",
+          "to Carthage",
+          "to Egypt",
+          "Answer supported by the passage in context. Latin: ad Antiochum rēgem Ephesum fūgit"
+        ],
+        [
+          "read",
+          "Who else is at Ephesus (line 2)?",
+          "Scipio Africanus",
+          "Cato",
+          "Fabius",
+          "Pyrrhus",
+          "Answer supported by the passage in context. Latin: Scīpiō Āfricānus"
+        ],
+        [
+          "read",
+          "What do the two generals do (line 3)?",
+          "They talk for many hours.",
+          "They fight a duel.",
+          "They sign a treaty.",
+          "They sail together.",
+          "Answer supported by the passage in context. Latin: multās hōrās dē bellīs disputābant"
+        ],
+        [
+          "grammar",
+          "<u>Maximus</u> (line 4) is",
+          "a superlative meaning greatest",
+          "a comparative meaning greater",
+          "a positive adjective meaning great",
+          "an ordinal meaning first",
+          "Answer supported by the passage in context. Latin: maximus imperātor"
+        ],
+        [
+          "read",
+          "Whom does Hannibal rank first (line 5)?",
+          "Alexander the Great",
+          "Pyrrhus",
+          "Scipio",
+          "himself",
+          "Answer supported by the passage in context. Latin: Alexander Magnus"
+        ],
+        [
+          "read",
+          "Why does he rank Alexander first (line 5)?",
+          "With a small force he defeated huge armies.",
+          "He never lost a ship.",
+          "He ruled Rome.",
+          "He was a Roman.",
+          "Answer supported by the passage in context. Latin: parvā manū plūrimōs exercitūs vīcit"
+        ],
+        [
+          "grammar",
+          "<u>Parvā manū</u> (line 5) means",
+          "with a small band",
+          "with a small hand",
+          "of a small band",
+          "from a small hill",
+          "Answer supported by the passage in context. Latin: parvā manū"
+        ],
+        [
+          "read",
+          "Whom does Hannibal rank second (line 6)?",
+          "Pyrrhus",
+          "Alexander",
+          "Scipio",
+          "Fabius",
+          "Answer supported by the passage in context. Latin: Secundus Pyrrhus erat"
+        ],
+        [
+          "grammar",
+          "<u>Secundus</u> (line 6) means",
+          "second",
+          "following",
+          "favorable",
+          "late",
+          "Answer supported by the passage in context. Latin: Secundus"
+        ],
+        [
+          "read",
+          "What did Pyrrhus teach (line 6)?",
+          "How to pitch camp",
+          "How to destroy Carthage",
+          "How to found Rome",
+          "How to write a book",
+          "Answer supported by the passage in context. Latin: prīmus castra pōnere docuit"
+        ],
+        [
+          "read",
+          "Whom does Hannibal rank third (line 8)?",
+          "himself",
+          "Scipio",
+          "Antiochus",
+          "Fabius",
+          "Answer supported by the passage in context. Latin: Mē ipsum"
+        ],
+        [
+          "read",
+          "Why is Hannibal's last answer witty (lines 9–10)?",
+          "He claims he would outrank even Alexander and Pyrrhus if he had defeated Scipio.",
+          "He claims that Scipio never fought him.",
+          "He says that Pyrrhus was the worst commander.",
+          "He refuses to answer Scipio.",
+          "Answer supported by the passage in context. Latin: mē ante Alexandrum et Pyrrhum pōnerem"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "Antiochus: Antiochus III; Ephesus, -ī f. Ephesus; fūgit: fled."
+        ],
+        [
+          2,
+          "Scīpiō Āfricānus: Scipio Africanus, victor over Hannibal; lēgātus: envoy."
+        ],
+        [
+          3,
+          "disputābant: were discussing; multās hōrās: for many hours."
+        ],
+        [
+          4,
+          "maximus: greatest; inquit: said."
+        ],
+        [
+          5,
+          "parvā manū: with a small force (ablative of means); plūrimōs exercitūs: very many armies."
+        ],
+        [
+          6,
+          "prīmus: first; castra pōnere: pitch camp; docuit: taught."
+        ],
+        [
+          7,
+          "Quem tertium?: whom (do you rank) third?; rīdēns: smiling/laughing."
+        ],
+        [
+          8,
+          "Mē ipsum: myself."
+        ],
+        [
+          9,
+          "Quid dīcerēs, sī mē vīcissēs?: What would you say if you had defeated me? (counterfactual as a phrase preview)."
+        ],
+        [
+          10,
+          "mē ante Alexandrum et Pyrrhum pōnerem: I would place myself before Alexander and Pyrrhus (counterfactual preview)."
+        ]
+      ],
+      "editorialNotes": [
+        "Livy 35.14 attributes this anecdote to Claudius Quadrigarius; meeting tradition is not secure historical fact. Preserve the joke with mixed counterfactual condition as a complete phrase gloss (formal LIII–LIV; no subjunctive formation question). Distinguish Africanus from Aemilianus in the Gate. Castra pōnere means pitch camp; not fortify. Replace stale optimus item with maximus and old colloquēbantur evidence with disputābant."
+      ]
+    },
+    "gt36": {
+      "id": "gt36",
+      "L": 36,
+      "title": "Gate: Carthage Falls, as a Mother Tells It",
+      "baselineLines": [
+        "Māter Poena sum, in urbe Carthāgine habitō. Urbs nostra erat magna et dīves.",
+        "Per trēs annōs Rōmānī urbem obsidēbant. Scīpiō, dux Rōmānus, mūrōs altissimōs oppugnābat.",
+        "Fāmēs erat gravior quam gladius; multī līberī et senēs periērunt.",
+        "Sex diēs et noctēs in viīs pugnābāmus.",
+        "Rōmānī, quī fortiōrēs et numerōsiōrēs erant, plūrimās domōs incendērunt.",
+        "Hasdrubal, dux noster, ad Scīpiōnem fūgit et vītam rogāvit.",
+        "Ego, māter trium fīliōrum, in urbe mānsī.",
+        "Posteā, ut audīvī, Scīpiō, ubi urbem ārdentem vīdit, flēvit.",
+        "Versum Homēricum recitāvit: “Aliquandō sacra Trōia peribit.”",
+        "Rōmānī Carthāginem dēlēvērunt; Poenī paucī servī factī sunt.",
+        "Ego cum fīliō minimō ad Rōmam ducta sum.",
+        "In urbe aliēnā nunc serva sum; in patriā lībera fuī.",
+        "Cūr Rōma Carthāginem dēlēvit? Nōn sciō. Sed verba Homērī memoriā teneō: “Aliquandō sacra Trōia peribit.”"
+      ],
+      "proposedLines": [
+        "Māter Poena sum, in urbe Carthāgine habitō. Urbs nostra erat magna et dīves.",
+        "Per trēs annōs Rōmānī urbem obsidēbant. Scīpiō Aemiliānus, dux Rōmānus, mūrōs altissimōs oppugnābat.",
+        "Famēs erat gravior quam gladius; multī līberī et senēs periērunt.",
+        "Sex diēs et noctēs in viīs pugnābāmus.",
+        "Rōmānī, quī validiōrēs et numerōsiōrēs erant, plūrimās domōs incendērunt.",
+        "Hasdrubal, dux noster, ad Scīpiōnem fūgit et vītam rogāvit.",
+        "Ego, māter trium fīliōrum, in urbe mānsī.",
+        "Posteā, ut audīvī, Scīpiō, ubi urbem ārdentem vīdit, flēvit.",
+        "Versum Homēricum recitāvit: “Aliquandō sacra Trōia peribit.”",
+        "Rōmānī Carthāginem dēlēvērunt; multī Poenī servī factī sunt.",
+        "Ego cum fīliō minimō Rōmam ducta sum.",
+        "In urbe aliēnā nunc serva sum; in patriā lībera fuī.",
+        "Cūr Rōma Carthāginem dēlēvit? Nōn sciō. Sed verba Homērī memoriā teneō: “Aliquandō sacra Trōia peribit.”"
+      ],
+      "assessmentStatus": "editorial review against proposed text; not runtime verified",
+      "q": [
+        [
+          "read",
+          "Who tells this story (line 1)?",
+          "a Carthaginian mother",
+          "Scipio",
+          "Hasdrubal",
+          "a Roman soldier",
+          "Answer supported by the passage in context. Latin: Māter Poena sum"
+        ],
+        [
+          "grammar",
+          "<u>Mūrōs altissimōs</u> (line 2) means",
+          "the very high walls",
+          "the higher walls",
+          "the high walls of the city",
+          "higher than the walls",
+          "Answer supported by the passage in context. Latin: mūrōs altissimōs"
+        ],
+        [
+          "grammar",
+          "<u>Fāmēs erat gravior quam gladius</u> (line 3) means",
+          "Hunger was heavier than the sword",
+          "Hunger was as heavy as the sword",
+          "Hunger was the heaviest of swords",
+          "The sword was heavier than hunger",
+          "Answer supported by the passage in context. Latin: Famēs erat gravior quam gladius"
+        ],
+        [
+          "grammar",
+          "<u>Rōmānī, quī validiōrēs et numerōsiōrēs erant</u> (line 5) means",
+          "The Romans, who were stronger and more numerous",
+          "The Romans, who were very strong and numerous",
+          "The Romans, who had been few and strong",
+          "The strongest Romans were numerous",
+          "Answer supported by the passage in context. Latin: Rōmānī, quī validiōrēs et numerōsiōrēs erant"
+        ],
+        [
+          "read",
+          "What does Hasdrubal do (line 6)?",
+          "He goes to Scipio and begs for his life.",
+          "He fights to the end.",
+          "He burns the city.",
+          "He sails to Italy.",
+          "Answer supported by the passage in context. Latin: ad Scīpiōnem fūgit et vītam rogāvit"
+        ],
+        [
+          "grammar",
+          "<u>Māter trium fīliōrum</u> (line 7) means",
+          "the mother of three sons",
+          "the mother of the third son",
+          "three mothers of sons",
+          "the third of the sons’ mothers",
+          "Answer supported by the passage in context. Latin: māter trium fīliōrum"
+        ],
+        [
+          "read",
+          "What does Scipio do when he sees the city burning (lines 8 and 9)?",
+          "He weeps and recites a verse of Homer.",
+          "He laughs.",
+          "He orders the walls rebuilt.",
+          "He sails home at once.",
+          "Answer supported by the passage in context. Latin: Versum Homēricum recitāvit"
+        ],
+        [
+          "read",
+          "What happens to the narrator (lines 10–12)?",
+          "She is taken to Rome with her youngest son and becomes enslaved.",
+          "She is made a citizen of Rome.",
+          "She flees to Numidia.",
+          "She rebuilds Carthage.",
+          "Answer supported by the passage in context. Latin: Ego cum fīliō minimō Rōmam ducta sum"
+        ],
+        [
+          "read",
+          "What does the repeated Homeric warning (lines 9 and 13) suggest?",
+          "Even a great city can eventually perish.",
+          "Carthage is about to defeat Rome.",
+          "Troy has just been founded.",
+          "Homer was present at Carthage.",
+          "Answer supported by the passage in context. Latin: Aliquandō sacra Trōia peribit"
+        ],
+        [
+          "grammar",
+          "<u>ducta sum</u> (line 11) is",
+          "first-person singular perfect passive, feminine",
+          "third-person singular perfect active",
+          "first-person plural present passive",
+          "third-person plural future passive",
+          "Answer supported by the passage in context. Latin: ducta sum"
+        ]
+      ],
+      "lineGloss": [
+        [
+          1,
+          "Poena: Carthaginian (feminine); urbe Carthāgine: in the city of Carthage."
+        ],
+        [
+          2,
+          "obsidēbant: besieged; Scīpiō Aemiliānus: destroyer of Carthage in 146 B.C., not the Africanus of rs36; altissimōs: very high."
+        ],
+        [
+          3,
+          "famēs, -is f. hunger; gravior quam: more grievous than; periērunt: perished (pereō, preview)."
+        ],
+        [
+          4,
+          "sex diēs et noctēs: for six days and nights (duration)."
+        ],
+        [
+          5,
+          "validiōrēs: stronger; numerōsiōrēs: more numerous; incendērunt: set fire to."
+        ],
+        [
+          6,
+          "Hasdrubal: Carthaginian commander; vītam rogāvit: begged for his life."
+        ],
+        [
+          7,
+          "trium fīliōrum: of three sons (genitive)."
+        ],
+        [
+          8,
+          "ut audīvī: as I heard; ārdentem: burning; flēvit: wept."
+        ],
+        [
+          9,
+          "versus, -ūs m. verse; Homēricus: Homeric; aliquandō: someday; peribit: will perish; adapted Latin rendering of Homer."
+        ],
+        [
+          10,
+          "servī factī sunt: were made slaves."
+        ],
+        [
+          11,
+          "Rōmam: to Rome (place name, preview); ducta sum: I was taken (feminine narrator)."
+        ],
+        [
+          12,
+          "aliēnus: foreign; lībera: free."
+        ],
+        [
+          13,
+          "memoriā teneō: I remember; peribit: will perish; reprise of Homeric warning."
+        ]
+      ],
+      "editorialNotes": [
+        "Polybius 38.21–22 and Appian Punica 128–132 support the six days and nights, Hasdrubal's surrender, survivors and Scipio's tears/Homer. Add Aemiliānus to distinguish him from Africanus in rs36; stronger rather than morally braver in fictional mother's voice. Appian describes a substantial group of survivors; avoid calling them a few. The mother's children, enslavement and personal journey to Rome are fictional framing, not universal claims about every captive. Latin rendering of Homer is an adapted fragment, not the original Greek verse. Preserve narrator, gate mechanics, rewards, stone and approved introductions."
+      ]
+    }
+  },
+  "limitations": [
+    "All 82 canonical base items reviewed, including rs32's 12 original items; previous eight-item rs32 draft separately compared in this turn and superseded provisionally by this fuller aligned assessment. Reconcile all overlay precedence and NLE overrides at assembly.",
+    "Structural checks only: no runtime or graded browser checks. Prior annotated textbook encounters, exact quantity review, changed-token audit, final token-keyed glosses, complete approved introduction recovery and build integration pending.",
+    "Direct source checks used English translations or Latin text where retrieved. Full Curtius and Valerius Maximus source passages, fleet comparison, and Appian adjacent sections still need final corroboration. No proposed text is owner-approved by this commit."
+  ]
+}
