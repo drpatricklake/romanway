@@ -1,0 +1,344 @@
+{
+  "status": "Approved-direction Batch IX effective text; not runtime or release-ready",
+  "decisionRefs": [
+    "https://github.com/drpatricklake/romanway/issues/22#issuecomment-7680560910",
+    "editorial-decisions-batch-09.md"
+  ],
+  "precedence": "Apply preferred approved-direction wording; preserve baseline. Line maps are semantic hints only; reconcile all question evidence independently. Editorial reflection and optional authentic comparison distinct from passage.",
+  "records": {
+    "rs48": {
+      "id": "rs48",
+      "L": 48,
+      "title": "The Death of Cicero",
+      "baselineLines": [
+        "Antōnius, Octāviānus, et Lepidus nōmina inimīcōrum in tabulā scrīpsērunt; Cicerō in tabulā erat.",
+        "Cicerō fugere cōnstituit; servī eum in lectīcā ad nāvem ferēbant.",
+        "Subitō mīlitēs, quibus Popilius Laenās praeerat, advēnērunt.",
+        "Servī fortiter pugnāre cōnābantur, sed Cicerō eōs ōrāvit ut lectīcam dēpōnerent.",
+        "Ipse cervīcem ex lectīcā extendit; Popilius caput eius abscīdit.",
+        "Mīlitēs etiam manūs Cicerōnis abscīdērunt, quibus Philippicās scrīpserat.",
+        "Antōnius caput et manūs Rōmam ferrī iussit et in Rōstrīs pōnī, ubi Cicerō ōrātiōnēs optimās habuerat.",
+        "Ita Rōmānī ōrātōrem suum vidēbant et flēbant."
+      ],
+      "proposedLines": [
+        "Antōnius, Octāviānus et Lepidus multōs inimīcōs prōscrīpsērunt; inter eōs erat Cicerō.",
+        "Cicerō fugere cōnstituit; servī eum in lectīcā ad nāvem ferēbant.",
+        "Mīlitēs vēnērunt, inter quōs erant Herennius centuriō et Popillius tribūnus.",
+        "Servī eum dēfendere parātī erant, sed Cicerō eōs ōrāvit ut lectīcam dēpōnerent.",
+        "Cicerō interfectus est; ut Plūtarchus nārrat, Herennius id facinus fēcit.",
+        "Antōnius etiam manūs ōrātōris, quibus Philippicās scrīpserat, in Rōstrīs pōnī iussit.",
+        "Ibi caput quoque Cicerōnis positum est, ubi ille ōrātiōnēs clārissimās habuerat.",
+        "Ita multī Rōmānī ōrātōrem suum vidēbant et flēbant."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Adapted from Plutarch, Cicero 47–48, and Livy (in Seneca the Elder, Suasoriae 6)",
+      "notes": [
+        "Plutarch's account named explicitly; l.8 optional multī selected to avoid generalization. Non-graphic historical compression.",
+        "ferēbant, indirect command, quibus instrument; remove questions on deleted details."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification",
+      "effectiveSource": "Adapted from Plutarch, Cicero 47–48, and Livy (in Seneca the Elder, Suasoriae 6)"
+    },
+    "rs49": {
+      "id": "rs49",
+      "L": 49,
+      "title": "The Death of Cleopatra",
+      "baselineLines": [
+        "Postquam Octāviānus Actium vīcit, Antōnius et Cleopātra in Aegyptum fūgērunt.",
+        "Octāviānus eōs secūtus est et Alexandrēam oppugnāvit.",
+        "Antōnius, falsō nūntiō dē Cleopātrae morte audītō, gladiō sē vulnerāvit.",
+        "Mox cognōvit eam vīvere; in monumentum eius portātus est et in eius bracchiīs mortuus est.",
+        "Cleopātra, quae ā Octāviānō in triumphō dūcī nōlēbat, servīs suīs dīxit: “Mortem mihi petam.”",
+        "Ut fāma est, aspide ūsa mortua est.",
+        "Octāviānus, quī eam vīvam in triumphō dūcere cōnātus erat, tacitus mīrātus est.",
+        "Ita Aegyptus prōvincia Rōmāna fit, et ultima rēgīna Ptolemaeōrum moritur."
+      ],
+      "proposedLines": [
+        "Post victōriam Octāviānī apud Actium, Antōnius et Cleopātra in Aegyptum rediērunt.",
+        "Octāviānus eōs secūtus est et Alexandrēam oppugnāvit.",
+        "Antōnius, falsō nūntiō dē Cleopātrae morte audītō, sē ipsum vulnerāvit.",
+        "Ante mortem cognōvit eam vīvere; ad eam portātus est et ibi mortuus est.",
+        "Cleopātra, quae ā Octāviānō in triumphō dūcī nōlēbat, mortem sibi cōnscīvit.",
+        "Quō modō mortua sit, etiam Plūtarchus nescīre fatētur.",
+        "Octāviānus, quamquam mortem eius aegrē ferēbat, animum rēgīnae mīrātus est et corpora ambōrum ūnā sepelī iussit.",
+        "Ita Aegyptus prōvincia Rōmāna facta est, et ultima rēgīna stirpis Ptolemaeōrum periit."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Adapted from Plutarch, Antony 76–86",
+      "notes": [
+        "Narrative past option selected in l.8; preserve reported uncertainty and avoid questions on manner of death.",
+        "Gloss aegrē ferre, fatērī, sepelī; no endorsement of suicide."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    },
+    "rs50": {
+      "id": "rs50",
+      "L": 50,
+      "title": "The Dinner of Nasidienus",
+      "baselineLines": [
+        "Nasidiēnus, vir dīves sed rīdiculus, Maecēnātem et amīcōs ad cēnam invītāvit.",
+        "Cum hospitēs vēnissent, servī aprum ingentem in mēnsā posuērunt.",
+        "Nasidiēnus, quod omnia cibōrum nōmina scīre cupiēbat, longē dē vīnō et dē aprō disputāvit.",
+        "Cum maximē disputāret, subitō aulaeum ē tēctō cecidit et pulverem nigrum super cēnam effūdit.",
+        "Nasidiēnus flēvit; hospitēs, cum rīdēre vellent, tamen tacuērunt.",
+        "Cum cēnam dēlētam vidērent, nihil ēdērunt et mātūrē domum rediērunt.",
+        "Horātius haec ā Fundāniō audīvit et versibus nārrāvit; ita Nasidiēnus omnibus Rōmānīs nōtus est."
+      ],
+      "proposedLines": [
+        "Nasidiēnus, vir dīves sed rīdiculus, Maecēnātem et amīcōs ad cēnam invītāvit.",
+        "Cum hospitēs vēnissent, servī aprum ingentem in mēnsā posuērunt.",
+        "Nasidiēnus diū dē cibīs et vīnīs disputābat; convīvīs omnia explicāre cupiēbat.",
+        "Cum dominus dē pisce disputāret, subitō aulaea dē tēctō in patinam cecidērunt et cibum pulvere ātrō tēxērunt.",
+        "Nasidiēnus flēbat; Varius autem vix rīsum reprimere poterat.",
+        "Cum dominus novōs cibōs porrigeret et iterum dē eīs diū disputāret, hospitēs discessērunt neque hōs cibōs gustāvērunt.",
+        "Fundānius, quī inter hospitēs erat, haec Horātiō nārrat; Horātius autem rem versibus dēscripsit."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      },
+      "source": "Adapted from Horace, Sermones 2.8",
+      "notes": [
+        "Exact preferred satire draft; distinguish temporal/causal readings where plausible.",
+        "Replace canopy and departure questions; identify literary satire rather than eyewitness historical report."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    },
+    "rs51": {
+      "id": "rs51",
+      "L": 51,
+      "title": "Silius Italicus and the Tomb of Vergil",
+      "baselineLines": [
+        "Silius Italicus, vir dīves et ōlim cōnsul, Vergiliō maximē studēbat.",
+        "Nōn sōlum librōs eius legēbat; etiam sepulcrum eius prope Neāpolim emit.",
+        "Illud sepulcrum quasi templum colēbat.",
+        "Diem nātālem Vergilī magis celebrābat quam suum.",
+        "Multī Rōmānī, quī poētae favēbant, ad sepulcrum veniēbant.",
+        "Silius timēbat nē sepulcrum ruīnā dēlērētur.",
+        "Itaque servīs imperāvit ut sepulcrum cūrārent.",
+        "Ut Plīnius nārrat, Silius Vergilium paene ut deum colēbat."
+      ],
+      "proposedLines": [
+        "Silius Italicus, vir dīves et ōlim cōnsul, Vergiliō maximē studēbat.",
+        "Multōs librōs, multās statuās, multās imāginēs habēbat.",
+        "Inter omnēs poētās Vergilium maximē venerābātur.",
+        "Diem nātālem Vergiliī religiōsius quam suum celebrābat.",
+        "Sepulcrum poētae Neāpolī ut templum colēbat.",
+        "Poētae nōn sōlum favēbat, sed etiam ipse carmina scrībēbat.",
+        "Plīnius, cum dē morte Siliī scrīberet, dē brevitāte vītae hūmānae cōgitābat."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": null,
+        "3": 5,
+        "4": 4,
+        "5": 6,
+        "6": null,
+        "7": null,
+        "8": 3
+      },
+      "source": "Adapted from Pliny, Epistulae 3.7",
+      "notes": [
+        "Seven source-adapted lines; editorial reflection stored separately, not attributed to Pliny. Contracted genitives pending textbook convention.",
+        "Map is semantic only, not permission to reuse questions; removed invented fear and command. Reflection may be assessed only when visibly labeled."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification",
+      "editorialReflection": {
+        "label": "Editorial reflection — not Pliny's text",
+        "text": "Nōs quoque timēmus nē facta nostra oblīviōne pereant.",
+        "assessmentPolicy": "only when visibly presented as separate reflection; not a numbered adapted line"
+      }
+    },
+    "rs52": {
+      "id": "rs52",
+      "L": 52,
+      "title": "Mushrooms and Gods",
+      "baselineLines": [
+        "Claudius, imperātor Rōmānus, ā uxōre suā Agrippīnā, ut fāma est, venēnō necātus est.",
+        "Illa eī fungōs dedit, in quibus venēnum īnfūsum erat.",
+        "Agrippīna fīlium suum, Nerōnem, imperātōrem creāre cupiēbat.",
+        "Senātus Claudium deum esse dēcrēvit; Nerō tamen iocum fēcit.",
+        "“Fungī,” inquit, “cibus deōrum sunt; Claudius enim per fungum deus factus est.”",
+        "Seneca, philosophus, fābulam rīdiculam dē morte Claudī scrīpsit; ea Apocolocyntōsis appellātur.",
+        "In eā fābulā Claudius ad caelum ascendit, sed deī eum nōn accipiunt; dēnique ad īnferōs dēscendit.",
+        "Ita etiam imperātōrēs mortuī ab hominibus dērīdēbantur."
+      ],
+      "proposedLines": [
+        "Claudius, imperātor Rōmānus, ut multī antīquī scrīptōrēs nārrant, venēnō necātus est.",
+        "Aliī Agrippīnam huius sceleris auctōrem fuisse dīcunt; inter scrīptōrēs tamen nōn omnia cōnveniunt.",
+        "Agrippīna, ut nārrātur, fīlium suum Nerōnem imperātōrem creāre cupiēbat.",
+        "Senātus Claudium inter deōs rettulit; Nerō autem iocābātur.",
+        "Fungōs cibum deōrum esse dīcēbat; per fungōs enim Claudius deus factus erat.",
+        "Senecae tribuitur fābula rīdicula dē Claudiō mortuō; ea Apocolocyntōsis appellātur.",
+        "In hāc fābulā Claudius ad caelum ascendit, sed deī eum nōn accipiunt; dēnique ad īnferōs dēscendit.",
+        "Ita etiam imperātōrēs mortuī ab hominibus dērīdēbantur."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      },
+      "source": "Adapted from Suetonius, Nero 33, and Seneca, Apocolocyntosis",
+      "notes": [
+        "Distinguish traditions and satire. Source label expanded; avoid treating disputed poisoning as fact.",
+        "Check iocor, referō, tribuō, fīō and source-attribution questions."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification",
+      "effectiveSource": "Adapted from Suetonius, Claudius 44 and Nero 33; Cassius Dio 61.35; Seneca, Apocolocyntosis"
+    },
+    "gt52": {
+      "id": "gt52",
+      "L": 52,
+      "title": "Gate: The Great Fire, as a Vigil Tells It",
+      "baselineLines": [
+        "Vigil sum. Augustus nōs creāvit ut urbem ab ignī servārēmus.",
+        "Nocte mēnsis Iūliī, cum in Circō Maximō tabernae ārdērent, ignis ortus est.",
+        "Ventus magnus flammās per urbem ferēbat; ignī resistere nōn poterāmus.",
+        "Cīvibus subvenīre cōnābāmur.",
+        "Timēbāmus nē ignis ad Forum et templa perveniret.",
+        "Praefectus nōbīs imperāvit ut domōs dēmolīrēmus, nē ignis latius ērumperet.",
+        "Sex diēs et noctēs aquam in hydriīs portābāmus et ārdentia tēcta secūribus frangēbāmus.",
+        "Multī cīvēs in viās fūgērunt; aliī, cum parentēs reperīre nōn possent, flēbant.",
+        "Post sex diēs ignis dēfēcit, sed tōta urbs paene dēlēta erat.",
+        "Posteā vīdī in solō ūstō Nerōnem novam domum aedificantem, quae “Domus Aurea” appellābātur.",
+        "Cīvēs dīcēbant Nerōnem ipsum urbem incendisse; ille Chrīstiānōs culpāvit.",
+        "Fāma est Nerōnem, dum urbs ārdet, in turrī lyram pulsāvisse.",
+        "Ego tamen nesciō quis ignem prīmum incenderit.",
+        "Nōs vigilēs nōn cantāvimus; labōrāvimus."
+      ],
+      "proposedLines": [
+        "Vigil sum. Augustus cohortēs nostrās creāvit ut urbem ab ignī servārēmus.",
+        "Mēnse Iūliō, cum tabernae prope Circum Maximum ārdērent, ignis ortus est.",
+        "Ventus flammās per urbem ferēbat; ignī resistere nōn poterāmus.",
+        "Cīvibus subvenīre cōnābāmur.",
+        "Timēbāmus nē ignis ad Forum et templa perveniret.",
+        "Domōs dēmolīrī iussī sumus, nē flammae latius sērperent.",
+        "Diū labōrābāmus; multī cīvēs domōs suās relīquērunt.",
+        "Aliī, cum parentēs līberōsve reperīre nōn possent, flēbant.",
+        "Sextō diē prīmum incendium fīnītum est; mox tamen ignis iterum ortus est.",
+        "Ex quattuordecim regiōnibus urbis quattuor tantum integrae mānsērunt.",
+        "Nerō, ut audīvī, Antiī erat cum incendium ortum est; posteā Rōmam rediit et cīvibus auxilium tulit.",
+        "Posteā in locīs igne vāstātīs nova domus Nerōnis aedificāta est, quae Domus Aurea appellābātur.",
+        "Quīdam dīcēbant Nerōnem, dum urbs ārdēbat, dē excidiō Trōiae cantāvisse.",
+        "Nerō Chrīstiānōs culpāvit et multōs eōrum poenīs affēcit.",
+        "Ego tamen nesciō utrum ignis cāsū an hominum cōnsiliō ortus sit.",
+        "Nōs vigilēs nōn cantāvimus; labōrāvimus."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": [
+          7,
+          8
+        ],
+        "9": 9,
+        "10": 12,
+        "11": [
+          13,
+          14
+        ],
+        "12": 13,
+        "13": 15,
+        "14": 16
+      },
+      "source": "Fictional narrator; source traditions differ regarding Nero and the fire",
+      "notes": [
+        "Preferred 16 lines; map is semantic only, new regions and relief lines 10–11. Preserve exact final sentence, narrator, rewards and Via.",
+        "Remap all gate questions; distinguish relief, rumors, two outbreaks and unknown cause."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification",
+      "effectiveSource": "Fictional narrator; adapted principally from Tacitus, Annales 15.38–44; compare Suetonius, Nero 38"
+    },
+    "rs53": {
+      "id": "rs53",
+      "L": 53,
+      "title": "A Letter to Calpurnia",
+      "baselineLines": [
+        "Plīnius ad Calpurniam, uxōrem suam, quae in Campāniā aegrōtābat, epistulam scrīpsit.",
+        "“Numquam magis negōtia mea odī,” inquit, “quam cum tē sequī nōn licuit.",
+        "Sī valēs, laetus sum; sī aegrōtās, anxius sum.",
+        "Sī mē amās, bis in diē mihi scrībe.",
+        "Sī litterās tuās lēgerō, timēre dēsinam; sed statim rūrsus timēbō.”",
+        "Calpurnia, ut Plīnius ipse scrībit, eum amābat nōn propter fāmam sed propter ingenium.",
+        "Sī quis epistulās Plīnī legit, vidēbit marītum Rōmānum uxōrem tenerē amāre posse."
+      ],
+      "proposedLines": [
+        "Plīnius Calpurniae, uxōrī suae, quae valētūdinis causā in Campāniā manēbat, epistulam scrīpsit.",
+        "“Numquam magis dē negōtiīs meīs questus sum; tē enim in Campāniam sequī nōn potuī.",
+        "Sī valēs, laetus sum; sī aegrōtās, ānxius sum.",
+        "Cupiō oculīs meīs vidēre quōmodo valeās.",
+        "Rogō ut mihi cotīdiē semel vel etiam bis scrībās.",
+        "Sī litterās tuās lēgerō, ad breve tempus sēcūrior erō; sed statim rūrsus timēbō. Valē.”",
+        "Ita Plīnius timōrem suum et amōrem litterīs ostendit."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 5,
+        "5": 6,
+        "6": null,
+        "7": 7
+      },
+      "source": "Composite adaptation from Pliny’s letters to Calpurnia; not a verbatim letter",
+      "notes": [
+        "Use coherent preferred 6.4 adaptation; authentic closing optional comparison only. Check ānxius quantity before release.",
+        "Remap condition questions, one or two letters, remove invented love condition and misattributed 4.19."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification",
+      "optionalAuthenticComparison": {
+        "label": "Pliny, Epistulae 6.4, optional source comparison",
+        "text": "Erō enim sēcūrior dum lēgō, statimque timēbō cum lēgerō.",
+        "assessmentPolicy": "not required or included in effective passage count"
+      },
+      "effectiveSource": "Adapted from Pliny, Epistula 6.4; reconstructed Latin, not a verbatim letter"
+    }
+  }
+}
