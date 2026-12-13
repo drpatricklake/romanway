@@ -1,0 +1,368 @@
+{
+  "status": "Author-approved prose assembled from Pasted markdown(4).md, including final acceptance paragraph and accepted prior editorial substitutions; not yet runtime integrated.",
+  "source": "Owner attachment 2026-12-13",
+  "notes": [
+    "Markdown emphasis and article hyperlink preserved; escaped paste markup normalized. No new substantive edits. Gate I Allecto retained in narrative, not inserted into author's introduction.",
+    "Owner states no introductions after scroll 15 edited; do not infer all first 15 present or approved. Seven earlier slots absent from this attachment; recover prior approved text by ID, not ordinal."
+  ],
+  "records": [
+    {
+      "id": "rs7",
+      "ordinal": 1,
+      "title": "Hector and Andromache",
+      "status": "not included in this attachment; recover prior version and approval"
+    },
+    {
+      "id": "rs8",
+      "ordinal": 2,
+      "title": "Achilles and the Two Jars",
+      "status": "not included in this attachment; recover prior version and approval"
+    },
+    {
+      "id": "rs6",
+      "ordinal": 3,
+      "title": "Ulysses and the Bag of Winds",
+      "status": "not included in this attachment; recover prior version and approval"
+    },
+    {
+      "id": "rs9",
+      "ordinal": 4,
+      "title": "Dido and Iarbas",
+      "status": "not included in this attachment; recover prior version and approval"
+    },
+    {
+      "id": "rs10",
+      "ordinal": 5,
+      "title": "Nisus and Euryalus",
+      "status": "not included in this attachment; recover prior version and approval"
+    },
+    {
+      "id": "gt10",
+      "ordinal": 6,
+      "title": "Gate: Turnus and the War in Latium",
+      "status": "author-approved assembled",
+      "source": "Vergil, Aeneid 7",
+      "paragraphs": [
+        "The arrival of Aeneas in Italy might reasonably be expected to bring his troubles to an end. Yet, precisely at this point in the *Aeneid*, Vergil announces the beginning of a greater undertaking: *maius opus moveō* (“I embark upon a greater work,” *Aen.* 7.45). This phrase, incidentally, [appears to encode](https://www.academia.edu/73398934/_MAius_oPUs_moVEo_Vergil_s_hidden_signature_in_Aen_7_45_CLASSICAL_PHILOLOGY_119_3_2024_) the initial syllables of Vergil’s *tria nomina*: **MA**ius o**PU**s mo**VE**o = **Ma**(ro) **Pu**(blius) **Ve**(rgilius) — a mark of the word play that is a signature of Vergil’s style.",
+        "If the first half of the *Aeneid* recalls the wanderings of Ulysses in Homer’s *Odyssey*, the second half recalls the warfare of Homer’s *Iliad*. Although Aeneas has spent so many years trying to recover from one war, he now finds himself obliged to wage another when he unwittingly steals the intended bride of another man. Vergil calls on Erato, the Muse of love poetry, to help him narrate this second half of the epic. You, too, have reached the first great obstacle on your road and a greater undertaking of your own: to continue your journey toward mastery of Latin. Read the story that follows and demonstrate your understanding of it to close the Gate."
+      ]
+    },
+    {
+      "id": "rs13",
+      "ordinal": 7,
+      "title": "The Shepherd Faustulus",
+      "status": "author-approved assembled",
+      "source": "Livy, Ab Urbe Condita 1.4",
+      "paragraphs": [
+        "Among the more curious features of the Roman foundation legend is the number of individuals to whom the Romans owed their existence. A Trojan prince, a Vestal Virgin, the god of war, a she-wolf, and a shepherd all contributed in some measure to the founding of Rome. The last of these, Faustulus, receives considerably less attention than the animal whose services as a nurse the Romans commemorated in one of their most enduring images and in the festival of the Lupercalia — a festival of purification and fertility celebrated in mid-February, sometimes associated with our Valentine’s Day — whose rites began at the Lupercal, the cave at the foot of the Palatine Hill where the she-wolf was said to have nursed Romulus and his twin brother, Remus.",
+        "Despite traditional Roman belief and ritual, Livy offers his readers a rather less miraculous explanation for the survival of the twins. Some, he tells us, believed that Faustulus’s wife, Acca Larentia, was herself called a *lupa*, a Latin word that could designate a woman of ill repute as well as a she-wolf. Livy does not insist upon either explanation. The historian’s willingness to entertain both the miraculous and the mundane is characteristic of his treatment of Rome’s earliest history."
+      ]
+    },
+    {
+      "id": "rs15",
+      "ordinal": 8,
+      "title": "Numa and the Nymph Egeria",
+      "status": "author-approved assembled",
+      "source": "Livy 1.18–21; Plutarch, Numa 4–8",
+      "paragraphs": [
+        "The Romans attributed the establishment of many of their most important institutions to their first two kings, men who, at least in the accounts of the ancient historians, could scarcely have been more different from one another. Romulus had secured the existence of Rome principally through force of arms; his successor, the Sabine Numa Pompilius, secured it through the establishment of various priesthoods, sacrifices, and rituals. Livy suggests that Numa understood something of considerable importance about the Romans: a people accustomed to warfare needed to learn how to conduct themselves in its absence. Numa therefore cultivated among his subjects a fear of the gods that might serve some of the same disciplinary purposes as a fear of their enemies. In the establishment of these institutions, Numa was reputed to have enjoyed the counsel of a divine companion, the nymph Egeria. Whether Numa received his instructions from a goddess or merely found it expedient to claim that he did is a question that interested the ancient historians themselves. Modern historians generally understand these institutions to have developed over the course of centuries."
+      ]
+    },
+    {
+      "id": "rs16",
+      "ordinal": 9,
+      "title": "Numa and the Shield from Heaven",
+      "status": "author-approved assembled",
+      "source": "Ovid, Fasti 3.259–392; Plutarch, Numa 13",
+      "paragraphs": [
+        "The Romans, like the Trojans before them, believed that the security of their city depended in some measure upon the preservation of certain sacred objects. Among these objects was a small shield, an *ancīle*, said to have fallen from heaven during the reign of Numa Pompilius. The possession of an object upon which the continued existence of one’s civilization depends presents, of course, certain practical difficulties, not the least of which is the possibility that someone else might come into possession of it. Numa’s solution to this problem was an ingenious one. The story surrounding it also explains the origin of one of Rome’s more conspicuous priesthoods, the Salii, whose name the Romans associated with the Latin verb *saliō*, “I leap.” Each year the priests processed through the city, bearing their sacred shields, singing ancient hymns, and performing a ritual leaping dance. So important to the Romans was the preservation of religious tradition — Roman religion is often characterized as orthopraxic, emphasizing the correct performance of ritual — that, in later centuries, according to the Roman rhetorician Quintilian, even the priests themselves scarcely understood the archaic language of their hymns."
+      ]
+    },
+    {
+      "id": "rs17",
+      "ordinal": 10,
+      "title": "The Sibyl’s Books",
+      "status": "author-approved assembled",
+      "source": "Aulus Gellius, Noctes Atticae 1.19",
+      "paragraphs": [
+        "In Roman religion, the interpretation of the will of the gods was entrusted to various colleges of priests, each of which possessed its own particular responsibilities. One such college, known in the later Republic as the *quindecimviri sacris faciundis*, was charged with the preservation and consultation of a collection of prophetic utterances written in Greek hexameter verses known as the Sibylline Books. Unlike an ordinary collection of books, these were not available to the Roman public, nor were their custodians at liberty to consult them whenever they pleased. The Senate alone could authorize their consultation, principally in times of extraordinary public distress or following alarming prodigies. According to an anecdote preserved by the second-century Roman author Aulus Gellius, the Romans came into possession of these books during the reign of their last king, Tarquinius Superbus. The circumstances of their acquisition suggest that the Romans, for all their celebrated acumen in matters of business, did not always recognize a bargain when they encountered one."
+      ]
+    },
+    {
+      "id": "gt17",
+      "ordinal": 11,
+      "title": "Gate: Alba Longa and the Horatii",
+      "status": "author-approved assembled",
+      "source": "Livy 1.24–26",
+      "paragraphs": [
+        "The Romans traced their ancestry to the inhabitants of Alba Longa, a city said to have been founded by Aeneas’s son Ascanius. It may not be unexpected, given the circumstances of Rome’s own foundation, that the relationship between the two cities should eventually resemble a quarrel between brothers. As you have already read in the story of the Oath of the Horatii, according to Livy, the Romans and Albans agreed to settle their differences through a contest between two sets of triplets, the Roman Horatii and the Alban Curiatii. The story has traditionally been regarded as an illustration of Roman patriotism, though the consequences of that patriotism were rather more complicated for the family of the victorious Roman than they were for Rome itself. In the account that follows, you will encounter the story from the perspective of the father of the Horatii. His understanding of victory may be somewhat different from that of his fellow citizens."
+      ]
+    },
+    {
+      "id": "rs21",
+      "ordinal": 12,
+      "title": "The Poppy Heads at Gabii",
+      "status": "not included in this attachment; recover prior version and approval"
+    },
+    {
+      "id": "rs22",
+      "ordinal": 13,
+      "title": "Brutus at Delphi",
+      "status": "author-approved assembled",
+      "source": "Livy 1.56",
+      "paragraphs": [
+        "The cognomen of Lucius Junius Brutus, the man whom the Romans regarded as one of the founders of their Republic, is hardly an obvious epithet for a statesman of such celebrated cunning. The Latin adjective *brūtus* means “dull” or “stupid,” qualities that Livy’s Brutus found it considerably safer to exhibit than their opposites during the corrupt reign of his uncle, Tarquinius Superbus. When Brutus accompanied the sons of Tarquin on a journey to the famed oracle of Apollo at Delphi, he brought the god an offering whose appearance was as deceptive as his own: a wooden staff within which he had concealed a staff of gold. The ancient Greeks and Romans were particularly fond of stories where mortal arrogance crumbled before riddling, divine prophecies, leaving supplicants looking far denser than the deities they consulted. In the anecdote that follows, Brutus demonstrates that he is not quite so deserving of his cognomen as his cousins, who mistake the apparent meaning of the oracle for its true meaning. In classic tragic fashion, they discover, too late, that the family fool has had the better of them."
+      ]
+    },
+    {
+      "id": "gt24",
+      "ordinal": 14,
+      "title": "Gate: The Etruscans, and a Farmer in the Siege",
+      "status": "author-approved assembled",
+      "source": "Livy 2.10–12",
+      "paragraphs": [
+        "The expulsion of the kings did not immediately secure the liberty of the Roman people. According to Livy, the exiled Tarquinius Superbus enlisted the assistance of Lars Porsenna, the powerful Etruscan king of Clusium, in an attempt to recover his throne. The war that followed furnished the Romans with some of their most celebrated stories of individual heroism. It is worth remembering, however, that the extraordinary circumstances in which heroes distinguish themselves are very often circumstances in which ordinary people suffer. Livy tells us — as often happens in ancient warfare — that the inhabitants of the Roman countryside sought refuge within the walls of the city, where the increasing scarcity of provisions made the defense of Roman liberty a rather more immediate concern than it might appear in the heroic legends. In the account that follows, you will experience the siege of Rome from the perspective of one of these displaced farmers."
+      ]
+    },
+    {
+      "id": "rs25",
+      "ordinal": 15,
+      "title": "Cloelia and the Etruscan King",
+      "status": "not included in this attachment; recover prior version and approval"
+    },
+    {
+      "id": "rs26",
+      "ordinal": 16,
+      "title": "Cincinnatus and the Plow",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs29",
+      "ordinal": 17,
+      "title": "The Gauls and the Geese of Juno",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs28",
+      "ordinal": 18,
+      "title": "Marcus Curtius",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs-manlius",
+      "ordinal": 19,
+      "title": "Titus Manlius Torquatus",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs30",
+      "ordinal": 20,
+      "title": "A Pyrrhic Victory",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "gt30",
+      "ordinal": 21,
+      "title": "Gate: Pyrrhus and the Elephants",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs31",
+      "ordinal": 22,
+      "title": "The Death of Darius",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs32",
+      "ordinal": 23,
+      "title": "The Sacred Chickens",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs33",
+      "ordinal": 24,
+      "title": "Elephants on the Rhône",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs34",
+      "ordinal": 25,
+      "title": "The Rings of Cannae",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs35",
+      "ordinal": 26,
+      "title": "Cato and the Fig",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs36",
+      "ordinal": 27,
+      "title": "Hannibal and Scipio at Ephesus",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "gt36",
+      "ordinal": 28,
+      "title": "Gate: Carthage Falls, as a Mother Tells It",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs37",
+      "ordinal": 29,
+      "title": "The Women and the Oppian Law",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs38",
+      "ordinal": 30,
+      "title": "Verres and the Goddess of Segesta",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs39",
+      "ordinal": 31,
+      "title": "Tiberius Gracchus and the Wild Beasts",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs40",
+      "ordinal": 32,
+      "title": "Jugurtha Leaves Rome",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs41",
+      "ordinal": 33,
+      "title": "Spartacus and the Kitchen Knives",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs42",
+      "ordinal": 34,
+      "title": "Caesar and the Statue of Alexander",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "gt42",
+      "ordinal": 35,
+      "title": "Gate: Caesar and the Pirates, as a Slave Tells It",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs43",
+      "ordinal": 36,
+      "title": "Cicero Goes into Exile",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs44",
+      "ordinal": 37,
+      "title": "Caesar Faces a Mutiny",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs45",
+      "ordinal": 38,
+      "title": "Vercingetorix Surrenders",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "gt45",
+      "ordinal": 39,
+      "title": "Gate: Alesia and the Woman of the Mandubii",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs46",
+      "ordinal": 40,
+      "title": "Cato Chooses Death",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs47",
+      "ordinal": 41,
+      "title": "The Ides of March",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "gt47",
+      "ordinal": 42,
+      "title": "Gate: The Ides of March, as Calpurnia Tells It",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs48",
+      "ordinal": 43,
+      "title": "The Death of Cicero",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs49",
+      "ordinal": 44,
+      "title": "The Death of Cleopatra",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs50",
+      "ordinal": 45,
+      "title": "The Dinner of Nasidienus",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs51",
+      "ordinal": 46,
+      "title": "Silius Italicus and the Tomb of Vergil",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs52",
+      "ordinal": 47,
+      "title": "Mushrooms and Gods",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "gt52",
+      "ordinal": 48,
+      "title": "Gate: The Great Fire, as a Vigil Tells It",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs53",
+      "ordinal": 49,
+      "title": "A Letter to Calpurnia",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "ld54",
+      "ordinal": 50,
+      "title": "Masada",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "ld55",
+      "ordinal": 51,
+      "title": "The Young Reader at Misenum",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "ld56",
+      "ordinal": 52,
+      "title": "The Rain Among the Quadi",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "ld57",
+      "ordinal": 53,
+      "title": "The Dream before the Milvian Bridge",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "gt57",
+      "ordinal": 54,
+      "title": "Gate: The Crisis, as an Old Man Tells It",
+      "status": "not author-edited; draft required or recover existing draft"
+    }
+  ]
+}
