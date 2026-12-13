@@ -1,0 +1,275 @@
+{
+  "status": "Approved-direction Batch X effective text; not runtime or release-ready",
+  "decisionRefs": [
+    "https://github.com/drpatricklake/romanway/issues/22#issuecomment-7681201406",
+    "editorial-decisions-batch-10.md"
+  ],
+  "precedence": "Apply preferred approved-direction wording; preserve baseline. Line maps do not verify question evidence. No optional source comparison in passage totals.",
+  "records": {
+    "ld54": {
+      "id": "ld54",
+      "L": 54,
+      "title": "Masada",
+      "baselineLines": [
+        "Hierosolymā captā, Iūdaeī ultimī in arce Masadā, quae in monte altō stat, manēbant.",
+        "Dux Rōmānus, Flāvius Silva, mūrum circum arcem aedificāvit nē quis fugeret.",
+        "Deinde agger ad mūrōs arcis crēscēbat.",
+        "Mūrō tandem ignī incēnsō, Rōmānī nocte quiēvērunt, postrīdiē arcem ingressūrī.",
+        "Sed, ut Iōsēphus nārrat, in arce Eleazār suīs dīxit: “Nōn serviēmus Rōmānīs. Līberī moriāmur!”",
+        "Itaque multī, uxōribus līberīsque interfectīs, ipsī sē interfēcērunt.",
+        "Postrīdiē mīlitēs Rōmānī arcem intrāvērunt. Silentium erat; nēmō vīvus appārēbat.",
+        "Tum duae fēminae et quīnque puerī, quī in cavō sē cēlāverant, ex latebrīs exiērunt.",
+        "Ex eīs Rōmānī cognōvērunt quid in arce factum esset.",
+        "Nisi fēminae et puerī sē cēlāvissent, nēmō rem nārrāvisset.",
+        "Haec Iōsēphus nārrat."
+      ],
+      "proposedLines": [
+        "Postquam Hierosolyma capta est, Iūdaeī quī in arce Masadā manēbant Rōmānīs resistēbant.",
+        "Dux Rōmānus, Flāvius Silva, mūrum circum arcem aedificāvit nē quis fugeret.",
+        "Deinde agger ad mūrōs arcis crēscēbat.",
+        "Alterō mūrō tandem ignī incēnsō, Rōmānī nocte quiēvērunt, postrīdiē arcem intrātūrī.",
+        "Iōsēphus nārrat Eleazārem suōs hortātum esse nē Rōmānīs servīrent.",
+        "Secundum Iōsēphum, multī hominēs in arce eā nocte periērunt, etiam mulierēs līberīque.",
+        "Postrīdiē mīlitēs Rōmānī arcem intrāvērunt. Silentium erat; nēmō vīvus appārēbat.",
+        "Tum duae fēminae et quīnque līberī, quī in cavō sē cēlāverant, ex latebrīs exiērunt.",
+        "Ex eīs Rōmānī cognōvērunt quid in arce factum esset, ut Iōsēphus nārrat.",
+        "Nisi hae fēminae cum līberīs superfuissent, Rōmānī rem ex eīs cognōscere nōn potuissent.",
+        "Haec Iōsēphus nārrat. Quid autem certē scīre possumus?"
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11
+      },
+      "source": "Adapted from Josephus, Bellum Iudaicum 7",
+      "notes": [
+        "Use pure past counterfactual, intrātūrī and alterō mūrō preferred alternatives; survivors called līberī; historical testimony attributed to Josephus. Do not grade graphic details or imply collective consent.",
+        "Hierosolyma in l.1 chosen feminine singular convention pending proper-name check; check names and quantities. L.5 reconstructed indirect exhortation."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification"
+    },
+    "ld55": {
+      "id": "ld55",
+      "L": 55,
+      "title": "The Young Reader at Misenum",
+      "baselineLines": [
+        "Plīnius adulēscēns cum mātre Mīsēnī manēbat; avunculus enim ad classem profectus erat.",
+        "Terra saepe tremēbat, tēcta nūtābant, nūbēs nigra caelum tegēbat.",
+        "Plīnius tamen librum Līvī poposcit et quasi per ōtium lēgit.",
+        "Subitō amīcus avunculī, quī nūper ex Hispāniā vēnerat, eum et mātrem vīdit.",
+        "“Sī avunculus tuus vīvit,” inquit, “vult vōs esse salvōs; sī periit, vōs superstitēs esse voluit.",
+        "Cūr cunctāminī? Statim fugiendum est!”",
+        "Māter, quae gravis erat aetāte, nōn facile fugere poterat.",
+        "Itaque ōrāvit fīlium ut sine sē fugeret.",
+        "Plīnius autem, “Sine tē,” inquit, “salvus esse nōn cupiō,” manumque eius tenēns lentē fūgit.",
+        "Cinis post eōs crēscēbat, et nox vēnit, nōn lūna sed tenebrae."
+      ],
+      "proposedLines": [
+        "Plīnius adulēscēns cum mātre Mīsēnī manēbat; avunculus enim nāvibus profectus erat.",
+        "Terra saepe tremēbat, tēcta nūtābant.",
+        "Plīnius tamen librum Līviī poposcit et quasi per ōtium lēgit.",
+        "Amīcus avunculī, quī nūper ex Hispāniā vēnerat, eum et mātrem reprehendit.",
+        "Postrīdiē, cum oppidum relīquissent, idem amīcus dīxit: “Sī avunculus tuus vīvit, vult vōs esse salvōs; sī periit, vōs superstitēs esse voluit.”",
+        "“Cūr cunctāminī? Vōbīs statim fugiendum est!”",
+        "Māter, quae aetāte et corpore gravis erat, nōn facile fugere poterat.",
+        "Itaque ōrāvit fīlium ut sine sē fugeret.",
+        "Plīnius autem sine mātre salvus esse nōluit; manum eius prehendit et eam sēcum dūxit.",
+        "Nūbēs nigra post eōs veniēbat; mox tenebrae tam dēnsae erant ut nihil vidēre possent."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      },
+      "source": "Adapted from Pliny the Younger, Epistula 6.20",
+      "notes": [
+        "Vōbīs statim fugiendum est selected for impersonal passive periphrastic and dative of agent. Keep self-questioning as optional source comparison.",
+        "Chronological reconstruction; l.5 postrīdiē after departure; confirm paragraph numbering and proper-name conventions. Do not present delaying evacuation as exemplary."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification",
+      "optionalAuthenticComparison": {
+        "label": "Pliny, Epistulae 6.20, optional source comparison",
+        "text": "nesciō utrum cōnstantiam vocāre an imprūdentiam dēbeam",
+        "assessmentPolicy": "optional source excerpt, not a numbered adapted line"
+      }
+    },
+    "ld56": {
+      "id": "ld56",
+      "L": 56,
+      "title": "The Rain Among the Quadi",
+      "baselineLines": [
+        "Marcus Aurelius, imperātor Rōmānus, trāns Danuvium contrā Quadōs bellum gerēbat.",
+        "Quadī exercitum Rōmānum in locō angustō circumvēnērunt, ubi aquam invenīre nōn poterat.",
+        "Aestās erat, et sōl ācriter ārdēbat; mīlitēs, siti dēfessī, vix pugnāre poterant.",
+        "Nēmō erat quīn timēret nē tōtus exercitus perīret.",
+        "Dīcunt quōsdam mīlitēs deōs ōrāvisse ut sibi aquam darent.",
+        "Subitō nūbēs ingentēs caelum tēxērunt, et imber magnus dēcidit.",
+        "Mīlitēs aquam ōre excēpērunt et ē galeīs equōs bibere iussērunt.",
+        "Hostēs, dum Rōmānī bibunt, impetum fēcērunt; sed fulmina ē caelō in eōs cecidērunt, et fugātī sunt.",
+        "Aliī hoc miraculum ā deīs Rōmānīs, aliī ā magō Aegyptiō, aliī ā mīlitibus Christiānīs factum esse dīcunt.",
+        "Etiam in columnā Marcī Aurēlī deus pluviae, ālīs lātīs, aquam in mīlitēs fundere vidētur."
+      ],
+      "proposedLines": [
+        "Marcus Aurelius, imperātor Rōmānus, trāns Danuvium contrā Quadōs bellum gerēbat.",
+        "Quadī exercitum Rōmānum in locō angustō circumvēnērunt, ubi mīlitēs aquam invenīre nōn poterant.",
+        "Aestās erat, et sōl ācriter ārdēbat; mīlitēs, siti dēfessī, vix pugnāre poterant.",
+        "Nēmō erat quīn timēret nē tōtus exercitus perīret.",
+        "Auxilium deōrum exspectābant.",
+        "Subitō nūbēs ingentēs caelum tēxērunt, et imber magnus dēcidit.",
+        "Mīlitēs aquam ōre excēpērunt; scūta galeāsque ad aquam excipiendam sustulērunt et equīs quoque aquam dedērunt.",
+        "Hostēs, dum Rōmānī bibēbant, impetum fēcērunt; sed, ut Diō nārrat, fulmina et grandō hostēs terruērunt.",
+        "Aliī dīcēbant magum Aegyptium deōs precātum esse; aliī Mārcum ipsum, aliī mīlitēs Chrīstiānōs imbrem precibus impetrāvisse.",
+        "Etiam in columnā Mārcī Aurēliī figūra ālāta aquam in mīlitēs fundere vidētur."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      },
+      "source": "Adapted from Cassius Dio 72.8–10 and the Historia Augusta, Marcus Aurelius 24",
+      "notes": [
+        "Source traditions differentiated; no identified deity asserted on column. L.9 parallel ACI compressed; antecedents and ellipsis must be explained.",
+        "Check Mārcus/Aurēlius naming and quantities; l.7 gerundive agreement; l.4 quīn and fear clause."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification",
+      "effectiveSource": "Adapted from Cassius Dio 72(71).8–10, Xiphilinus' epitome and Historia Augusta, Marcus 24.4; compare Eusebius, Historia ecclesiastica 5.5"
+    },
+    "ld57": {
+      "id": "ld57",
+      "L": 57,
+      "title": "The Dream before the Milvian Bridge",
+      "baselineLines": [
+        "Cōnstantīnus, imperātor Rōmānus, prope Pontem Mulvium cum Maxentiō, tyrannō, bellum gerēbat.",
+        "Nocte ante proelium Cōnstantīnus somnium vīdit.",
+        "Ut Lactantius nārrat, in somniō monitus est ut signum caeleste dei in scūtīs mīlitum scrīberet et ita proelium committeret.",
+        "Cōnstantīnus, quī nōn dubitābat quīn deus vērus eum monēret, mīlitibus statim dē somniō nārrāvit.",
+        "Signum erat littera X, cuius summum caput in orbem flexum erat.",
+        "Mīlitēs signum in scūtīs suīs pīnxērunt, et proelium sine morā commissum est.",
+        "Maxentius ex urbe contrā cōnsilium suum ēgressus est; pōns nāvium frāctus est, et in Tiberim cecidit.",
+        "Cōnstantīnus victor Rōmam intrāvit, et Christiānī, quī multōs annōs persecūtiōnem passī erant, laetī erant.",
+        "Annō proximō Cōnstantīnus et Licinius, imperātōrēs, omnibus lībertātem religiōnis dedērunt.",
+        "Ita imperium Rōmānum ad novam aetātem vēnit."
+      ],
+      "proposedLines": [
+        "Cōnstantīnus, imperātor Rōmānus, prope Pontem Mulvium cum Maxentiō, alterō imperātōre, bellum gerēbat.",
+        "Nocte ante proelium Cōnstantīnus somnium vīdit.",
+        "Ut Lactantius nārrat, in somniō monitus est ut signum caeleste dei in scūtīs mīlitum scrīberet et ita proelium committeret.",
+        "Cōnstantīnus, ut Lactantius nārrat, iussīs pāruit.",
+        "Lactantius litteram X trānsversam, summō capite circumflexō, dēscrībit.",
+        "Mīlitēs signum in scūtīs suīs nōtāvērunt; deinde proelium commissum est.",
+        "Maxentius, cum fūgeret, in Tiberim cecidit et periit.",
+        "Cōnstantīnus victor Rōmam intrāvit; multī Chrīstiānī novam spem habēbant.",
+        "Annō proximō Cōnstantīnus et Licinius Mediōlānī convēnērunt; omnibus lībertātem religiōnis concessērunt.",
+        "Ita imperium Rōmānum ad novam aetātem vēnit."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      },
+      "source": "Adapted from Lactantius, De Mortibus Persecutorum 44; compare Eusebius, Vita Constantini 1.28–31",
+      "notes": [
+        "Simpler approved l.9 lībertātem religiōnis concessērunt selected; keep lowercase dei from baseline until house style decided; optional quīn review outside passage only if later authorized.",
+        "Compare Eusebius in introduction, not blended with Lactantius. Do not assert certainty about sign shape or instantaneous conversion."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification",
+      "effectiveSource": "Adapted from Lactantius, De mortibus persecutorum 44, 48; compare Eusebius, Vita Constantini 1.28–31"
+    },
+    "gt57": {
+      "id": "gt57",
+      "L": 57,
+      "title": "Gate: The Crisis, as an Old Man Tells It",
+      "baselineLines": [
+        "Senex sum et in urbe Rōmā habitō. Avus meus sub Antōnīnō Pīō vīxit, quī pācem et ōtium cīvibus dedit.",
+        "Ego ipse vīdī quam celeriter imperātōrēs caderent.",
+        "Cum Alexander Sevērus ā mīlitibus necātus esset, imperātōrēs complūrēs ab exercitibus creātī sunt, quī paucōs mēnsēs rēgnābant.",
+        "Pestilentia magna Rōmam premēbat; multī cīvēs ob morbum periērunt.",
+        "Gothī Danuvium trānsiērunt et prōvinciās vāstāvērunt.",
+        "Imperium in trēs partēs scissum est: Galliae, Rōmae, Palmyrae.",
+        "Sī imperātor fortis fuisset, fortasse imperium servātum esset.",
+        "Tandem Aurēliānus, imperātor ācer, Palmyram victam et Galliās recēpit.",
+        "Ille mūrum novum circum urbem aedificāvit nē hostēs ad Rōmam pervenīrent.",
+        "Ego, quī ōlim pācem aeternam esse putābam, nunc mūrum videō.",
+        "Utinam avus meus mē vidēret! Quid dīceret?",
+        "“Rōma aeterna est.” Hoc fortasse vērum est, sed nōn eōdem modō.",
+        "Quis imperium servābit? Nesciō."
+      ],
+      "proposedLines": [
+        "Senex sum et in urbe Rōmā habitō. Avus meus sub Antōnīnō Piō vīxit, quī pācem et ōtium multīs cīvibus dedit.",
+        "Ego ipse vīdī quam celeriter imperātōrēs mūtārentur.",
+        "Cum Alexander Sevērus ā mīlitibus necātus esset, multī imperātōrēs ab exercitibus creātī sunt; nōnnūllī paucōs mēnsēs rēgnābant.",
+        "Pestilentia magna Rōmam premēbat; multī cīvēs ob morbum periērunt.",
+        "Gothōs Danuvium trānsīsse et prōvinciās vāstāvisse audīvimus.",
+        "In Galliā et in oriente aliī prīncipēs imperium sibi vindicāvērunt; Rōma iam nōn omnibus prōvinciīs imperābat.",
+        "Sī inter Rōmānōs concordia fuisset, fortasse minus passī essēmus.",
+        "Tandem Aurēliānus Palmyram vīcit et Galliās recēpit.",
+        "Ille mūrum novum circum urbem aedificārī iussit nē hostēs ad Rōmam pervenīrent.",
+        "Ego, quī ōlim pācem aeternam esse putābam, nunc operāriōs mūrum aedificantēs videō.",
+        "Utinam avus meus mē vidēret! Quid dīceret?",
+        "“Rōma aeterna est.” Hoc fortasse vērum est, sed nōn eōdem modō.",
+        "Quis imperium servābit? Nesciō."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13
+      },
+      "source": "Fictional retrospective narrator, c. A.D. 274–275",
+      "notes": [
+        "274–275 flashback explicit in introduction; preserve final three lines exactly. Select operāriōs in l.10; distinction between witnessed and reported events.",
+        "Narrator opinion in counterfactual, no new gate/reward changes; check historical names and quantities."
+      ],
+      "approval": "collectively approved editorial direction; preferred alternatives staged; final proofreading pending",
+      "assessmentStatus": "pending original item reconciliation",
+      "glossStatus": "pending textbook encounter/quantity verification",
+      "effectiveSource": "Fictional retrospective narrator, c. AD 274–275; intentional flashback before Constantine"
+    }
+  }
+}
