@@ -7,7 +7,7 @@
     "undated workbook note only": 26
   },
   "annotationEvidencePositions": 593,
-  "explicitPreviewFlagPositions": 141,
+  "explicitPreviewFlagPositions": 71,
   "normalizedAliasOccurrences": 55,
   "distinctExceptionLemmas": 806,
   "perReading": {
@@ -6744,5 +6744,7 @@
     }
   ],
   "reviewCorrections": 238,
-  "subjectFalsePositivesRemoved": 75
+  "subjectFalsePositivesRemoved": 75,
+  "assignedPreviewFlagPositions": 25,
+  "additionalAbbreviatedSubjectFalseFlagsRemoved": 71
 }
