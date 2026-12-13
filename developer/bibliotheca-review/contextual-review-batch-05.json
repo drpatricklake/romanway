@@ -215,7 +215,7 @@
           "They sail away.",
           "They burn the Capitol.",
           "They rebuild Rome.",
-          "Answer supported by the quoted wording in context. Latin: Gallī Capitōlium oppugnābant"
+          "The Gauls were attacking the Capitol after the capture of the city. Latin: Gallī Capitōlium oppugnābant"
         ],
         [
           "grammar",
@@ -278,7 +278,7 @@
           "He surrenders.",
           "He sleeps.",
           "He opens the gates.",
-          "Answer supported by the quoted wording in context. Latin: prīmum Gallum dē rūpe dēiēcit"
+          "Manlius throws the first Gaul down from the cliff. Latin: prīmum Gallum dē rūpe dēiēcit"
         ],
         [
           "grammar",
@@ -691,7 +691,7 @@
         ],
         [
           8,
-          "extrā ōrdinem: outside the ranks; nōn pugnābitis: you shall not fight (direct order in the future)."
+          "multīs annīs post: many years later (gloss as a phrase; formal degree of difference later); extrā ōrdinem: outside the ranks; nōn pugnābitis: you shall not fight (direct order in the future)."
         ],
         [
           9,
@@ -749,7 +749,7 @@
         "Pyrrhus, quī in castrīs sedēbat, tristis erat: “Sī Rōmānōs iterum vīcerimus, perībimus!",
         "Amīcōs meōs, ducēs et mīlitēs fortēs, āmīsī; Rōmānī autem semper novōs mīlitēs habent.”",
         "Ante hanc pugnam Rōmānī Fabricium, lēgātum fortem, ad Pyrrhum mīsērunt.",
-        "Pyrrhus eī multum aurum dedit, sed Fabricius aurum nōn accēpit.",
+        "Pyrrhus eī multum aurum dare cupiēbat, sed Fabricius aurum nōn accēpit.",
         "Tum Pyrrhus elephantum post aulaeum cēlāvit; subitō elephantus clāmāvit, sed Fabricius nōn timuit.",
         "Pyrrhus dīxit: “Hic vir nōn aurō, nōn timōre vincitur.”"
       ],
@@ -891,7 +891,7 @@
         ],
         [
           7,
-          "dedit: gave/offered; nōn accēpit: refused (did not accept)."
+          "dare cupiēbat: wanted to give; nōn accēpit: refused (did not accept)."
         ],
         [
           8,
@@ -903,7 +903,7 @@
         ]
       ],
       "editorialNotes": [
-        "Correct short initial e of elephantus (Lewis & Short); standardize second-declension elephantus, -ī m.; Ēpīrus is feminine. Prefer dedit to premature irregular offerō, though 'offered' is the idiomatic contextual sense of the attempted gift. Replace untaught irregular superlative optimōs with fortēs; retain conditional and pereō with gloss (simple indicative conditional preview approved; eō formal XL).",
+        "Correct short initial e of elephantus (Lewis & Short); standardize second-declension elephantus, -ī m.; Ēpīrus is feminine. Replace premature irregular offerō with dare cupiēbat, without implying that Fabricius accepted the gift. Replace untaught irregular superlative optimōs with fortēs; retain the indicative conditional and pereō with gloss (simple indicative conditional preview approved; eō formal XL).",
         "Plutarch Pyrrhus 20–21 places Fabricius' embassy before Asculum. Preserve the supplied chronology signal Ante hanc pugnam. Asculum has divergent ancient accounts."
       ]
     },
@@ -932,7 +932,7 @@
         "Pyrrhus, rēx Ēpīrī, ā Tarentīnīs vocātus, cum exercitū in Ītaliam vēnit.",
         "Nōs, Rōmānī, ad flūmen Sirim contrā eum castra posuimus.",
         "Prīmō diē, hostibus in aciē stantibus, nōs impetum fēcimus.",
-        "Diū pugnābāmus; neque nōs neque hostēs fugam petēbāmus.",
+        "Diū pugnābāmus; neque nōs neque hostēs fugiēbāmus.",
         "Subitō, elephantīs in aciem missīs, equī nostrī bestiās numquam vīsās timentēs fūgērunt.",
         "Ego quoque equum retinēre nōn potuī; equus meus, timōre captus, in flūmen cucurrit.",
         "Multī Rōmānī, quī in aciē manēbant, ab elephantīs oppressī sunt.",
@@ -1055,7 +1055,7 @@
         ],
         [
           5,
-          "fugam petere: seek flight, flee."
+          "neque nōs neque hostēs fugiēbāmus: neither we nor the enemy fled (first-person plural with a coordinated subject that includes the speaker)."
         ],
         [
           6,
@@ -1095,7 +1095,7 @@
         ]
       ],
       "editorialNotes": [
-        "Correct elephantus quantities and agreement of first/third person in the coordinated clause (first-person plural possible with inclusive subject, but rewrite for clarity; original fugiēbāmus is not intrinsically ungrammatical). Retain ablative absolutes, now taught XXIX. Future perfect conditional harmonizes with rs30; pereō glossed. Narrator and his personal events are fictional framing, not attested testimony.",
+        "Correct elephantus quantities. Preserve first-person plural agreement with the coordinated subject including nōs. Retain ablative absolutes, now taught XXIX. Future perfect conditional harmonizes with rs30; pereō glossed. Narrator and his personal events are fictional framing, not attested testimony.",
         "Plutarch Pyrrhus 16–17, 20–21: Heraclea on the Siris, elephants and horse panic, costly victories, Fabricius and Sicily. The cavalryman's personal escape is a fictional device. Do not alter gate unlock, reward, stone, or introduction."
       ]
     }
