@@ -1,0 +1,186 @@
+{
+  "items": [
+    {
+      "id": "egnatius_mouthwash",
+      "n": 22,
+      "era": "Early Republic",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Egnatius’ Mouthwash",
+      "style": "",
+      "p": 12,
+      "note": "Renīdet usque quāque. “He grins everywhere.” In Catullus 39, Egnatius even grins at a funeral. The poet jokes that urine keeps his teeth white. The mouthwash is our invention."
+    },
+    {
+      "id": "xylospongium",
+      "n": 18,
+      "era": "Kings",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Xylospongium",
+      "style": "",
+      "p": 8,
+      "note": "Seneca describes a sponge attached to a stick in a latrine (Letter 70.20). His brief account leaves us guessing exactly how people used it."
+    },
+    {
+      "id": "gladiator_cup",
+      "n": 1,
+      "era": "Legend",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Gladiator Cup",
+      "style": "",
+      "p": 28,
+      "note": "A Roman glass cup at the Met shows eight gladiators beneath a band of names. Our souvenir imagines two of them facing off in the arena. Who would you cheer for?"
+    },
+    {
+      "id": "glirarium",
+      "n": 18,
+      "era": "Kings",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Glirarium",
+      "style": "",
+      "p": 36,
+      "note": "Why put a track inside a jar? Varro describes special jars with channels and a place for food. Romans used them to fatten dormice for the table (On Agriculture 3.15.2)."
+    },
+    {
+      "id": "garum_amphora",
+      "n": 18,
+      "era": "Kings",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Garum",
+      "style": "",
+      "p": 14,
+      "note": "Pliny describes garum made from fish and salt (Natural History 31.93–94). At Pompeii, mosaics in the house of Scaurus advertise fish sauces. Our painted label reads GARVM."
+    },
+    {
+      "id": "poppaeanum",
+      "n": 52,
+      "era": "Empire",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Poppaeanum",
+      "style": "",
+      "p": 48,
+      "note": "Pliny says Poppaea bathed in donkeys’ milk (Natural History 11.238). Juvenal pokes fun at cosmetics named for her (Satire 6.461–470). We invented the cream in this jar."
+    },
+    {
+      "id": "faction_scarf_prasina",
+      "n": 1,
+      "era": "Legend",
+      "for": "all",
+      "slot": "Accessory",
+      "fam": "Green faction scarf",
+      "style": "",
+      "p": 16,
+      "note": "Tertullian describes four racing colors in On the Spectacles 9. This scarf is an imagined souvenir for fans of the Greens. Wear any color without changing your faction."
+    },
+    {
+      "id": "faction_scarf_veneta",
+      "n": 1,
+      "era": "Legend",
+      "for": "all",
+      "slot": "Accessory",
+      "fam": "Blue faction scarf",
+      "style": "",
+      "p": 16,
+      "note": "Tertullian describes four racing colors in On the Spectacles 9. This scarf is an imagined souvenir for fans of the Blues. Wear any color without changing your faction."
+    },
+    {
+      "id": "faction_scarf_russata",
+      "n": 1,
+      "era": "Legend",
+      "for": "all",
+      "slot": "Accessory",
+      "fam": "Red faction scarf",
+      "style": "",
+      "p": 16,
+      "note": "Tertullian describes four racing colors in On the Spectacles 9. This scarf is an imagined souvenir for fans of the Reds. Wear any color without changing your faction."
+    },
+    {
+      "id": "faction_scarf_albata",
+      "n": 1,
+      "era": "Legend",
+      "for": "all",
+      "slot": "Accessory",
+      "fam": "White faction scarf",
+      "style": "",
+      "p": 16,
+      "note": "Tertullian describes four racing colors in On the Spectacles 9. This scarf is an imagined souvenir for fans of the Whites. Wear any color without changing your faction."
+    },
+    {
+      "id": "roman_dodecahedron",
+      "n": 44,
+      "era": "Empire",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Roman Dodecahedron",
+      "style": "",
+      "p": 96,
+      "note": "Twelve faces, twenty knobs and no instruction manual. Roman copper-alloy examples have holes of different sizes. What could you test to find out how people used them?"
+    },
+    {
+      "id": "roman_multitool",
+      "n": 29,
+      "era": "Early Republic",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Swiss Army Rome",
+      "style": "",
+      "p": 72,
+      "note": "A third-century folding dining tool at the Fitzwilliam Museum combines a spoon, fork, spatula, pick, spike and knife. Our folding views imagine how the pieces moved."
+    },
+    {
+      "id": "sacred_chickens",
+      "n": 32,
+      "era": "Consul’s Republic",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Sacred Chickens",
+      "style": "",
+      "p": 42,
+      "note": "A morsel falling from a chicken’s beak could be a good omen. Cicero asks how much that proves when the birds are hungry (On Divination 2.72–73)."
+    },
+    {
+      "id": "defixio_lead_tablet",
+      "n": 36,
+      "era": "Consul’s Republic",
+      "for": "all",
+      "slot": "Prop",
+      "fam": "Defixio",
+      "style": "",
+      "p": 24,
+      "note": "At Bath, Docilianus appealed to Sulis over a stolen cloak. Our gentler adaptation of Bath tablet 10 reads, “To the goddess Sulis. May whoever stole my cloak return it.”"
+    },
+    {
+      "id": "bronze_strigil",
+      "n": 36,
+      "era": "Consul’s Republic",
+      "for": "all",
+      "slot": "Accessory",
+      "fam": "Bronze Strigil",
+      "style": "",
+      "p": 18,
+      "note": "After exercise, a Roman bather could scrape away oil and dirt with a curved strigil. A bronze example survives in the Science Museum Group collection (A621906)."
+    }
+  ],
+  "LATN": {
+    "Egnatius’ Mouthwash": "Collūtōrium Egnātiī",
+    "Xylospongium": "Xylospongium",
+    "Gladiator Cup": "Pōculum gladiātōrium",
+    "Glirarium": "Glīrārium",
+    "Garum": "Amphora garī",
+    "Poppaeanum": "Poppaeānum",
+    "Green faction scarf": "Fascia factiōnis prasinae",
+    "Blue faction scarf": "Fascia factiōnis venetae",
+    "Red faction scarf": "Fascia factiōnis russātae",
+    "White faction scarf": "Fascia factiōnis albātae",
+    "Roman Dodecahedron": "Dōdecaedrum",
+    "Swiss Army Rome": "Īnstrūmentum multiplex",
+    "Sacred Chickens": "Pullī sacrī",
+    "Defixio": "Dēfīxiō plumbea",
+    "Bronze Strigil": "Strigilis aēnea"
+  }
+}
