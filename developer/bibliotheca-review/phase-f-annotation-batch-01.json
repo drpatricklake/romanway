@@ -3,7 +3,7 @@
   "phaseECorpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
   "reconciliationBlob": "e18e35db421eee4dd8d135d56f473b463525c86e",
   "phaseDEvidenceBlob": "687b0c98b1fd58c5301fbed08ec8ad36677c043b",
-  "policy": "Owner-approved minimal necessary annotation; same-lesson prior encounter conditional, skipped optional readings do not prove mastery. Gloss spans anchored to final letter-token positions; repeated gloss available on demand. No routine gloss does not authorize grading beyond taught grammar. Unresolved rows require review before final approval.",
+  "policy": "Owner-approved minimal necessary annotation; same-lesson prior encounter conditional, skipped optional readings do not prove mastery. Gloss spans anchored to final letter-token positions; repeated gloss available on demand. No routine gloss does not authorize grading beyond taught grammar. Unresolved rows require review before final approval. Explicit conditional fallback rows preserve same-lesson IX evidence without assuming core completion. Prior-core evidence is not mastery; future UI must permit on-demand help independently of routine note suppression. No assumption that skipped optional readings establish familiarity. This is a first-pass editorial map, not yet final runtime schema.",
   "readings": [
     {
       "id": "rs7",
@@ -1440,9 +1440,9 @@
         },
         {
           "line": 6,
-          "start": 4,
+          "start": 3,
           "end": 5,
-          "surface": "domō Iovis",
+          "surface": "in domō Iovis",
           "gloss": "in the house of Jupiter",
           "kind": "phrase",
           "presentation": "contextual support",
@@ -1450,9 +1450,9 @@
         },
         {
           "line": 6,
-          "start": 8,
+          "start": 7,
           "end": 9,
-          "surface": "alterō bona",
+          "surface": "in alterō bona",
           "gloss": "in one (are) good things",
           "kind": "phrase",
           "presentation": "contextual support",
@@ -1460,9 +1460,9 @@
         },
         {
           "line": 6,
-          "start": 11,
+          "start": 10,
           "end": 12,
-          "surface": "alterō mala",
+          "surface": "in alterō mala",
           "gloss": "in the other (are) bad things",
           "kind": "phrase",
           "presentation": "contextual support",
@@ -2084,8 +2084,8 @@
           "line": 6,
           "position": 3,
           "surface": "in",
-          "decision": "no routine gloss",
-          "reason": "assigned lemma, contextual sense retained",
+          "decision": "annotate",
+          "reason": "phrase",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -2128,8 +2128,8 @@
           "line": 6,
           "position": 7,
           "surface": "in",
-          "decision": "no routine gloss",
-          "reason": "assigned lemma, contextual sense retained",
+          "decision": "annotate",
+          "reason": "phrase",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -2161,8 +2161,8 @@
           "line": 6,
           "position": 10,
           "surface": "in",
-          "decision": "no routine gloss",
-          "reason": "assigned lemma, contextual sense retained",
+          "decision": "annotate",
+          "reason": "phrase",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -3654,6 +3654,16 @@
         },
         {
           "line": 2,
+          "start": 4,
+          "end": 4,
+          "surface": "Dīdōnem",
+          "gloss": "Dido (accusative)",
+          "kind": "same-lesson core exposure conditional",
+          "presentation": "conditional fallback: show on demand and retain if core completion not established",
+          "assessment": "not authorization to grade untaught morphology"
+        },
+        {
+          "line": 2,
           "start": 8,
           "end": 8,
           "surface": "eum",
@@ -3674,12 +3684,32 @@
         },
         {
           "line": 4,
-          "start": 6,
-          "end": 6,
-          "surface": "dōna",
-          "gloss": "gifts",
-          "kind": "lexical",
-          "presentation": "contextual support",
+          "start": 2,
+          "end": 2,
+          "surface": "inquit",
+          "gloss": "he says",
+          "kind": "same-lesson core exposure conditional",
+          "presentation": "conditional fallback: show on demand and retain if core completion not established",
+          "assessment": "not authorization to grade untaught morphology"
+        },
+        {
+          "line": 4,
+          "start": 8,
+          "end": 8,
+          "surface": "cūr",
+          "gloss": "why?",
+          "kind": "same-lesson core exposure conditional",
+          "presentation": "conditional fallback: show on demand and retain if core completion not established",
+          "assessment": "not authorization to grade untaught morphology"
+        },
+        {
+          "line": 4,
+          "start": 14,
+          "end": 14,
+          "surface": "Trōiānum",
+          "gloss": "Trojan",
+          "kind": "same-lesson core exposure conditional",
+          "presentation": "conditional fallback: show on demand and retain if core completion not established",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -3690,6 +3720,16 @@
           "gloss": "thunderbolts",
           "kind": "lexical/form",
           "presentation": "contextual support",
+          "assessment": "not authorization to grade untaught morphology"
+        },
+        {
+          "line": 5,
+          "start": 4,
+          "end": 4,
+          "surface": "cūr",
+          "gloss": "why?",
+          "kind": "same-lesson core exposure conditional",
+          "presentation": "conditional fallback: show on demand and retain if core completion not established",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -3730,6 +3770,16 @@
           "gloss": "sends",
           "kind": "lexical/form",
           "presentation": "contextual support",
+          "assessment": "not authorization to grade untaught morphology"
+        },
+        {
+          "line": 7,
+          "start": 3,
+          "end": 3,
+          "surface": "inquit",
+          "gloss": "he says",
+          "kind": "same-lesson core exposure conditional",
+          "presentation": "conditional fallback: show on demand and retain if core completion not established",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -3921,8 +3971,8 @@
           "line": 2,
           "position": 4,
           "surface": "Dīdōnem",
-          "decision": "no routine gloss",
-          "reason": "same-lesson IX evidence; name form fallback if core skipped",
+          "decision": "conditional fallback",
+          "reason": "same-lesson core exposure conditional",
           "formalStatus": "no numbered headword match",
           "coreEvidence": "L9 Dīdō — explicit name declension table; Latin-Volume-I-Corrected.docx, lines 4040–4199, Journey of Aeneas",
           "previewFlags": "third declension masculine/feminine (L15)",
@@ -4086,8 +4136,8 @@
           "line": 4,
           "position": 2,
           "surface": "inquit",
-          "decision": "no routine gloss",
-          "reason": "same-lesson IX evidence; if core not completed provide fallback",
+          "decision": "conditional fallback",
+          "reason": "same-lesson core exposure conditional",
           "formalStatus": "assigned later",
           "coreEvidence": "L9 inquit — says; Latin-Volume-I-Corrected.docx, lines 4040–4199, Journey of Aeneas",
           "previewFlags": null,
@@ -4130,8 +4180,8 @@
           "line": 4,
           "position": 6,
           "surface": "dōna",
-          "decision": "annotate",
-          "reason": "lexical",
+          "decision": "no routine gloss",
+          "reason": "assigned by unlock lesson; familiar sense gifts",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -4152,8 +4202,8 @@
           "line": 4,
           "position": 8,
           "surface": "cūr",
-          "decision": "no routine gloss",
-          "reason": "same-lesson IX evidence; fallback if core not completed",
+          "decision": "conditional fallback",
+          "reason": "same-lesson core exposure conditional",
           "formalStatus": "assigned later",
           "coreEvidence": "L9 cūr — why; Latin-Volume-I-Corrected.docx, lines 4040–4199, Journey of Aeneas",
           "previewFlags": null,
@@ -4218,8 +4268,8 @@
           "line": 4,
           "position": 14,
           "surface": "Trōiānum",
-          "decision": "no routine gloss",
-          "reason": "same-lesson IX evidence; fallback if core not completed",
+          "decision": "conditional fallback",
+          "reason": "same-lesson core exposure conditional",
           "formalStatus": "no numbered headword match",
           "coreEvidence": "L9 Troiānōs — Trojans; Latin-Volume-I-Corrected.docx, lines 4040–4199, Journey of Aeneas",
           "previewFlags": null,
@@ -4273,8 +4323,8 @@
           "line": 5,
           "position": 4,
           "surface": "cūr",
-          "decision": "no routine gloss",
-          "reason": "same-lesson IX evidence; fallback if core not completed",
+          "decision": "conditional fallback",
+          "reason": "same-lesson core exposure conditional",
           "formalStatus": "assigned later",
           "coreEvidence": "L9 cūr — why; Latin-Volume-I-Corrected.docx, lines 4040–4199, Journey of Aeneas",
           "previewFlags": null,
@@ -4427,8 +4477,8 @@
           "line": 7,
           "position": 3,
           "surface": "inquit",
-          "decision": "no routine gloss",
-          "reason": "same-lesson IX evidence; if core not completed provide fallback",
+          "decision": "conditional fallback",
+          "reason": "same-lesson core exposure conditional",
           "formalStatus": "assigned later",
           "coreEvidence": "L9 inquit — says; Latin-Volume-I-Corrected.docx, lines 4040–4199, Journey of Aeneas",
           "previewFlags": null,
@@ -4778,6 +4828,16 @@
           "gloss": "of the enemies",
           "kind": "form",
           "presentation": "contextual support",
+          "assessment": "not authorization to grade untaught morphology"
+        },
+        {
+          "line": 5,
+          "start": 6,
+          "end": 6,
+          "surface": "Rutulī",
+          "gloss": "the Rutulians",
+          "kind": "repeat",
+          "presentation": "available on demand; no repeated visible note",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -5484,8 +5544,8 @@
           "line": 5,
           "position": 6,
           "surface": "Rutulī",
-          "decision": "needs review",
-          "reason": "unresolved lexical/form evidence",
+          "decision": "annotate",
+          "reason": "repeat",
           "formalStatus": "no numbered headword match",
           "coreEvidence": null,
           "previewFlags": null,
@@ -7254,14 +7314,5 @@
       ]
     }
   ],
-  "unresolved": [
-    [
-      "rs10",
-      5,
-      6,
-      "Rutulī",
-      "no numbered headword match",
-      ""
-    ]
-  ]
+  "unresolved": []
 }
