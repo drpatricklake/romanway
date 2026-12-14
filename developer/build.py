@@ -121,3 +121,6 @@ lines[line_number] = "defineLesson(" + json.dumps(lesson, ensure_ascii=False) + 
 
 # Apply the author's historical accuracy review to both editions.
 runpy.run_path(str(root / 'apply-history-audit.py'), run_name='__main__')
+
+# Register the approved market entries after edition-specific transforms.
+runpy.run_path(str(root / "tabernae/apply.py"), run_name="__main__")

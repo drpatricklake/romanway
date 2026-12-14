@@ -897,6 +897,35 @@ ol.bxclues li{margin:0 0 14px}
 .rvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}.rvcard{text-align:left;border:1px solid var(--line,#c9ccd3);background:var(--card,transparent);color:var(--ink);border-radius:8px;padding:8px 10px;font:inherit;cursor:pointer;min-height:44px}.rvcard.open{background:var(--r-g)}.rvans{display:block;font-size:.88em;margin-top:2px}.rvmap li{margin:.5em 0}
 .nleopt{text-align:left;white-space:normal}.nleopt.on{box-shadow:inset 0 0 0 2px var(--r-b)}.nleopt.ok{background:var(--r-g)}.nleopt.no{background:var(--r-p)}
 </style>
+<style>
+.te-room{position:relative;isolation:isolate;overflow:hidden;width:100%;max-width:880px;aspect-ratio:1672/941;margin:12px auto;border-radius:12px;background:#dec6a9}
+.te-room>img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.te-hit,.te-alt,.te-alt img{position:absolute}
+.te-alt{pointer-events:none;filter:drop-shadow(1px 3px 2px #381f1366)}
+.te-alt img{max-width:none;max-height:none}
+.te-room .te-hit{border:0;background:transparent;min-width:24px;min-height:24px;padding:0;cursor:pointer;border-radius:6px}
+.te-room .te-hit:hover,.te-room .te-hit:focus-visible{outline:2px solid #fff8dc;box-shadow:0 0 0 5px #42281399}
+.te-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(145px,46%),1fr));gap:10px;margin:14px 0}
+.te-card{font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;background:var(--surface,#fffdf5);color:inherit;border:1px solid var(--line,#bbac99);padding:12px 7px;border-radius:10px;overflow-wrap:anywhere;gap:4px}
+.te-card:hover,.te-card[aria-pressed=true]{box-shadow:inset 0 0 0 2px currentColor}
+.te-card small{margin-top:auto;font-weight:bold}.te-card span{font-size:.86rem}
+.te-icon{width:100%;height:86px;object-fit:contain}.te-mini .te-icon{width:52px;height:52px}
+.te-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.te-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px}
+.te-detail h2{font-size:1.45rem;overflow-wrap:anywhere}
+.te-view{height:200px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse,#fffdf5,#eadac2);border-radius:10px;position:relative;padding:12px}
+.te-view img{height:100%;width:100%;object-fit:contain;min-width:0;filter:drop-shadow(0 5px 4px #50311830)}
+.te-view .te-donkey{flex:0 0 48%}.te-fold{width:min(100%,345px);aspect-ratio:2;background-size:100% auto;background-repeat:no-repeat}
+.te-row [aria-pressed=true],.te-enroll [aria-pressed=true]{box-shadow:inset 0 0 0 2px currentColor}
+.te-enroll summary{cursor:pointer;font-weight:bold}.te-enroll{margin:.7rem 0}
+.te-market-icon{object-fit:contain}.te-room + .te-row{justify-content:center}
+.te-mini{font-size:.92rem}.te-setting{position:absolute;bottom:3%;right:4%;width:16%;max-height:46%;object-fit:contain}
+@media(prefers-reduced-motion:no-preference){
+ .te-glint:after{position:absolute;content:"";left:57%;top:28%;width:24px;height:24px;background:white;clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%);animation:te-shine 1.45s both}
+ @keyframes te-shine{0%,100%{opacity:0;transform:scale(.3)}48%{opacity:1;transform:scale(1.2)}}
+}
+@media(max-width:700px){.te-detail{grid-template-columns:minmax(0,1fr);gap:6px}.te-view{height:156px}.te-fold{width:min(100%,258px)}.te-card{font-size:.9rem}}
+</style>
 </head>
 <body>
 <div id="app"></div>
@@ -928,6 +957,7 @@ function fresh(){return {user:null,attempts:[],vocab:{},miss:{},drafts:{},viewed
 function load(){try{var r=localStorage.getItem(LS);if(!r)return null;var o=JSON.parse(r);var f=fresh();for(var k in o)f[k]=o[k];f.settings=Object.assign(fresh().settings,o.settings||{});return f}catch(e){return null}}
 var S=fresh(); /* Load account-specific work after Firebase verifies the user. */
 function persist(){
+  if(window.__tabernae?.stale())return false;
   if(PUBLIC_PRACTICE)return saveLocalProgress?saveLocalProgress():false;
   if(!AUTH.uid)return false;
   if(CLOUD&&CLOUD.ready)S.settings.threshold=CLOUD.classInfo.threshold;
@@ -3840,6 +3870,7 @@ function wsCog(ws,it,vals,res){
 
 /* ----- worksheet view and list ----- */
 function wsView(ws,embed){
+  if(ws.id==='w183')window.__tabernae.recoverDraft();
   var st=S.ws[ws.id]||{vals:{}},res=wsRes(st),vals=st.vals||{};
   var intro=ws.introH?ws.introH:esc(ws.intro||'');
   var h=embed?'<div class="score"><p class="note" style="margin:0;max-width:70ch">'+intro+'</p>'+wsStatusChip(ws)+'</div>'
@@ -11063,6 +11094,37 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
       }
     }
 
+    const neckFit = {"farmer-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":0,"y0":0},"farmer-male":{"x":141.5,"y":81,"width":65,"height":80,"key":"base","x0":352,"y0":0},"soldier-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":704,"y0":0},"soldier-male":{"x":144.5,"y":81,"width":63,"height":77,"key":"base","x0":1056,"y0":0},"sailor-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1408,"y0":0},"sailor-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"base","x0":1760,"y0":0},"baker-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":2112,"y0":0},"baker-male":{"x":143.5,"y":81,"width":65,"height":80,"key":"base","x0":0,"y0":432},"scribe-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":352,"y0":432},"scribe-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"base","x0":704,"y0":432},"priest-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1056,"y0":432},"priest-male":{"x":144.0,"y":81,"width":62,"height":76,"key":"base","x0":1408,"y0":432},"merchant-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1760,"y0":432},"merchant-male":{"x":143.0,"y":81,"width":66,"height":81,"key":"base","x0":2112,"y0":432},"metalworker-female":{"x":146.0,"y":81,"width":56,"height":69,"key":"base","x0":0,"y0":864},"metalworker-male":{"x":144.5,"y":81,"width":67,"height":82,"key":"base","x0":352,"y0":864},"hunter-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":704,"y0":864},"hunter-male":{"x":143.5,"y":81,"width":61,"height":75,"key":"base","x0":1056,"y0":864},"musician-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1408,"y0":864},"musician-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"base","x0":1760,"y0":864},"household-female":{"x":150.0,"y":81,"width":56,"height":69,"key":"base","x0":2112,"y0":864},"household-male":{"x":143.0,"y":81,"width":66,"height":81,"key":"base","x0":0,"y0":1296},"dancer-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":352,"y0":1296},"dancer-male":{"x":142.5,"y":81,"width":63,"height":77,"key":"base","x0":704,"y0":1296},"actor-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1056,"y0":1296},"actor-male":{"x":146.5,"y":81,"width":59,"height":73,"key":"base","x0":1408,"y0":1296},"banker-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1760,"y0":1296},"banker-male":{"x":144.5,"y":81,"width":63,"height":77,"key":"base","x0":2112,"y0":1296},"herder-female":{"x":146.0,"y":78,"width":56,"height":69,"key":"herder-female","x0":0,"y0":0},"herder-male":{"x":142.0,"y":79,"width":68,"height":84,"key":"herder-male","x0":0,"y0":0},"stoneworker-female":{"x":146.0,"y":79,"width":56,"height":69,"key":"stoneworker-female","x0":0,"y0":0},"stoneworker-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"stoneworker-male","x0":0,"y0":0},"textile-female":{"x":147.0,"y":79,"width":56,"height":69,"key":"textile-female","x0":0,"y0":0},"textile-male":{"x":142.0,"y":83,"width":68,"height":84,"key":"textile-male","x0":0,"y0":0},"service-female":{"x":146.0,"y":79,"width":56,"height":69,"key":"service-female","x0":0,"y0":0},"service-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"service-male","x0":0,"y0":0}};
+    const handFit = {"farmer-female":{"key":"base","x0":0,"y0":0,"x":235,"y":256,"angle":100,"scale":0.115},"farmer-male":{"key":"base","x0":352,"y0":0,"x":239,"y":255,"angle":100,"scale":0.115},"soldier-female":{"key":"base","x0":704,"y0":0,"x":237,"y":256,"angle":100,"scale":0.115},"soldier-male":{"key":"base","x0":1056,"y0":0,"x":239,"y":255,"angle":100,"scale":0.115},"sailor-female":{"key":"base","x0":1408,"y0":0,"x":233,"y":254,"angle":100,"scale":0.115},"sailor-male":{"key":"base","x0":1760,"y0":0,"x":236,"y":253,"angle":100,"scale":0.115},"baker-female":{"key":"base","x0":2112,"y0":0,"x":231,"y":253,"angle":100,"scale":0.115},"baker-male":{"key":"base","x0":0,"y0":432,"x":235,"y":253,"angle":100,"scale":0.115},"scribe-female":{"key":"base","x0":352,"y0":432,"x":230,"y":252,"angle":100,"scale":0.115},"scribe-male":{"key":"base","x0":704,"y0":432,"x":232,"y":252,"angle":100,"scale":0.115},"priest-female":{"key":"base","x0":1056,"y0":432,"x":230,"y":252,"angle":100,"scale":0.115},"priest-male":{"key":"base","x0":1408,"y0":432,"x":234,"y":252,"angle":100,"scale":0.115},"merchant-female":{"key":"base","x0":1760,"y0":432,"x":235,"y":253,"angle":100,"scale":0.115},"merchant-male":{"key":"base","x0":2112,"y0":432,"x":241,"y":254,"angle":100,"scale":0.115},"metalworker-female":{"key":"base","x0":0,"y0":864,"x":235,"y":254,"angle":100,"scale":0.115},"metalworker-male":{"key":"base","x0":352,"y0":864,"x":241,"y":254,"angle":100,"scale":0.115},"hunter-female":{"key":"base","x0":704,"y0":864,"x":231,"y":253,"angle":100,"scale":0.115},"hunter-male":{"key":"base","x0":1056,"y0":864,"x":239,"y":254,"angle":100,"scale":0.115},"musician-female":{"key":"base","x0":1408,"y0":864,"x":234,"y":252,"angle":100,"scale":0.115},"musician-male":{"key":"base","x0":1760,"y0":864,"x":238,"y":252,"angle":100,"scale":0.115},"household-female":{"key":"base","x0":2112,"y0":864,"x":234,"y":253,"angle":100,"scale":0.115},"household-male":{"key":"base","x0":0,"y0":1296,"x":241,"y":253,"angle":100,"scale":0.115},"dancer-female":{"key":"base","x0":352,"y0":1296,"x":236,"y":254,"angle":100,"scale":0.115},"dancer-male":{"key":"base","x0":704,"y0":1296,"x":239,"y":255,"angle":100,"scale":0.115},"actor-female":{"key":"base","x0":1056,"y0":1296,"x":234,"y":255,"angle":100,"scale":0.115},"actor-male":{"key":"base","x0":1408,"y0":1296,"x":237,"y":254,"angle":100,"scale":0.115},"banker-female":{"key":"base","x0":1760,"y0":1296,"x":236,"y":254,"angle":100,"scale":0.115},"banker-male":{"key":"base","x0":2112,"y0":1296,"x":237,"y":255,"angle":100,"scale":0.115},"herder-female":{"key":"herder-female","x0":0,"y0":0,"x":233,"y":245,"angle":100,"scale":0.115},"herder-male":{"key":"herder-male","x0":0,"y0":0,"x":236,"y":246,"angle":100,"scale":0.115},"stoneworker-female":{"key":"stoneworker-female","x0":0,"y0":0,"x":234,"y":248,"angle":100,"scale":0.115},"stoneworker-male":{"key":"stoneworker-male","x0":0,"y0":0,"x":237,"y":250,"angle":100,"scale":0.115},"textile-female":{"key":"textile-female","x0":0,"y0":0,"x":233,"y":249,"angle":100,"scale":0.115},"textile-male":{"key":"textile-male","x0":0,"y0":0,"x":235,"y":250,"angle":100,"scale":0.115},"service-female":{"key":"service-female","x0":0,"y0":0,"x":232,"y":244,"angle":100,"scale":0.115},"service-male":{"key":"service-male","x0":0,"y0":0,"x":237,"y":247,"angle":100,"scale":0.115}};
+    function fitExpansion(ctx, pose, outfit, art, body) {
+      const neck = neckFit[pose], hand = handFit[pose];
+      if (neck && outfit.neck) {
+        const cell = outfit.neck.cell;
+        ctx.drawImage(art.neck, (cell%2)*627+104, Math.floor(cell/2)*627+14,
+          420,597,neck.x,neck.y,neck.width,neck.height);
+      }
+      if (hand && outfit.hand) {
+        const {x,y,angle,scale} = hand;
+        ctx.save();
+        ctx.translate(x,y);
+        ctx.rotate(angle*Math.PI/180);
+        ctx.scale(scale,scale);
+        ctx.drawImage(art.hand,0,627,600,627,-156,-473,600,627);
+        ctx.restore();
+        // Restore the fingers over the handle at this pose's grip.
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(x+2,y-12);
+        ctx.quadraticCurveTo(x+3,y+5,x-8,y+15);
+        ctx.lineTo(x+10,y+18);
+        ctx.lineTo(x+11,y-12);
+        ctx.closePath();
+        ctx.clip();
+        ctx.drawImage(body,0,0);
+        ctx.restore();
+      }
+    }
+
     async function render(poseId, ids, options = {}) {
       const pose = data.poses.find((entry) => entry.id === poseId);
       if (!pose) throw new Error(`Unknown fitting pose ${poseId}`);
@@ -11098,6 +11160,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
         if (isTravel) fitTravelCollar(context, art.mantle, outfit.mantle, pose);
         else fitOuter(context, art.mantle, outfit.mantle, pose);
       }
+      fitExpansion(context, pose.id, outfit, art, body.canvas);
       for (const slot of overMantle) {
         if (!outfit[slot]) continue;
         const emblem = slot === 'emblem' && outfit[slot].patron_art?.[patron];
@@ -11279,7 +11342,11 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
 
  var WS_IMG={};
  function wsheet(n){if(WS_IMG[n])return WS_IMG[n];var u=WSH[n].u;WS_IMG[n]=new Promise(function(res,rej){var im=new Image();im.crossOrigin='anonymous';im.onload=function(){res(im)};im.onerror=function(){var i2=new Image();i2.onload=function(){res(i2)};i2.onerror=function(){rej(new Error('sheet '+n))};i2.src=u};im.src=u});WS_IMG[n].catch(function(){delete WS_IMG[n]});return WS_IMG[n]}
- function wload(name){var e=WAT[name];if(!e)return Promise.reject(new Error('missing '+name));return wsheet(e[0]).then(function(img){var c=document.createElement('canvas');c.width=e[3];c.height=e[4];c.getContext('2d').drawImage(img,e[1],e[2],e[3],e[4],0,0,e[3],e[4]);return c})}
+ function wload(name){
+  if(name.startsWith('/assets/tabernae/'))return new Promise((resolve,reject)=>{
+   const image=new Image();image.onload=()=>resolve(image);image.onerror=reject;image.src=name;
+  });
+  var e=WAT[name];if(!e)return Promise.reject(new Error('missing '+name));return wsheet(e[0]).then(function(img){var c=document.createElement('canvas');c.width=e[3];c.height=e[4];c.getContext('2d').drawImage(img,e[1],e[2],e[3],e[4],0,0,e[3],e[4]);return c})}
  var WR=null;function wr(){if(!WR&&window.RomanWardrobe)WR=window.RomanWardrobe.createRenderer(WD,{makeCanvas:function(w,h){var c=document.createElement('canvas');c.width=w;c.height=h;return c},loadImage:wload});return WR}
  var WC={};
  function wornIds(a){return Object.keys(a.worn).map(function(k){return a.worn[k]})}
@@ -11310,6 +11377,306 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
  }
  function canWearItem(a,i){var pose=WD.poses.filter(function(p){return p.id===a.calling+'-'+(a.pres==='f'?'female':'male')})[0],wi=WD.items.filter(function(x){return x.id===i.id})[0];return !!(pose&&wi&&window.RomanWardrobe.canWear(pose,wi,57))}
  var WLABEL={garment:'Garment',footwear:'Footwear',mantle:'Mantle or cloak',clasp:'Clasp',emblem:'Patron emblem',apron:'Apron',belt:'Belt',sash:'Sash',ring:'Ring',headpiece:'Headpiece',wraps:'Leg wraps'};
+// Runs inside the existing avatar module. Inventory stays in the active learner's save.
+const expansion = window.__tabernae = (function () {
+  const catalog = {"items":[{"id":"egnatius_mouthwash","n":22,"era":"Early Republic","for":"all","slot":"Prop","fam":"Egnatius’ Mouthwash","style":"","p":12,"note":"Renīdet usque quāque. “He grins everywhere.” In Catullus 39, Egnatius even grins at a funeral. The poet jokes that urine keeps his teeth white. The mouthwash is our invention."},{"id":"xylospongium","n":18,"era":"Kings","for":"all","slot":"Prop","fam":"Xylospongium","style":"","p":8,"note":"Seneca describes a sponge attached to a stick in a latrine (Letter 70.20). His brief account leaves us guessing exactly how people used it."},{"id":"gladiator_cup","n":1,"era":"Legend","for":"all","slot":"Prop","fam":"Gladiator Cup","style":"","p":28,"note":"A Roman glass cup at the Met shows eight gladiators beneath a band of names. Our souvenir imagines two of them facing off in the arena. Who would you cheer for?"},{"id":"glirarium","n":18,"era":"Kings","for":"all","slot":"Prop","fam":"Glirarium","style":"","p":36,"note":"Why put a track inside a jar? Varro describes special jars with channels and a place for food. Romans used them to fatten dormice for the table (On Agriculture 3.15.2)."},{"id":"garum_amphora","n":18,"era":"Kings","for":"all","slot":"Prop","fam":"Garum","style":"","p":14,"note":"Pliny describes garum made from fish and salt (Natural History 31.93–94). At Pompeii, mosaics in the house of Scaurus advertise fish sauces. Our painted label reads GARVM."},{"id":"poppaeanum","n":52,"era":"Empire","for":"all","slot":"Prop","fam":"Poppaeanum","style":"","p":48,"note":"Pliny says Poppaea bathed in donkeys’ milk (Natural History 11.238). Juvenal pokes fun at cosmetics named for her (Satire 6.461–470). We invented the cream in this jar."},{"id":"faction_scarf_prasina","n":1,"era":"Legend","for":"all","slot":"Accessory","fam":"Green faction scarf","style":"","p":16,"note":"Tertullian describes four racing colors in On the Spectacles 9. This scarf is an imagined souvenir for fans of the Greens. Wear any color without changing your faction."},{"id":"faction_scarf_veneta","n":1,"era":"Legend","for":"all","slot":"Accessory","fam":"Blue faction scarf","style":"","p":16,"note":"Tertullian describes four racing colors in On the Spectacles 9. This scarf is an imagined souvenir for fans of the Blues. Wear any color without changing your faction."},{"id":"faction_scarf_russata","n":1,"era":"Legend","for":"all","slot":"Accessory","fam":"Red faction scarf","style":"","p":16,"note":"Tertullian describes four racing colors in On the Spectacles 9. This scarf is an imagined souvenir for fans of the Reds. Wear any color without changing your faction."},{"id":"faction_scarf_albata","n":1,"era":"Legend","for":"all","slot":"Accessory","fam":"White faction scarf","style":"","p":16,"note":"Tertullian describes four racing colors in On the Spectacles 9. This scarf is an imagined souvenir for fans of the Whites. Wear any color without changing your faction."},{"id":"roman_dodecahedron","n":44,"era":"Empire","for":"all","slot":"Prop","fam":"Roman Dodecahedron","style":"","p":96,"note":"Twelve faces, twenty knobs and no instruction manual. Roman copper-alloy examples have holes of different sizes. What could you test to find out how people used them?"},{"id":"roman_multitool","n":29,"era":"Early Republic","for":"all","slot":"Prop","fam":"Swiss Army Rome","style":"","p":72,"note":"A third-century folding dining tool at the Fitzwilliam Museum combines a spoon, fork, spatula, pick, spike and knife. Our folding views imagine how the pieces moved."},{"id":"sacred_chickens","n":32,"era":"Consul’s Republic","for":"all","slot":"Prop","fam":"Sacred Chickens","style":"","p":42,"note":"A morsel falling from a chicken’s beak could be a good omen. Cicero asks how much that proves when the birds are hungry (On Divination 2.72–73)."},{"id":"defixio_lead_tablet","n":36,"era":"Consul’s Republic","for":"all","slot":"Prop","fam":"Defixio","style":"","p":24,"note":"At Bath, Docilianus appealed to Sulis over a stolen cloak. Our gentler adaptation of Bath tablet 10 reads, “To the goddess Sulis. May whoever stole my cloak return it.”"},{"id":"bronze_strigil","n":36,"era":"Consul’s Republic","for":"all","slot":"Accessory","fam":"Bronze Strigil","style":"","p":18,"note":"After exercise, a Roman bather could scrape away oil and dirt with a curved strigil. A bronze example survives in the Science Museum Group collection (A621906)."}],"LATN":{"Egnatius’ Mouthwash":"Collūtōrium Egnātiī","Xylospongium":"Xylospongium","Gladiator Cup":"Pōculum gladiātōrium","Glirarium":"Glīrārium","Garum":"Amphora garī","Poppaeanum":"Poppaeānum","Green faction scarf":"Fascia factiōnis prasinae","Blue faction scarf":"Fascia factiōnis venetae","Red faction scarf":"Fascia factiōnis russātae","White faction scarf":"Fascia factiōnis albātae","Roman Dodecahedron":"Dōdecaedrum","Swiss Army Rome":"Īnstrūmentum multiplex","Sacred Chickens":"Pullī sacrī","Defixio":"Dēfīxiō plumbea","Bronze Strigil":"Strigilis aēnea"}};
+  const config = {"rules":{"egnatius_mouthwash":{"gate":"lesson","destinations":["tablinum","thermae"],"alt":"A cream bottle sealed with red wax and marked EGNATI."},"xylospongium":{"gate":"lesson","destinations":["thermae"],"alt":"A sponge on a wooden stick rests in a terracotta basin."},"gladiator_cup":{"gate":"arena","destinations":["atrium"],"alt":"Two gladiators face each other on pale green glass beneath the names SPICVLVS and COLVMBVS."},"glirarium":{"gate":"clue","destinations":["culina"],"alt":"A lidded terracotta jar with rows of air holes. The cutaway shows a dormouse and an inner ledge."},"garum_amphora":{"gate":"lesson","destinations":["culina"],"alt":"A sealed two-handled amphora painted with a fish and GARVM."},"poppaeanum":{"gate":"lesson","destinations":["thermae"],"alt":"An open ivory-colored jar with gold decoration and a small applicator."},"faction_scarf_prasina":{"gate":"faction","destinations":["persona"],"alt":"A green scarf with fine gold edging, knotted at the neck.","slot":"neck","color":"green","cell":0},"faction_scarf_veneta":{"gate":"faction","destinations":["persona"],"alt":"A blue scarf with fine gold edging, knotted at the neck.","slot":"neck","color":"blue","cell":1},"faction_scarf_russata":{"gate":"faction","destinations":["persona"],"alt":"A red scarf with fine gold edging, knotted at the neck.","slot":"neck","color":"red","cell":2},"faction_scarf_albata":{"gate":"faction","destinations":["persona"],"alt":"A white scarf with fine gold edging, knotted at the neck.","slot":"neck","color":"white","cell":3},"roman_dodecahedron":{"gate":"lesson","destinations":["tablinum"],"alt":"A hollow bronze-colored object with perforated pentagonal faces and knobs at the corners."},"roman_multitool":{"gate":"lesson","destinations":["tablinum"],"alt":"An open silver travel utensil with a spoon and several folding implements."},"sacred_chickens":{"gate":"lesson","destinations":["lararium"],"alt":"Two chickens share a wicker cage. Their poses show eating, refusing grain and sleeping."},"defixio_lead_tablet":{"gate":"lesson","destinations":["lararium","tablinum"],"alt":"A folded lead sheet opens to reveal an appeal to Sulis about a stolen cloak."},"bronze_strigil":{"gate":"lesson","destinations":["thermae","persona"],"alt":"A curved bronze scraper with a narrow handle.","slot":"hand"}},"SH":{"exp1_egnatius_mouthwash":{"w":627,"h":627,"u":"/assets/tabernae/layers/egnatius_mouthwash.png"},"exp1_xylospongium":{"w":627,"h":627,"u":"/assets/tabernae/layers/xylospongium.png"},"exp1_gladiator_cup":{"w":627,"h":627,"u":"/assets/tabernae/cup.png"},"exp1_glirarium":{"w":627,"h":627,"u":"/assets/tabernae/layers/glirarium.png"},"exp1_garum_amphora":{"w":627,"h":627,"u":"/assets/tabernae/garum.png"},"exp1_poppaeanum":{"w":627,"h":627,"u":"/assets/tabernae/cream.png"},"exp1_faction_scarf_prasina":{"w":627,"h":627,"u":"/assets/tabernae/faction_scarf_prasina.png"},"exp1_faction_scarf_veneta":{"w":627,"h":627,"u":"/assets/tabernae/faction_scarf_veneta.png"},"exp1_faction_scarf_russata":{"w":627,"h":627,"u":"/assets/tabernae/faction_scarf_russata.png"},"exp1_faction_scarf_albata":{"w":627,"h":627,"u":"/assets/tabernae/faction_scarf_albata.png"},"exp1_roman_dodecahedron":{"w":627,"h":627,"u":"/assets/tabernae/layers/roman_dodecahedron.png"},"exp1_roman_multitool":{"w":1510,"h":1041,"u":"/assets/tabernae/roman_multitool-approved.png"},"exp1_sacred_chickens":{"w":627,"h":627,"u":"/assets/tabernae/layers/sacred_chickens.png"},"exp1_defixio_lead_tablet":{"w":627,"h":627,"u":"/assets/tabernae/layers/defixio_lead_tablet.png"},"exp1_bronze_strigil":{"w":627,"h":627,"u":"/assets/tabernae/strigil.png"}},"AT":{"shop_egnatius_mouthwash":["exp1_egnatius_mouthwash",0,0,627,627],"shop_xylospongium":["exp1_xylospongium",0,0,627,627],"shop_gladiator_cup":["exp1_gladiator_cup",0,0,627,627],"shop_glirarium":["exp1_glirarium",0,0,627,627],"shop_garum_amphora":["exp1_garum_amphora",0,0,627,627],"shop_poppaeanum":["exp1_poppaeanum",0,0,627,627],"shop_faction_scarf_prasina":["exp1_faction_scarf_prasina",0,0,627,627],"shop_faction_scarf_veneta":["exp1_faction_scarf_veneta",0,0,627,627],"shop_faction_scarf_russata":["exp1_faction_scarf_russata",0,0,627,627],"shop_faction_scarf_albata":["exp1_faction_scarf_albata",0,0,627,627],"shop_roman_dodecahedron":["exp1_roman_dodecahedron",0,0,627,627],"shop_roman_multitool":["exp1_roman_multitool",0,0,1510,1041],"shop_sacred_chickens":["exp1_sacred_chickens",0,0,627,627],"shop_defixio_lead_tablet":["exp1_defixio_lead_tablet",0,0,627,627],"shop_bronze_strigil":["exp1_bronze_strigil",0,0,627,627]},"rooms":[{"id":"atrium","name":"Ātrium","future":false,"background":"backgrounds/atrium.png","width":1672,"height":941,"bannerRatio":3,"bannerPositionY":60,"items":[{"id":"gladiator_cup","layer":"aligned/atrium/gladiator_cup.png","box":[47,263,703,743]}]},{"id":"tablinum","name":"Tablīnum","future":false,"background":"backgrounds/tablinum.png","width":1671,"height":941,"bannerRatio":3,"bannerPositionY":76,"items":[{"id":"egnatius_mouthwash","layer":"aligned/tablinum/egnatius_mouthwash.png","box":[270,423,507,766]},{"id":"roman_dodecahedron","layer":"aligned/tablinum/roman_dodecahedron.png","box":[665,496,917,760]},{"id":"roman_multitool","layer":"aligned/tablinum/roman_multitool.png","box":[1035,609,1561,818]}]},{"id":"lararium","name":"Larārium","future":false,"background":"backgrounds/lararium.png","width":1672,"height":941,"bannerRatio":3,"bannerPositionY":48,"items":[{"id":"defixio_lead_tablet","layer":"aligned/lararium/defixio_lead_tablet.png","box":[589,466,754,551]},{"id":"sacred_chickens","layer":"aligned/lararium/sacred_chickens.png","box":[1015,306,1375,618]}]},{"id":"culina","name":"Culīna","future":false,"background":"backgrounds/culina.png","width":1672,"height":941,"bannerRatio":2.5,"bannerPositionY":40,"items":[{"id":"glirarium","layer":"aligned/culina/glirarium.png","box":[391,294,780,733]},{"id":"garum_amphora","layer":"aligned/culina/garum_amphora.png","box":[1046,148,1309,736]}]},{"id":"thermae","name":"Thermae","future":false,"background":"backgrounds/thermae.png","width":1672,"height":941,"bannerRatio":3,"bannerPositionY":74,"items":[{"id":"poppaeanum","layer":"aligned/thermae/poppaeanum.png","box":[80,375,519,789]},{"id":"bronze_strigil","layer":"aligned/thermae/bronze_strigil.png","box":[584,474,1027,792]},{"id":"xylospongium","layer":"aligned/thermae/xylospongium.png","box":[1123,409,1553,740]}]}],"alternate":{"tablinum":{"defixio_lead_tablet":[536,760,670,831]},"thermae":{"egnatius_mouthwash":[552,391,702,608]}},"details":{"glirarium":["inside.png"],"roman_dodecahedron":["turn/view-0001.png","turn/view-0002.png","turn/view-0003.png","turn/view-0004.png","turn/view-0005.png","turn/view-0006.png","turn/view-0007.png","turn/view-0008.png","turn/view-0009.png","turn/view-0010.png","turn/view-0011.png","turn/view-0012.png","turn/view-0013.png","turn/view-0014.png","turn/view-0015.png","turn/view-0016.png","turn/view-0017.png","turn/view-0018.png","turn/view-0019.png","turn/view-0020.png","turn/view-0021.png","turn/view-0022.png","turn/view-0023.png","turn/view-0024.png"],"roman_multitool":["multitool-folds.png"],"sacred_chickens":["refusing.png","sleeping.png"],"defixio_lead_tablet":["unfolded.png"],"poppaeanum":["milk.png","comp.webp"]},"wear":["scarf-fronts.png","baths.png"],"inscription":"DEAE SVLI QVI PALLIVM MEVM SVBRIPVIT ID REDDAT","grammar":"Quī is the subject of subripuit, “stole.” Id refers back to pallium, “cloak.” Reddat is a present subjunctive expressing a command, “let that person return it.”"};
+  const {rules,rooms,details} = config;
+  const local = typeof PUBLIC_PRACTICE !== 'undefined' && PUBLIC_PRACTICE;
+  const path = '/assets/tabernae/';
+  const items = new Map(catalog.items.map(i => [i.id,i]));
+  const names = Object.fromEntries(rooms.map(r => [r.id,r.name]));
+  Object.assign(names,{persona:'Persōna',arca:'Arca',merchant:'Taberna garī'});
+  Object.assign(AT,config.AT);
+  Object.assign(SH,config.SH);
+  Object.assign(LATN,catalog.LATN);
+  Object.assign(WLABEL,{neck:'Faction scarf',hand:'Held accessory'});
+  for(const i of catalog.items){
+    D.items.push(i);
+    const rule=rules[i.id];
+    if(rule.slot){
+      WSLOT[i.id]=rule.slot;
+      WD.items.push({id:i.id,slot:rule.slot,lesson:1,eligible_callings:[],
+        art:path+config.wear[rule.slot==='neck'?0:1],cell:rule.cell});
+    }
+  }
+  const colors={green:'Green',blue:'Blue',red:'Red',white:'White'};
+  const validColor=c=>Object.hasOwn(colors,c);
+  const assigned=()=>!local && validColor(CLOUD.member?.faction) ? CLOUD.member.faction : null;
+  const canChoose=()=>local || (!assigned() && CLOUD.classInfo?.circus?.assign==='choice');
+  function faction(){
+    return assigned() || (canChoose() && validColor(S.av?.circusChoice) ? S.av.circusChoice : null);
+  }
+  // Stop a second tab from silently replacing purchases or placements made here.
+  // Classroom continues to use its existing cloud revision and conflict checks.
+  let staleKey=null;
+  window.addEventListener('storage',event=>{
+    if(event.key!==LS || !S.user || event.oldValue===event.newValue)return;
+    const snapshot=raw=>{
+      const value=JSON.parse(raw);
+      const state=local?value?.progress:value;
+      return JSON.stringify([state?.av,state?.forum?.coins,state?.glirariumSolved]);
+    };
+    try{if(snapshot(event.oldValue)===snapshot(event.newValue))return}catch{}
+    staleKey=LS;
+    if(document.getElementById('te-stale'))return;
+    const warning=document.createElement('div');
+    warning.id='te-stale';warning.className='alert';warning.setAttribute('role','alert');
+    warning.textContent='Your saved progress changed in another tab. Saving here is paused. Copy any unfinished work and reload this page before continuing.';
+    document.body.insertBefore(warning,$app);
+  });
+  const stale=()=>staleKey===LS;
+  const writable=()=>!stale() && !!S.user && CLOUD.ready && !CLOUD.conflict;
+  // A boxed XVIII.2 puzzle used to occupy w182 in Classroom and was bundled
+  // with the house in Forum. Split submitted fields once, using the stored
+  // results. Never grade draft answers or run the submission/reward handlers.
+  function reconcileCuisine(state){
+    const house=state?.ws?.w182, original=house?.sub;
+    if(!original?.res?.fn2 || house.cuisineSeparated)return;
+    const entries=Object.entries(original.res);
+    const puzzleKey=k=>/^(cl[0-9]+|fn[123])$/.test(k);
+    const puzzle=entries.filter(([key])=>puzzleKey(key));
+    const home=entries.filter(([key])=>key.startsWith('h18'));
+    // Leave unfamiliar or incomplete records available for individual review.
+    const expected=Array.from({length:12},(_,i)=>'cl'+i).concat('fn1','fn2','fn3');
+    if(!expected.every(id=>Object.hasOwn(original.res,id)) ||
+        puzzle.length!==15 || (home.length!==0 && home.length!==18) ||
+        entries.length!==home.length+puzzle.length ||
+        !entries.every(([,r])=>['ok','bad'].includes(r?.state)))return;
+    const subset=fields=>({...original,res:Object.fromEntries(fields),total:fields.length,
+      correct:fields.filter(([,r])=>r.state==='ok').length});
+    house.priorCuisine ||= original;
+    const puzzleAnswers={}, houseAnswers={};
+    for(const [key,value] of Object.entries(house.vals||{})){
+      (puzzleKey(key)?puzzleAnswers:houseAnswers)[key]=value;
+    }
+    house.priorCuisineAnswers=puzzleAnswers;
+    house.vals=houseAnswers;
+    const target=state.ws.w183;
+    // Forum's house form also contained prefilled puzzle letters. Those alone
+    // do not establish a second submission.
+    const boxes=wsById('w183')?.items.find(i=>i.custom==='boxes');
+    const entered=[...(boxes?.rows||[]), ...(boxes?.finals||[])].some(field=>
+      Array.from(String(puzzleAnswers[field.id]||'')).some((ch,i)=>ch.trim()&&!field.pre?.[i+1]));
+    if(!target?.sub && (!home.length || entered || puzzle.some(([,r])=>r.state==='ok'))){
+      const record=state.ws.w183 ||= {};
+      record.vals={...puzzleAnswers,...record.vals};
+      record.sub=subset(puzzle);
+    }
+    // Preserve existing house answers, including free text. All-blank house
+    // fields in a combined record are not a separate house submission.
+    const attempted=home.some(([,r])=>r.state==='ok'||r.empty===false) ||
+      Object.entries(houseAnswers).some(([k,v])=>k.startsWith('h18')&&String(v||'').trim());
+    if(home.length && attempted)house.sub=subset(home);
+    else delete house.sub;
+    house.cuisineSeparated=true;
+  }
+  function restore(){
+    remember();
+    reconcileCuisine(S);
+    const a=S.av;
+    if(!a?.owned || !a.worn)return;
+    // An old or imported save can contain a dangling slot or an obsolete room.
+    for(const slot of ['neck','hand']){
+      const id=a.worn[slot];
+      if(id && (!a.owned[id]||!items.has(id)||rules[id].slot!==slot))delete a.worn[slot];
+    }
+    if(a.placements)for(const id of Object.keys(a.placements)){
+      if(items.has(id)&&(!a.owned[id]||where(a,id)!==a.placements[id]||a.placements[id]==='persona'))delete a.placements[id];
+    }
+  }
+  function solved(){
+    return S.ws?.w182?.priorCuisine?.res?.fn2?.state==='ok' || ['w183','w182'].some(id=>S.ws?.[id]?.sub?.res?.fn2?.state==='ok');
+  }
+  function remember(){
+    if(solved()) S.glirariumSolved=true;
+  }
+  // A draft can help the learner resume, but only a graded clue grants access.
+  function recoverDraft(){
+    const old=S.ws?.w182?.vals;
+    if(!old || S.ws.w183?.sub || S.ws.w183?.puzzleRecovered)return;
+    if(!Object.keys(old).some(k=>/^(cl[0-9]+|fn[123])$/.test(k)))return;
+    const draft=S.ws.w183 ||= {};
+    draft.vals ||= {};
+    for(const [key,value] of Object.entries(old)){
+      if(/^(cl[0-9]+|fn[123])$/.test(key) && typeof value==='string' && !(key in draft.vals))
+        draft.vals[key]=value;
+    }
+    draft.puzzleRecovered=true;
+  }
+  function eligible(i){
+    if(!items.has(i.id))return done(i.n);
+    switch(rules[i.id].gate){
+      case 'arena':return Number.isInteger(S.arena?.w)&&S.arena.w>0;
+      case 'clue':return S.glirariumSolved===true||solved();
+      case 'faction':return !!faction();
+      case 'lesson':return done(i.n);
+      default:return false;
+    }
+  }
+  function lock(i){
+    return {clue:'Solve the Glirarium clue on XVIII.2',arena:'Win your first Arena match',
+      faction:'Join a Circus faction'}[rules[i.id].gate] || 'Complete Lesson '+ROMAN[i.n-1];
+  }
+  function button(action,id,text,attrs='',cls='btn ghost sm'){
+    return '<button type="button" class="'+cls+'" data-act="te-'+action+'" data-id="'+esc(id)+'" '+attrs+'>'+esc(text)+'</button>';
+  }
+  function icon(id){
+    return '<img class="te-icon" src="'+SH[AT['shop_'+id][0]].u+'" alt="'+esc(rules[id].alt)+'">';
+  }
+  function prompt(){
+    const selected=faction();
+    if(!S.av?.done)return '';
+    if(!canChoose())return '<p class="note">'+(selected?'Assigned Circus faction · '+colors[selected]:'Your teacher can assign a Circus faction or enable learner choice.')+'</p>';
+    return '<details class="te-enroll"><summary>Circus faction · '+(selected?colors[selected]:'Choose a faction')+'</summary>'+
+      '<p class="note">Choose any faction to unlock all four scarves. Wearing one never changes your team.</p>'+
+      Object.keys(colors).map(c=>button('join',c,colors[c],'aria-pressed="'+(c===selected)+'"')).join(' ')+'</details>';
+  }
+  function where(a,id){
+    const r=rules[id];
+    if(r.slot && a.worn[r.slot]===id)return 'persona';
+    const room=a.placements?.[id];
+    if(id==='garum_amphora'&&room==='merchant'&&a.owned.C29)return room;
+    return room!=='persona' && r.destinations.includes(room)?room:'arca';
+  }
+  function destinations(a,id){
+    const list=rules[id].destinations;
+    return id==='garum_amphora' && a.owned.C29 ? [...list,'merchant'] : list;
+  }
+  function move(id,dest){
+    const a=A();
+    if(!writable()||!a.done||!a.owned[id]||!items.has(id))return false;
+    const r=rules[id];
+    if(dest!=='arca'&&!destinations(a,id).includes(dest))return false;
+    if(dest==='persona'&&!canWearItem(a,items.get(id)))return false;
+    const placements=a.placements ||= {};
+    delete placements[id];
+    if(r.slot&&a.worn[r.slot]===id)delete a.worn[r.slot];
+    if(dest==='persona')a.worn[r.slot]=id;
+    else if(dest!=='arca')placements[id]=dest;
+    persist();
+    return true;
+  }
+  function room(rid){
+    const r=rooms.find(r=>r.id===rid);
+    if(!r)return '';
+    const a=S.av;
+    let layers='',controls='';
+    for(const i of catalog.items){
+      if(!a?.done||!a.owned?.[i.id]||where(a,i.id)!==rid)continue;
+      const layer=r.items.find(t=>t.id===i.id);
+      const [x,y,x2,y2]=layer?layer.box:config.alternate[rid][i.id];
+      const rect='left:'+100*x/r.width+'%;top:'+100*y/r.height+'%;width:'+100*(x2-x)/r.width+'%;height:'+100*(y2-y)/r.height+'%';
+      if(layer)layers+='<img src="'+path+layer.layer+'" alt="">';
+      else{
+        const [l,t,w,h]=i.id==='defixio_lead_tablet'?[75,177,477,251]:[100,26,406,591];
+        layers+='<span class="te-alt" style="'+rect+'"><img src="'+SH[AT['shop_'+i.id][0]].u+
+          '" alt="" style="left:'+(-100*l/w)+'%;top:'+(-100*t/h)+'%;width:'+62700/w+'%;height:'+62700/h+'%"></span>';
+      }
+      controls+=button('inspect',i.id,'','aria-label="'+esc(latn(i)+' · '+i.fam)+'" title="'+esc(i.fam)+'" style="'+rect+'"','te-hit');
+    }
+    return '<div class="te-room" aria-label="'+r.name+'" role="group"><img src="'+path+r.background+
+      '" alt="'+r.name+'">'+layers+controls+'</div>';
+  }
+  function detail(i,a){
+    const id=i.id, n=V.teFrame||0, src=details[id], r=rules[id],loc=where(a,id);
+    const image=(file,alt)=>'<img src="'+path+file+'" alt="'+esc(alt)+'">';
+    let art=icon(id),more='',labels=[],tools='';
+    if(id==='roman_dodecahedron'){
+      art=image(src[n],'Dodecahedron at '+n*15+' degrees');
+      tools=button('frame',id,'Turn left','data-frame="'+((n+23)%24)+'"')+' <span aria-live="polite">'+n*15+'°</span> '+
+        button('frame',id,'Turn right','data-frame="'+((n+1)%24)+'"');
+    }
+    if(id==='roman_multitool'){
+      labels=['Open','Partly open','Closed'];
+      if(n)art='<span role="img" aria-label="'+labels[n]+'" class="te-fold" style="background-image:url('+path+src[0]+');background-position:center '+(n===1?'bottom':'top')+'"></span>';
+    }
+    if(id==='glirarium')labels=['Closed','Look inside'];
+    if(id==='sacred_chickens')labels=['Pecking','Refusing grain','Asleep'];
+    if(id==='defixio_lead_tablet'){
+      labels=['Folded','Unfolded'];
+      more='<p>Classroom adaptation</p><p class="lat">'+config.inscription+'</p><p>To the goddess Sulis. May whoever stole my cloak return it.</p>'+
+        (done(46)?'<p>'+esc(config.grammar)+'</p>':'<p class="note">Grammar opens after XLVI.</p>');
+    }
+    if(id==='poppaeanum'&&a.owned['vesta-donkey']){
+      labels=['Jar','With Vesta’s donkey'];
+      if(n)art=sp('cp_vesta-donkey','te-donkey')+image(src[0],'Milk pail beside Vesta’s donkey');
+    }else if(n&&labels.length&&id!=='roman_multitool')art=image(src[n-1],labels[n]+' · '+i.fam);
+    if(labels.length) tools=labels.map((label,f)=>button('frame',id,label,'data-frame="'+f+'" aria-pressed="'+(f===n)+'"')).join(' ');
+    if(id==='egnatius_mouthwash'&&labReady())more=button('lab',id,'Egnatius in Sentence Lab · XXXVIII');
+    const actions=destinations(a,id).filter(dest=>dest!==loc).map(dest=>button('place',id,dest==='persona'?
+      (r.slot==='neck'?'Wear scarf':'Hold strigil'):(loc==='arca'?'Place in ':'Move to ')+names[dest],'data-dest="'+dest+'"','btn sm'));
+    if(loc!=='arca')actions.push(button('place',id,'Return to Arca','data-dest="arca"'));
+    const preview=loc==='merchant'?(a.worn.Setting==='C29'?scene(a):'<p class="note">Equip Taberna garī as your setting to see the amphora.</p>'):loc==='persona'?'<div class="avport wd">'+backdrop(a,stageOf(a).k)+personaFigure(a,'avdr')+'</div>':room(loc);
+    const glint=['egnatius_mouthwash','bronze_strigil','gladiator_cup','poppaeanum'].includes(id);
+    return '<section class="panel te-detail"><div><h2 id="te-title" tabindex="-1" class="lat">'+esc(latn(i))+'</h2><p>'+esc(i.fam)+' · '+i.p+' dēnāriī</p>'+
+      '<div class="te-view'+(glint?' te-glint':'')+'">'+art+'</div><div class="te-row">'+tools+'</div><p>'+esc(i.note)+'</p>'+more+'</div>'+
+      '<div><p role="status"><b>'+(loc==='arca'?'Stored in Arca':names[loc])+'</b></p>'+preview+'<div class="te-row">'+actions.join(' ')+'</div></div></section>';
+  }
+  function labReady(){
+    return !!(S.opened?.[38] || done(37) || done(38))&&!!window.__rinfo?.(38)?.live&&!!LAB.LAL7;
+  }
+  function inventory(a){
+    const own=catalog.items.filter(i=>a.owned[i.id]);
+    const selected=own.find(i=>i.id===V.teId);
+    let h='<div class="score"><h2>Arca</h2><span>'+bal()+' dēnāriī</span></div>';
+    if(selected)h+=detail(selected,a);
+    h+=button('market','','Tabernae · Market')+'<h3>Rēs · Expansion I</h3>';
+    if(!own.length)h+='<p>Visit the market to collect items for your home.</p>';
+    h+='<div class="te-grid">'+own.map(i=>'<button class="te-card" data-act="te-inspect" data-id="'+i.id+'" aria-pressed="'+(selected===i)+'">'+icon(i.id)+
+      '<b class="lat">'+esc(latn(i))+'</b><span>'+esc(i.fam)+'</span><small>'+names[where(a,i.id)]+'</small></button>').join('')+'</div>';
+    const legacy=D.items.filter(i=>a.owned[i.id]&&!items.has(i.id));
+    if(legacy.length)h+='<details><summary>Other possessions · '+legacy.length+'</summary><ul>'+legacy.map(i=>'<li>'+esc(iname(i))+'</li>').join('')+'</ul></details>';
+    return h;
+  }
+  function shelf(){
+    if(!S.av?.done)return '';
+    return '<div class="te-row">'+button('inspect','','Arca · My possessions')+'</div>';
+  }
+  function focus(action){
+    const node=document.querySelector(action||'#te-title');
+    if(node&&node.focus)node.focus({preventScroll:!!action});
+  }
+  function inspect(id){
+    const a=A();
+    if(!a.done||(id&&(!items.has(id)||!a.owned[id])))return;
+    V.screen='avatar';V.avTab='arca';V.teId=id;V.teFrame=0;render(true);
+    if(id)focus();else window.scrollTo(0,0);
+  }
+  function install(actions){
+    actions['te-inspect']=t=>inspect(t.dataset.id);
+    actions['te-market']=()=>actions['av-tab']({dataset:{t:'market'}});
+    actions['te-place']=t=>{
+      if(move(t.dataset.id,t.dataset.dest)){V.teId=t.dataset.id;V.teFrame=0;render(true);focus()}
+    };
+    actions['te-join']=t=>{
+      if(!writable()||!A().done||!canChoose()||!validColor(t.dataset.id))return;
+      A().circusChoice=t.dataset.id;persist();render(true);
+    };
+    actions['te-frame']=t=>{
+      const id=t.dataset.id,n=Number(t.dataset.frame);
+      if(id==='poppaeanum'&&!A().owned['vesta-donkey'])return;
+      const max={roman_dodecahedron:24,roman_multitool:3,glirarium:2,sacred_chickens:3,defixio_lead_tablet:2,poppaeanum:2}[id];
+      if(id!==V.teId||!items.has(id)||!A().owned[id]||!Number.isInteger(n)||!(n>=0&&n<max))return;
+      const label=t.getAttribute?.('aria-pressed')==null?t.textContent:null;
+      V.teFrame=n;render(true);
+      if(label)Array.from(document.querySelectorAll('[data-act="te-frame"]')).find(b=>b.textContent===label)?.focus({preventScroll:true});
+      else focus('[data-act="te-frame"][aria-pressed=true]');
+    };
+    actions['te-lab']=()=>{
+      if(!A().owned.egnatius_mouthwash||!labReady())return;
+      actions['open-lesson']({dataset:{l:'38'}});V.tab='xA';actions['lab-open']({dataset:{id:'LAL7'}});
+    };
+  }
+  function auxiliary(id){
+    const a=S.av;
+    if(!a?.done||!a.owned?.[id]||!items.has(id))return '';
+    return '<div class="te-row te-mini">'+icon(id)+button('inspect',id,latn(items.get(id))+' · Arca')+'</div>';
+  }
+  return {marketIcon:id=>icon(id).replace("te-icon","avitem-img te-market-icon"),eligible,lock,has:id=>items.has(id),room,inventory,inspect,shelf,faction,prompt,
+    restore,reconcileCuisine,stale,writable,remember,recoverDraft,install,move,where,auxiliary};
+})();
+
  function tabWardrobe(a){
   var s=stageOf(a),ent=dressed(a),own=D.items.filter(function(i){return WSLOT[i.id]&&a.owned[i.id]&&canWearItem(a,i)});
   var h='<p class="note" style="max-width:72ch">Your figure for the <b>'+esc(s.ph.n)+'</b> stage, ready for fitting. Wear the pieces you own: a belt or apron goes under a mantle, and a clasp or emblem over it. <button class="link" data-act="av-tab" data-t="market">Visit the Tabernae</button>.</p><div class="avlayout"><div class="avleft">';
@@ -11318,7 +11685,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   var by={};own.forEach(function(i){(by[WSLOT[i.id]]=by[WSLOT[i.id]]||[]).push(i)});
   var order=Object.keys(WLABEL).filter(function(k){return by[k]});
   if(!order.length)h+='<div class="panel"><p class="note" style="margin:0">You do not own any wearable pieces yet. <button class="link" data-act="av-tab" data-t="market">Visit the Tabernae</button>.</p></div>';
-  order.forEach(function(k){h+='<div class="panel" style="margin:0 0 8px"><b>'+WLABEL[k]+'</b><div style="margin-top:6px">'+by[k].map(function(i){var on=isWorn(a,i);return '<button class="btn sm'+(on?'':' ghost')+'" data-act="av-wear" data-id="'+i.id+'" aria-pressed="'+on+'" style="margin:0 6px 6px 0">'+esc(i.style)+(on?' · wearing':'')+'</button>'}).join('')+'</div></div>'});
+  order.forEach(function(k){h+='<div class="panel" style="margin:0 0 8px"><b>'+WLABEL[k]+'</b><div style="margin-top:6px">'+by[k].map(function(i){var on=isWorn(a,i);return '<button class="btn sm'+(on?'':' ghost')+'" data-act="av-wear" data-id="'+i.id+'" aria-pressed="'+on+'" style="margin:0 6px 6px 0">'+esc(expansion.has(i.id)?latn(i):i.style)+(on?' · wearing':'')+'</button>'}).join('')+'</div></div>'});
   return h+'</div></div>';
  }
 
@@ -11342,6 +11709,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   var a=A(),owned=Object.keys(a.owned).filter(function(id){return a.owned[id]});
   var possessions=owned.map(function(id){
    var item=D.items.find(function(i){return i.id===id}),companion=CBY[cid(id)];
+   if(item&&expansion.has(id))return '<li>'+expansion.marketIcon(id)+'<button class="link" data-act="te-inspect" data-id="'+id+'">'+esc(iname(item))+'</button></li>';
    return '<li>'+(item?sp('shop_'+id,'fh-possession-art'):companion?sp('ci_'+companion.id,'fh-possession-art'):'')+
     '<span>'+esc(item?iname(item):companion?companion.name:id)+'</span></li>';
   });
@@ -11408,7 +11776,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
  function scene(a){
   var s=stageOf(a),pk=pkey(a),bd=worn(a,'Setting');
   var bg=(bd&&AT['shop_'+bd.id])?sp('shop_'+bd.id,'avsbd'):(AT['sc_'+PHID[PH[s.k].id]]?sp('sc_'+PHID[PH[s.k].id],'avsbd'):'');
-  return '<div class="avscene" role="img" aria-label="'+esc(a.name)+(pk?' with '+esc(a.patron):'')+'">'+bg+(AT['pc_'+pk]?sp('pc_'+pk,'avspat'):'')+personaFigure(a,'avsfig dressed')+compSprite(a,16/9,0.92,'mid')+'</div>';
+  return '<div class="avscene" role="img" aria-label="'+esc(a.name)+(pk?' with '+esc(a.patron):'')+'">'+bg+(bd?.id==='C29'&&a.owned.garum_amphora&&expansion.where(a,'garum_amphora')==='merchant'?'<img class="te-setting" src="/assets/tabernae/garum.png" alt="Amphora garī">':'')+(AT['pc_'+pk]?sp('pc_'+pk,'avspat'):'')+personaFigure(a,'avsfig dressed')+compSprite(a,16/9,0.92,'mid')+'</div>';
  }
  window.__avatarFigure=function(){var a=S.av;if(!a||!a.done)return Promise.resolve(null);return dressed(a).ready};
  window.__avatarBust=function(sz){var a=S.av;if(!a||!a.done)return '';return '<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+sz+'px;height:'+sz+'px;border-radius:50%;overflow:hidden;background:#e9dcb8;border:2px solid #fff;box-sizing:border-box;display:flex;align-items:center;justify-content:center">'+personaFigure(a,'persona-bust',true,' style="width:100%;height:100%;object-fit:contain"')+'</div>'};
@@ -11435,7 +11803,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
  function iname(i){return latn(i)+(i.style?' ('+i.style+')':'')}
  function tabs(){var t=(PUBLIC_PRACTICE?
   [['portrait','Effigiēs','Portrait'],['path','Aetātēs','Stages'],['wardrobe','Vestīmenta','Wardrobe'],['market','Tabernae','Market'],['comp','Comitēs','Companions'],['patron','Tutēla','Guardian']]:
-  [['portrait','Portrait'],['path','Your path'],['wardrobe','Wardrobe'],['market','Market'],['comp','Companions'],['patron','Tutēla']]).concat(phaseIdx()>=5?[['keepsake','Legacy portrait']]:[]).concat(artDiagnostics()?[['art','Art status']]:[]);return '<div class="tabs" role="tablist">'+t.map(function(x){return '<button class="tab" role="tab" aria-selected="'+(V.avTab===x[0])+'" data-act="av-tab" data-t="'+x[0]+'"'+(x[2]?' title="'+esc(x[2])+'" aria-label="'+esc(x[1]+' ('+x[2]+')')+'"':'')+'>'+x[1]+'</button>'}).join('')+'</div>'}
+  [['portrait','Portrait'],['path','Your path'],['wardrobe','Wardrobe'],['market','Market'],['comp','Companions'],['patron','Tutēla']]).concat([['arca','Arca','Inventory']]).concat(phaseIdx()>=5?[['keepsake','Legacy portrait']]:[]).concat(artDiagnostics()?[['art','Art status']]:[]);return '<div class="tabs" role="tablist">'+t.map(function(x){return '<button class="tab" role="tab" aria-selected="'+(V.avTab===x[0])+'" data-act="av-tab" data-t="'+x[0]+'"'+(x[2]?' title="'+esc(x[2])+'" aria-label="'+esc(x[1]+' ('+x[2]+')')+'"':'')+'>'+x[1]+'</button>'}).join('')+'</div>'}
  function tabPortrait(a){
   var s=stageOf(a),wr=Object.keys(a.worn).map(function(sl){return D.items.filter(function(i){return i.id===a.worn[sl]})[0]}).filter(Boolean),sc=V.avView==='scene';
   var left=sc?scene(a):portrait(a,true);
@@ -11455,12 +11823,13 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   if(!on)return '<div class="panel"><p class="note">Your teacher has turned off the market for this class. You can still choose your calling, your companion, and your tutēla.</p></div>';
   var CATS=[['Vestīmenta','Clothing',['Clothing','Cloak','Footwear']],['Ōrnāmenta','Accessories',['Accessory']],['Rēs','Things to carry and display',['Prop']],['Scaenae','Backgrounds',['Setting']],['Margīnēs','Frames',['Frame']]];
   var h=(AT['st_market']?'<div class="mkwrap">'+sp('st_market','mkimg')+'</div>':'')+'<p>'+all.filter(function(i){return a.owned[i.id]}).length+' of '+all.length+' items owned.</p><details class="fh-market-info"><summary>About the Tabernae</summary><p>Complete lessons to unlock goods. Spend dēnāriī to buy them. Companions are in Comitēs.</p></details>'+kitPanel(a);
+  h+=expansion.shelf()+expansion.prompt();
   CATS.forEach(function(c,index){var list=all.filter(function(i){return c[2].indexOf(i.slot)>=0}).sort(function(x,y){return x.n-y.n||x.p-y.p||x.id.localeCompare(y.id)});if(!list.length)return;
    h+='<details class="fh-market-category" data-market-category="'+index+'"'+((V.marketCategories||{})[index]??index===0?' open':'')+'><summary class="mkcat" title="'+esc(c[1])+'" aria-label="'+esc(c[0]+' ('+c[1]+')')+'"><span class="lat">'+c[0]+'</span> <span class="note">'+
     list.filter(function(i){return a.owned[i.id]}).length+' of '+list.length+' owned</span></summary><div class="shopgrid2">';
-   list.forEach(function(i){var open=done(i.n),own=!!a.owned[i.id],wear=isWorn(a,i),img=AT['shop_'+i.id];
-    h+='<div class="panel avitem'+(open?'':' locked')+'">'+(img?sp((AT['emb_'+i.id+'_'+pkey(a)]?'emb_'+i.id+'_'+pkey(a):'shop_'+i.id),'avitem-img'+(i.slot==='Setting'?' wide':'')):'<div class="avitem-ph">'+esc(i.fam.charAt(0))+'</div>')+'<div class="avitem-t"><b class="lat">'+esc(latn(i))+'</b><div class="note">'+esc(i.fam+(i.style?': '+i.style:''))+'</div><div class="note">'+(open?'':(PUBLIC_PRACTICE?'<button class="link" data-act="via-jump" data-l="'+i.n+'" aria-label="Requires Lesson '+ROMAN[i.n-1]+'">🔒 Lesson '+ROMAN[i.n-1]+'</button>':'Opens after Lesson '+ROMAN[i.n-1])+' · ')+
-     (own?'Owned':'<span class="'+(open&&bal()<i.p?'fh-price-unaffordable':'')+'">'+i.p+' dēnāriī</span>'+ (open&&bal()<i.p?' <span class="note">Insufficient funds</span>':''))+'</div>'+(i.note?'<details class="fh-item-note"><summary>About this item</summary><p class="note">'+esc(i.note)+'</p></details>':'')+'</div><div>'+(own?'<button class="btn sm" data-act="av-wear" data-id="'+i.id+'">'+(wear?'Unequip':'Equip')+'</button>':'<button class="btn sm" data-act="av-buy" data-id="'+i.id+'"'+((!open||bal()<i.p)?' disabled':'')+'>Buy</button>')+'</div></div>'});
+   list.forEach(function(i){var own=!!a.owned[i.id],extra=expansion.has(i.id),open=extra&&own||expansion.eligible(i),wear=isWorn(a,i),img=AT['shop_'+i.id];
+    h+='<div class="panel avitem'+(open?'':' locked')+'">'+(extra?expansion.marketIcon(i.id):img?sp((AT['emb_'+i.id+'_'+pkey(a)]?'emb_'+i.id+'_'+pkey(a):'shop_'+i.id),'avitem-img'+(i.slot==='Setting'?' wide':'')):'<div class="avitem-ph">'+esc(i.fam.charAt(0))+'</div>')+'<div class="avitem-t"><b class="lat">'+esc(latn(i))+'</b><div class="note">'+esc(i.fam+(i.style?': '+i.style:''))+'</div><div class="note">'+(open?'':extra?esc(expansion.lock(i))+' · ':(PUBLIC_PRACTICE?'<button class="link" data-act="via-jump" data-l="'+i.n+'" aria-label="Requires Lesson '+ROMAN[i.n-1]+'">🔒 Lesson '+ROMAN[i.n-1]+'</button>':'Opens after Lesson '+ROMAN[i.n-1])+' · ')+
+     (own?'Owned':'<span class="'+(open&&bal()<i.p?'fh-price-unaffordable':'')+'">'+i.p+' dēnāriī</span>'+ (open&&bal()<i.p?' <span class="note">Insufficient funds</span>':''))+'</div>'+(i.note?'<details class="fh-item-note"><summary>About this item</summary><p class="note">'+esc(i.note)+'</p></details>':'')+'</div><div>'+(own&&extra?'<button class="btn sm" data-act="te-inspect" data-id="'+i.id+'">Arca</button>':own?'<button class="btn sm" data-act="av-wear" data-id="'+i.id+'">'+(wear?'Unequip':'Equip')+'</button>':'<button class="btn sm" data-act="av-buy" data-id="'+i.id+'"'+((!open||bal()<i.p)?' disabled':'')+'>Buy</button>')+'</div></div>'});
    h+='</div></details>'});
   return h;
  }
@@ -11508,7 +11877,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   if(!artDiagnostics()&&V.avTab==='art')V.avTab='portrait';
   if(!a.done)return setup();
   var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button> · <button class="link" data-act="open-forum">Your Forum</button></div><h1 style="font-size:2.1rem;margin-bottom:.2em">'+(PUBLIC_PRACTICE?'Persōna':'Your avatar')+'</h1>'+tabs()+'<div style="margin-top:.7em">';
-  h+=(V.avTab==='portrait'?tabPortrait(a):V.avTab==='path'?tabPath(a):V.avTab==='wardrobe'?tabWardrobe(a):V.avTab==='market'?tabMarket(a):V.avTab==='comp'?tabComp(a):V.avTab==='patron'?tabPatron(a):V.avTab==='keepsake'?tabKeepsake(a):tabArt(a));
+  h+=(V.avTab==='arca'?expansion.inventory(a):V.avTab==='portrait'?tabPortrait(a):V.avTab==='path'?tabPath(a):V.avTab==='wardrobe'?tabWardrobe(a):V.avTab==='market'?tabMarket(a):V.avTab==='comp'?tabComp(a):V.avTab==='patron'?tabPatron(a):V.avTab==='keepsake'?tabKeepsake(a):tabArt(a));
   return h+'</div></main>';
  };
  var _jp=journeyPanel;journeyPanel=function(){
@@ -11519,6 +11888,7 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
  };
  var _la=labActs;labActs=function(Ac){_la(Ac);
   function go(){render(true)}
+  expansion.install(Ac);
   Ac['open-avatar']=function(){V.screen='avatar';V.avStep=A().done?1:1;go();window.scrollTo(0,0)};
   Ac['av-pick']=function(t){var a=A();a.calling=t.dataset.id;a.pres=a.pres||'f';a.origin=a.origin||'trojan';V.avStep=2;go()};
   Ac['av-step']=function(t){V.avStep=parseInt(t.dataset.s,10);go()};
@@ -11533,8 +11903,19 @@ Object.keys(A4).forEach(function(k){if(AUTHORS[k]){AUTHORS[k].bio=A4[k].bio;AUTH
   Ac['open-orbis']=function(){Ac['dm-proj']({dataset:{l:'51',tab:'orbis'}})};
   Ac['av-fin']=function(t){V.avFin=t.dataset.f;go()};
   Ac['av-patron']=function(t){A().patron=t.dataset.p;persist();go()};
-  Ac['av-buy']=function(t){var a=A(),i=D.items.filter(function(x){return x.id===t.dataset.id})[0],f=fc();if(!i||a.owned[i.id]||!f||!f.coinsOn()||!done(i.n))return;if(f.spend(i.p)){a.owned[i.id]=1;a.worn[wkey(i)]=i.id;persist()}go()};
-  Ac['av-wear']=function(t){var a=A(),i=D.items.filter(function(x){return x.id===t.dataset.id})[0];if(!i||!a.owned[i.id])return;if(isWorn(a,i)){Object.keys(a.worn).forEach(function(k){if(a.worn[k]===i.id)delete a.worn[k]})}else a.worn[wkey(i)]=i.id;persist();go()};
+  Ac['av-buy']=function(t){var a=A(),i=D.items.filter(function(x){return x.id===t.dataset.id})[0],f=fc();if(!a.done||!i||i.gift||i.kit||i.slot==='Companion'||!f||!f.coinsOn()||!itemsFor(a).includes(i)||a.owned[i.id]||!expansion.eligible(i))return;
+   var extra=expansion.has(i.id);
+   var balance=f.coins();
+   if(!expansion.writable()||!Number.isSafeInteger(balance)||!Number.isSafeInteger(i.p)||i.p<0||balance<i.p)return;
+   S.forum.coins=balance-i.p;
+   a.owned[i.id]=1;
+   if(!extra)a.worn[wkey(i)]=i.id;
+   persist();
+   if(extra)return expansion.inspect(i.id);
+   go()};
+  Ac['av-wear']=function(t){var a=A(),i=D.items.filter(function(x){return x.id===t.dataset.id})[0];if(!i||!a.owned[i.id])return;
+   if(expansion.has(i.id)){if(WSLOT[i.id])expansion.move(i.id,isWorn(a,i)?'arca':'persona');return go()}
+   if(isWorn(a,i)){Object.keys(a.worn).forEach(function(k){if(a.worn[k]===i.id)delete a.worn[k]})}else a.worn[wkey(i)]=i.id;persist();go()};
  };
  var css=document.createElement('style');css.textContent='.avgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}.avcard{display:flex;flex-direction:column;gap:3px;text-align:left;padding:12px;border:1px solid var(--line,#ccc);border-radius:10px;background:var(--surface,#fff);font:inherit;color:inherit;cursor:pointer}.avcard:hover,.avcard.sel{border-color:#c8a24a;box-shadow:0 0 0 2px rgba(200,162,74,.35)}.avc-n{font:700 1.05rem Georgia,serif}.avc-l{font-style:italic;opacity:.8}.avc-p{font-size:.85rem;opacity:.85}.avc-s{font-size:.85rem;opacity:.7}.avlayout{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}.avport{position:relative;width:260px;max-width:100%;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#e9dcb8;border:3px solid #c8a24a}.avport.big{width:320px;max-width:100%}.avbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.95}.avbg.plain{background:linear-gradient(#efe3c4,#dccb9c)}.sp{display:block;background-repeat:no-repeat}.avfig.dressed{aspect-ratio:352/432}.avfig{position:absolute;left:50%;bottom:1%;height:94%;transform:translateX(-50%);filter:drop-shadow(0 5px 5px rgba(0,0,0,.28))}.avcomp{position:absolute;right:1%;bottom:1%;width:38%}.avbd{position:absolute;top:0;left:50%;height:100%;transform:translateX(-50%)}.avframe{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto!important}.avribbon{position:absolute;left:0;right:0;top:0;background:rgba(40,30,10,.72);color:#fff;font-size:.78rem;padding:3px 8px;text-align:center}.avph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;gap:6px;color:#4a3d1c}.avph-l{font-size:1.4rem}.avph-t{font:700 1.05rem Georgia,serif}.avph-s{font-size:.8rem;opacity:.7;border:1px dashed #8a7a4a;border-radius:6px;padding:2px 8px}.avstage.cur{border-color:#c8a24a;box-shadow:0 0 0 2px rgba(200,162,74,.3)}.shopgrid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:8px}.avitem{display:flex;gap:10px;align-items:center;margin:0}.avitem.locked{opacity:.55}.avitem-img{width:56px;flex:none}.avitem-img.wide{width:84px}.avitem-ph{width:48px;height:48px;border-radius:8px;background:#e9dcb8;display:flex;align-items:center;justify-content:center;font:700 1.2rem Georgia,serif;color:#6a5a3a;flex:none}.avitem-t{flex:1;min-width:0}.avbar{display:flex;gap:14px;align-items:center;margin:0 0 12px;padding:10px 14px}.avbar-t{flex:1}.avbar-b{width:54px;height:54px;flex:none}.avbar.cta{background:rgba(228,186,84,.14);border-color:#e4ba54}';document.head.appendChild(css);
  var css2=document.createElement('style');css2.textContent='.cpcard{display:grid;grid-template-columns:76px 1fr auto;gap:12px;align-items:center;margin:0 0 8px}.cpcard.locked{opacity:.78}.cpico{width:66px}.cpico.big{width:92px}.cpact{text-align:right}.cpseal{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:22px;padding:0 7px;border-radius:11px;color:#fff;font:700 .68rem system-ui,sans-serif;letter-spacing:.06em}.cpstory summary{cursor:pointer;color:#1f4b8c}.cpjournal img{max-width:100%;border-radius:10px;display:block}@media(max-width:520px){.cpcard{grid-template-columns:60px 1fr}.cpact{grid-column:1/-1;text-align:left}}.patgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.patcard{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px;border:1px solid var(--line,#ccc);border-radius:10px;background:var(--surface,#fff);font:inherit;color:inherit;cursor:pointer}.patcard.sel,.patcard:hover{border-color:#c8a24a;box-shadow:0 0 0 2px rgba(200,162,74,.35)}.patimg{width:100px}.pat-n{font:700 1rem Georgia,serif}.pat-m{font-size:.8rem;opacity:.75}.phbadge{width:34px;flex:none}.phbadge.sm{width:26px}.coinimg{width:24px;flex:none}.mkwrap{height:120px;overflow:hidden;border-radius:10px;margin-bottom:6px}.mkimg{width:100%;margin-top:-21.8%}.avleft{flex:none;min-width:0;max-width:100%}.avscene{position:relative;width:560px;max-width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:3px solid #c8a24a;background:#e9dcb8}.avsbd{position:absolute;top:0;left:50%;height:100%;transform:translateX(-50%)}.avdr{position:absolute;left:50%;bottom:0;height:98%;transform:translateX(-50%);filter:drop-shadow(0 5px 5px rgba(0,0,0,.28))}.avsfig.dressed{aspect-ratio:352/432}.avsfig{position:absolute;left:30%;bottom:1%;height:92%;transform:translateX(-50%);filter:drop-shadow(0 5px 5px rgba(0,0,0,.3))}.avspat{position:absolute;left:68%;bottom:1%;height:84%;transform:translateX(-50%);filter:drop-shadow(0 5px 5px rgba(0,0,0,.3))}.avscomp{position:absolute;left:44%;bottom:1%;width:14%}.avkeep{position:relative;width:420px;max-width:100%;aspect-ratio:480/600;border-radius:6px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.25)}.avkeep .kpl,.avkeep .kfr{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto!important}.kop{position:absolute;overflow:hidden}.kfig{position:absolute;left:50%;bottom:0;height:94%;transform:translateX(-50%)}.kcomp{position:absolute;left:1%;bottom:0;width:30%}.kemb{position:absolute;right:2%;top:2%;width:22%}.kname{position:absolute;left:0;right:0;bottom:0;text-align:center;font:700 1.05rem Georgia,serif;color:#3b2a12;background:rgba(245,236,210,.82);padding:3px 6px}';document.head.appendChild(css2);
@@ -11796,6 +12177,7 @@ var TABLINUM_PROJECTS=[];
   var h='<div class="sec"><h2 style="margin:0">ORBIS: a journey through the Roman world</h2><p class="note" style="margin:.2em 0 .7em;max-width:74ch">You will plan a journey across the Roman Empire and then test your plan on ORBIS, the Stanford model of Roman travel, which works out how long a trip took and what it cost by road, river, and sea. Make your plan and your predictions <b>before</b> you open ORBIS.</p>';
   if(c)h+='<div class="panel" style="border-color:#c8a24a;background:rgba(228,186,84,.1)"><p style="margin:0 0 .3em"><b>Your imperial commission, '+esc(a.name)+'</b></p><p style="margin:0 0 .4em">'+esc(c[2])+' <span class="note">From <b>'+esc(c[0])+'</b> to <b>'+esc(c[1])+'</b>.</span></p>'+(LAT[a.calling]?'<p style="margin:.2em 0 .5em" class="lat"><b>Mandātum</b> ('+(SENDER[a.calling]||'Order from the emperor')+'): <i>'+esc(LAT[a.calling][0])+'</i></p><p style="margin:0 0 .5em"><button class="btn ghost sm" data-act="ob-lat" aria-expanded="'+(!!o.lat)+'">'+(o.lat?'Hide the translation':'Show the translation')+'</button> '+(o.lat?'<span>'+esc(LAT[a.calling][1])+'</span>':'<span class="note">Read the order first: where must you go, and what must you carry?</span>')+'</p>':'')+'<p style="margin:0"><button class="btn sm" data-act="ob-use">Use this commission</button> <span class="note">You may change any of it, or plan a journey of your own.</span></p></div>';
   else h+='<div class="panel"><p class="note" style="margin:0">Choose a Persōna and this activity will offer you an imperial commission to carry out. You can also plan any journey you like.</p></div>';
+  h+=window.__tabernae.auxiliary('roman_multitool');
   h+='<h3>Step 1. Plan your journey</h3><p style="margin:.3em 0"><b>A. Who are you?</b> A citizen, a trader, a soldier, or someone else?</p>'+ta('who','Describe who you are for this journey')+'<p style="margin:.6em 0 .3em"><b>B. Where are you traveling?</b></p><p>From '+inp('from','Starting point',14)+' to '+inp('to','Ending point',14)+'</p><p style="margin:.6em 0 .3em"><b>C. Why are you traveling?</b></p>'+ta('why','The purpose of your trip')+'<p style="margin:.6em 0 .3em"><b>D. Choose your priority and your season.</b></p>'+seg('pri',['Fastest','Cheapest','Shortest'])+'<div style="height:6px"></div>'+seg('season',['Winter','Spring','Summer','Fall'])+'<p style="margin:.6em 0 .3em">How did your identity and purpose shape those choices?</p>'+ta('choice','Explain your choices');
   h+='<h3>Step 2. Predict</h3><p>How far? '+inp('pkm','km',6)+' km <span class="note">(a Roman mile is about 1.5 km; a modern mile is about 1.6 km)</span></p><p>How long? '+inp('pdays','days',6)+' days</p><p>What will it cost? '+inp('pden','amount',6)+' '+inp('punit','unit, e.g. denarii per passenger',18)+' <span class="note">(ORBIS gives each cost in a particular unit, such as denarii per passenger or denarii per kilogram of wheat; write the unit you expect)</span></p>';
   h+='<h3>Step 3. Open ORBIS</h3><p><a class="btn" href="https://orbis.stanford.edu/" target="_blank" rel="noopener">Open ORBIS in a new tab</a></p><p class="note" style="max-width:72ch">Enter your starting point, ending point, season, and priority. Choose the other settings (on foot, by oxcart, by fast carriage, by river or sea) that suit your journey. If a place is not listed, choose the nearest city that is. ORBIS models the Roman world as it was around A.D. 200, lets you depart in a particular month or season, and gives its costs in denarii (for freight, per kilogram of grain), so read the site’s notes on what its figures mean for the settings you choose.</p>';
@@ -12642,6 +13024,7 @@ window.__arenaAssets={"aurelia.webp": "data:image/webp;base64,UklGRtR2AABXRUJQVl
  }
  screenArena=function(){
   var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><p class="note arena-eyebrow">The Amphitheātrum</p><h1 class="arena-title">The Arena</h1>';
+  if(AR.view!=='match')h+=window.__tabernae.auxiliary('gladiator_cup');
   h+=(AR.view==='match'&&AR.m?(AR.m.done?endView():matchView()):menu());
   if(AR.view==='match'&&AR.m)setTimeout(sceneFx,0);
   return h+'</main>';
@@ -12949,7 +13332,7 @@ var screenBiblioteca;
  var BYCALL={sailor:'blue',dancer:'blue',musician:'blue',baker:'blue',farmer:'green',hunter:'green',merchant:'green',herder:'green',textile:'green',soldier:'red',metalworker:'red',actor:'red',stoneworker:'red',service:'red',scribe:'white',priest:'white',household:'white',banker:'white'};
  function hash(s){var h=0;s=String(s);for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h}
  function facOf(id){return FAC.filter(function(f){return f.id===id})[0]}
- function myFaction(){if(window.__pilotFaction){var own=window.__pilotFaction();if(own)return own}var call=S.av&&S.av.calling,mode=CI.settings&&CI.settings.assign;
+ function myFaction(){var pick=window.__tabernae.faction();if(pick)return facOf(pick);if(window.__pilotFaction){var own=window.__pilotFaction();if(own)return own}var call=S.av&&S.av.calling,mode=CI.settings&&CI.settings.assign;
   if(mode!=='even'&&call&&BYCALL[call])return facOf(BYCALL[call]);
   return FAC[hash((S.user&&S.user.name)||'student')%4]}
  window.__circusFactionId=function(){return myFaction().id};
@@ -13060,7 +13443,7 @@ var screenBiblioteca;
  screenCircus=function(){wrapAll();var h='<main class="wrap">';
   if(CI.view==='train'&&CI.train)return h+trainView()+'</main>';
   if(CI.view==='race'&&CI.race)return h+raceView()+'</main>';
-  return h+'<div class="crumb"><button class="link" data-act="home">All lessons</button> · <button class="link" data-act="open-spectacula">Spectacula</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">The Circus Maximus</h1>'+(art('bg_circus')?'<div class="artban" data-cue="room-enter"><img src="'+art('bg_circus')+'" alt="The Circus Maximus, with the chariots on the track"></div>':'')+menu()+'</main>'};
+  return h+'<div class="crumb"><button class="link" data-act="home">All lessons</button> · <button class="link" data-act="open-spectacula">Spectacula</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">The Circus Maximus</h1>'+window.__tabernae.prompt()+window.__tabernae.auxiliary(S.av?.worn?.neck)+(art('bg_circus')?'<div class="artban" data-cue="room-enter"><img src="'+art('bg_circus')+'" alt="The Circus Maximus, with the chariots on the track"></div>':'')+menu()+'</main>'};
  var _la=labActs;labActs=function(A){_la(A);
   A['open-circus']=function(){V.screen='circus';CI.view='menu';CI.msg='';CI.msg2='';if(!CI.loaded)load();window.scrollTo(0,0);render(true)};
   A['cir-menu']=function(){if(CI.race&&CI.race.nt)clearTimeout(CI.race.nt);CI.view='menu';CI.train=null;CI.msg='';window.scrollTo(0,0);render(true)};
@@ -13941,6 +14324,37 @@ var screenSpectacula;
       }
     }
 
+    const neckFit = {"farmer-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":0,"y0":0},"farmer-male":{"x":141.5,"y":81,"width":65,"height":80,"key":"base","x0":352,"y0":0},"soldier-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":704,"y0":0},"soldier-male":{"x":144.5,"y":81,"width":63,"height":77,"key":"base","x0":1056,"y0":0},"sailor-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1408,"y0":0},"sailor-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"base","x0":1760,"y0":0},"baker-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":2112,"y0":0},"baker-male":{"x":143.5,"y":81,"width":65,"height":80,"key":"base","x0":0,"y0":432},"scribe-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":352,"y0":432},"scribe-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"base","x0":704,"y0":432},"priest-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1056,"y0":432},"priest-male":{"x":144.0,"y":81,"width":62,"height":76,"key":"base","x0":1408,"y0":432},"merchant-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1760,"y0":432},"merchant-male":{"x":143.0,"y":81,"width":66,"height":81,"key":"base","x0":2112,"y0":432},"metalworker-female":{"x":146.0,"y":81,"width":56,"height":69,"key":"base","x0":0,"y0":864},"metalworker-male":{"x":144.5,"y":81,"width":67,"height":82,"key":"base","x0":352,"y0":864},"hunter-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":704,"y0":864},"hunter-male":{"x":143.5,"y":81,"width":61,"height":75,"key":"base","x0":1056,"y0":864},"musician-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1408,"y0":864},"musician-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"base","x0":1760,"y0":864},"household-female":{"x":150.0,"y":81,"width":56,"height":69,"key":"base","x0":2112,"y0":864},"household-male":{"x":143.0,"y":81,"width":66,"height":81,"key":"base","x0":0,"y0":1296},"dancer-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":352,"y0":1296},"dancer-male":{"x":142.5,"y":81,"width":63,"height":77,"key":"base","x0":704,"y0":1296},"actor-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1056,"y0":1296},"actor-male":{"x":146.5,"y":81,"width":59,"height":73,"key":"base","x0":1408,"y0":1296},"banker-female":{"x":148.0,"y":81,"width":56,"height":69,"key":"base","x0":1760,"y0":1296},"banker-male":{"x":144.5,"y":81,"width":63,"height":77,"key":"base","x0":2112,"y0":1296},"herder-female":{"x":146.0,"y":78,"width":56,"height":69,"key":"herder-female","x0":0,"y0":0},"herder-male":{"x":142.0,"y":79,"width":68,"height":84,"key":"herder-male","x0":0,"y0":0},"stoneworker-female":{"x":146.0,"y":79,"width":56,"height":69,"key":"stoneworker-female","x0":0,"y0":0},"stoneworker-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"stoneworker-male","x0":0,"y0":0},"textile-female":{"x":147.0,"y":79,"width":56,"height":69,"key":"textile-female","x0":0,"y0":0},"textile-male":{"x":142.0,"y":83,"width":68,"height":84,"key":"textile-male","x0":0,"y0":0},"service-female":{"x":146.0,"y":79,"width":56,"height":69,"key":"service-female","x0":0,"y0":0},"service-male":{"x":142.0,"y":81,"width":68,"height":84,"key":"service-male","x0":0,"y0":0}};
+    const handFit = {"farmer-female":{"key":"base","x0":0,"y0":0,"x":235,"y":256,"angle":100,"scale":0.115},"farmer-male":{"key":"base","x0":352,"y0":0,"x":239,"y":255,"angle":100,"scale":0.115},"soldier-female":{"key":"base","x0":704,"y0":0,"x":237,"y":256,"angle":100,"scale":0.115},"soldier-male":{"key":"base","x0":1056,"y0":0,"x":239,"y":255,"angle":100,"scale":0.115},"sailor-female":{"key":"base","x0":1408,"y0":0,"x":233,"y":254,"angle":100,"scale":0.115},"sailor-male":{"key":"base","x0":1760,"y0":0,"x":236,"y":253,"angle":100,"scale":0.115},"baker-female":{"key":"base","x0":2112,"y0":0,"x":231,"y":253,"angle":100,"scale":0.115},"baker-male":{"key":"base","x0":0,"y0":432,"x":235,"y":253,"angle":100,"scale":0.115},"scribe-female":{"key":"base","x0":352,"y0":432,"x":230,"y":252,"angle":100,"scale":0.115},"scribe-male":{"key":"base","x0":704,"y0":432,"x":232,"y":252,"angle":100,"scale":0.115},"priest-female":{"key":"base","x0":1056,"y0":432,"x":230,"y":252,"angle":100,"scale":0.115},"priest-male":{"key":"base","x0":1408,"y0":432,"x":234,"y":252,"angle":100,"scale":0.115},"merchant-female":{"key":"base","x0":1760,"y0":432,"x":235,"y":253,"angle":100,"scale":0.115},"merchant-male":{"key":"base","x0":2112,"y0":432,"x":241,"y":254,"angle":100,"scale":0.115},"metalworker-female":{"key":"base","x0":0,"y0":864,"x":235,"y":254,"angle":100,"scale":0.115},"metalworker-male":{"key":"base","x0":352,"y0":864,"x":241,"y":254,"angle":100,"scale":0.115},"hunter-female":{"key":"base","x0":704,"y0":864,"x":231,"y":253,"angle":100,"scale":0.115},"hunter-male":{"key":"base","x0":1056,"y0":864,"x":239,"y":254,"angle":100,"scale":0.115},"musician-female":{"key":"base","x0":1408,"y0":864,"x":234,"y":252,"angle":100,"scale":0.115},"musician-male":{"key":"base","x0":1760,"y0":864,"x":238,"y":252,"angle":100,"scale":0.115},"household-female":{"key":"base","x0":2112,"y0":864,"x":234,"y":253,"angle":100,"scale":0.115},"household-male":{"key":"base","x0":0,"y0":1296,"x":241,"y":253,"angle":100,"scale":0.115},"dancer-female":{"key":"base","x0":352,"y0":1296,"x":236,"y":254,"angle":100,"scale":0.115},"dancer-male":{"key":"base","x0":704,"y0":1296,"x":239,"y":255,"angle":100,"scale":0.115},"actor-female":{"key":"base","x0":1056,"y0":1296,"x":234,"y":255,"angle":100,"scale":0.115},"actor-male":{"key":"base","x0":1408,"y0":1296,"x":237,"y":254,"angle":100,"scale":0.115},"banker-female":{"key":"base","x0":1760,"y0":1296,"x":236,"y":254,"angle":100,"scale":0.115},"banker-male":{"key":"base","x0":2112,"y0":1296,"x":237,"y":255,"angle":100,"scale":0.115},"herder-female":{"key":"herder-female","x0":0,"y0":0,"x":233,"y":245,"angle":100,"scale":0.115},"herder-male":{"key":"herder-male","x0":0,"y0":0,"x":236,"y":246,"angle":100,"scale":0.115},"stoneworker-female":{"key":"stoneworker-female","x0":0,"y0":0,"x":234,"y":248,"angle":100,"scale":0.115},"stoneworker-male":{"key":"stoneworker-male","x0":0,"y0":0,"x":237,"y":250,"angle":100,"scale":0.115},"textile-female":{"key":"textile-female","x0":0,"y0":0,"x":233,"y":249,"angle":100,"scale":0.115},"textile-male":{"key":"textile-male","x0":0,"y0":0,"x":235,"y":250,"angle":100,"scale":0.115},"service-female":{"key":"service-female","x0":0,"y0":0,"x":232,"y":244,"angle":100,"scale":0.115},"service-male":{"key":"service-male","x0":0,"y0":0,"x":237,"y":247,"angle":100,"scale":0.115}};
+    function fitExpansion(ctx, pose, outfit, art, body) {
+      const neck = neckFit[pose], hand = handFit[pose];
+      if (neck && outfit.neck) {
+        const cell = outfit.neck.cell;
+        ctx.drawImage(art.neck, (cell%2)*627+104, Math.floor(cell/2)*627+14,
+          420,597,neck.x,neck.y,neck.width,neck.height);
+      }
+      if (hand && outfit.hand) {
+        const {x,y,angle,scale} = hand;
+        ctx.save();
+        ctx.translate(x,y);
+        ctx.rotate(angle*Math.PI/180);
+        ctx.scale(scale,scale);
+        ctx.drawImage(art.hand,0,627,600,627,-156,-473,600,627);
+        ctx.restore();
+        // Restore the fingers over the handle at this pose's grip.
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(x+2,y-12);
+        ctx.quadraticCurveTo(x+3,y+5,x-8,y+15);
+        ctx.lineTo(x+10,y+18);
+        ctx.lineTo(x+11,y-12);
+        ctx.closePath();
+        ctx.clip();
+        ctx.drawImage(body,0,0);
+        ctx.restore();
+      }
+    }
+
     async function render(poseId, ids, options = {}) {
       const pose = data.poses.find((entry) => entry.id === poseId);
       if (!pose) throw new Error(`Unknown fitting pose ${poseId}`);
@@ -13981,6 +14395,7 @@ var screenSpectacula;
         else if (isTravel) fitTravelCollar(context, art.mantle, outfit.mantle, pose);
         else fitOuter(context, art.mantle, outfit.mantle, pose);
       }
+      fitExpansion(context, pose.id, outfit, art, body.canvas);
       for (const slot of overMantle) {
         if (!outfit[slot]) continue;
         if (fitted[slot]) { context.drawImage(art[slot], 0, 0); continue; }
@@ -14207,7 +14622,7 @@ window.__ART4={"bg_tablinum": "data:image/webp;base64,UklGRopbAQBXRUJQVlA4IH5bAQ
  function A4(k){return (window.__ART4||{})[k]||''}
  function roomTabs(){var R=PUBLIC_PRACTICE?
   [['tablinum','Tablīnum','Study'],['atrium','Ātrium','Reception hall'],['lararium','Larārium','Household shrine']]:
-  [['tablinum','Tablinum'],['atrium','Atrium'],['lararium','Lararium']];return '<div class="tabs" role="tablist">'+R.map(function(r){return '<button class="tab" role="tab" aria-selected="'+(DM.room===r[0])+'" data-act="dm-room" data-r="'+r[0]+'"'+(r[2]?' title="'+esc(r[2])+'" aria-label="'+esc(r[1]+' ('+r[2]+')')+'"':'')+'>'+r[1]+'</button>'}).join('')+'</div>'}
+  [['tablinum','Tablinum'],['atrium','Atrium'],['lararium','Lararium']];R.push(['culina','Culīna','Kitchen'],['thermae','Thermae','Baths']);return '<div class="tabs" role="tablist">'+R.map(function(r){return '<button class="tab" role="tab" aria-selected="'+(DM.room===r[0])+'" data-act="dm-room" data-r="'+r[0]+'"'+(r[2]?' title="'+esc(r[2])+'" aria-label="'+esc(r[1]+' ('+r[2]+')')+'"':'')+'>'+r[1]+'</button>'}).join('')+'</div>'}
  function subTabs(){var R=[['record','Your record'],['ws','Worksheets'],['proj','Projects']];return '<div class="seg" role="group" aria-label="Tablinum" style="margin:.2em 0 .8em">'+R.map(function(r){return '<button data-act="dm-sub" data-s="'+r[0]+'" aria-pressed="'+(DM.sub===r[0])+'">'+r[1]+'</button>'}).join('')+'</div>'}
  function record(){var h=screenVirtutes(),i=h.indexOf('</h1>'),j=h.lastIndexOf('</main>');return i>=0&&j>i?h.slice(i+5,j):h}
  function wsRow(w){var s=wsStatus(w),as=assigned().indexOf(w.id)>=0;return '<div class="dmrow"><div style="flex:1 1 220px"><b><span class="lat">'+esc(w.code||'')+'</span> '+esc(w.title)+'</b>'+(as?' <span class="chip warn">Assigned</span>':'')+'<div class="note">'+esc(w.kind||'')+'</div></div>'+chipFor(s)+'<button class="btn sm" data-act="ws-open" data-id="'+w.id+'">'+(s==='done'?'Review':'Open')+'</button>'+(DM.canEdit?'<button class="btn sm ghost" data-act="dm-assign" data-id="'+w.id+'" aria-pressed="'+as+'">'+(as?'Unassign':'Assign')+'</button>':'')+'</div>'}
@@ -14232,20 +14647,21 @@ window.__ART4={"bg_tablinum": "data:image/webp;base64,UklGRopbAQBXRUJQVlA4IH5bAQ
     '<button class="btn sm" '+r.act+' aria-label="Open '+esc(r.n)+'">Open</button></div>';
   }).join('')}
  window.__domusRoom=function(r){DM.room=r;DM.project=null;if(!DM.loaded)load()};
- function atrium(){var art='<div class="artban" data-cue="room-enter" style="position:relative"><img src="'+A4('bg_atrium')+'" alt="The atrium of a Roman house, with a table and lamp"></div>';if(window.__atriumView)return window.__atriumView(art);return art+'<div class="panel"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Atrium</h2><p style="margin:0 0 .5em;max-width:72ch">In the atrium a Roman <i>patrōnus</i> received his <i>clientēs</i> each morning. Here a student who wants help with a checkpoint will find a patron among the class, a strong student will be invited to offer service, and the teacher will be able to pair students. Patrons earn Līberālitās when their client passes; clients earn Cōnstantia for seeing it through.</p><p class="note" style="margin:0"><span class="chip">Opening soon</span> The Atrium needs the whole class signed in together, which your developer is preparing.</p></div>'}
+ function atrium(){var art='<div class="artban" data-cue="room-enter" style="position:relative"><img src="'+A4('bg_atrium')+'" alt="The atrium of a Roman house, with a table and lamp"></div>';if(S.av?.done)art=window.__tabernae.room('atrium');if(window.__atriumView)return window.__atriumView(art);return art+'<div class="panel"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Atrium</h2><p style="margin:0 0 .5em;max-width:72ch">In the atrium a Roman <i>patrōnus</i> received his <i>clientēs</i> each morning. Here a student who wants help with a checkpoint will find a patron among the class, a strong student will be invited to offer service, and the teacher will be able to pair students. Patrons earn Līberālitās when their client passes; clients earn Cōnstantia for seeing it through.</p><p class="note" style="margin:0"><span class="chip">Opening soon</span> The Atrium needs the whole class signed in together, which your developer is preparing.</p></div>'}
  function lararium(){var a=S.av,t=a&&a.patron;return '<div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap"><div class="dmtut">'+(window.__tutelaHtml?window.__tutelaHtml():'')+'</div><div style="flex:1 1 240px"><h2 style="margin:0 0 .3em;font-size:1.3rem">The Larārium</h2><p style="margin:0 0 .4em;max-width:68ch">Every Roman house kept a small shrine, the <i>larārium</i>, for the Lares who guarded the household, the Penates of the storeroom, and the family’s Genius. Here stands your <i>tutēla</i>'+(t?', <b>'+esc(t)+'</b>':'')+'.</p>'+(a&&a.done?'<button class="btn sm ghost" data-act="dm-tutela">Choose your tutēla</button>':'<button class="btn sm" data-act="open-avatar">Choose your calling first</button>')+'</div></div>'}
  screenDomus=function(){var h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Domus</h1><p class="note" style="max-width:70ch;margin:0 0 .5em">Your Roman house. The Tablīnum keeps your record, your worksheets, and your projects; the Ātrium '+(PUBLIC_PRACTICE?'introduces Roman patronage':'is where students help one another')+'; the Larārium holds your guardian deity.</p>'+roomTabs();
   if(PUBLIC_PRACTICE&&DM.room==='atrium'&&V.ws==='w116')return h+window.__forumDiscussion()+'</main>';
-  if(DM.room==='atrium')return h+atrium()+(PUBLIC_PRACTICE?window.__forumDiscussionLink()+window.__householdArca()+window.__companionCard()+
+  if(DM.room==='culina'||DM.room==='thermae')return h+window.__tabernae.room(DM.room)+window.__tabernae.shelf()+'</main>';
+  if(DM.room==='atrium')return h+atrium()+window.__tabernae.shelf()+(PUBLIC_PRACTICE?window.__forumDiscussionLink()+window.__householdArca()+window.__companionCard()+
    '<section aria-label="Honōrēs (Honors)"><h2>Honōrēs</h2>'+
    (window.__signatureHonors()||'<p>Choose your Persōna to discover its honors.</p>')+'</section>':window.__classDiscussion())+'</main>';
-  if(DM.room==='lararium')return h+lararium()+'</main>';
+  if(DM.room==='lararium')return h+window.__tabernae.room('lararium')+window.__tabernae.shelf()+lararium()+'</main>';
   if(DM.project){
    return h+'<div class="crumb"><button class="link" data-act="dm-sub" data-s="proj">All projects</button></div>'+
     '<p class="note">'+lname(DM.project.l)+'</p>'+DM.project.body()+'</main>';
   }
   if(V.ws){var w=wsById(V.ws);if(w){V.lesson=(w.lesson==='intro'?'intro':w.lesson);return h+(window.__codexBar?window.__codexBar():'')+'<div class="sec">'+wsView(w)+'</div></main>'}V.ws=null}
-  h+='<div class="artban" data-cue="room-enter"><img src="'+A4('bg_tablinum')+'" alt="The tablinum, a quiet room of records and writing"></div>'+subTabs();
+  h+=window.__tabernae.room('tablinum')+window.__tabernae.shelf()+subTabs();
   if(DM.sub==='ws')return h+'<p class="note">The Tablīnum keeps worksheet copies and printable files where available. Interactive drills such as Lesson VI’s Drill B are in the lesson.</p>'+wsList()+'</main>';
   if(DM.sub==='proj')return h+projList()+'</main>';
   return h+(PUBLIC_PRACTICE?window.__companionCard():'')+record()+'</main>'};
@@ -14641,13 +15057,12 @@ var _laWC=labActs;labActs=function(A){_laWC(A);
 /* ================= Three etymology puzzles rebuilt with letter boxes (XVI.1, XVIII.2, XXVII.1) ================= */
 (function(){
  function build(code,dir,rows,finals,finalClue){
-  var w=null;for(var i=0;i<WS.length;i++)if(WS[i].code===code){w=WS[i];break}
+  var w=null;for(var i=0;i<WS.length;i++)if(code==='XVIII.2'?WS[i].id==='w183':WS[i].code===code){w=WS[i];break}
   if(!w||w.__boxed)return;w.__boxed=1;
   var f=[],R=rows.map(function(r,i){var id='cl'+i;f.push({id:id,k:'plain',ans:r.a,aria:'Clue '+(i+1)});return {id:id,len:r.a[0].length,clue:r.c,pre:r.pre||{},map:r.map||{}}});
   var F=finals.map(function(x,i){var id='fn'+(i+1);f.push({id:id,k:'plain',ans:x.a,aria:'Final answer '+(i+1)});return {id:id,len:x.a[0].length,nums:x.nums,pre:x.pre||{},clue:x.c}});
-  var items=w.id==='w182'?w.items.concat({h:'Bonus: Roman cuisine word puzzle'}):[];
-  if(w.id!=='w182')w.kind='Letter-box puzzle, auto-graded';
-  w.items=items.concat([{ph:dir},{custom:'boxes',rows:R,finals:F,finalClue:finalClue,hint:{wsid:w.id,rows:R.map(function(r){return {id:r.id,map:r.map}})},f:f}]);
+  w.kind='Letter-box puzzle, auto-graded';
+  w.items=[{ph:dir},{custom:'boxes',rows:R,finals:F,finalClue:finalClue,hint:{wsid:w.id,rows:R.map(function(r){return {id:r.id,map:r.map}})},f:f}];
  }
  function run(){
  build('XXVII.1','<b>Directions:</b> Using the Latin word in parentheses and the English clue, fill in the letters of the English word related to it. Then copy the letters from the numbered boxes into the matching numbered boxes below to answer the final question.',
@@ -15891,7 +16306,11 @@ var ACT={
  'ws-back':function(){V.ws=null;V.mapSel=null;render(true)},
  'ws-submit':function(t){
   var ws=wsById(t.dataset.id),r=gradeWs(ws),st=S.ws[ws.id]||(S.ws[ws.id]={vals:{}});
-  st.sub={t:Date.now(),correct:r.c,total:r.t,res:r.res};wsFeed(ws,r.res);
+  if(ws.id==='w182'||ws.id==='w183')window.__tabernae.remember();
+  if(ws.id==='w182'&&st.sub?.res?.fn2&&!st.priorCuisine)st.priorCuisine=st.sub;
+  st.sub={t:Date.now(),correct:r.c,total:r.t,res:r.res};
+  if(ws.id==='w183')window.__tabernae.remember();
+  wsFeed(ws,r.res);
   S.attempts.push({t:Date.now(),kind:'worksheet',ref:'ws:'+ws.id,correct:r.c,total:r.t});
   persist();render(true);
  },
@@ -16068,7 +16487,7 @@ function cloudApply(data){
   var identity=S.user,next=fresh();
   Object.keys(data||{}).forEach(function(k){if(k!=='user'&&k!=='__proto__'&&k!=='constructor'&&k!=='prototype')next[k]=data[k]});
   next.settings=Object.assign(fresh().settings,next.settings||{}, {threshold:CLOUD.classInfo.threshold});
-  next.user=identity;S=next;window.__S=S;
+  next.user=identity;S=next;window.__S=S;window.__tabernae.restore();
   localStorage.setItem(LS,JSON.stringify(S));
 }
 function cloudSummary(){
@@ -16094,7 +16513,7 @@ function authUser(user){
   if(!previous){
     AUTH.uid=user.uid;AUTH.identity={uid:user.uid,name:user.name||'Student',email:user.email||''};
     LS=AUTH.baseKey+':firebase:'+user.uid;
-    S=load()||fresh();S.user={role:'student',name:AUTH.identity.name,start:'student',uid:user.uid};window.__S=S;
+    S=load()||fresh();S.user={role:'student',name:AUTH.identity.name,start:'student',uid:user.uid};window.__S=S;window.__tabernae.restore();
     V.screen='home';V.practice=null;V.game=null;
   }
   render(true);
@@ -17126,7 +17545,7 @@ if (PUBLIC_PRACTICE) {
   CLOUD.ready = true;
   CLOUD.message = localStore.issue || 'Progress saved on this device';
   CLOUD.teacher = false;
-  S = localProgress;
+  S = localProgress;window.__tabernae.restore();
   window.__S = S;
   V.screen = 'login';
   document.title = 'Latin: The Roman Way — Public Practice';

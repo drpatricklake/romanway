@@ -94,6 +94,7 @@ const expectedAssets=[
   'assets/README.md','assets/manifest.json',manifest.figure_index.path,
   ...manifest.images.map(asset=>asset.path),
   ...manifest.worksheets.map(asset=>asset.path),
+  ...manifest.tabernae.map(asset=>asset.path),
 ].sort();
 const packagedAssets=readdirSync(join(staticRoot,'assets'),{recursive:true,withFileTypes:true})
  .filter(entry=>!entry.isDirectory())
