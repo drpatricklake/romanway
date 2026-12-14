@@ -88,3 +88,8 @@ runpy.run_path(str(root/'apply-forum-home.py'),run_name='__main__')
 
 # Apply the focused fixes from the owner’s Forum preview review.
 runpy.run_path(str(root/"apply-forum-audit.py"),run_name="__main__")
+
+# Explicit local QA only. Never include editorial candidates in the default build.
+import sys
+if '--bibliotheca-review' in sys.argv:
+    runpy.run_path(str(root/'bibliotheca-review/build-review.py'),run_name='__main__')

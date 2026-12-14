@@ -1,0 +1,310 @@
+{
+  "gloss": {
+    "gt52": {
+      "dēmolīrī": "to demolish (a deponent infinitive with active meaning)",
+      "Vigil": "a watchman in Rome’s fire brigade"
+    },
+    "rs35": {
+      "tertium ante diem": "the day before yesterday (count today as day one)"
+    },
+    "gt17": {
+      "eōs sēparātōs": "them, now separated from one another"
+    },
+    "rs49": {
+      "falsō nūntiō dē Cleopātrae morte audītō": "after a false report of Cleopatra’s death had been heard"
+    },
+    "gt45": {
+      "sē Caesarī dēdidisse": "that he had surrendered to Caesar"
+    }
+  },
+  "items": {
+    "gt17:8": [
+      2,
+      "According to Livy, who founded Alba Longa?",
+      "Ascanius, the son of Aeneas",
+      "Alba is Rome’s rival in this story. Livy 1.3 names Ascanius as its founder but leaves his mother’s identity uncertain.",
+      "Livy 1.3"
+    ],
+    "gt24:8": [
+      2,
+      "According to Livy, whose return to power did Porsenna support?",
+      "That of Tarquinius Superbus",
+      "The exiled Tarquins appealed to Porsenna to restore the monarchy at Rome.",
+      "Livy 2.9",
+      [
+        "That of Romulus",
+        "That of Tullus Hostilius",
+        "That of Numa Pompilius"
+      ]
+    ],
+    "gt24:9": [
+      1,
+      "What does ager, the noun behind agricola (line 1) and English agriculture, mean?",
+      "field",
+      "The stem agr- appears in agrī. An agricola is someone who cultivates a field.",
+      "Lewis and Short, ager and agricola"
+    ],
+    "gt30:8": [
+      10,
+      "Which outcome would we call a Pyrrhic victory?",
+      "A victory won at ruinous cost",
+      "Pyrrhus fears another win like this one would destroy his army. Plutarch places the remark after Asculum, the second victory.",
+      "Plutarch, Pyrrhus 21",
+      [
+        "A victory secured without fighting",
+        "A victory shared by former enemies",
+        "A victory achieved by deception"
+      ]
+    ],
+    "gt30:9": [
+      6,
+      "Which English animal name comes from the same Latin noun as elephantīs (line 6)?",
+      "elephant",
+      "Elephantīs belongs to elephantus. The word reached English through Old French. Its Greek ancestor could mean either the animal or ivory.",
+      "Etymonline, elephant",
+      [
+        "elk",
+        "antelope",
+        "hippopotamus"
+      ]
+    ],
+    "gt42:9": [
+      3,
+      "Which kind of robber is a pīrāta, the noun behind pīrātārum (line 3)?",
+      "a sea robber",
+      "The ships belong to pirates. Latin pīrāta comes from Greek πειρατής.",
+      "Lewis and Short, pirata",
+      [
+        "a highway robber",
+        "a cattle thief",
+        "a housebreaker"
+      ]
+    ],
+    "gt45:8": [
+      4,
+      "According to Caesar, why did the Romans need two lines of fortifications at Alesia?",
+      "To face both the besieged Gauls and a relief army",
+      "One line faced the town. A second faced outward against reinforcements. The mother reaches the Roman defenses in line 4.",
+      "Caesar, Gallic War 7.72–74",
+      [
+        "To separate the cavalry from the infantry",
+        "To divide the town into two districts",
+        "To escort civilians to two nearby camps"
+      ]
+    ],
+    "gt45:9": [
+      11,
+      "Which change does the mother see in her son? Use pallēre (line 11) and its English relative pallid.",
+      "He grows pale.",
+      "The mother sees her son losing color. Pallidus, the source of pallid, is related to palleō, to be pale.",
+      "Etymonline, pallid",
+      [
+        "He flushes red.",
+        "He turns away.",
+        "He breaks into a smile."
+      ]
+    ],
+    "gt52:4": [
+      6,
+      "What are the watchmen ordered to do? (line 6)",
+      "Demolish houses to keep the flames from spreading farther.",
+      "The watchmen are the subject of iussī sumus. They must carry out the action of dēmolīrī."
+    ],
+    "rs35:6": [
+      5,
+      "Counting today as the first day, when was the fig picked? (line 5)",
+      "the day before yesterday",
+      "Tertium ante diem counts inclusively. Today is day one, yesterday day two and the day before yesterday day three."
+    ],
+    "rs31:6": [
+      6,
+      "What part does tibi play in tibi praemium dare? (line 6)",
+      "It names the recipient.",
+      "Tibi is the indirect object. The prize would go to the soldier.",
+      null,
+      [
+        "It names the giver.",
+        "It names the prize.",
+        "It describes the prize."
+      ]
+    ],
+    "rs34:10": [
+      8,
+      "What does Hanno find surprising about Hannibal’s request? (line 8)",
+      "A victorious commander still needs money and soldiers.",
+      "Hanno contrasts tantam victōriam with the request for pecūniam et mīlitēs.",
+      null,
+      [
+        "He wants to return the rings.",
+        "He asks for ships instead of troops.",
+        "He asks Rome for money."
+      ],
+      "read"
+    ],
+    "rs22:7": [
+      5,
+      "Which word in the oracle’s answer means “first”? (line 5)",
+      "prīmus",
+      "Prīmus describes the person who acts before all the others.",
+      null,
+      [
+        "mātrī",
+        "imperium",
+        "ōsculum"
+      ],
+      "vocab"
+    ],
+    "rs22:8": [
+      6,
+      "What do the brothers propose as a way of deciding who goes first? (line 6)",
+      "Casting lots",
+      "They propose sortem iacimus, casting lots.",
+      null,
+      [
+        "Holding a race",
+        "Asking their father",
+        "Taking a vote"
+      ],
+      "read"
+    ],
+    "gt30:6": [
+      10,
+      "What sight prompts Pyrrhus to speak after his second victory? (line 10)",
+      "His dead friends",
+      "Mortuōs amīcōs is the object of vidēns. The king sees the friends he has lost.",
+      null,
+      [
+        "His captured standard",
+        "The arrival of Fabricius",
+        "The river in flood"
+      ],
+      "read"
+    ],
+    "gt42:2": [
+      5,
+      "In dīxit sē plūris esse, whom does sē represent? (line 5)",
+      "Caesar",
+      "The subject of dīxit is Caesar. The reflexive in the indirect statement refers back to him.",
+      null,
+      [
+        "The narrator",
+        "The pirates",
+        "The other slaves"
+      ]
+    ],
+    "rs9:3": [
+      3,
+      "How is Jupiter related to Iarbas? (line 3)",
+      "He is his father.",
+      "Patrī suō identifies Jupiter as Iarbas’ father.",
+      null,
+      [
+        "He is his brother.",
+        "He is his son.",
+        "He is his grandfather."
+      ]
+    ],
+    "rs9:4": [
+      3,
+      "What does Iarbas offer Jupiter? (line 3)",
+      "Many sacrificial victims",
+      "Multās hostiās is the direct object of dat.",
+      null,
+      [
+        "A single gift",
+        "A house in Carthage",
+        "A fleet of ships"
+      ]
+    ],
+    "rs26:5": [
+      5,
+      "What does Cincinnatus still not understand? (line 5)",
+      "The reason for this unexpected event",
+      "Nesciēns describes Cincinnatus. What he does not know is the causa of the new development.",
+      null,
+      [
+        "The location of his house",
+        "The identity of his wife",
+        "The way to cultivate his field"
+      ]
+    ],
+    "rs37:10": [
+      7,
+      "What happens before the final decision? (line 7)",
+      "The Romans debate the law at length.",
+      "Diū tells us that the debate lasted a long time.",
+      null,
+      [
+        "The women abandon their protest.",
+        "The tribunes leave Rome.",
+        "Cato buys new clothes."
+      ]
+    ],
+    "rs44:7": [
+      5,
+      "What role does Caesar promise the Tenth Legion? (line 5)",
+      "His personal guard",
+      "Ea legiō refers to the Tenth. Caesar calls it his future cohors praetōria.",
+      null,
+      [
+        "The advance scouts",
+        "The camp builders",
+        "The supply escort"
+      ]
+    ],
+    "rs39:7": [
+      6,
+      "What contrast makes the soldiers’ claim bitter? (line 6)",
+      "They call themselves masters of the world but own no land.",
+      "Dīcunt is active. The soldiers make the claim themselves, yet they have no plot of their own.",
+      null,
+      [
+        "They own farms but refuse to work them.",
+        "They govern Rome but cannot speak in public.",
+        "They have houses but no families."
+      ]
+    ],
+    "ld54:7": [
+      7,
+      "What do the soldiers notice on entering the fortress? (line 7)",
+      "Silence and no one alive in sight",
+      "Appārēbat describes what was visible at first. It does not establish that nobody survived.",
+      null,
+      [
+        "A gathering of townspeople",
+        "The sound of an approaching army",
+        "The noise of a celebration"
+      ]
+    ],
+    "rs49:3": [
+      3,
+      "What construction is falsō nūntiō dē Cleopātrae morte audītō? (line 3)",
+      "An ablative absolute",
+      "Nūntiō and audītō agree in the ablative. The report concerns Cleopatra’s death and is false."
+    ],
+    "gt10:6": [
+      10,
+      "How would you translate <u>movētur</u> in line 10?",
+      "is moved",
+      "The ending -tur marks the third-person singular passive. Turnus is affected by the emotion.",
+      null,
+      [
+        "moves something",
+        "will be moved",
+        "was being moved"
+      ]
+    ],
+    "rs17:8": [
+      6,
+      "What happens to the next three books? (line 6)",
+      "The woman burns them.",
+      "Combussit describes the destruction of another group of books.",
+      null,
+      [
+        "The king buys them.",
+        "The woman hides them.",
+        "The senators read them."
+      ]
+    ]
+  }
+}

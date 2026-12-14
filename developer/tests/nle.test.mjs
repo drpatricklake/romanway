@@ -28,7 +28,16 @@ for(const id of fixedIds){
  qs.forEach((q,i)=>{assert.ok(q.id,id+': missing stable ID');st.ans[i]=q.a});
  assert.equal(m.nleScore(id).ok,qs.length,id+': correct displayed choices rejected');fixed+=qs.length;
 }
-assert.equal(choices,6524);assert.equal(fixed,722);
+assert.equal(choices,6524);
+const reviewing=!!m.readingById('rs7')?.version;
+const library=m.inputs.ladder.reduce((n,r)=>n+m.nleItems(m.NLESETS[r.id]).length,0);
+assert.equal(library,reviewing?612:604);
+assert.equal(fixed-library,118);
+if(reviewing){
+ // Verify the original NLE edits on the version to which they apply.
+ for(const c of cat.passages)if(m.readingById(c.set)?.version)
+   S.nle[c.set]={ans:{0:0},done:false};
+}
 const rid='__nle_rotate';
 m.NLESETS[rid]={title:'Rotation regression',intro:'',rotate:true,parts:[{h:'',items:[{c:'vocab',q:'puella <u>portat</u>.',o:['carries','carried','will carry','was carrying'],a:0,e:'Present tense.'}]}]};
 S.nle[rid]={ans:{},done:false};
