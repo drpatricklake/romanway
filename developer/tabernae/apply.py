@@ -117,4 +117,9 @@ replace('next.user=identity;S=next;window.__S=S;', 'next.user=identity;S=next;wi
 replace("start:'student',uid:user.uid};window.__S=S;", "start:'student',uid:user.uid};window.__S=S;window.__tabernae.restore();")
 if forum:
     replace('  S = localProgress;', '  S = localProgress;window.__tabernae.restore();')
+if not forum:
+    # The teacher reads a separately fetched copy. Never queue a learner save from here.
+    teacher_read = 'CLOUD.student=await window.RomanWayData.student(el.dataset.uid);'
+    replace(teacher_read, """CLOUD.student=JSON.parse(JSON.stringify(await window.RomanWayData.student(el.dataset.uid)));
+    window.__tabernae.reconcileCuisine(CLOUD.student);""")
 page.write_text(html)

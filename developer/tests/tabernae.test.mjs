@@ -169,3 +169,38 @@ if(forum){
  hooks.apply(snap);assert.equal(JSON.stringify(p.context.__getS().av),expected)
 }
 console.log('PASS',forum?'Forum':'Classroom','15 purchases, gates, 36 presentations, placements, views, failure and restore')
+// Imported grades are partitioned by field, never recomputed from the draft.
+const puzzleResults=Object.fromEntries([...Array.from({length:12},(_,i)=>'cl'+i),'fn1','fn2','fn3'].map(k=>[k,k==='fn2'?{state:'ok'}:{state:'bad',empty:true}]))
+const homeResults=Object.fromEntries([...Array.from({length:10},(_,i)=>'h18m'+i),...Array.from({length:8},(_,i)=>'h18b'+i)].map(k=>[k,k==='h18b0'?{state:'ok'}:{state:'bad',empty:true}]))
+const oldGrade={t:100,total:15,correct:1,res:puzzleResults}
+const combined={t:101,total:33,correct:2,res:{...homeResults,...puzzleResults}}
+const migrated={ws:{w182:{vals:{fn2:'glirarium'},sub:oldGrade}}}
+x.reconcileCuisine(migrated)
+assert(!migrated.ws.w182.sub)
+assert.equal(migrated.ws.w182.priorCuisine,oldGrade)
+assert.equal(migrated.ws.w183.sub.correct,1)
+assert.equal(migrated.ws.w183.sub.total,15)
+assert.equal(migrated.ws.w183.vals.fn2,'glirarium')
+const mixed={ws:{w182:{vals:{fn2:'glirarium',h18b0:'compluvium',h18e:'Essay'},sub:combined}}}
+x.reconcileCuisine(mixed)
+assert.equal(mixed.ws.w182.vals.h18e,'Essay')
+assert.equal(mixed.ws.w182.sub.total,18)
+assert.equal(mixed.ws.w182.sub.correct,1)
+assert.equal(mixed.ws.w183.sub.correct,1)
+assert.equal(mixed.ws.w183.sub.total,15)
+assert.equal(mixed.ws.w182.priorCuisine,combined)
+const previous={vals:{fn2:'another answer'},sub:{t:102,total:15,correct:0,res:{fn2:{state:'bad'}}}}
+const locked=JSON.stringify(previous)
+const savedWork={ws:{w182:{vals:{fn2:'glirarium'},sub:combined},w183:previous}}
+x.reconcileCuisine(savedWork)
+assert.equal(JSON.stringify(savedWork.ws.w183),locked)
+const once=JSON.stringify(savedWork)
+x.reconcileCuisine(savedWork);assert.equal(JSON.stringify(savedWork),once)
+const houseOnly={ws:{w182:{vals:{h18b0:'compluvium',fn3:'  l     '},sub:{...combined,res:{...combined.res,fn2:{state:'bad',empty:true}}}}}}
+x.reconcileCuisine(houseOnly)
+assert.equal(houseOnly.ws.w182.sub.total,18)
+assert(!houseOnly.ws.w183?.sub)
+const incomplete={ws:{w182:{vals:{fn2:'draft'},sub:{res:{fn2:{state:'bad'}}}}}}
+const intact=JSON.stringify(incomplete)
+x.reconcileCuisine(incomplete);assert.equal(JSON.stringify(incomplete),intact)
+console.log('PASS historical XVIII.1 and XVIII.2 separation, original archive, existing grades, mixed work, prefilled cells and repeated restore')
