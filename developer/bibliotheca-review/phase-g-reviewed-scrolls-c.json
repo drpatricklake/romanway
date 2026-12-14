@@ -1992,7 +1992,7 @@
           "candidateId": "rs52:candidate:11",
           "legacyIndex": 11,
           "category": "read",
-          "prompt": "The overall tone of the passage is",
+          "prompt": "What is the overall tone of the passage? (lines 6–8)",
           "options": [
             "satirical",
             "solemn",
@@ -2000,11 +2000,24 @@
             "sad"
           ],
           "correctIndex": 0,
-          "explanation": "Imperātōrēs mortuī dērīdēbantur.",
-          "evidence": [],
+          "explanation": "Latin: Senecae tribuitur fābula rīdicula dē Claudiō mortuō; ea Apocolocyntōsis appellātur. In hāc fābulā Claudius ad caelum ascendit, sed deī eum nōn accipiunt; dēnique ad īnferōs dēscendit. Ita etiam imperātōrēs mortuī ab hominibus dērīdēbantur.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Senecae tribuitur fābula rīdicula dē Claudiō mortuō; ea Apocolocyntōsis appellātur."
+            },
+            {
+              "line": 7,
+              "latin": "In hāc fābulā Claudius ad caelum ascendit, sed deī eum nōn accipiunt; dēnique ad īnferōs dēscendit."
+            },
+            {
+              "line": 8,
+              "latin": "Ita etiam imperātōrēs mortuī ab hominibus dērīdēbantur."
+            }
+          ],
           "priorNLEPatches": [],
-          "disposition": "retain candidate",
-          "status": "external-source/intro verification pending"
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
         }
       ]
     },
