@@ -3,7 +3,9 @@ Design register: [Issue #22](https://github.com/drpatricklake/romanway/issues/22
 
 ## Editorial and integration status
 
-**Classroom and Forum each implement all 15 purchases across twelve families, totaling 462 dēnāriī.** Classroom branch `feat/tabernae-i-classroom` at `6b99538` starts from `245f5b9`. Forum branch `feat/tabernae-i-forum` at `63a1f42` starts from `7d85f1a`. The [approved item data](tabernae-expansion-i/market.json) contain the exact four scarf IDs and singular labels. The [historical review](tabernae-expansion-i/review.md) explains the notes and evidence. Both builds use 63 registered PNGs and reuse the existing donkey sheet from the [64-file artwork handoff](tabernae-expansion-i/artwork.json).
+The [release review](tabernae-expansion-i/release-review.md) records the approved worksheet correction, branch order, checks and recovery plan. The candidates remain local.
+
+**Classroom and Forum each implement all 15 purchases across twelve families, totaling 462 dēnāriī.** Classroom branch `feat/tabernae-i-classroom` at `14de862` starts from `245f5b9`. Forum branch `feat/tabernae-i-forum` at `e0a73f3` starts from `7d85f1a`. The [approved item data](tabernae-expansion-i/market.json) contain the exact four scarf IDs and singular labels. The [historical review](tabernae-expansion-i/review.md) explains the notes and evidence. Both builds use 63 registered PNGs and reuse the existing donkey sheet from the [64-file artwork handoff](tabernae-expansion-i/artwork.json).
 
 The [earlier integration plan](tabernae-expansion-i/integration.md), [rehearsal](tabernae-expansion-i/rehearsal.txt) and [baseline](tabernae-expansion-i/baseline.txt) document preparation. For the current code and checks see `developer/tabernae/README.md` on either implementation branch and [verification](#verification) below. This catalogue branch remains documentation only.
 
@@ -132,7 +134,7 @@ No further exact purchasable match or dedicated unused shop cell found for the r
 ### Approved integration decisions
 
 1. **Progress.** Both branches use existing whole-lesson completion for the topic gates in the table, including technology at XXIX. The cup requires an Arena win. The jar requires the graded cuisine clue. Scarves require explicit enrollment.
-2. **Prior records.** The house is XVIII.1. The puzzle appears once in XVIII.2. A graded correct `fn2` on either record counts. Raw ungraded responses alone do not. Recovered drafts fill missing fields only. The older puzzle submission is retained when the house is submitted again. Choice is local in Forum and teacher-enabled in Classroom. Inferred colors alone do not unlock the scarves.
+2. **Prior records.** The house is XVIII.1. The puzzle appears once in XVIII.2. A graded correct `fn2` on either record counts. Raw ungraded responses alone do not. Recovered drafts fill missing fields only. On restore, separate recognized historical results by worksheet. Preserve the original submission and its puzzle values. Keep the existing XVIII.2 grade whenever one exists. Show the same split on a teacher’s read-only copy. The conversion awards no payment or new attempt. Choice is local in Forum and teacher-enabled in Classroom. Inferred colors alone do not unlock the scarves.
 3. **Copy and art.** Use the singular scarf labels and *Dōdecaedrum*. The corrected open multitool and two folding views are in both builds. Culīna and Thermae now have display views. Their scope is placement and inspection. They introduce no academic activities or rewards.
 
 ## Implementation and verification
@@ -143,4 +145,4 @@ Purchases start in Arca. A learner may move an object between its permitted dest
 
 Both application branches reproduced their generated page byte for byte. Their static packages passed manifest checks. The new tests cover all prices, eligibility, purchases, repeat attempts, storage failures, restore, worksheet history, valid and invalid placements, item views, the donkey pairing and C29. Local Chromium runs used synthetic lesson progress and tested the five rooms, 36 persona fits per edition, the Egnatius link, mobile controls and a simulated storage notification from another tab. Classroom also passed the Firestore emulator suites with the new teacher setting.
 
-Before release, verify sign-in, class changes, cloud restoration and overlapping devices with nonproduction accounts. Recheck Forum storage recovery on the target browsers. Classroom needs the matching Firestore rules to save the learner-choice setting. No deployment, merge or live learner access is part of this review.
+The Firebase emulators passed password sign-in, sign-out, fresh-client restore, conflicting saves, a class transfer and a teacher override. Before release, check hosted Google sign-in and two physical devices with nonproduction accounts. Recheck Forum storage recovery on the target browsers. Classroom needs the matching Firestore rules to save the learner-choice setting. No deployment, merge or live learner access is part of this review.
