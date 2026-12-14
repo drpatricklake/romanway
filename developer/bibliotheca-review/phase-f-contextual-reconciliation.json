@@ -4,7 +4,7 @@
   "phaseECorpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
   "phaseEOverlayBlob": "bdc8d2286ed00d7c6900fe79988a8ded57fe354b",
   "phaseCTokenMapBlob": "d4d7bf770f8be029643044d2411f9eeb04750c3f",
-  "unchangedPolicy": "All other 503 lines retain prior token positions and contextual parses. For replaced lines use explicit priorPosition only; new/changed semantics get conservative annotation until curricular evidence rechecked. This is not a replacement of Phase D evidence.",
+  "unchangedPolicy": "All other 504 lines retain prior token positions and contextual parses. For replaced lines use explicit priorPosition only; new/changed semantics get conservative annotation until curricular evidence rechecked. This is not a replacement of Phase D evidence.",
   "replacements": [
     {
       "id": "rs7",
