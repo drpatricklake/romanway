@@ -1,0 +1,27 @@
+.te-room{position:relative;isolation:isolate;overflow:hidden;width:100%;max-width:880px;aspect-ratio:1672/941;margin:12px auto;border-radius:12px;background:#dec6a9}
+.te-room>img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.te-hit,.te-alt,.te-alt img{position:absolute}
+.te-alt{pointer-events:none;filter:drop-shadow(1px 3px 2px #381f1366)}
+.te-alt img{max-width:none;max-height:none}
+.te-room .te-hit{border:0;background:transparent;min-width:24px;min-height:24px;padding:0;cursor:pointer;border-radius:6px}
+.te-room .te-hit:hover,.te-room .te-hit:focus-visible{outline:2px solid #fff8dc;box-shadow:0 0 0 5px #42281399}
+.te-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(145px,46%),1fr));gap:10px;margin:14px 0}
+.te-card{font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;background:var(--surface,#fffdf5);color:inherit;border:1px solid var(--line,#bbac99);padding:12px 7px;border-radius:10px;overflow-wrap:anywhere;gap:4px}
+.te-card:hover,.te-card[aria-pressed=true]{box-shadow:inset 0 0 0 2px currentColor}
+.te-card small{margin-top:auto;font-weight:bold}.te-card span{font-size:.86rem}
+.te-icon{width:100%;height:86px;object-fit:contain}.te-mini .te-icon{width:52px;height:52px}
+.te-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}
+.te-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px}
+.te-detail h2{font-size:1.45rem;overflow-wrap:anywhere}
+.te-view{height:200px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse,#fffdf5,#eadac2);border-radius:10px;position:relative;padding:12px}
+.te-view img{height:100%;width:100%;object-fit:contain;min-width:0;filter:drop-shadow(0 5px 4px #50311830)}
+.te-view .te-donkey{flex:0 0 48%}.te-fold{width:min(100%,345px);aspect-ratio:2;background-size:100% auto;background-repeat:no-repeat}
+.te-row [aria-pressed=true],.te-enroll [aria-pressed=true]{box-shadow:inset 0 0 0 2px currentColor}
+.te-enroll summary{cursor:pointer;font-weight:bold}.te-enroll{margin:.7rem 0}
+.te-market-icon{object-fit:contain}.te-room + .te-row{justify-content:center}
+.te-mini{font-size:.92rem}.te-setting{position:absolute;bottom:3%;right:4%;width:16%;max-height:46%;object-fit:contain}
+@media(prefers-reduced-motion:no-preference){
+ .te-glint:after{position:absolute;content:"";left:57%;top:28%;width:24px;height:24px;background:white;clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%);animation:te-shine 1.45s both}
+ @keyframes te-shine{0%,100%{opacity:0;transform:scale(.3)}48%{opacity:1;transform:scale(1.2)}}
+}
+@media(max-width:700px){.te-detail{grid-template-columns:minmax(0,1fr);gap:6px}.te-view{height:156px}.te-fold{width:min(100%,258px)}.te-card{font-size:.9rem}}

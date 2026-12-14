@@ -1,0 +1,326 @@
+{
+ "farmer-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 0,
+  "y0": 0
+ },
+ "farmer-male": {
+  "x": 141.5,
+  "y": 81,
+  "width": 65,
+  "height": 80,
+  "key": "base",
+  "x0": 352,
+  "y0": 0
+ },
+ "soldier-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 704,
+  "y0": 0
+ },
+ "soldier-male": {
+  "x": 144.5,
+  "y": 81,
+  "width": 63,
+  "height": 77,
+  "key": "base",
+  "x0": 1056,
+  "y0": 0
+ },
+ "sailor-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 1408,
+  "y0": 0
+ },
+ "sailor-male": {
+  "x": 142.0,
+  "y": 81,
+  "width": 68,
+  "height": 84,
+  "key": "base",
+  "x0": 1760,
+  "y0": 0
+ },
+ "baker-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 2112,
+  "y0": 0
+ },
+ "baker-male": {
+  "x": 143.5,
+  "y": 81,
+  "width": 65,
+  "height": 80,
+  "key": "base",
+  "x0": 0,
+  "y0": 432
+ },
+ "scribe-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 352,
+  "y0": 432
+ },
+ "scribe-male": {
+  "x": 142.0,
+  "y": 81,
+  "width": 68,
+  "height": 84,
+  "key": "base",
+  "x0": 704,
+  "y0": 432
+ },
+ "priest-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 1056,
+  "y0": 432
+ },
+ "priest-male": {
+  "x": 144.0,
+  "y": 81,
+  "width": 62,
+  "height": 76,
+  "key": "base",
+  "x0": 1408,
+  "y0": 432
+ },
+ "merchant-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 1760,
+  "y0": 432
+ },
+ "merchant-male": {
+  "x": 143.0,
+  "y": 81,
+  "width": 66,
+  "height": 81,
+  "key": "base",
+  "x0": 2112,
+  "y0": 432
+ },
+ "metalworker-female": {
+  "x": 146.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 0,
+  "y0": 864
+ },
+ "metalworker-male": {
+  "x": 144.5,
+  "y": 81,
+  "width": 67,
+  "height": 82,
+  "key": "base",
+  "x0": 352,
+  "y0": 864
+ },
+ "hunter-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 704,
+  "y0": 864
+ },
+ "hunter-male": {
+  "x": 143.5,
+  "y": 81,
+  "width": 61,
+  "height": 75,
+  "key": "base",
+  "x0": 1056,
+  "y0": 864
+ },
+ "musician-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 1408,
+  "y0": 864
+ },
+ "musician-male": {
+  "x": 142.0,
+  "y": 81,
+  "width": 68,
+  "height": 84,
+  "key": "base",
+  "x0": 1760,
+  "y0": 864
+ },
+ "household-female": {
+  "x": 150.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 2112,
+  "y0": 864
+ },
+ "household-male": {
+  "x": 143.0,
+  "y": 81,
+  "width": 66,
+  "height": 81,
+  "key": "base",
+  "x0": 0,
+  "y0": 1296
+ },
+ "dancer-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 352,
+  "y0": 1296
+ },
+ "dancer-male": {
+  "x": 142.5,
+  "y": 81,
+  "width": 63,
+  "height": 77,
+  "key": "base",
+  "x0": 704,
+  "y0": 1296
+ },
+ "actor-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 1056,
+  "y0": 1296
+ },
+ "actor-male": {
+  "x": 146.5,
+  "y": 81,
+  "width": 59,
+  "height": 73,
+  "key": "base",
+  "x0": 1408,
+  "y0": 1296
+ },
+ "banker-female": {
+  "x": 148.0,
+  "y": 81,
+  "width": 56,
+  "height": 69,
+  "key": "base",
+  "x0": 1760,
+  "y0": 1296
+ },
+ "banker-male": {
+  "x": 144.5,
+  "y": 81,
+  "width": 63,
+  "height": 77,
+  "key": "base",
+  "x0": 2112,
+  "y0": 1296
+ },
+ "herder-female": {
+  "x": 146.0,
+  "y": 78,
+  "width": 56,
+  "height": 69,
+  "key": "herder-female",
+  "x0": 0,
+  "y0": 0
+ },
+ "herder-male": {
+  "x": 142.0,
+  "y": 79,
+  "width": 68,
+  "height": 84,
+  "key": "herder-male",
+  "x0": 0,
+  "y0": 0
+ },
+ "stoneworker-female": {
+  "x": 146.0,
+  "y": 79,
+  "width": 56,
+  "height": 69,
+  "key": "stoneworker-female",
+  "x0": 0,
+  "y0": 0
+ },
+ "stoneworker-male": {
+  "x": 142.0,
+  "y": 81,
+  "width": 68,
+  "height": 84,
+  "key": "stoneworker-male",
+  "x0": 0,
+  "y0": 0
+ },
+ "textile-female": {
+  "x": 147.0,
+  "y": 79,
+  "width": 56,
+  "height": 69,
+  "key": "textile-female",
+  "x0": 0,
+  "y0": 0
+ },
+ "textile-male": {
+  "x": 142.0,
+  "y": 83,
+  "width": 68,
+  "height": 84,
+  "key": "textile-male",
+  "x0": 0,
+  "y0": 0
+ },
+ "service-female": {
+  "x": 146.0,
+  "y": 79,
+  "width": 56,
+  "height": 69,
+  "key": "service-female",
+  "x0": 0,
+  "y0": 0
+ },
+ "service-male": {
+  "x": 142.0,
+  "y": 81,
+  "width": 68,
+  "height": 84,
+  "key": "service-male",
+  "x0": 0,
+  "y0": 0
+ }
+}
