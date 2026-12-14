@@ -1,0 +1,3445 @@
+{
+  "status": "Phase G scroll reconciliation, group C (12 readings); candidate only",
+  "corpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
+  "inventoryBlob": "31562e1602b3f9ce479010eeeaf35124404d093e",
+  "reviewed": [
+    {
+      "id": "rs46",
+      "L": 46,
+      "title": "Cato Chooses Death",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "rs46:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "Where is Cato (line 1)?",
+          "options": [
+            "at Utica in Africa",
+            "at Rome",
+            "at Alexandria",
+            "at Carthage"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Post pugnam apud Thapsum, Catō Uticēnsis Uticae manēbat.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Post pugnam apud Thapsum, Catō Uticēnsis Uticae manēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "What has happened (line 2)?",
+          "options": [
+            "Caesar has won the war.",
+            "Caesar has died.",
+            "Pompey has returned.",
+            "Cato has been elected consul."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Fīliō et amīcīs dīxit: “Caesar vincit. Nōlīte timēre; nōlīte dēspērāre!",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Fīliō et amīcīs dīxit: “Caesar vincit. Nōlīte timēre; nōlīte dēspērāre!"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:2",
+          "legacyIndex": 2,
+          "category": "grammar",
+          "prompt": "<u>Nōlīte timēre</u> (line 2) is",
+          "options": [
+            "a plural prohibition: “Do not be afraid”",
+            "a statement: “They do not fear”",
+            "a wish: “If only they feared”",
+            "a question: “Do they not fear?”"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nōlī/nōlīte + the infinitive forms a prohibition.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Fīliō et amīcīs dīxit: “Caesar vincit. Nōlīte timēre; nōlīte dēspērāre!"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:3",
+          "legacyIndex": 3,
+          "category": "grammar",
+          "prompt": "What does mālō hīc manēre quam fugere mean? (line 3)",
+          "options": [
+            "I prefer to stay here rather than flee",
+            "I prefer to flee rather than stay",
+            "I cannot stay here",
+            "I order you to flee"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "Cato’s decision in line 3 is that he",
+          "options": [
+            "will not seek Caesar’s mercy",
+            "will ask Caesar for mercy",
+            "will join Caesar",
+            "will go to Rome"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:5",
+          "legacyIndex": 5,
+          "category": "read",
+          "prompt": "What did Cato do at dinner (line 4)?",
+          "options": [
+            "He talked about liberty.",
+            "He fell asleep.",
+            "He quarreled with his son.",
+            "He wrote his will."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Vesperī cēnāvit cum amīcīs et dē lībertāte disputāvit.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Vesperī cēnāvit cum amīcīs et dē lībertāte disputāvit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:6",
+          "legacyIndex": 6,
+          "category": "read",
+          "prompt": "What did Cato read in his bedroom (line 5)?",
+          "options": [
+            "a book by Plato about the soul",
+            "a letter from Caesar",
+            "Homer’s Iliad",
+            "a map of Africa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Deinde in cubiculum iit et librum Platōnis dē animā lēgit.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Deinde in cubiculum iit et librum Platōnis dē animā lēgit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:7",
+          "legacyIndex": 7,
+          "category": "read",
+          "prompt": "Where does Cato tell his son and friends to go? (line 3)",
+          "options": [
+            "To the ships",
+            "To the Senate",
+            "To the temple",
+            "To his bedroom"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:8",
+          "legacyIndex": 8,
+          "category": "grammar",
+          "prompt": "What form is īte? (line 3)",
+          "options": [
+            "plural imperative of eō",
+            "singular imperative of eō",
+            "future infinitive",
+            "perfect indicative"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:9",
+          "legacyIndex": 9,
+          "category": "read",
+          "prompt": "What happened to Cato afterward? (line 6)",
+          "options": [
+            "He died by suicide.",
+            "He asked Caesar for mercy.",
+            "He fled to Rome.",
+            "He became consul."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Catō Caesaris veniam petere nōluit; posteā sibi mortem conscīvit.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Catō Caesaris veniam petere nōluit; posteā sibi mortem conscīvit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:10",
+          "legacyIndex": 10,
+          "category": "read",
+          "prompt": "What does Caesar say, according to the reported quotation? (line 7)",
+          "options": [
+            "He begrudges Cato his death because Cato did not want him to spare him.",
+            "He thanks Cato for fleeing.",
+            "He regrets losing the battle.",
+            "He asks Cato to return to Rome."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Caesar, ubi hoc audīvit, ut aiunt, “Ō Catō,” inquit, “invideō tibi mortem tuam; mē enim tibi parcere nōluistī.”",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Caesar, ubi hoc audīvit, ut aiunt, “Ō Catō,” inquit, “invideō tibi mortem tuam; mē enim tibi parcere nōluistī.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs46:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "Which theme is central to the passage? (lines 3, 4, 6)",
+          "options": [
+            "Cato's refusal to seek Caesar's pardon and his concern for liberty",
+            "Cato's military victory",
+            "Cato's desire to become king",
+            "Cato's journey to Greece"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.” Vesperī cēnāvit cum amīcīs et dē lībertāte disputāvit. Catō Caesaris veniam petere nōluit; posteā sibi mortem conscīvit.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”"
+            },
+            {
+              "line": 4,
+              "latin": "Vesperī cēnāvit cum amīcīs et dē lībertāte disputāvit."
+            },
+            {
+              "line": 6,
+              "latin": "Catō Caesaris veniam petere nōluit; posteā sibi mortem conscīvit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "rs47",
+      "L": 47,
+      "title": "The Ides of March",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "rs47:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "Who warns Caesar (line 1)?",
+          "options": [
+            "the haruspex Spurinna",
+            "Cicero",
+            "Brutus",
+            "Antony"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Spurinna, haruspex, Caesarem monuit: “Cavē perīculum Īdibus Mārtiīs!”",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Spurinna, haruspex, Caesarem monuit: “Cavē perīculum Īdibus Mārtiīs!”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "What is the warning about (line 1)?",
+          "options": [
+            "the Ides of March",
+            "a sea voyage",
+            "a battle",
+            "a feast"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Spurinna, haruspex, Caesarem monuit: “Cavē perīculum Īdibus Mārtiīs!”",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Spurinna, haruspex, Caesarem monuit: “Cavē perīculum Īdibus Mārtiīs!”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:2",
+          "legacyIndex": 2,
+          "category": "read",
+          "prompt": "What did Calpurnia see (line 2)?",
+          "options": [
+            "a terrible dream",
+            "a comet",
+            "an eagle",
+            "a ship"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Etiam Calpurnia, uxor Caesaris, noctū somnium terribile vīderat; nōlēbat Caesarem domō exīre.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Etiam Calpurnia, uxor Caesaris, noctū somnium terribile vīderat; nōlēbat Caesarem domō exīre."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:3",
+          "legacyIndex": 3,
+          "category": "grammar",
+          "prompt": "<u>Nōlēbat Caesarem domō exīre</u> (line 2) means",
+          "options": [
+            "she did not want Caesar to leave home",
+            "she wanted Caesar to leave home",
+            "Caesar refused to leave",
+            "Caesar was leaving"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nōlēbat + an accusative and infinitive.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Etiam Calpurnia, uxor Caesaris, noctū somnium terribile vīderat; nōlēbat Caesarem domō exīre."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "Where was Caesar going (line 3)?",
+          "options": [
+            "to the Senate meeting in Pompey’s hall",
+            "to the Capitol",
+            "to the Forum of Augustus",
+            "to Gaul"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Caesar tamen in cūriam Pompēiī īre cōnstituit.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Caesar tamen in cūriam Pompēiī īre cōnstituit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:5",
+          "legacyIndex": 5,
+          "category": "read",
+          "prompt": "How does Caesar speak to Spurinna (line 4)?",
+          "options": [
+            "laughing",
+            "angrily",
+            "in tears",
+            "in whispers"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Eō diē Spurinnam vīdit et rīdēns dīxit: “Īdūs Mārtiae vēnērunt!”",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Eō diē Spurinnam vīdit et rīdēns dīxit: “Īdūs Mārtiae vēnērunt!”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:6",
+          "legacyIndex": 6,
+          "category": "grammar",
+          "prompt": "<u>Vēnērunt</u> (line 5) and <u>abiērunt</u> are",
+          "options": [
+            "perfect tenses of veniō and abeō",
+            "future tenses",
+            "imperatives",
+            "participles"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vēnērunt: veniō; abiērunt: abeō.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "“Vēnērunt,” respondit haruspex, “sed nōndum abiērunt.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:7",
+          "legacyIndex": 7,
+          "category": "read",
+          "prompt": "The haruspex’s reply in line 5 means that",
+          "options": [
+            "the Ides have come but are not yet over",
+            "the Ides are far away",
+            "the Ides have passed",
+            "the Ides never come"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: “Vēnērunt,” respondit haruspex, “sed nōndum abiērunt.”",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "“Vēnērunt,” respondit haruspex, “sed nōndum abiērunt.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "Who killed Caesar? (line 6)",
+          "options": [
+            "The conspirators",
+            "Spurinna",
+            "Calpurnia",
+            "Pompey's soldiers"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Coniūrātī Caesarem occīdērunt; multī enim putābant eum rēgem esse velle.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Coniūrātī Caesarem occīdērunt; multī enim putābant eum rēgem esse velle."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:9",
+          "legacyIndex": 9,
+          "category": "grammar",
+          "prompt": "What construction follows putābant? (line 6)",
+          "options": [
+            "Indirect statement",
+            "Purpose clause",
+            "Indirect command",
+            "Result clause"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Coniūrātī Caesarem occīdērunt; multī enim putābant eum rēgem esse velle.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Coniūrātī Caesarem occīdērunt; multī enim putābant eum rēgem esse velle."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:10",
+          "legacyIndex": 10,
+          "category": "read",
+          "prompt": "On what day was Caesar killed? (line 7)",
+          "options": [
+            "The Ides of March",
+            "The Kalends of January",
+            "The Nones of April",
+            "The Ides of June"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Ita Caesar Īdibus Mārtiīs necātus est.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Ita Caesar Īdibus Mārtiīs necātus est."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs47:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "What did many people say afterward (line 8)?",
+          "options": [
+            "that omens had foretold his death",
+            "that the conspirators were gods",
+            "that Caesar was cursed",
+            "that Spurinna was a liar"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Posteā multī crēdidērunt prōdigia mortem ducis praedīxisse.",
+          "evidence": [
+            {
+              "line": 8,
+              "latin": "Posteā multī crēdidērunt prōdigia mortem ducis praedīxisse."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "rs48",
+      "L": 48,
+      "title": "The Death of Cicero",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "rs48:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "Whom did the three rulers proscribe? (line 1)",
+          "options": [
+            "Many enemies",
+            "All their allies",
+            "Their own soldiers",
+            "Foreign ambassadors"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Antōnius, Octāviānus et Lepidus multōs inimīcōs prōscrīpsērunt; inter eōs erat Cicerō.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Antōnius, Octāviānus et Lepidus multōs inimīcōs prōscrīpsērunt; inter eōs erat Cicerō."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "Which orator was among those proscribed? (line 1)",
+          "options": [
+            "Cicero",
+            "Livy",
+            "Vergil",
+            "Horace"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Antōnius, Octāviānus et Lepidus multōs inimīcōs prōscrīpsērunt; inter eōs erat Cicerō.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Antōnius, Octāviānus et Lepidus multōs inimīcōs prōscrīpsērunt; inter eōs erat Cicerō."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:2",
+          "legacyIndex": 2,
+          "category": "read",
+          "prompt": "How is Cicero traveling (line 2)?",
+          "options": [
+            "in a litter carried by slaves",
+            "on horseback",
+            "by ship",
+            "on foot"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cicerō fugere cōnstituit; servī eum in lectīcā ad nāvem ferēbant.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Cicerō fugere cōnstituit; servī eum in lectīcā ad nāvem ferēbant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:3",
+          "legacyIndex": 3,
+          "category": "grammar",
+          "prompt": "<u>Ferēbant</u> (line 2) is the imperfect of",
+          "options": [
+            "ferō, “carry”",
+            "faciō, “make”",
+            "fugiō, “flee”",
+            "fīō, “become”"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ferō, ferre, tulī, lātum.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Cicerō fugere cōnstituit; servī eum in lectīcā ad nāvem ferēbant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "Which two men were among the soldiers who arrived? (line 3)",
+          "options": [
+            "Herennius and Popillius",
+            "Antony and Lepidus",
+            "Octavian and Caesar",
+            "Cato and Brutus"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Mīlitēs vēnērunt, inter quōs erant Herennius centuriō et Popillius tribūnus.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Mīlitēs vēnērunt, inter quōs erant Herennius centuriō et Popillius tribūnus."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:5",
+          "legacyIndex": 5,
+          "category": "grammar",
+          "prompt": "<u>Ōrāvit ut lectīcam dēpōnerent</u> (line 4) contains",
+          "options": [
+            "an indirect command",
+            "a purpose clause",
+            "a result clause",
+            "a fear clause"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ōrō + ut + the subjunctive: indirect command.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Servī eum dēfendere parātī erant, sed Cicerō eōs ōrāvit ut lectīcam dēpōnerent."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:6",
+          "legacyIndex": 6,
+          "category": "read",
+          "prompt": "What did Cicero ask his slaves to do? (line 4)",
+          "options": [
+            "Put down the litter",
+            "Take him to the Senate",
+            "Board the ship",
+            "Fetch his speeches"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Servī eum dēfendere parātī erant, sed Cicerō eōs ōrāvit ut lectīcam dēpōnerent.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Servī eum dēfendere parātī erant, sed Cicerō eōs ōrāvit ut lectīcam dēpōnerent."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:7",
+          "legacyIndex": 7,
+          "category": "read",
+          "prompt": "According to Plutarch, who killed Cicero? (line 5)",
+          "options": [
+            "Herennius",
+            "Lepidus",
+            "Octavian",
+            "Popillius"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cicerō interfectus est; ut Plūtarchus nārrat, Herennius id facinus fēcit.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Cicerō interfectus est; ut Plūtarchus nārrat, Herennius id facinus fēcit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "Which writings are mentioned in connection with Cicero's hands? (line 6)",
+          "options": [
+            "The Philippics",
+            "The Aeneid",
+            "The Satires",
+            "The Histories"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Antōnius etiam manūs ōrātōris, quibus Philippicās scrīpserat, in Rōstrīs pōnī iussit.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Antōnius etiam manūs ōrātōris, quibus Philippicās scrīpserat, in Rōstrīs pōnī iussit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:9",
+          "legacyIndex": 9,
+          "category": "grammar",
+          "prompt": "What form is pōnī? (line 6)",
+          "options": [
+            "present passive infinitive",
+            "present active infinitive",
+            "perfect active infinitive",
+            "future indicative"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Antōnius etiam manūs ōrātōris, quibus Philippicās scrīpserat, in Rōstrīs pōnī iussit.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Antōnius etiam manūs ōrātōris, quibus Philippicās scrīpserat, in Rōstrīs pōnī iussit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:10",
+          "legacyIndex": 10,
+          "category": "read",
+          "prompt": "Where was the head displayed (line 7)?",
+          "options": [
+            "on the Rostra, where Cicero had spoken",
+            "at the Senate house",
+            "at the Colosseum",
+            "on a ship"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Ibi caput quoque Cicerōnis positum est, ubi ille ōrātiōnēs clārissimās habuerat.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Ibi caput quoque Cicerōnis positum est, ubi ille ōrātiōnēs clārissimās habuerat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs48:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "The reaction of the Romans (line 8) is",
+          "options": [
+            "They saw their orator and wept.",
+            "They cheered.",
+            "They looked away.",
+            "They called for Antony."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Ita multī Rōmānī ōrātōrem suum vidēbant et flēbant.",
+          "evidence": [
+            {
+              "line": 8,
+              "latin": "Ita multī Rōmānī ōrātōrem suum vidēbant et flēbant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "rs49",
+      "L": 49,
+      "title": "The Death of Cleopatra",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "rs49:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "Whose victory at Actium is mentioned? (line 1)",
+          "options": [
+            "Octavian's",
+            "Antony's",
+            "Cleopatra's",
+            "Lepidus's"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Post victōriam Octāviānī apud Actium, Antōnius et Cleopātra in Aegyptum rediērunt.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Post victōriam Octāviānī apud Actium, Antōnius et Cleopātra in Aegyptum rediērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "Where did Antony and Cleopatra flee (line 1)?",
+          "options": [
+            "to Egypt",
+            "to Spain",
+            "to Gaul",
+            "to Carthage"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Post victōriam Octāviānī apud Actium, Antōnius et Cleopātra in Aegyptum rediērunt.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Post victōriam Octāviānī apud Actium, Antōnius et Cleopātra in Aegyptum rediērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:2",
+          "legacyIndex": 2,
+          "category": "grammar",
+          "prompt": "<u>Secūtus est</u> (line 2) is",
+          "options": [
+            "a deponent perfect: “he followed”",
+            "a passive perfect: “he was followed”",
+            "a future: “he will follow”",
+            "an imperative: “follow!”"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sequor is deponent: passive form, active meaning.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Octāviānus eōs secūtus est et Alexandrēam oppugnāvit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:3",
+          "legacyIndex": 3,
+          "category": "grammar",
+          "prompt": "<u>Nūntiō audītō</u> (line 3) is",
+          "options": [
+            "an ablative absolute: “when the message had been heard”",
+            "a purpose clause",
+            "an indirect command",
+            "a fear clause"
+          ],
+          "correctIndex": 0,
+          "explanation": "Noun + perfect passive participle in the ablative.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Antōnius, falsō nūntiō dē Cleopātrae morte audītō, sē ipsum vulnerāvit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "Why did Antony wound himself (line 3)?",
+          "options": [
+            "He heard a false report of Cleopatra’s death.",
+            "He lost a battle.",
+            "He was captured.",
+            "He was ordered to by Octavian."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Antōnius, falsō nūntiō dē Cleopātrae morte audītō, sē ipsum vulnerāvit.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Antōnius, falsō nūntiō dē Cleopātrae morte audītō, sē ipsum vulnerāvit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:5",
+          "legacyIndex": 5,
+          "category": "read",
+          "prompt": "What did Antony learn before his death? (line 4)",
+          "options": [
+            "Cleopatra was alive.",
+            "Octavian had surrendered.",
+            "Egypt was free of Roman troops.",
+            "He had become emperor."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Ante mortem cognōvit eam vīvere; ad eam portātus est et ibi mortuus est.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Ante mortem cognōvit eam vīvere; ad eam portātus est et ibi mortuus est."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:6",
+          "legacyIndex": 6,
+          "category": "grammar",
+          "prompt": "<u>Nōlēbat</u> (line 5) means",
+          "options": [
+            "she was unwilling",
+            "she wanted",
+            "she preferred",
+            "she was able"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nōlō: “be unwilling.”",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Cleopātra, quae ā Octāviānō in triumphō dūcī nōlēbat, mortem sibi cōnscīvit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:7",
+          "legacyIndex": 7,
+          "category": "read",
+          "prompt": "What did Cleopatra refuse to do (line 5)?",
+          "options": [
+            "be led in Octavian’s triumph",
+            "speak to Octavian",
+            "leave Egypt",
+            "bury Antony"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cleopātra, quae ā Octāviānō in triumphō dūcī nōlēbat, mortem sibi cōnscīvit.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Cleopātra, quae ā Octāviānō in triumphō dūcī nōlēbat, mortem sibi cōnscīvit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "What does Plutarch admit about Cleopatra's death? (line 6)",
+          "options": [
+            "He does not know exactly how she died.",
+            "He witnessed the death himself.",
+            "He knows exactly what happened.",
+            "He says she escaped to Rome."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Quō modō mortua sit, etiam Plūtarchus nescīre fatētur.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Quō modō mortua sit, etiam Plūtarchus nescīre fatētur."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:9",
+          "legacyIndex": 9,
+          "category": "grammar",
+          "prompt": "What construction is quō modō mortua sit? (line 6)",
+          "options": [
+            "Indirect question",
+            "Purpose clause",
+            "Result clause",
+            "Indirect command"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Quō modō mortua sit, etiam Plūtarchus nescīre fatētur.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Quō modō mortua sit, etiam Plūtarchus nescīre fatētur."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:10",
+          "legacyIndex": 10,
+          "category": "read",
+          "prompt": "What does Octavian admire? (line 7)",
+          "options": [
+            "The queen's spirit",
+            "Her army's victory",
+            "The wealth of Actium",
+            "Antony's fleet"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Octāviānus, quamquam mortem eius aegrē ferēbat, animum rēgīnae mīrātus est et corpora ambōrum ūnā sepelī iussit.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Octāviānus, quamquam mortem eius aegrē ferēbat, animum rēgīnae mīrātus est et corpora ambōrum ūnā sepelī iussit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs49:candidate:11",
+          "legacyIndex": 11,
+          "category": "grammar",
+          "prompt": "What does facta est mean in this context? (line 8)",
+          "options": [
+            "became",
+            "will become",
+            "had become",
+            "is becoming"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Ita Aegyptus prōvincia Rōmāna facta est, et ultima rēgīna stirpis Ptolemaeōrum periit.",
+          "evidence": [
+            {
+              "line": 8,
+              "latin": "Ita Aegyptus prōvincia Rōmāna facta est, et ultima rēgīna stirpis Ptolemaeōrum periit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "rs50",
+      "L": 50,
+      "title": "The Dinner of Nasidienus",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "rs50:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "Who is Nasidienus (line 1)?",
+          "options": [
+            "a rich and absurd host",
+            "a Roman consul",
+            "a poet",
+            "a general"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Nasidiēnus, vir dīves sed rīdiculus, Maecēnātem et amīcōs ad cēnam invītāvit.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Nasidiēnus, vir dīves sed rīdiculus, Maecēnātem et amīcōs ad cēnam invītāvit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "Whom does Nasidienus invite? (line 1)",
+          "options": [
+            "Maecenas and friends",
+            "Horace alone",
+            "Cicero and Cato",
+            "Caesar and Antony"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Nasidiēnus, vir dīves sed rīdiculus, Maecēnātem et amīcōs ad cēnam invītāvit.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Nasidiēnus, vir dīves sed rīdiculus, Maecēnātem et amīcōs ad cēnam invītāvit."
+            }
+          ],
+          "priorNLEPatches": [
+            "sf('rs50',1,'Replace Horace as diner with Fundanius.',{correct:'Maecenas and Fundanius',e:'Maecēnātem et Fundānium. Fundanius tells Horace about the dinner.'});"
+          ],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:2",
+          "legacyIndex": 2,
+          "category": "grammar",
+          "prompt": "<u>Cum hospitēs vēnissent</u> (line 2) means",
+          "options": [
+            "when the guests had come",
+            "although the guests came",
+            "since the guests will come",
+            "whenever guests come"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cum + the pluperfect subjunctive: circumstantial.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Cum hospitēs vēnissent, servī aprum ingentem in mēnsā posuērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:3",
+          "legacyIndex": 3,
+          "category": "read",
+          "prompt": "What do the slaves bring (line 2)?",
+          "options": [
+            "a huge boar",
+            "a roast peacock",
+            "a basket of figs",
+            "a jar of wine"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cum hospitēs vēnissent, servī aprum ingentem in mēnsā posuērunt.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Cum hospitēs vēnissent, servī aprum ingentem in mēnsā posuērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "What does Nasidienus discuss at length? (line 3)",
+          "options": [
+            "Food and wine",
+            "Law and politics",
+            "War and peace",
+            "The history of Rome"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Nasidiēnus diū dē cibīs et vīnīs disputābat; convīvīs omnia explicāre cupiēbat.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Nasidiēnus diū dē cibīs et vīnīs disputābat; convīvīs omnia explicāre cupiēbat."
+            }
+          ],
+          "priorNLEPatches": [
+            "sf('rs50',4,'Keep the explanation aligned with diū.',{e:'Diū dē vīnō et dē aprō disputāvit: he talked at length about wine and the boar.'});"
+          ],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:5",
+          "legacyIndex": 5,
+          "category": "grammar",
+          "prompt": "What does cum dominus dē pisce disputāret mean? (line 4)",
+          "options": [
+            "while the host was discussing fish",
+            "after the host had eaten fish",
+            "in order that the host might discuss fish",
+            "if the host discusses fish"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cum dominus dē pisce disputāret, subitō aulaea dē tēctō in patinam cecidērunt et cibum pulvere ātrō tēxērunt.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Cum dominus dē pisce disputāret, subitō aulaea dē tēctō in patinam cecidērunt et cibum pulvere ātrō tēxērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:6",
+          "legacyIndex": 6,
+          "category": "read",
+          "prompt": "What happens to the food? (line 4)",
+          "options": [
+            "Falling hangings cover it with black dust.",
+            "It is stolen by the guests.",
+            "It is burned in a fire.",
+            "It is thrown into the street."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cum dominus dē pisce disputāret, subitō aulaea dē tēctō in patinam cecidērunt et cibum pulvere ātrō tēxērunt.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Cum dominus dē pisce disputāret, subitō aulaea dē tēctō in patinam cecidērunt et cibum pulvere ātrō tēxērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:7",
+          "legacyIndex": 7,
+          "category": "read",
+          "prompt": "How does Nasidienus react (line 5)?",
+          "options": [
+            "He weeps.",
+            "He laughs.",
+            "He scolds the slaves.",
+            "He orders another dinner."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Nasidiēnus flēbat; Varius autem vix rīsum reprimere poterat.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Nasidiēnus flēbat; Varius autem vix rīsum reprimere poterat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "How does Varius react? (line 5)",
+          "options": [
+            "He can scarcely suppress laughter.",
+            "He weeps loudly.",
+            "He praises the food.",
+            "He immediately falls asleep."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Nasidiēnus flēbat; Varius autem vix rīsum reprimere poterat.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Nasidiēnus flēbat; Varius autem vix rīsum reprimere poterat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:9",
+          "legacyIndex": 9,
+          "category": "read",
+          "prompt": "What do the guests do when new dishes are offered? (line 6)",
+          "options": [
+            "They leave without tasting those dishes.",
+            "They order more wine.",
+            "They praise the new dishes.",
+            "They stay all night."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cum dominus novōs cibōs porrigeret et iterum dē eīs diū disputāret, hospitēs discessērunt neque hōs cibōs gustāvērunt.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Cum dominus novōs cibōs porrigeret et iterum dē eīs diū disputāret, hospitēs discessērunt neque hōs cibōs gustāvērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:10",
+          "legacyIndex": 10,
+          "category": "grammar",
+          "prompt": "What construction is cum dominus novōs cibōs porrigeret? (line 6)",
+          "options": [
+            "Circumstantial cum clause",
+            "Purpose clause",
+            "Indirect question",
+            "Direct command"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cum dominus novōs cibōs porrigeret et iterum dē eīs diū disputāret, hospitēs discessērunt neque hōs cibōs gustāvērunt.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Cum dominus novōs cibōs porrigeret et iterum dē eīs diū disputāret, hospitēs discessērunt neque hōs cibōs gustāvērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs50:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "Who recounts the incident to Horace? (line 7)",
+          "options": [
+            "Fundanius",
+            "Maecenas",
+            "Varius",
+            "Nasidienus"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Fundānius, quī inter hospitēs erat, haec Horātiō nārrat; Horātius autem rem versibus dēscripsit.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Fundānius, quī inter hospitēs erat, haec Horātiō nārrat; Horātius autem rem versibus dēscripsit."
+            }
+          ],
+          "priorNLEPatches": [
+            "sf('rs50',11,'Distinguish who reports the dinner from who writes it.',{q:'Who tells Horace about the dinner in line 7?',correct:'Fundanius, who attended it',other:['Nasidienus himself','Maecenas alone','a slave'],e:'Fundānius Horātiō nārrāvit. Horace writes about the dinner in verse.'});"
+          ],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "rs51",
+      "L": 51,
+      "title": "Silius Italicus and the Tomb of Vergil",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "rs51:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "What kind of man is Silius Italicus (line 1)?",
+          "options": [
+            "a rich former consul who loved Vergil",
+            "a poor teacher",
+            "a Greek slave",
+            "a general"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Silius Italicus, vir dīves et ōlim cōnsul, Vergiliō maximē studēbat.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Silius Italicus, vir dīves et ōlim cōnsul, Vergiliō maximē studēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:1",
+          "legacyIndex": 1,
+          "category": "grammar",
+          "prompt": "<u>Vergiliō studēbat</u> (line 1) means",
+          "options": [
+            "he was devoted to Vergil",
+            "he studied under Vergil",
+            "he was taught by Vergil",
+            "Vergil studied him"
+          ],
+          "correctIndex": 0,
+          "explanation": "Studeō takes the dative.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Silius Italicus, vir dīves et ōlim cōnsul, Vergiliō maximē studēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:2",
+          "legacyIndex": 2,
+          "category": "read",
+          "prompt": "What did Silius possess in abundance? (line 2)",
+          "options": [
+            "Books, statues, and portraits",
+            "Ships, horses, and weapons",
+            "Farms, cattle, and grain",
+            "Coins, rings, and gems"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Multōs librōs, multās statuās, multās imāginēs habēbat.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Multōs librōs, multās statuās, multās imāginēs habēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:3",
+          "legacyIndex": 3,
+          "category": "read",
+          "prompt": "Where was the poet's tomb? (line 5)",
+          "options": [
+            "At Naples",
+            "At Rome",
+            "At Carthage",
+            "At Athens"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Sepulcrum poētae Neāpolī ut templum colēbat.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Sepulcrum poētae Neāpolī ut templum colēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "How did Silius treat the tomb? (line 5)",
+          "options": [
+            "As a temple",
+            "As a market",
+            "As a palace",
+            "As a school"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Sepulcrum poētae Neāpolī ut templum colēbat.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Sepulcrum poētae Neāpolī ut templum colēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:5",
+          "legacyIndex": 5,
+          "category": "read",
+          "prompt": "Which birthday did Silius celebrate more devoutly (line 4)?",
+          "options": [
+            "Vergil’s",
+            "his own",
+            "Augustus’",
+            "Caesar’s"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Diem nātālem Vergiliī religiōsius quam suum celebrābat.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Diem nātālem Vergiliī religiōsius quam suum celebrābat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:6",
+          "legacyIndex": 6,
+          "category": "grammar",
+          "prompt": "What does poētae favēbat mean? (line 6)",
+          "options": [
+            "he favored the poet",
+            "the poet favored him",
+            "he will favor the poet",
+            "he had been favored by the poet"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Poētae nōn sōlum favēbat, sed etiam ipse carmina scrībēbat.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Poētae nōn sōlum favēbat, sed etiam ipse carmina scrībēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:7",
+          "legacyIndex": 7,
+          "category": "read",
+          "prompt": "Besides honoring the poet, what did Silius do himself? (line 6)",
+          "options": [
+            "Wrote poetry",
+            "Painted portraits",
+            "Built ships",
+            "Led armies"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Poētae nōn sōlum favēbat, sed etiam ipse carmina scrībēbat.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Poētae nōn sōlum favēbat, sed etiam ipse carmina scrībēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:8",
+          "legacyIndex": 8,
+          "category": "grammar",
+          "prompt": "What kind of clause is cum dē morte Siliī scrīberet? (line 7)",
+          "options": [
+            "Circumstantial cum clause",
+            "Purpose clause",
+            "Indirect question",
+            "Result clause"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius, cum dē morte Siliī scrīberet, dē brevitāte vītae hūmānae cōgitābat.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Plīnius, cum dē morte Siliī scrīberet, dē brevitāte vītae hūmānae cōgitābat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:9",
+          "legacyIndex": 9,
+          "category": "read",
+          "prompt": "What did Pliny reflect on? (line 7)",
+          "options": [
+            "The brevity of human life",
+            "The size of Rome",
+            "The history of poetry",
+            "The cost of books"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius, cum dē morte Siliī scrīberet, dē brevitāte vītae hūmānae cōgitābat.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Plīnius, cum dē morte Siliī scrīberet, dē brevitāte vītae hūmānae cōgitābat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:10",
+          "legacyIndex": 10,
+          "category": "read",
+          "prompt": "Who writes about Silius's death? (line 7)",
+          "options": [
+            "Pliny",
+            "Vergil",
+            "Horace",
+            "Maecenas"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius, cum dē morte Siliī scrīberet, dē brevitāte vītae hūmānae cōgitābat.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Plīnius, cum dē morte Siliī scrīberet, dē brevitāte vītae hūmānae cōgitābat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs51:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "How is Silius's devotion to Vergil illustrated? (lines 3, 4, 5)",
+          "options": [
+            "He celebrates Vergil's birthday and honors his tomb like a temple.",
+            "He refuses to read Vergil.",
+            "He destroys Vergil's works.",
+            "He criticizes all poets."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Inter omnēs poētās Vergilium maximē venerābātur. Diem nātālem Vergiliī religiōsius quam suum celebrābat. Sepulcrum poētae Neāpolī ut templum colēbat.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Inter omnēs poētās Vergilium maximē venerābātur."
+            },
+            {
+              "line": 4,
+              "latin": "Diem nātālem Vergiliī religiōsius quam suum celebrābat."
+            },
+            {
+              "line": 5,
+              "latin": "Sepulcrum poētae Neāpolī ut templum colēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "rs52",
+      "L": 52,
+      "title": "Mushrooms and Gods",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "rs52:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "What do many ancient writers report about Claudius's death? (line 1)",
+          "options": [
+            "He was killed by poison.",
+            "He died at sea.",
+            "He died in battle.",
+            "He escaped Rome."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Claudius, imperātor Rōmānus, ut multī antīquī scrīptōrēs nārrant, venēnō necātus est.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Claudius, imperātor Rōmānus, ut multī antīquī scrīptōrēs nārrant, venēnō necātus est."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "How do the accounts of Claudius's death compare? (line 2)",
+          "options": [
+            "Some blame Agrippina, but the writers do not agree on everything.",
+            "All writers agree in every detail.",
+            "No writer mentions Agrippina.",
+            "All writers say Claudius survived."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Aliī Agrippīnam huius sceleris auctōrem fuisse dīcunt; inter scrīptōrēs tamen nōn omnia cōnveniunt.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Aliī Agrippīnam huius sceleris auctōrem fuisse dīcunt; inter scrīptōrēs tamen nōn omnia cōnveniunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:2",
+          "legacyIndex": 2,
+          "category": "read",
+          "prompt": "What did Agrippina want (line 3)?",
+          "options": [
+            "her son to be emperor",
+            "her son to be consul",
+            "a new husband",
+            "to leave Rome"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Agrippīna, ut nārrātur, fīlium suum Nerōnem imperātōrem creāre cupiēbat.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Agrippīna, ut nārrātur, fīlium suum Nerōnem imperātōrem creāre cupiēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:3",
+          "legacyIndex": 3,
+          "category": "grammar",
+          "prompt": "<u>Creāre cupiēbat</u> (line 3) shows",
+          "options": [
+            "a complementary infinitive after cupiō",
+            "an indirect command",
+            "a purpose clause",
+            "a fear clause"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cupiō + the infinitive.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Agrippīna, ut nārrātur, fīlium suum Nerōnem imperātōrem creāre cupiēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "What did the Senate do after Claudius's death? (line 4)",
+          "options": [
+            "Enrolled him among the gods",
+            "Exiled him",
+            "Made him consul",
+            "Destroyed his books"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Senātus Claudium inter deōs rettulit; Nerō autem iocābātur.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Senātus Claudium inter deōs rettulit; Nerō autem iocābātur."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:5",
+          "legacyIndex": 5,
+          "category": "grammar",
+          "prompt": "What construction is fungōs cibum deōrum esse? (line 5)",
+          "options": [
+            "Indirect statement",
+            "Indirect command",
+            "Purpose clause",
+            "Result clause"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Fungōs cibum deōrum esse dīcēbat; per fungōs enim Claudius deus factus erat.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Fungōs cibum deōrum esse dīcēbat; per fungōs enim Claudius deus factus erat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:6",
+          "legacyIndex": 6,
+          "category": "read",
+          "prompt": "Nero’s joke in line 5 is that",
+          "options": [
+            "mushrooms are the food of the gods because they made Claudius one",
+            "mushrooms are poisonous",
+            "Claudius loved mushrooms",
+            "Agrippina cooked well"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Fungōs cibum deōrum esse dīcēbat; per fungōs enim Claudius deus factus erat.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Fungōs cibum deōrum esse dīcēbat; per fungōs enim Claudius deus factus erat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:7",
+          "legacyIndex": 7,
+          "category": "grammar",
+          "prompt": "What does per fungōs mean? (line 5)",
+          "options": [
+            "through mushrooms",
+            "without mushrooms",
+            "against mushrooms",
+            "before mushrooms"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Fungōs cibum deōrum esse dīcēbat; per fungōs enim Claudius deus factus erat.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Fungōs cibum deōrum esse dīcēbat; per fungōs enim Claudius deus factus erat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "To whom is the satire attributed? (line 6)",
+          "options": [
+            "Seneca",
+            "Cicero",
+            "Vergil",
+            "Livy"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Senecae tribuitur fābula rīdicula dē Claudiō mortuō; ea Apocolocyntōsis appellātur.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Senecae tribuitur fābula rīdicula dē Claudiō mortuō; ea Apocolocyntōsis appellātur."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:9",
+          "legacyIndex": 9,
+          "category": "read",
+          "prompt": "What is the satire called? (line 6)",
+          "options": [
+            "Apocolocyntōsis",
+            "Aeneid",
+            "Philippics",
+            "Metamorphoses"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Senecae tribuitur fābula rīdicula dē Claudiō mortuō; ea Apocolocyntōsis appellātur.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Senecae tribuitur fābula rīdicula dē Claudiō mortuō; ea Apocolocyntōsis appellātur."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:10",
+          "legacyIndex": 10,
+          "category": "grammar",
+          "prompt": "<u>Ad caelum ascendit</u> and <u>ad īnferōs dēscendit</u> (line 7) are",
+          "options": [
+            "opposite motions",
+            "synonyms",
+            "commands",
+            "questions"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ascendō and dēscendō are opposites.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "In hāc fābulā Claudius ad caelum ascendit, sed deī eum nōn accipiunt; dēnique ad īnferōs dēscendit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs52:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "The overall tone of the passage is",
+          "options": [
+            "satirical",
+            "solemn",
+            "heroic",
+            "sad"
+          ],
+          "correctIndex": 0,
+          "explanation": "Imperātōrēs mortuī dērīdēbantur.",
+          "evidence": [],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "external-source/intro verification pending"
+        }
+      ]
+    },
+    {
+      "id": "rs53",
+      "L": 53,
+      "title": "A Letter to Calpurnia",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "rs53:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "Where is Calpurnia (line 1)?",
+          "options": [
+            "in Campania",
+            "in Rome",
+            "in Gaul",
+            "at sea"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius Calpurniae, uxōrī suae, quae valētūdinis causā in Campāniā manēbat, epistulam scrīpsit.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Plīnius Calpurniae, uxōrī suae, quae valētūdinis causā in Campāniā manēbat, epistulam scrīpsit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "Why is Calpurnia staying in Campania? (line 1)",
+          "options": [
+            "For her health",
+            "To seek public office",
+            "To study poetry",
+            "To attend a triumph"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius Calpurniae, uxōrī suae, quae valētūdinis causā in Campāniā manēbat, epistulam scrīpsit.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Plīnius Calpurniae, uxōrī suae, quae valētūdinis causā in Campāniā manēbat, epistulam scrīpsit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:2",
+          "legacyIndex": 2,
+          "category": "read",
+          "prompt": "Why does Pliny complain about his business affairs? (line 2)",
+          "options": [
+            "They prevented him from accompanying her to Campania.",
+            "They made him leave Rome forever.",
+            "They forced her to write a book.",
+            "They ended his friendship with her."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: “Numquam magis dē negōtiīs meīs questus sum; tē enim in Campāniam sequī nōn potuī.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "“Numquam magis dē negōtiīs meīs questus sum; tē enim in Campāniam sequī nōn potuī."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:3",
+          "legacyIndex": 3,
+          "category": "grammar",
+          "prompt": "<u>Sī valēs, laetus sum</u> (line 3) is",
+          "options": [
+            "a simple condition",
+            "a contrary-to-fact condition",
+            "a future less vivid condition",
+            "a purpose clause"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sī + the present indicative.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Sī valēs, laetus sum; sī aegrōtās, ānxius sum."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "How does Pliny feel if Calpurnia is ill? (line 3)",
+          "options": [
+            "Anxious",
+            "Indifferent",
+            "Angry",
+            "Amused"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Sī valēs, laetus sum; sī aegrōtās, ānxius sum.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Sī valēs, laetus sum; sī aegrōtās, ānxius sum."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:5",
+          "legacyIndex": 5,
+          "category": "read",
+          "prompt": "How often does Pliny ask Calpurnia to write? (line 5)",
+          "options": [
+            "Once or even twice daily",
+            "Once a month",
+            "Once a year",
+            "Only when she returns"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Rogō ut mihi cotīdiē semel vel etiam bis scrībās.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Rogō ut mihi cotīdiē semel vel etiam bis scrībās."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:6",
+          "legacyIndex": 6,
+          "category": "grammar",
+          "prompt": "What construction is ut mihi cotīdiē semel vel etiam bis scrībās? (line 5)",
+          "options": [
+            "Indirect command or request",
+            "Result clause",
+            "Temporal clause",
+            "Indirect statement"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Rogō ut mihi cotīdiē semel vel etiam bis scrībās.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Rogō ut mihi cotīdiē semel vel etiam bis scrībās."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:7",
+          "legacyIndex": 7,
+          "category": "grammar",
+          "prompt": "What form is lēgerō here? (line 6)",
+          "options": [
+            "future perfect indicative",
+            "imperfect indicative",
+            "present infinitive",
+            "perfect passive participle"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Sī litterās tuās lēgerō, ad breve tempus sēcūrior erō; sed statim rūrsus timēbō. Valē.”",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Sī litterās tuās lēgerō, ad breve tempus sēcūrior erō; sed statim rūrsus timēbō. Valē.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "What will reading her letters do for Pliny? (line 6)",
+          "options": [
+            "Reassure him briefly before his fear returns",
+            "End his anxiety permanently",
+            "Make him forget her",
+            "Make him refuse to write"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Sī litterās tuās lēgerō, ad breve tempus sēcūrior erō; sed statim rūrsus timēbō. Valē.”",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Sī litterās tuās lēgerō, ad breve tempus sēcūrior erō; sed statim rūrsus timēbō. Valē.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:9",
+          "legacyIndex": 9,
+          "category": "read",
+          "prompt": "What does Pliny wish to see with his own eyes? (line 4)",
+          "options": [
+            "How well she is",
+            "The sea at Campania",
+            "Her new house",
+            "The Roman Senate"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cupiō oculīs meīs vidēre quōmodo valeās.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Cupiō oculīs meīs vidēre quōmodo valeās."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:10",
+          "legacyIndex": 10,
+          "category": "grammar",
+          "prompt": "What construction is quōmodo valeās? (line 4)",
+          "options": [
+            "Indirect question",
+            "Purpose clause",
+            "Result clause",
+            "Indirect command"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cupiō oculīs meīs vidēre quōmodo valeās.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Cupiō oculīs meīs vidēre quōmodo valeās."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "rs53:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "What does the final line say Pliny shows in his letters? (line 7)",
+          "options": [
+            "His fear and love",
+            "His ambition and anger",
+            "His wealth and fame",
+            "His learning and humor"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Ita Plīnius timōrem suum et amōrem litterīs ostendit.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Ita Plīnius timōrem suum et amōrem litterīs ostendit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "ld54",
+      "L": 54,
+      "title": "Masada",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "ld54:candidate:0",
+          "legacyIndex": 0,
+          "category": "grammar",
+          "prompt": "What does postquam Hierosolyma capta sunt mean? (line 1)",
+          "options": [
+            "after Jerusalem was captured",
+            "before Jerusalem was captured",
+            "while Jerusalem was being built",
+            "if Jerusalem is captured"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Postquam Hierosolyma capta sunt, Iūdaeī quī in arce Masadā manēbant Rōmānīs resistēbant.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Postquam Hierosolyma capta sunt, Iūdaeī quī in arce Masadā manēbant Rōmānīs resistēbant."
+            }
+          ],
+          "priorNLEPatches": [
+            "sf('ld54',0,'A causal reading of an ablative absolute can also be valid.',{other:['although Jerusalem was capturing','because Jerusalem captured the army','so that Jerusalem was captured']});"
+          ],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "Who resisted the Romans at Masada? (line 1)",
+          "options": [
+            "Jews remaining in the fortress",
+            "Roman senators",
+            "Egyptian merchants",
+            "Greek philosophers"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Postquam Hierosolyma capta sunt, Iūdaeī quī in arce Masadā manēbant Rōmānīs resistēbant.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Postquam Hierosolyma capta sunt, Iūdaeī quī in arce Masadā manēbant Rōmānīs resistēbant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:2",
+          "legacyIndex": 2,
+          "category": "read",
+          "prompt": "Why did Silva build a wall around the fortress (line 2)?",
+          "options": [
+            "to keep anyone from escaping",
+            "to protect his soldiers from the weather",
+            "to honor the defenders",
+            "to find water"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Dux Rōmānus, Flāvius Silva, mūrum circum arcem aedificāvit nē quis fugeret.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Dux Rōmānus, Flāvius Silva, mūrum circum arcem aedificāvit nē quis fugeret."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:3",
+          "legacyIndex": 3,
+          "category": "grammar",
+          "prompt": "<u>Nē quis fugeret</u> (line 2) expresses",
+          "options": [
+            "purpose",
+            "result",
+            "a wish",
+            "a fear"
+          ],
+          "correctIndex": 0,
+          "explanation": "Nē + subjunctive: negative purpose.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Dux Rōmānus, Flāvius Silva, mūrum circum arcem aedificāvit nē quis fugeret."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "<u>Agger … crēscēbat</u> (line 3) indicates that the ramp",
+          "options": [
+            "was growing higher",
+            "was falling down",
+            "was burning",
+            "was hidden"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Deinde agger ad mūrōs arcis crēscēbat.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Deinde agger ad mūrōs arcis crēscēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:5",
+          "legacyIndex": 5,
+          "category": "grammar",
+          "prompt": "What does alterō mūrō tandem ignī incēnsō mean? (line 4)",
+          "options": [
+            "when the second wall had finally been set on fire",
+            "before the wall was built",
+            "when the Romans entered the fortress",
+            "while the wall was being repaired"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Alterō mūrō tandem ignī incēnsō, Rōmānī nocte quiēvērunt, postrīdiē arcem intrātūrī.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Alterō mūrō tandem ignī incēnsō, Rōmānī nocte quiēvērunt, postrīdiē arcem intrātūrī."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:6",
+          "legacyIndex": 6,
+          "category": "read",
+          "prompt": "According to Josephus, what did Eleazar urge his people not to do? (line 5)",
+          "options": [
+            "Serve the Romans",
+            "Leave the fortress for water",
+            "Speak to one another",
+            "Build another wall"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Iōsēphus nārrat Eleazārem suōs hortātum esse nē Rōmānīs servīrent.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Iōsēphus nārrat Eleazārem suōs hortātum esse nē Rōmānīs servīrent."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:7",
+          "legacyIndex": 7,
+          "category": "read",
+          "prompt": "According to lines 6–7, what did the Romans find the next day?",
+          "options": [
+            "silence and no one alive",
+            "a great battle",
+            "an open gate and a feast",
+            "fresh soldiers"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Secundum Iōsēphum, multī hominēs in arce eā nocte periērunt, etiam mulierēs līberīque. Postrīdiē mīlitēs Rōmānī arcem intrāvērunt. Silentium erat; nēmō vīvus appārēbat.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Secundum Iōsēphum, multī hominēs in arce eā nocte periērunt, etiam mulierēs līberīque."
+            },
+            {
+              "line": 7,
+              "latin": "Postrīdiē mīlitēs Rōmānī arcem intrāvērunt. Silentium erat; nēmō vīvus appārēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "Who survived (line 8)?",
+          "options": [
+            "two women and five children",
+            "the commander",
+            "all the soldiers",
+            "no one"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Tum duae fēminae et quīnque līberī, quī in cavō sē cēlāverant, ex latebrīs exiērunt.",
+          "evidence": [
+            {
+              "line": 8,
+              "latin": "Tum duae fēminae et quīnque līberī, quī in cavō sē cēlāverant, ex latebrīs exiērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:9",
+          "legacyIndex": 9,
+          "category": "grammar",
+          "prompt": "<u>Quid in arce factum esset</u> (line 9) is",
+          "options": [
+            "an indirect question",
+            "a purpose clause",
+            "a result clause",
+            "a relative clause of purpose"
+          ],
+          "correctIndex": 0,
+          "explanation": "Quid + subjunctive after cognōvērunt: an indirect question.",
+          "evidence": [
+            {
+              "line": 9,
+              "latin": "Ex eīs Rōmānī cognōvērunt quid in arce factum esset, ut Iōsēphus nārrat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:10",
+          "legacyIndex": 10,
+          "category": "grammar",
+          "prompt": "What type of condition is nisi hae fēminae cum līberīs superfuissent, Rōmānī rem ex eīs cognōscere nōn potuissent? (line 10)",
+          "options": [
+            "Past contrary-to-fact condition",
+            "Simple present condition",
+            "Future more vivid condition",
+            "Present contrary-to-fact condition"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Nisi hae fēminae cum līberīs superfuissent, Rōmānī rem ex eīs cognōscere nōn potuissent.",
+          "evidence": [
+            {
+              "line": 10,
+              "latin": "Nisi hae fēminae cum līberīs superfuissent, Rōmānī rem ex eīs cognōscere nōn potuissent."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld54:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "What issue does the final line raise? (line 11)",
+          "options": [
+            "What we can know with certainty from Josephus's account",
+            "How the Romans built the ramp",
+            "How high the fortress stood",
+            "Who built the city of Jerusalem"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Haec Iōsēphus nārrat. Quid autem certē scīre possumus?",
+          "evidence": [
+            {
+              "line": 11,
+              "latin": "Haec Iōsēphus nārrat. Quid autem certē scīre possumus?"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "ld55",
+      "L": 55,
+      "title": "The Young Reader at Misenum",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "ld55:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "In line 1, <u>Mīsēnī</u> means",
+          "options": [
+            "at Misenum",
+            "of Misenum",
+            "to Misenum",
+            "Misenum’s"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius adulēscēns cum mātre Mīsēnī manēbat; avunculus enim nāvibus profectus erat.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Plīnius adulēscēns cum mātre Mīsēnī manēbat; avunculus enim nāvibus profectus erat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "How had Pliny's uncle departed? (line 1)",
+          "options": [
+            "By ship",
+            "On horseback",
+            "On foot",
+            "By carriage"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius adulēscēns cum mātre Mīsēnī manēbat; avunculus enim nāvibus profectus erat.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Plīnius adulēscēns cum mātre Mīsēnī manēbat; avunculus enim nāvibus profectus erat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:2",
+          "legacyIndex": 2,
+          "category": "read",
+          "prompt": "<u>Tēcta nūtābant</u> (line 2) suggests that",
+          "options": [
+            "the buildings were swaying",
+            "the roofs were being repaired",
+            "the houses were empty",
+            "the buildings were burning"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Terra saepe tremēbat, tēcta nūtābant.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Terra saepe tremēbat, tēcta nūtābant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:3",
+          "legacyIndex": 3,
+          "category": "read",
+          "prompt": "What did Pliny ask for (line 3)?",
+          "options": [
+            "a book by Livy",
+            "a ship",
+            "some food",
+            "his mother"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius tamen librum Līviī poposcit et quasi per ōtium lēgit.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Plīnius tamen librum Līviī poposcit et quasi per ōtium lēgit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "<u>Quasi per ōtium lēgit</u> (line 3) suggests that Pliny read",
+          "options": [
+            "as if he had leisure",
+            "with great fear",
+            "while sailing",
+            "quickly and carelessly"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius tamen librum Līviī poposcit et quasi per ōtium lēgit.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Plīnius tamen librum Līviī poposcit et quasi per ōtium lēgit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:5",
+          "legacyIndex": 5,
+          "category": "grammar",
+          "prompt": "<u>Quī nūper ex Hispāniā vēnerat</u> (line 4) modifies",
+          "options": [
+            "amīcus",
+            "Plīnius",
+            "avunculī",
+            "Hispāniā"
+          ],
+          "correctIndex": 0,
+          "explanation": "A relative clause describing the friend.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Amīcus avunculī, quī nūper ex Hispāniā vēnerat, eum et mātrem reprehendit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:6",
+          "legacyIndex": 6,
+          "category": "read",
+          "prompt": "The friend’s argument in line 5 is that",
+          "options": [
+            "the uncle, living or dead, would want them to be safe",
+            "the uncle had gone to Spain",
+            "the cloud would soon pass",
+            "they should wait for the uncle"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Postrīdiē, cum oppidum relīquissent, idem amīcus dīxit: “Sī avunculus tuus vīvit, vult vōs esse salvōs; sī periit, vōs superstitēs esse voluit.”",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Postrīdiē, cum oppidum relīquissent, idem amīcus dīxit: “Sī avunculus tuus vīvit, vult vōs esse salvōs; sī periit, vōs superstitēs esse voluit.”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:7",
+          "legacyIndex": 7,
+          "category": "grammar",
+          "prompt": "What does vōbīs statim fugiendum est mean? (line 6)",
+          "options": [
+            "You must flee immediately.",
+            "We must flee immediately.",
+            "You have fled.",
+            "You should wait here."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: “Cūr cunctāminī? Vōbīs statim fugiendum est!”",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "“Cūr cunctāminī? Vōbīs statim fugiendum est!”"
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "<u>Gravis aetāte</u> (line 7) describes",
+          "options": [
+            "Pliny’s mother",
+            "the friend",
+            "the uncle",
+            "Livy"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Māter, quae aetāte et corpore gravis erat, nōn facile fugere poterat.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Māter, quae aetāte et corpore gravis erat, nōn facile fugere poterat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:9",
+          "legacyIndex": 9,
+          "category": "grammar",
+          "prompt": "<u>Ut sine sē fugeret</u> (line 8) is",
+          "options": [
+            "an indirect command",
+            "a result clause",
+            "a purpose clause",
+            "a fear clause"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ōrāvit … ut + subjunctive: an indirect command.",
+          "evidence": [
+            {
+              "line": 8,
+              "latin": "Itaque ōrāvit fīlium ut sine sē fugeret."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:10",
+          "legacyIndex": 10,
+          "category": "read",
+          "prompt": "In line 9, Pliny",
+          "options": [
+            "refuses to leave without his mother",
+            "abandons his mother",
+            "sails to Stabiae",
+            "finishes his book"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plīnius autem sine mātre salvus esse nōluit; manum eius prehendit et eam sēcum dūxit.",
+          "evidence": [
+            {
+              "line": 9,
+              "latin": "Plīnius autem sine mātre salvus esse nōluit; manum eius prehendit et eam sēcum dūxit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld55:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "How dense was the darkness? (line 10)",
+          "options": [
+            "So dense that they could see nothing.",
+            "They could see the sun clearly.",
+            "They could see distant mountains.",
+            "It was only slightly dark."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Nūbēs nigra post eōs veniēbat; mox tenebrae tam dēnsae erant ut nihil vidēre possent.",
+          "evidence": [
+            {
+              "line": 10,
+              "latin": "Nūbēs nigra post eōs veniēbat; mox tenebrae tam dēnsae erant ut nihil vidēre possent."
+            }
+          ],
+          "priorNLEPatches": [
+            "sf('ld55',11,'Keep the question aligned with the revised passage.',{q:'<u>Tenebrae tam dēnsae erant</u> (line 10) describes the scene as',e:'The darkness was so thick that they could see nothing.'});"
+          ],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "ld56",
+      "L": 56,
+      "title": "The Rain Among the Quadi",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "ld56:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "Where is the war being fought (line 1)?",
+          "options": [
+            "across the Danube",
+            "in Spain",
+            "beyond the Rhine",
+            "in Africa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Marcus Aurelius, imperātor Rōmānus, trāns Danuvium contrā Quadōs bellum gerēbat.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Marcus Aurelius, imperātor Rōmānus, trāns Danuvium contrā Quadōs bellum gerēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "What problem do the Romans face (lines 2–3)?",
+          "options": [
+            "They are surrounded and have no water in the summer heat.",
+            "They have run out of food.",
+            "Their ships have been captured.",
+            "Their emperor is ill."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Quadī exercitum Rōmānum in locō angustō circumvēnērunt, ubi mīlitēs aquam invenīre nōn poterant. Aestās erat, et sōl ācriter ārdēbat; mīlitēs, siti dēfessī, vix pugnāre poterant.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Quadī exercitum Rōmānum in locō angustō circumvēnērunt, ubi mīlitēs aquam invenīre nōn poterant."
+            },
+            {
+              "line": 3,
+              "latin": "Aestās erat, et sōl ācriter ārdēbat; mīlitēs, siti dēfessī, vix pugnāre poterant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:2",
+          "legacyIndex": 2,
+          "category": "grammar",
+          "prompt": "<u>Siti dēfessī</u> (line 3) means",
+          "options": [
+            "weary with thirst",
+            "tired of drinking",
+            "thirsty after the war",
+            "without thirst"
+          ],
+          "correctIndex": 0,
+          "explanation": "The ablative of cause: “weary from thirst.”",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Aestās erat, et sōl ācriter ārdēbat; mīlitēs, siti dēfessī, vix pugnāre poterant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:3",
+          "legacyIndex": 3,
+          "category": "grammar",
+          "prompt": "<u>Nēmō erat quīn timēret</u> (line 4) means",
+          "options": [
+            "there was no one who did not fear",
+            "there was no one who feared",
+            "no one was afraid that",
+            "they were not afraid"
+          ],
+          "correctIndex": 0,
+          "explanation": "A negated relative clause of characteristic introduced by quīn.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Nēmō erat quīn timēret nē tōtus exercitus perīret."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:4",
+          "legacyIndex": 4,
+          "category": "grammar",
+          "prompt": "<u>Nē tōtus exercitus perīret</u> (line 4) is",
+          "options": [
+            "a fear clause",
+            "a purpose clause",
+            "a result clause",
+            "a quin clause"
+          ],
+          "correctIndex": 0,
+          "explanation": "Timeō nē + the subjunctive: fear that.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Nēmō erat quīn timēret nē tōtus exercitus perīret."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:5",
+          "legacyIndex": 5,
+          "category": "read",
+          "prompt": "What help did the soldiers await? (line 5)",
+          "options": [
+            "Help from the gods",
+            "Help from the enemy",
+            "Help from merchants",
+            "Help from sailors"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Auxilium deōrum exspectābant.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Auxilium deōrum exspectābant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:6",
+          "legacyIndex": 6,
+          "category": "grammar",
+          "prompt": "What does ad aquam excipiendam express? (line 7)",
+          "options": [
+            "Purpose: to collect water",
+            "A result: they collected water",
+            "A condition: if water is collected",
+            "An indirect question"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Mīlitēs aquam ōre excēpērunt; scūta galeāsque ad aquam excipiendam sustulērunt et equīs quoque aquam dedērunt.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Mīlitēs aquam ōre excēpērunt; scūta galeāsque ad aquam excipiendam sustulērunt et equīs quoque aquam dedērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:7",
+          "legacyIndex": 7,
+          "category": "read",
+          "prompt": "What happens in line 6?",
+          "options": [
+            "Clouds cover the sky and heavy rain falls.",
+            "The Romans find a river.",
+            "The Quadi retreat.",
+            "A comet appears."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Subitō nūbēs ingentēs caelum tēxērunt, et imber magnus dēcidit.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Subitō nūbēs ingentēs caelum tēxērunt, et imber magnus dēcidit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "How did the soldiers collect and share the water? (line 7)",
+          "options": [
+            "They caught it with their mouths, lifted shields and helmets, and gave water to the horses.",
+            "They built an aqueduct.",
+            "They drank from a river.",
+            "They took water from the enemy."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Mīlitēs aquam ōre excēpērunt; scūta galeāsque ad aquam excipiendam sustulērunt et equīs quoque aquam dedērunt.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Mīlitēs aquam ōre excēpērunt; scūta galeāsque ad aquam excipiendam sustulērunt et equīs quoque aquam dedērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:9",
+          "legacyIndex": 9,
+          "category": "read",
+          "prompt": "What frightened the enemy, according to Dio? (line 8)",
+          "options": [
+            "Lightning and hail",
+            "A new Roman fleet",
+            "An earthquake",
+            "A forest fire"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Hostēs, dum Rōmānī bibēbant, impetum fēcērunt; sed, ut Diō nārrat, fulmina et grandō hostēs terruērunt.",
+          "evidence": [
+            {
+              "line": 8,
+              "latin": "Hostēs, dum Rōmānī bibēbant, impetum fēcērunt; sed, ut Diō nārrat, fulmina et grandō hostēs terruērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:10",
+          "legacyIndex": 10,
+          "category": "read",
+          "prompt": "To whom did different accounts attribute the rain? (line 9)",
+          "options": [
+            "An Egyptian magician, Marcus himself, or Christian soldiers",
+            "Only Roman senators",
+            "Only the enemy's commander",
+            "Only an Egyptian king"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Aliī dīcēbant magum Aegyptium deōs precātum esse; aliī Mārcum ipsum, aliī mīlitēs Chrīstiānōs imbrem precibus impetrāvisse.",
+          "evidence": [
+            {
+              "line": 9,
+              "latin": "Aliī dīcēbant magum Aegyptium deōs precātum esse; aliī Mārcum ipsum, aliī mīlitēs Chrīstiānōs imbrem precibus impetrāvisse."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld56:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "What appears on Marcus Aurelius's column? (line 10)",
+          "options": [
+            "A winged figure pouring water on the soldiers",
+            "A ship crossing a river",
+            "A temple collapsing",
+            "An emperor reading a book"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Etiam in columnā Mārcī Aurēliī figūra ālāta aquam in mīlitēs fundere vidētur.",
+          "evidence": [
+            {
+              "line": 10,
+              "latin": "Etiam in columnā Mārcī Aurēliī figūra ālāta aquam in mīlitēs fundere vidētur."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    },
+    {
+      "id": "ld57",
+      "L": 57,
+      "title": "The Dream before the Milvian Bridge",
+      "releaseReady": false,
+      "questions": [
+        {
+          "candidateId": "ld57:candidate:0",
+          "legacyIndex": 0,
+          "category": "read",
+          "prompt": "Who is fighting whom (line 1)?",
+          "options": [
+            "Constantine and Maxentius",
+            "Constantine and Licinius",
+            "Maxentius and Licinius",
+            "Constantine and the Christians"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cōnstantīnus, imperātor Rōmānus, prope Pontem Mulvium cum Maxentiō, alterō imperātōre, bellum gerēbat.",
+          "evidence": [
+            {
+              "line": 1,
+              "latin": "Cōnstantīnus, imperātor Rōmānus, prope Pontem Mulvium cum Maxentiō, alterō imperātōre, bellum gerēbat."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:1",
+          "legacyIndex": 1,
+          "category": "read",
+          "prompt": "What happens the night before the battle (line 2)?",
+          "options": [
+            "Constantine has a dream.",
+            "Constantine sails to Africa.",
+            "Maxentius surrenders.",
+            "The bridge collapses."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Nocte ante proelium Cōnstantīnus somnium vīdit.",
+          "evidence": [
+            {
+              "line": 2,
+              "latin": "Nocte ante proelium Cōnstantīnus somnium vīdit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:2",
+          "legacyIndex": 2,
+          "category": "grammar",
+          "prompt": "<u>Monitus est ut … scrīberet</u> (line 3) means",
+          "options": [
+            "he was warned to write",
+            "he was warned that he wrote",
+            "he warned them to write",
+            "he was writing a warning"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ut + the subjunctive after a verb of warning: an indirect command.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Ut Lactantius nārrat, in somniō monitus est ut signum caeleste dei in scūtīs mīlitum scrīberet et ita proelium committeret."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:3",
+          "legacyIndex": 3,
+          "category": "read",
+          "prompt": "Where was the sign to be written (line 3)?",
+          "options": [
+            "on the soldiers’ shields",
+            "on the bridge",
+            "on the emperor’s helmet",
+            "on the walls of Rome"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Ut Lactantius nārrat, in somniō monitus est ut signum caeleste dei in scūtīs mīlitum scrīberet et ita proelium committeret.",
+          "evidence": [
+            {
+              "line": 3,
+              "latin": "Ut Lactantius nārrat, in somniō monitus est ut signum caeleste dei in scūtīs mīlitum scrīberet et ita proelium committeret."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:4",
+          "legacyIndex": 4,
+          "category": "read",
+          "prompt": "How did Constantine respond to the instructions, according to Lactantius? (line 4)",
+          "options": [
+            "He obeyed them.",
+            "He ignored them.",
+            "He asked Maxentius to obey them.",
+            "He returned to Rome at once."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cōnstantīnus, ut Lactantius nārrat, iussīs pāruit.",
+          "evidence": [
+            {
+              "line": 4,
+              "latin": "Cōnstantīnus, ut Lactantius nārrat, iussīs pāruit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:5",
+          "legacyIndex": 5,
+          "category": "vocab",
+          "prompt": "What does litteram mean here? (line 5)",
+          "options": [
+            "a letter of the alphabet",
+            "a book",
+            "a shield",
+            "a speech"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Lactantius litteram X trānsversam, summō capite circumflexō, dēscrībit.",
+          "evidence": [
+            {
+              "line": 5,
+              "latin": "Lactantius litteram X trānsversam, summō capite circumflexō, dēscrībit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:6",
+          "legacyIndex": 6,
+          "category": "read",
+          "prompt": "What did the soldiers do before battle? (line 6)",
+          "options": [
+            "Marked the sign on their shields",
+            "Threw away their shields",
+            "Wrote letters to Rome",
+            "Built a bridge"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Mīlitēs signum in scūtīs suīs nōtāvērunt; deinde proelium commissum est.",
+          "evidence": [
+            {
+              "line": 6,
+              "latin": "Mīlitēs signum in scūtīs suīs nōtāvērunt; deinde proelium commissum est."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:7",
+          "legacyIndex": 7,
+          "category": "read",
+          "prompt": "What happened to Maxentius as he fled? (line 7)",
+          "options": [
+            "He fell into the Tiber and died.",
+            "He escaped to Greece.",
+            "He returned victorious.",
+            "He surrendered to the Senate."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Maxentius, cum fūgeret, in Tiberim cecidit et periit.",
+          "evidence": [
+            {
+              "line": 7,
+              "latin": "Maxentius, cum fūgeret, in Tiberim cecidit et periit."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:8",
+          "legacyIndex": 8,
+          "category": "read",
+          "prompt": "How did many Christians respond to Constantine's victory? (line 8)",
+          "options": [
+            "They had new hope.",
+            "They lost all hope.",
+            "They departed from Italy.",
+            "They opposed freedom of religion."
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cōnstantīnus victor Rōmam intrāvit; multī Chrīstiānī novam spem habēbant.",
+          "evidence": [
+            {
+              "line": 8,
+              "latin": "Cōnstantīnus victor Rōmam intrāvit; multī Chrīstiānī novam spem habēbant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:9",
+          "legacyIndex": 9,
+          "category": "grammar",
+          "prompt": "What case and number is novam spem? (line 8)",
+          "options": [
+            "accusative singular",
+            "nominative plural",
+            "genitive singular",
+            "ablative plural"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cōnstantīnus victor Rōmam intrāvit; multī Chrīstiānī novam spem habēbant.",
+          "evidence": [
+            {
+              "line": 8,
+              "latin": "Cōnstantīnus victor Rōmam intrāvit; multī Chrīstiānī novam spem habēbant."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "revised",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:10",
+          "legacyIndex": 10,
+          "category": "grammar",
+          "prompt": "<u>Annō proximō</u> (line 9) means",
+          "options": [
+            "in the next year",
+            "for the next year",
+            "of the next year",
+            "the next year (subject)"
+          ],
+          "correctIndex": 0,
+          "explanation": "The ablative of time when.",
+          "evidence": [
+            {
+              "line": 9,
+              "latin": "Annō proximō Cōnstantīnus et Licinius Mediōlānī convēnērunt; omnibus lībertātem religiōnis concessērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        },
+        {
+          "candidateId": "ld57:candidate:11",
+          "legacyIndex": 11,
+          "category": "read",
+          "prompt": "What do Constantine and Licinius grant (line 9)?",
+          "options": [
+            "freedom of religion to all",
+            "a triumph to the soldiers",
+            "citizenship to all slaves",
+            "a day of games"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Annō proximō Cōnstantīnus et Licinius Mediōlānī convēnērunt; omnibus lībertātem religiōnis concessērunt.",
+          "evidence": [
+            {
+              "line": 9,
+              "latin": "Annō proximō Cōnstantīnus et Licinius Mediōlānī convēnērunt; omnibus lībertātem religiōnis concessērunt."
+            }
+          ],
+          "priorNLEPatches": [],
+          "disposition": "retain candidate",
+          "status": "editorial candidate reviewed; approval and runtime pending"
+        }
+      ]
+    }
+  ],
+  "policy": "Preserve original questions where supported; replace changed content and preview grammar targets. Explanations use exact current passage evidence. Formal curriculum, semantic distractors and owner approval remain release gates."
+}
