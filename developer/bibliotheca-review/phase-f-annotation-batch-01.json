@@ -1,7 +1,7 @@
 {
   "status": "Phase F Batch I working annotation review. No runtime activation.",
   "phaseECorpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
-  "reconciliationBlob": "e18e35db421eee4dd8d135d56f473b463525c86e",
+  "reconciliationBlob": "c34429fc3b9dfabbea657e097023ccfc7cd72d59",
   "phaseDEvidenceBlob": "687b0c98b1fd58c5301fbed08ec8ad36677c043b",
   "policy": "Owner-approved minimal necessary annotation; same-lesson prior encounter conditional, skipped optional readings do not prove mastery. Gloss spans anchored to final letter-token positions; repeated gloss available on demand. No routine gloss does not authorize grading beyond taught grammar. Unresolved rows require review before final approval. Explicit conditional fallback rows preserve same-lesson IX evidence without assuming core completion. Prior-core evidence is not mastery; future UI must permit on-demand help independently of routine note suppression. No assumption that skipped optional readings establish familiarity. This is a first-pass editorial map, not yet final runtime schema.",
   "readings": [
