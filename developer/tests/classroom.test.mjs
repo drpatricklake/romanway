@@ -24,6 +24,10 @@ try{
  await T.saveSettings('learning',core.defaults.learning);await T.saveSettings('circus',core.defaults.circus);await T.saveSettings('biblioteca',core.defaults.biblioteca);
  await assertFails(T.saveSettings('biblioteca',{...core.defaults.biblioteca,mode:'through',through:0}));
  await assertFails(A.saveSettings('circus',{...core.defaults.circus,stakes:false}));
+ await assertFails(A.saveSettings('circus',{...core.defaults.circus,assign:'choice'}));
+ await T.saveSettings('circus',{...core.defaults.circus,assign:'choice'});
+ await assertFails(T.saveSettings('circus',{...core.defaults.circus,assign:'invalid'}));
+ await T.saveSettings('circus',core.defaults.circus);
  await assertFails(T.saveSettings('circus',{...core.defaults.circus,paidRounds:999}));
  await A.profile({alias:'Agricola',calling:'farmer',eligible:[1]});await B.profile({alias:'Nauta',calling:'sailor',eligible:[1]});
  await assertFails(setDoc(ref(alice,'classmates/alice'),{uid:'alice',alias:'A',calling:'farmer',eligible:[1],email:'private@example.edu',updatedAt:serverTimestamp()}));

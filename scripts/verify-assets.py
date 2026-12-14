@@ -29,7 +29,11 @@ figures = [p for p in paths if p.startswith('assets/textbook/figures/')]
 require(len(figures) == 218 and len(paths) == 260, 'expected 218 figures and 260 images')
 require(all(re.fullmatch(r'assets/textbook/figures/f\d+_L\d+\.jpg', p) for p in figures), 'invalid figure path')
 require(len({Path(p).name.split('_')[0] for p in figures}) == 218, 'duplicate figure keys')
-for e in entries:
+expansion = m['tabernae']
+expected = {e['path'] for e in expansion}
+require(len(expected) == len(expansion) == 63, 'expected 63 dedicated Tabernae assets')
+require({str(p.relative_to(ROOT)) for p in (ROOT / 'assets/tabernae').rglob('*') if p.is_file()} == expected, 'unexpected Tabernae files')
+for e in entries + expansion:
     p = ROOT / e['path']
     require(p.is_file(), 'missing ' + e['path'])
     require(p.stat().st_size == e['bytes'] and sha(p) == e['sha256'], 'integrity mismatch ' + e['path'])
@@ -58,8 +62,8 @@ if args.deployment:
     content = html.read_text(encoding='utf-8')
     require(not re.search(r'/_blob/[0-9a-f]{32}', content) or (args.graphics_only and set(re.findall(r'/_blob/([0-9a-f]{32})', content)) <= set(unresolved)), 'unresolved legacy URL in deployment')
     require("im.src='/_blob/'+SHEETS[s]" not in content, 'legacy textbook loader in deployment')
-    by_path = {e['path']: e for e in entries + worksheets}
-    for name in set(routes.values()) | set(worksheet_routes.values()) | {'assets/textbook/figures/f168_L54.jpg'}:
+    by_path = {e['path']: e for e in entries + expansion + worksheets}
+    for name in expected | set(routes.values()) | set(worksheet_routes.values()) | {'assets/textbook/figures/f168_L54.jpg'}:
         p = deploy / name
         require(p.is_file() and sha(p) == by_path[name]['sha256'], 'deployment missing or altered ' + name)
-print('PASS: verified 28 sprite sheets, 14 textbook sheets and 218 figures and six worksheet PDFs; ' + ('graphics-only; not release-ready' if args.graphics_only else 'release source ready'))
+print('PASS: verified 63 Tabernae assets, 28 sprite sheets, 14 textbook sheets and 218 figures and six worksheet PDFs; ' + ('graphics-only; not release-ready' if args.graphics_only else 'release source ready'))

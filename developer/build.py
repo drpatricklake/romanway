@@ -106,3 +106,6 @@ replace_once(
 discussion = (root / "classroom-discussion.js").read_text()
 replace_once(chart_end, "\n" + discussion + chart_end)
 (repo / "index.html").write_text(s)
+
+# Register the approved market entries after edition-specific transforms.
+runpy.run_path(str(root / "tabernae/apply.py"), run_name="__main__")
