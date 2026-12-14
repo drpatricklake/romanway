@@ -3,7 +3,7 @@
   "phaseECorpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
   "reconciliationBlob": "c34429fc3b9dfabbea657e097023ccfc7cd72d59",
   "phaseDEvidenceBlob": "687b0c98b1fd58c5301fbed08ec8ad36677c043b",
-  "policy": "Owner-approved minimal annotation. Conditional help for same-lesson encounters including XVII gate; don't assume core or optional completion. Ordinary known vocabulary unglossed; phrase-level preview not authorization for formal assessment. Author-approved wording preserved. Repeated support available on demand. No gate changes.",
+  "policy": "Owner-approved minimal annotation. Conditional help for same-lesson encounters including XVII gate; don't assume core or optional completion. Ordinary known vocabulary unglossed; phrase-level preview not authorization for formal assessment. Author-approved wording preserved. Repeated support available on demand. No gate changes. Formal vocabulary list reviewed for Gate XVII and XXIV: no matching formal entry first assigned in the Gate's own lesson in these positions. Same-lesson textbook reading evidence nevertheless remains conditional; Gate grammar prerequisites remain through the preceding lesson. Prior fallback is accessible even if earlier optional reading skipped. Correct speaker-specific inquit glosses. Cloelia parvōs puerōs deliberately unglossed; lēgit contextual sense on demand only.",
   "readings": [
     {
       "id": "rs13",
@@ -127,7 +127,7 @@
           "surface": "stupēbat",
           "gloss": "was astonished",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -157,7 +157,7 @@
           "surface": "discessit",
           "gloss": "went away",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -177,17 +177,7 @@
           "surface": "Ibi",
           "gloss": "there",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
-          "assessment": "not authorization to grade untaught morphology"
-        },
-        {
-          "line": 6,
-          "start": 2,
-          "end": 3,
-          "surface": "fēmina eius",
-          "gloss": "his wife",
-          "kind": "conditional form",
-          "presentation": "conditional fallback: retain if same-lesson core completion not established",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -771,8 +761,8 @@
           "line": 6,
           "position": 2,
           "surface": "fēmina",
-          "decision": "conditional fallback",
-          "reason": "conditional form",
+          "decision": "no routine gloss",
+          "reason": "explicitly approved fēmina; eius formally taught and previously encountered; familiar contextual usage",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -782,8 +772,8 @@
           "line": 6,
           "position": 3,
           "surface": "eius",
-          "decision": "conditional fallback",
-          "reason": "conditional form",
+          "decision": "no routine gloss",
+          "reason": "explicitly approved fēmina; eius formally taught and previously encountered; familiar contextual usage",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": "L9 eōs — them; Latin-Volume-I-Corrected.docx, lines 4040–4199, Journey of Aeneas",
           "previewFlags": null,
@@ -1413,7 +1403,7 @@
           "surface": "Tandem",
           "gloss": "at last",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -2582,7 +2572,7 @@
           "surface": "scūtum",
           "gloss": "shield",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -2612,7 +2602,7 @@
           "surface": "scūtum",
           "gloss": "shield",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -2642,7 +2632,7 @@
           "surface": "fūrēs",
           "gloss": "thieves",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -2662,7 +2652,7 @@
           "surface": "scūtum",
           "gloss": "shield",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -2682,7 +2672,7 @@
           "surface": "Itaque",
           "gloss": "and so",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -2722,7 +2712,7 @@
           "surface": "scūta",
           "gloss": "shields",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -2762,7 +2752,7 @@
           "surface": "scūta",
           "gloss": "shields",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -2782,7 +2772,7 @@
           "surface": "scūtum",
           "gloss": "shield",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -2842,7 +2832,7 @@
           "surface": "scūta",
           "gloss": "shields",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -3667,9 +3657,9 @@
           "start": 3,
           "end": 3,
           "surface": "inquit",
-          "gloss": "he says",
+          "gloss": "she says",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -3689,7 +3679,7 @@
           "surface": "fāta",
           "gloss": "fates",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -3757,9 +3747,9 @@
           "start": 12,
           "end": 12,
           "surface": "inquit",
-          "gloss": "he says",
+          "gloss": "she says",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -3847,9 +3837,9 @@
           "start": 5,
           "end": 5,
           "surface": "inquit",
-          "gloss": "he says",
+          "gloss": "she says",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -3899,14 +3889,14 @@
           "surface": "discessit",
           "gloss": "departed",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
           "line": 8,
-          "start": 11,
+          "start": 10,
           "end": 13,
-          "surface": "iterum vīsa est",
+          "surface": "numquam iterum vīsa est",
           "gloss": "was never seen again",
           "kind": "phrase",
           "presentation": "contextual support",
@@ -4752,8 +4742,8 @@
           "line": 8,
           "position": 10,
           "surface": "numquam",
-          "decision": "no routine gloss",
-          "reason": "formally assigned lemma; ordinary contextual sense",
+          "decision": "annotate",
+          "reason": "phrase",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": "L9 numquam — never; Latin-Volume-I-Corrected.docx, lines 4040–4199, Journey of Aeneas",
           "previewFlags": null,
@@ -4979,7 +4969,7 @@
           "surface": "itaque",
           "gloss": "and so",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -5019,7 +5009,7 @@
           "surface": "prō",
           "gloss": "on behalf of, for",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -5039,7 +5029,7 @@
           "surface": "quoque",
           "gloss": "also",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -5049,7 +5039,7 @@
           "surface": "prō",
           "gloss": "on behalf of, for",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -5244,10 +5234,10 @@
         },
         {
           "line": 12,
-          "start": 4,
+          "start": 2,
           "end": 6,
-          "surface": "ad iūdicium vocāvērunt",
-          "gloss": "to trial they summoned",
+          "surface": "fīlium meum ad iūdicium vocāvērunt",
+          "gloss": "summoned my son to trial",
           "kind": "phrase",
           "presentation": "contextual support",
           "assessment": "not authorization to grade untaught morphology"
@@ -5279,7 +5269,7 @@
           "surface": "Duo",
           "gloss": "two",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -5329,7 +5319,7 @@
           "surface": "cūr",
           "gloss": "why?",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         }
       ],
@@ -6669,8 +6659,8 @@
           "line": 12,
           "position": 2,
           "surface": "fīlium",
-          "decision": "no routine gloss",
-          "reason": "formally assigned lemma; ordinary contextual sense",
+          "decision": "annotate",
+          "reason": "phrase",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": "L5 fīlium — son; Latin-Volume-I-Corrected.docx, lines 2300–2399, Venus and Anchises",
           "previewFlags": null,
@@ -6680,8 +6670,8 @@
           "line": 12,
           "position": 3,
           "surface": "meum",
-          "decision": "no routine gloss",
-          "reason": "formally assigned lemma; ordinary contextual sense",
+          "decision": "annotate",
+          "reason": "phrase",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -7084,7 +7074,7 @@
           "surface": "itaque",
           "gloss": "and so",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -7124,7 +7114,7 @@
           "surface": "fūgit",
           "gloss": "fled",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -7154,25 +7144,15 @@
           "surface": "inquit",
           "gloss": "he says",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
           "line": 3,
           "start": 4,
-          "end": 8,
-          "surface": "nōn sōlum hostibus sed etiam",
-          "gloss": "not only to enemies but also",
-          "kind": "phrase",
-          "presentation": "contextual support",
-          "assessment": "not authorization to grade untaught morphology"
-        },
-        {
-          "line": 3,
-          "start": 9,
           "end": 11,
-          "surface": "līberīs suīs nocet",
-          "gloss": "harms his own children",
+          "surface": "nōn sōlum hostibus sed etiam līberīs suīs nocet",
+          "gloss": "harms not only enemies but also his own children",
           "kind": "approved construction",
           "presentation": "contextual support",
           "assessment": "not authorization to grade untaught morphology"
@@ -7239,11 +7219,11 @@
         },
         {
           "line": 6,
-          "start": 7,
+          "start": 5,
           "end": 7,
-          "surface": "trānsiit",
-          "gloss": "went across, went",
-          "kind": "lexical/form",
+          "surface": "In hortum trānsiit",
+          "gloss": "went into the garden",
+          "kind": "phrase",
           "presentation": "contextual support",
           "assessment": "not authorization to grade untaught morphology"
         },
@@ -7294,7 +7274,7 @@
           "surface": "tandem",
           "gloss": "at last",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -7712,7 +7692,7 @@
           "position": 4,
           "surface": "nōn",
           "decision": "annotate",
-          "reason": "phrase",
+          "reason": "approved construction",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -7723,7 +7703,7 @@
           "position": 5,
           "surface": "sōlum",
           "decision": "annotate",
-          "reason": "phrase",
+          "reason": "approved construction",
           "formalStatus": "no numbered headword match",
           "coreEvidence": "L15 sōlum — only; Latin-Volume-I-Corrected.docx I:7013–7117, Treachery of Tarpeia",
           "previewFlags": null,
@@ -7734,7 +7714,7 @@
           "position": 6,
           "surface": "hostibus",
           "decision": "annotate",
-          "reason": "phrase",
+          "reason": "approved construction",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -7745,7 +7725,7 @@
           "position": 7,
           "surface": "sed",
           "decision": "annotate",
-          "reason": "phrase",
+          "reason": "approved construction",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -7756,7 +7736,7 @@
           "position": 8,
           "surface": "etiam",
           "decision": "annotate",
-          "reason": "phrase",
+          "reason": "approved construction",
           "formalStatus": "assigned later",
           "coreEvidence": "L10 etiam — even; Latin-Volume-I-Corrected.docx I:4327–4423, Journey from Carthage to Latium",
           "previewFlags": null,
@@ -8162,8 +8142,8 @@
           "line": 6,
           "position": 5,
           "surface": "In",
-          "decision": "no routine gloss",
-          "reason": "formally assigned lemma; ordinary contextual sense",
+          "decision": "annotate",
+          "reason": "phrase",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -8173,8 +8153,8 @@
           "line": 6,
           "position": 6,
           "surface": "hortum",
-          "decision": "no routine gloss",
-          "reason": "formally assigned lemma; ordinary contextual sense",
+          "decision": "annotate",
+          "reason": "phrase",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
@@ -8185,7 +8165,7 @@
           "position": 7,
           "surface": "trānsiit",
           "decision": "annotate",
-          "reason": "lexical/form",
+          "reason": "phrase",
           "formalStatus": "assigned later",
           "coreEvidence": null,
           "previewFlags": null,
@@ -8633,7 +8613,7 @@
           "surface": "ibi",
           "gloss": "there",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -8803,7 +8783,7 @@
           "surface": "inquit",
           "gloss": "he says",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -9929,7 +9909,7 @@
           "surface": "Iāniculum",
           "gloss": "the Janiculum hill",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -10019,7 +9999,7 @@
           "surface": "Ūnus",
           "gloss": "one",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -10029,7 +10009,7 @@
           "surface": "dēsiluit",
           "gloss": "leapt down",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -11316,7 +11296,7 @@
           "surface": "Inter",
           "gloss": "among, between",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -11331,10 +11311,10 @@
         },
         {
           "line": 1,
-          "start": 16,
+          "start": 15,
           "end": 18,
-          "surface": "nōmine ēgregiā virtūte",
-          "gloss": "by name, of outstanding courage",
+          "surface": "Cloelia nōmine ēgregiā virtūte",
+          "gloss": "Cloelia by name, of outstanding courage",
           "kind": "phrase",
           "presentation": "contextual support",
           "assessment": "not authorization to grade untaught morphology"
@@ -11364,9 +11344,9 @@
           "start": 12,
           "end": 12,
           "surface": "inquit",
-          "gloss": "he says",
+          "gloss": "she says",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -11386,7 +11366,7 @@
           "surface": "inter",
           "gloss": "among, between",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -11446,7 +11426,7 @@
           "surface": "inquit",
           "gloss": "he says",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -11486,7 +11466,7 @@
           "surface": "itaque",
           "gloss": "and so",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -11521,12 +11501,22 @@
         },
         {
           "line": 7,
+          "start": 4,
+          "end": 4,
+          "surface": "lēgit",
+          "gloss": "chose, selected",
+          "kind": "contextual sense fallback",
+          "presentation": "available on demand only",
+          "assessment": "not authorization to grade untaught morphology"
+        },
+        {
+          "line": 7,
           "start": 6,
           "end": 6,
           "surface": "sēcum",
           "gloss": "with her",
           "kind": "prior fallback",
-          "presentation": "available on demand; no repeated visible note",
+          "presentation": "available on demand; do not assume prior reading completion",
           "assessment": "not authorization to grade untaught morphology"
         },
         {
@@ -11759,8 +11749,8 @@
           "line": 1,
           "position": 15,
           "surface": "Cloelia",
-          "decision": "no routine gloss",
-          "reason": "transparent name or familiar character/ethnonym in context; support where case or referent is non-obvious",
+          "decision": "annotate",
+          "reason": "phrase",
           "formalStatus": "no numbered headword match",
           "coreEvidence": null,
           "previewFlags": null,
@@ -12651,8 +12641,8 @@
           "position": 2,
           "surface": "parvōs",
           "decision": "no routine gloss",
-          "reason": "author-directed familiar vocabulary or documented known form; no redundant gloss",
-          "formalStatus": "assigned by unlock lesson; same adjective in rs13 L13 (formal list evidence transferred after contextual check)",
+          "reason": "author-directed familiar vocabulary; parvus assigned L7 (Volume I row 131), positive adjective replaces superlative of same lemma",
+          "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
           "parse": "parvus:acc pl m adjective agrees with puerōs"
@@ -12672,8 +12662,8 @@
           "line": 7,
           "position": 4,
           "surface": "lēgit",
-          "decision": "no routine gloss",
-          "reason": "assigned; familiar sense chose/selected",
+          "decision": "annotate",
+          "reason": "contextual sense fallback",
           "formalStatus": "assigned by unlock lesson",
           "coreEvidence": null,
           "previewFlags": null,
