@@ -11,11 +11,11 @@ const config=JSON.parse(readFileSync(new URL('config.json',root)));
 const manifest=JSON.parse(readFileSync(new URL('static/assets/manifest.json',root)));
 const allowed=new Set([
  '/','/index.html','/app-config.js','/app-bootstrap.js','/local-progress.js','/pilot-core.js','/romanway-app.js','/word-forms.js',
- ...manifest.images.concat(manifest.worksheets).map(asset=>'/'+asset.path),
+ ...manifest.images.concat(manifest.worksheets,manifest.tabernae).map(asset=>'/'+asset.path),
 ]);
 const contentTypes={
  '.html':'text/html; charset=utf-8','.js':'text/javascript','.jpg':'image/jpeg',
- '.webp':'image/webp','.pdf':'application/pdf',
+ '.webp':'image/webp','.png':'image/png','.pdf':'application/pdf',
 };
 const server=http.createServer((req,res)=>{
  for(const [k,v] of Object.entries(config.routes[0].headers))res.setHeader(k,v);
@@ -39,6 +39,15 @@ try{
   document.addEventListener('securitypolicyviolation',e=>window.__policyFailures.push(e.violatedDirective+': '+e.blockedURI));
  });
  await page.goto(base);
+ const amphora=manifest.tabernae.find(asset=>asset.path==='assets/tabernae/garum.png');
+ assert.ok(amphora,'Tabernae garum artwork is registered');
+ const dimensions=await page.evaluate(async path=>{
+  const img=new Image();
+  img.src='/'+path;
+  await img.decode();
+  return [img.naturalWidth,img.naturalHeight];
+ },amphora.path);
+ assert.deepEqual(dimensions,[amphora.width,amphora.height],'Tabernae artwork loads under the public policy');
  await page.getByRole('button',{name:'Start or resume practice'}).click();
  await page.getByRole('heading',{name:'Latin: The Roman Way',exact:true}).waitFor();
  await page.getByRole('button',{name:'Open Via (The Road)',exact:true}).click();
