@@ -1,0 +1,286 @@
+{
+  "positions": 5147,
+  "coreEarlier": 1150,
+  "coreSame": 66,
+  "coreNotRecovered": 3931,
+  "coreExactSurface": 510,
+  "nonassignedWithCore": 368,
+  "priorOptionalOccurrence": 3559,
+  "priorStagedGloss": 986,
+  "grammarFlagged": 229,
+  "newGrammarFlagged": 163,
+  "grammarClassResolved": 2910,
+  "grammarClassUnresolvedEarly": 179,
+  "perReading": {
+    "rs7": {
+      "positions": 89,
+      "coreEvidence": 14,
+      "flags": 26
+    },
+    "rs8": {
+      "positions": 81,
+      "coreEvidence": 7,
+      "flags": 36
+    },
+    "rs6": {
+      "positions": 85,
+      "coreEvidence": 8,
+      "flags": 15
+    },
+    "rs9": {
+      "positions": 79,
+      "coreEvidence": 24,
+      "flags": 19
+    },
+    "rs10": {
+      "positions": 83,
+      "coreEvidence": 12,
+      "flags": 19
+    },
+    "gt10": {
+      "positions": 107,
+      "coreEvidence": 20,
+      "flags": 8
+    },
+    "rs13": {
+      "positions": 97,
+      "coreEvidence": 26,
+      "flags": 17
+    },
+    "rs15": {
+      "positions": 90,
+      "coreEvidence": 15,
+      "flags": 3
+    },
+    "rs16": {
+      "positions": 68,
+      "coreEvidence": 15,
+      "flags": 6
+    },
+    "rs17": {
+      "positions": 91,
+      "coreEvidence": 23,
+      "flags": 9
+    },
+    "gt17": {
+      "positions": 156,
+      "coreEvidence": 37,
+      "flags": 15
+    },
+    "rs21": {
+      "positions": 110,
+      "coreEvidence": 21,
+      "flags": 6
+    },
+    "rs22": {
+      "positions": 97,
+      "coreEvidence": 23,
+      "flags": 8
+    },
+    "gt24": {
+      "positions": 108,
+      "coreEvidence": 24,
+      "flags": 5
+    },
+    "rs25": {
+      "positions": 122,
+      "coreEvidence": 34,
+      "flags": 3
+    },
+    "rs26": {
+      "positions": 106,
+      "coreEvidence": 12,
+      "flags": 8
+    },
+    "rs29": {
+      "positions": 83,
+      "coreEvidence": 12,
+      "flags": 1
+    },
+    "rs28": {
+      "positions": 77,
+      "coreEvidence": 11,
+      "flags": 2
+    },
+    "rs-manlius": {
+      "positions": 170,
+      "coreEvidence": 43,
+      "flags": 1
+    },
+    "rs30": {
+      "positions": 96,
+      "coreEvidence": 21,
+      "flags": 1
+    },
+    "gt30": {
+      "positions": 130,
+      "coreEvidence": 34,
+      "flags": 2
+    },
+    "rs31": {
+      "positions": 101,
+      "coreEvidence": 28,
+      "flags": 2
+    },
+    "rs32": {
+      "positions": 65,
+      "coreEvidence": 11,
+      "flags": 3
+    },
+    "rs33": {
+      "positions": 84,
+      "coreEvidence": 23,
+      "flags": 1
+    },
+    "rs34": {
+      "positions": 90,
+      "coreEvidence": 19,
+      "flags": 0
+    },
+    "rs35": {
+      "positions": 69,
+      "coreEvidence": 18,
+      "flags": 2
+    },
+    "rs36": {
+      "positions": 73,
+      "coreEvidence": 25,
+      "flags": 3
+    },
+    "gt36": {
+      "positions": 124,
+      "coreEvidence": 34,
+      "flags": 4
+    },
+    "rs37": {
+      "positions": 79,
+      "coreEvidence": 19,
+      "flags": 1
+    },
+    "rs38": {
+      "positions": 74,
+      "coreEvidence": 17,
+      "flags": 0
+    },
+    "rs39": {
+      "positions": 86,
+      "coreEvidence": 19,
+      "flags": 1
+    },
+    "rs40": {
+      "positions": 78,
+      "coreEvidence": 19,
+      "flags": 0
+    },
+    "rs41": {
+      "positions": 75,
+      "coreEvidence": 16,
+      "flags": 0
+    },
+    "rs42": {
+      "positions": 77,
+      "coreEvidence": 22,
+      "flags": 0
+    },
+    "gt42": {
+      "positions": 130,
+      "coreEvidence": 38,
+      "flags": 0
+    },
+    "rs43": {
+      "positions": 87,
+      "coreEvidence": 17,
+      "flags": 1
+    },
+    "rs44": {
+      "positions": 96,
+      "coreEvidence": 25,
+      "flags": 0
+    },
+    "rs45": {
+      "positions": 60,
+      "coreEvidence": 14,
+      "flags": 0
+    },
+    "gt45": {
+      "positions": 115,
+      "coreEvidence": 31,
+      "flags": 0
+    },
+    "rs46": {
+      "positions": 77,
+      "coreEvidence": 23,
+      "flags": 0
+    },
+    "rs47": {
+      "positions": 66,
+      "coreEvidence": 12,
+      "flags": 0
+    },
+    "gt47": {
+      "positions": 122,
+      "coreEvidence": 26,
+      "flags": 1
+    },
+    "rs48": {
+      "positions": 83,
+      "coreEvidence": 22,
+      "flags": 0
+    },
+    "rs49": {
+      "positions": 88,
+      "coreEvidence": 23,
+      "flags": 0
+    },
+    "rs50": {
+      "positions": 86,
+      "coreEvidence": 13,
+      "flags": 0
+    },
+    "rs51": {
+      "positions": 56,
+      "coreEvidence": 17,
+      "flags": 0
+    },
+    "rs52": {
+      "positions": 86,
+      "coreEvidence": 28,
+      "flags": 0
+    },
+    "gt52": {
+      "positions": 149,
+      "coreEvidence": 36,
+      "flags": 0
+    },
+    "rs53": {
+      "positions": 71,
+      "coreEvidence": 18,
+      "flags": 0
+    },
+    "ld54": {
+      "positions": 118,
+      "coreEvidence": 31,
+      "flags": 0
+    },
+    "ld55": {
+      "positions": 110,
+      "coreEvidence": 35,
+      "flags": 0
+    },
+    "ld56": {
+      "positions": 113,
+      "coreEvidence": 32,
+      "flags": 0
+    },
+    "ld57": {
+      "positions": 96,
+      "coreEvidence": 27,
+      "flags": 0
+    },
+    "gt57": {
+      "positions": 138,
+      "coreEvidence": 42,
+      "flags": 0
+    }
+  }
+}
