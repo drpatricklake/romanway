@@ -1,0 +1,2016 @@
+{
+  "status": "Author-approved Phase E Latin working corpus for Stage F; contextual map reconciliation required for changed lines; not runtime data or release certification",
+  "sourcePhaseCCorpusBlob": "f9d954998c1d6a42d467184c4bf12c5fc17b6d55",
+  "sourcePhaseEOverlayBlob": "bdc8d2286ed00d7c6900fe79988a8ded57fe354b",
+  "assemblyPolicy": "Only owner-approved anchored line and source-label changes. Preserve stable IDs, line numbers, lesson order and protected passages. Historical notes inherited from Phase C may describe superseded proposals; approved overlay and latest Issue #22 govern. Intro register external and unchanged.",
+  "readings": [
+    {
+      "id": "rs7",
+      "L": 6,
+      "title": "Hector and Andromache",
+      "sub": "Adapted from Homer, Iliad 6.390–502",
+      "lines": [
+        "Graecī Trōiam dēlēre parant. Hector, fīlius Priamī, ad portās urbis properat.",
+        "Ibi Andromacha, fēmina Hectoris, cum fīliō stat. Lacrimat et marītum vocat:",
+        "“Ō Hector, cūr ad bellum properās? Tū mihi es pater et māter et frāter et marītus. Manē hīc, cāre marīte!”",
+        "“Cāra Andromacha,” Hector rēspondet, “amō tē, sed patriam servāre dēbeō.”",
+        "Tum Hector fīlium portāre parat. Puer autem galeam patris timet et clāmat.",
+        "Rīdent pater māterque. Hector galeam in terrā pōnit et fīlium ōsculātur.",
+        "“Ō Iuppiter,” inquit, “da fīliō meō magnam glōriam!”",
+        "Hector ad bellum properat; Andromacha lacrimat."
+      ],
+      "textSource": "contextual-review-batch-02.json#earlierApproved",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs8",
+      "L": 7,
+      "title": "Achilles and the Two Jars",
+      "sub": "Adapted from Homer, Iliad 24.477–595",
+      "lines": [
+        "Noctū Priamus, senex rēx Trōiae, ad castra Graecōrum properat. Multa dōna portat.",
+        "Ibi genua Achillis complectitur et manūs saevās Achillis ōsculātur.",
+        "“Ō Achillē,” inquit, “memor estō patris tuī! Da mihi corpus fīlī meī!”",
+        "Priamus Hectoris memor lacrimat; Achillēs autem patris suī memor lacrimat.",
+        "Tum Achillēs Priamum verbīs plācat:",
+        "“Duo vāsa in domō Iovis sunt: in alterō bona, in alterō mala. Aliīs Iuppiter bona malaque dat; aliīs mala tantum. Multa mala hominēs habent.”",
+        "Īram tandem dēpōnit Achillēs et corpus Hectoris Priamō reddit."
+      ],
+      "textSource": "contextual-review-batch-02.json#earlierApproved",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      }
+    },
+    {
+      "id": "rs6",
+      "L": 8,
+      "title": "Ulysses and the Bag of Winds",
+      "sub": "Adapted from Homer, Odyssey 10.1–79",
+      "lines": [
+        "Ulixēs, post multa perīcula, per aquās cum nautīs nāvigat. Ad īnsulam Aeolī properant. Aeolus, ventōrum dominus, Graecōs benignē salūtat.",
+        "Saccum Ulixī dat; in saccō ventī cēlantur.",
+        "“Saccum servā, Ulixēs! Zephyrus tē ad patriam portābit.”",
+        "Novem diēs nāvigant Graecī; decimō diē ōrās patriae vident.",
+        "Ulixēs multōs diēs labōrat; tandem dormit. Nautae saccum spectant:",
+        "“Ulixēs aurum argentumque habet; nōbīs autem pecūnia nōn est!”",
+        "Saccus ā nautīs aperītur; statim ē saccō properant ventī.",
+        "Magnā tempestāte Graecī ad īnsulam Aeolī reportantur.",
+        "Patria iam prope erat; nunc nōn prope est."
+      ],
+      "textSource": "contextual-review-batch-02.json#earlierApproved",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "rs9",
+      "L": 9,
+      "title": "Dido and Iarbas",
+      "sub": "Adapted from Vergil, Aeneid 4.196–294",
+      "lines": [
+        "Dīdō, rēgīna Carthāginis, Aenēān amat; Aenēās in rēgīnae tēctō manet.",
+        "Iarbās, rēx Gaetūlōrum, Dīdōnem amat, sed Dīdō eum nōn amat.",
+        "Iarbās Iovī, patrī suō, multās hostiās dat.",
+        "“Iuppiter,” inquit, “ego tibi multa dōna dō; cūr rēgīna nōn mē, sed Aenēān Trōiānum amat?",
+        "Tibi fulmina sunt: cūr nihil facis?”",
+        "Iuppiter verba Iarbae audit et Mercurium ad Aenēān mittit.",
+        "“Ō Aenēā,” inquit Mercurius, “tibi est Ītalia, nōn Carthāgō! Nāvigā statim!”",
+        "Aenēās verbīs deōrum movētur et sociōs suōs vocat; Dīdō sōla manet."
+      ],
+      "textSource": "contextual-review-batch-02.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs10",
+      "L": 10,
+      "title": "Nisus and Euryalus",
+      "sub": "Adapted from Vergil, Aeneid 9.176–449",
+      "lines": [
+        "Nīsus et Euryalus, duo amīcī Trōiānī, in castrīs sunt; Aenēās ipse abest.",
+        "Rutulī, hostēs, castra oppugnant.",
+        "“Ō Euryale,” inquit Nīsus, “ego Aenēān exspectāre nōn possum. Ad eum per hostēs ambulō! Vīs mēcum venīre?”",
+        "Euryalus laetus rēspondet: “Tēcum veniō, amīce! Nōn timeō; tē amō.”",
+        "Noctū per castra hostium ambulant; Rutulī dormiunt.",
+        "Nīsus et Euryalus multōs hostēs necant, sed Euryalus galeam capit.",
+        "Lūna galeam illūstrat; hostēs Euryalum vident!",
+        "Euryalus ab hostibus capitur et necātur.",
+        "Nīsus gladiō hostēs necat; tum ipse super amīcum cadit et necātur."
+      ],
+      "textSource": "contextual-review-batch-02.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "gt10",
+      "L": 10,
+      "title": "Gate: Turnus and the War in Latium",
+      "sub": "Adapted from Vergil, Aeneid 7.25–106, 148–285, 286–474, 572–640 (compressed narrative; final speech composed)",
+      "lines": [
+        "Aenēās cum nautīs Trōiānīs ad lītus Latiī nāvigat.",
+        "Terram novam vident et laetī sunt.",
+        "Rēx Latīnus Trōiānōs in rēgiā magnā salūtat.",
+        "Lāvīnia, fīlia rēgis, in rēgiā stat; pulchra est, et multī virī eam amant.",
+        "“Mihi est fīlia,” inquit rēx, “et Aenēae fīliam dabō.”",
+        "Sed Iūnō, rēgīna deōrum, Trōiānōs nōn amat.",
+        "Iūnō Allectō, furiam, vocat, et furia ad Turnum properat.",
+        "Turnus, rēx Rutulōrum, Lāvīniam amat.",
+        "Furia Turnum incitat: “Trōiānī terram nostram habent, et Lāvīnia Aenēae dabitur!”",
+        "Turnus īrā movētur et arma parat.",
+        "Mīlitēs ā Turnō vocantur, et bellum parātur.",
+        "Latīnī et Rutulī terram servant.",
+        "Aenēās in lītore stat et deōs vocat: “Cūr terram mihi datis?",
+        "Bellum nōn amō!”"
+      ],
+      "textSource": "contextual-review-batch-02.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Pending-in-earlier-register preferred embassy edits selected as working default under later collective approval; exact earlier approval not located; no changed gate mechanics."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14
+      }
+    },
+    {
+      "id": "rs13",
+      "L": 13,
+      "title": "The Shepherd Faustulus",
+      "sub": "Adapted from Livy, ab Urbe Condita 1.4",
+      "lines": [
+        "Faustulus, pāstor rēgis, prope flūmen Tiberim cum ovibus ambulābat.",
+        "Fortūnā lupam magnam vīdit; illa lupa duōs parvōs puerōs lactābat.",
+        "Hī puerī nōn flēbant, sed laetī erant; lupa eīs nōn nocēbat.",
+        "Faustulus lupam spectābat et stupēbat.",
+        "Tum lupa discessit; Faustulus puerōs ad casam suam portāvit.",
+        "Ibi fēmina eius, Acca Lārentia, puerōs magnā cum dīligentiā servābat.",
+        "Puerī Rōmulus et Remus appellātī sunt.",
+        "Illī puerī ā Faustulō et Lārentiā ēducātī sunt. Validī erant.",
+        "Posteā Rōmulus Rōmam condidit; fāma eius magna est.",
+        "Multī tamen Lārentiam ipsam lupam appellātam esse dīcunt. Ita, ut Līvius nārrat, aliī lupae, aliī mulierī salūtem puerōrum tribuunt."
+      ],
+      "textSource": "contextual-review-batch-03.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Preserve last line EXACTLY; indirect statement, intensive pronoun, dative recipients and later vocabulary need phrase-level support rather than premature grading.",
+        "XIII core reading explicitly annotates pāstor and ēducātī sunt; repeats fēmina eius, Lārentia, magnā cum dīligentiā, validī, flēbant, lupa. Verify gloss for exact form vs. merely prior encounter. Lesson V explicitly annotates stupet.",
+        "Lesson XIII reading has Fēmina eius and fūrēs; no new gloss for fēmina, magnā cum dīligentiā, validī if contextual familiarity confirmed. Use Fortūnā rather than Subitō, as previously approved. No change to approved final sentence."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      }
+    },
+    {
+      "id": "rs15",
+      "L": 15,
+      "title": "Numa and the Nymph Egeria",
+      "sub": "Adapted from Livy, ab Urbe Condita 1.18–21, and Plutarch, Numa 4–8",
+      "lines": [
+        "Post Rōmulī mortem, cīvēs Rōmānī rēgem novum nōn habēbant.",
+        "Numa Pompilius, vir sapiēns et pius, in Sabīnīs habitābat.",
+        "Rōmānī lēgātōs ad Numam mīsērunt: “Tū,” inquiunt, “rēx noster erīs!”",
+        "Numa nōn laetus erat; ille pācem amābat, nōn bellum.",
+        "Tandem tamen Rōmam vēnit et rēx factus est.",
+        "In silvā Numa cum nymphā Ēgeriā multa verba habēbat, ut ferunt; Ēgeria, dea pulchra, eum multa dē deīs docēbat.",
+        "Numa templa aedificāvit et sacerdōtēs creāvit; cīvēs deōs timēbant et amābant.",
+        "Per multōs annōs pāx erat; Iānus clausus erat.",
+        "Numae virtūs et amor pācis Rōmam servāvērunt."
+      ],
+      "textSource": "contextual-review-batch-03.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Keep multa verba habēbat as explicitly approved. Gloss ut ferunt as a phrase 'as they say' (ferō later). Retain sapiēns, pius; third-declension adjective form is preview only.",
+        "Iānus clausus erat is metonymy (shrine/gates of Janus closed); textbook appendix describes closed gates during peace. Prefer retaining this historically established image; no claim Janus the god literally closed."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "rs16",
+      "L": 16,
+      "title": "Numa and the Shield from Heaven",
+      "sub": "Adapted from Ovid, Fasti 3.259–392, and Plutarch, Numa 13",
+      "lines": [
+        "Propter pestilentiam magnam multī cīvēs in Ītaliā morbō necātī sunt.",
+        "Numa deōs ōrābat: “Ō Iuppiter, iuvā Rōmānōs!”",
+        "Subitō ē caelō scūtum parvum, ancīle, cecidit.",
+        "Numa: “Hoc scūtum est mūnus deōrum! Rōmam servābit.” Pestilentia statim cessāvit.",
+        "Sed Numa timēbat; fūrēs enim scūtum rapere poterant.",
+        "Itaque Mamurius, faber sapiēns, ūndecim scūta similia fēcit.",
+        "Duodecim scūta servābantur; nēmō scūtum vērum ā cēterīs distinguere poterat.",
+        "Sacerdōtēs, Saliī appellātī, scūta cum carminibus portābant."
+      ],
+      "textSource": "contextual-review-batch-03.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Retain rapere per author. Preserve numbers: eleven replicas, twelve shields altogether. Gloss rapere as steal rather than test third-conjugation -iō early.",
+        "Plutarch Numa 13 says plague ceased immediately, attesting heavenly origin before replicas were made; Ovid Fasti 3 describes Jupiter's promise and descent, Mamurius's workmanship and Salii. Present placement 'Post hoc tempus' after replicas is misleading. Propose move pestilentia cessāvit to line 4 after the speech, removing opening clause of line 8; keep baseline for review pending decision. If approved, q11 line reference changes from 8 to 4.",
+        "Preferred source-fidelity sequence selected as working default under later collective approval; earlier separate approval not located; relocate question evidence to line 4."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs17",
+      "L": 17,
+      "title": "The Sibyl’s Books",
+      "sub": "Adapted from Aulus Gellius, Noctēs Atticae 1.19",
+      "lines": [
+        "Tarquinius Superbus, rēx Rōmānus, in rēgiā sedēbat.",
+        "Subitō anus ad rēgem ambulāvit et novem librōs portābat.",
+        "“Hōs librōs,” inquit, “tibi vendō. In hīs librīs fāta Rōmae sunt.”",
+        "Rēx rīsit: “Pretium magnum est!”",
+        "Anus trēs librōs in ignem iēcit et: “Nunc sex librōs habeō,” inquit; “pretium idem est.”",
+        "Rēx iterum rīsit; anus alterōs trēs librōs combussit.",
+        "“Trēs librī sōlī manent,” inquit anus, “et pretium idem est.”",
+        "Rēx tōtum pretium dedit, sed anus statim discessit et numquam iterum vīsa est.",
+        "Librī in Capitōliō servābantur; Rōmānī, in magnīs perīculīs, librōs ex senātūs cōnsultō adībant."
+      ],
+      "textSource": "contextual-review-batch-03.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Keep anus 'old woman', culturally significant and explicitly requested. Gellius 1.19 supports repeated offer and disappearance, without augur dialogue. Retain ex senātūs cōnsultō as a historical formula, gloss whole phrase. Adībant later eō compound: consult/approach; do not assess its inflection. Distinguish liber, librī (book) from līber (free)."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "gt17",
+      "L": 17,
+      "title": "Gate: Alba Longa and the Horatii",
+      "sub": "Told by the father of the Horatii. Adapted from Livy 1.24–26. Grammar through Lesson XVI.",
+      "lines": [
+        "Pater sum Horātiōrum. Trēs fīliōs et ūnam fīliam habēbam.",
+        "Rōma et Alba bellum gerēbant; itaque rēx Tullus et Mettius Fufētius, dux Albānus, trēs frātrēs ex utrāque parte vocāvērunt.",
+        "Fīliī meī, trēs Horātiī, prō Rōmā pugnāvērunt; Cūriātiī, trēs quoque frātrēs, prō Albā.",
+        "Fīlia mea ūnum ex Cūriātiīs amābat; sponsa eius erat.",
+        "Postquam pugna incēpit, duo ex fīliīs meīs necātī sunt.",
+        "Tum tertius, Horātius, fūgit. Cūriātiī vulnerātī erant et lentē ambulābant.",
+        "Ubi Horātius eōs sēparātōs vīdit, ūnum post alterum oppugnāvit et necāvit.",
+        "Ita magnum erat gaudium Rōmae propter virtūtem fīlī meī.",
+        "Fīlius meus ad urbem ambulāvit cum spoliīs frātrum Cūriātiōrum.",
+        "Ante portam sorōrem vīdit. Ea vestem sponsī in spoliīs vīdit et flēvit.",
+        "Fīlius īrātus erat quod soror hostem flēbat; eam gladiō necāvit!",
+        "Cīvēs fīlium meum ad iūdicium vocāvērunt, sed ego prō fīliō verba fēcī, et populus eum līberāvit.",
+        "Duo fīliī meī et fīlia mea necātī sunt; ūnus fīlius servātus est.",
+        "Rōma victrīx est; cūr ego nōn laetus sum?"
+      ],
+      "textSource": "contextual-review-batch-03.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Preserve father’s first-person perspective, contrast between military victory and family grief, both stones, monument, reward and close threshold.",
+        "Corrected Volume I places Oath in XVII (TOC and lesson heading); earlier PDF XVI label conflicts. Canonical index.html SHA 79de19f3ea9984e92854feaf5e1a998dc94ab1ce line 10694 inserts gate tab directly into Lesson XVII; no core completion check within gateBody or tab injection. Bibliotheca unlocked(r) at 12794 uses lessonComplete(r.L) in sequence mode; lessonComplete at 12782 excludes ladder parts if present but can still count gate. Verify actual UI routing, required reading completion, sequence, instructor-assigned access and no same-lesson deadlock in both editions. Approved intro wording avoids lesson-number discrepancy; proposed requirement core Oath completion before Gate in sequential mode, but preserve teacher/free-access overrides. Do not silently change policy.",
+        "Core textbook XVII Oath repeats Horātiī, Cūriātiī, Tullus, Mettius, duo, trēs, vulnerantur, necāvit and gaudium. Names not automatically lexical glosses; use targeted help for unfamiliar case forms. Livy 1.26 father defends son and people acquit; revised line 12 restores public role.",
+        "Retain original history question on Alba Longa, replace unrelated victory etymology item with trial comprehension (q10). This is a proposed pedagogical change, not an approved key."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14
+      }
+    },
+    {
+      "id": "rs21",
+      "L": 21,
+      "title": "The Poppy Heads at Gabii",
+      "sub": "Adapted from Livy, Ab Urbe Condita 1.53–54",
+      "lines": [
+        "Tarquinius Superbus Gabiōs armīs expugnāre nōn potuit; itaque dolō urbem expugnāre cupiēbat.",
+        "Sextus Tarquinius, fīlius rēgis, ad Gabiōs fūgit et dē malīs factīs patris nārrāvit.",
+        "“Pater meus,” inquit, “nōn sōlum hostibus sed etiam līberīs suīs nocet. Apud vōs salūtem petō.”",
+        "Gabīnī verbīs iuvenis crēdidērunt. Mox Sextus apud eōs magnam auctōritātem habēbat et prīnceps urbis erat.",
+        "Tum nūntium Rōmam ad patrem mīsit: “Quid nunc facere dēbeō?”",
+        "Rēx nūntiō nihil respondit. In hortum trānsiit, ibique summōrum papāverum capita baculō dēcussit.",
+        "Nūntius respōnsum frūstrā exspectāvit, tandem Gabiōs rediit et Sextō omnia nārrāvit.",
+        "Sextus tacita patris mandāta intellēxit. Prīmōrēs cīvitātis aliōs necāvit, aliōs in exsilium ēgit. Ita Gabiī sine proeliō in potestātem Tarquiniī vēnērunt."
+      ],
+      "textSource": "contextual-review-batch-04.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Remove premature subjunctives and participle; preserve approved noceō + dative and literary poppy phrase, gloss the superlative. Check Gabii spelling/quantity. Livy 1.53–54 supports narrative."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs22",
+      "L": 22,
+      "title": "Brutus at Delphi",
+      "sub": "Adapted from Livy, ab Urbe Condita 1.56, 1.60",
+      "lines": [
+        "Fīliī Tarquiniī ad Delphōs īre cōnstituērunt; ibi erat templum Apollinis.",
+        "Cum eīs ībat Brūtus, quem omnēs stultum appellābant.",
+        "Brūtus Apollinī baculum ligneum dōnum dedit; baculum aureum in baculō ligneō cavō cēlāverat.",
+        "Fīliī Tarquiniī ōrāculum rogāvērunt: “Quis post patrem nostrum Rōmae rēgnābit?”",
+        "Ōrāculum respondit: “Imperium Rōmae habēbit quī vestrum prīmus mātrī ōsculum dederit.”",
+        "Fīliī inter sē rogāvērunt: “Quis prīmus mātrem ōsculābitur? Cūr nōn sortem iacimus?”",
+        "Sed Brūtus verba deī aliter intellēxit; in terram quasi imprūdēns cecidit et terram ōsculātus est.",
+        "“Terra,” inquit, “commūnis māter omnium mortālium est!”",
+        "Posteā Brūtus Rōmānōs līberāvit et ūnus ex prīmīs cōnsulibus factus est."
+      ],
+      "textSource": "contextual-review-batch-04.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Preserve author-approved intro; golden rod inside wooden staff; remove premature indirect statement and participle; retain kiss with deponent phrase gloss. Locative and partitive glossed, not assessed. Source label should include Livy 1.60 for consuls."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "gt24",
+      "L": 24,
+      "title": "Gate: The Etruscans, and a Farmer in the Siege",
+      "sub": "Adapted from Livy 2.10–12. Grammar through Lesson XXIII.",
+      "lines": [
+        "Agricola sum, quī prope Iāniculum habitō.",
+        "Hostēs veniunt! Porsenna, rēx Etrūscōrum, cum magnō exercitū adest.",
+        "Quis eum timēre nōn potest? Etrūscī, quōs multī Rōmānī timent, agrōs nostrōs vāstant.",
+        "Ego cum uxōre et līberīs in urbem fugiō; bovēs, quōs habeō, ante mē agō.",
+        "Omnēs agricolae in urbem veniunt, et urbs plēna est.",
+        "Cibus nōn sufficit; quid edēmus?",
+        "Ūnus vir, Horātius Coclēs, in ponte stat et hostēs prohibet.",
+        "Pōns frangitur, et Horātius in Tiberim dēsiluit; nunc natat.",
+        "Sed Porsenna obsidiōnem nōn dīmittit.",
+        "Famēs urbem premit; fīlius meus aegrōtat.",
+        "Ego, quī agricola sum, sine cibō mortem timeō.",
+        "Iuvenis quīdam, Mūcius, patrēs vocat et dīcit: “Ad castra hostium ambulābō!”",
+        "Quis eum retinet?"
+      ],
+      "textSource": "contextual-review-batch-04.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Preserve author-approved introduction, farmer perspective, stone and reward. Avoid premature partitive genitive; correct short a in famēs (Lewis & Short). Correct false agriculture etymology. Livy 2.10–12 supports flight, cattle, scarcity and Mucius consulting Senate."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13
+      }
+    },
+    {
+      "id": "rs25",
+      "L": 25,
+      "title": "Cloelia and the Etruscan King",
+      "sub": "Adapted from Livy, Ab Urbe Condita 2.13",
+      "lines": [
+        "Rōmānī cum Porsennā pācem fēcērunt et obsidēs rēgī Etrūscōrum dedērunt. Inter obsidēs erat puella, Cloelia nōmine, ēgregiā virtūte.",
+        "Castra hostium haud procul ā Tiberī erant. Cloelia cōnsilium iniit. “Cūr,” inquit, “apud hostēs manēmus? Patria nostra trāns flūmen est!”",
+        "Cloelia, dux agminis virginum, inter tēla hostium Tiberim trānāvit, virginēsque omnēs incolumēs Rōmam redūxit.",
+        "Porsenna prīmō īrātus erat; deinde virtūtem puellae laudāvit.",
+        "“Hoc factum,” inquit, “Coclitis Mūciīque factīs maius est. Sed fidem servāre dēbētis, Rōmānī. Cloeliam mihi reddite!”",
+        "Rōmānī fidem servāre cupiēbant; itaque Cloeliam ad rēgem remīsērunt. Porsenna autem puellam laudāvit et partem obsidum eī dedit.",
+        "Cloelia parvōs puerōs lēgit et sēcum Rōmam redūxit.",
+        "Rōmānī tantam in virgine virtūtem novō genere honōris celebrāvērunt: in summā Sacrā Viā statua virginis in equō posita est."
+      ],
+      "textSource": "contextual-review-batch-04.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Remove premature ablative absolute, circumstantial cum, participles and deponent where ordinary forms suffice. Retain meaningful comparison with gloss. Livy 2.13 says prepubescent hostages, not necessarily youngest boys: verify author’s XXV core before final."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs26",
+      "L": 26,
+      "title": "Cincinnatus and the Plow",
+      "sub": "Adapted from Livy, Ab Urbe Condita 3.26–29",
+      "lines": [
+        "Exercitus Rōmānus ab Aequīs in angustiīs clausus erat, neque cōnsul mīlitēs suōs servāre poterat. Patrēs igitur Lūcium Quīnctium Cincinnātum dictātōrem creāvērunt.",
+        "Spēs ūnica imperiī Rōmānī agrum parvum trāns Tiberim colēbat.",
+        "Lēgātī senātūs ad agrum vēnērunt. Ibi Quīnctium operī agrestī intentum invēnērunt.",
+        "“Togam indue, Lūcī Quīnctī,” inquiunt, “et mandāta senātūs audī.”",
+        "Quīnctius, reī novae causam nesciēns, Rāciliam uxōrem togam ē casā prōferre iussit.",
+        "Togātum eum lēgātī dictātōrem salūtāvērunt et perīculum exercitūs exposuērunt.",
+        "Quīnctius statim Rōmam vēnit. Novum exercitum parāvit et ad hostēs contendit. Aequōs vīcit et cōnsulem mīlitēsque Rōmānōs līberāvit.",
+        "Sextō decimō diē dictātūrā sē abdicāvit, quamquam sex mēnsēs summum imperium habēre poterat.",
+        "Ad agrum suum rediit."
+      ],
+      "textSource": "contextual-review-batch-05.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "rs29",
+      "L": 27,
+      "title": "The Gauls and the Geese of Juno",
+      "sub": "Adapted from Livy, ab Urbe Condita 5.47–49",
+      "lines": [
+        "Postquam urbem cēpērunt, Gallī Capitōlium oppugnābant.",
+        "Rōmānī in Capitōliō erant; inter eōs erat Mānlius.",
+        "Nocte Gallī sine sonō per saxa ascendēbant.",
+        "Nec custōdēs nec canēs hostēs sēnsērunt; ānserēs autem Iūnōnī sacrī clāmōre ālīsque excitāvērunt Mānlium.",
+        "Mānlius clāmōrem audīvit, ē somnō surrēxit et prīmum Gallum dē rūpe dēiēcit.",
+        "Ita Capitōlium ab ānseribus servātum est.",
+        "Posteā Rōmānī aurum Gallīs dare dēbēbant; Brennus, dux Gallōrum, gladium in lancem iēcit et: “Vae victīs!” inquit.",
+        "Sed, ut Līvius nārrat, Camillus, dictātor Rōmānus, cum exercitū vēnit et Gallōs fugāvit."
+      ],
+      "textSource": "contextual-review-batch-05.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs28",
+      "L": 28,
+      "title": "Marcus Curtius",
+      "sub": "Adapted from Livy, ab Urbe Condita 7.6",
+      "lines": [
+        "In Forō Rōmānō magnus hiātus subitō apertus est; omnēs cīvēs timēbant.",
+        "Haruspicēs respondērunt: “In hiātum iacite rem optimam Rōmae.”",
+        "Anteā cīvēs terram in hiātum iēcerant; hiātus tamen nōn clausus erat.",
+        "Mārcus Curtius, iuvenis fortis, quī armātus erat, clāmāvit: “Quae rēs est optima Rōmae?",
+        "Nōnne arma et virtūs? Spēs urbis in manibus nostrīs est!”",
+        "Mārcus equum ascendit et in hiātum saluit.",
+        "Statim hiātus clausus est; Mārcus numquam rediit, sed fāma eius manet.",
+        "Locus ille Lacus Curtius ad hunc diem appellātur."
+      ],
+      "textSource": "contextual-review-batch-05.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs-manlius",
+      "L": 29,
+      "title": "Titus Manlius Torquatus",
+      "sub": "Adapted from Livy, Ab Urbe Condita 7.9–10; 8.7",
+      "lines": [
+        "Gallus ingentī corpore in ponte super Aniēnem stābat et Rōmānōs ad singulāre certāmen provocābat.",
+        "“Ō Rōmānī,” inquit, “mittite ad mē virum fortem!”",
+        "Diū nēmō prōcessit. Tandem Titus Mānlius, iuvenis nōbilis, ad dictātōrem vēnit.",
+        "“Iniussū tuō,” inquit, “numquam contrā hostem pugnābō. Sed, sī tū probās, huic Gallō occurram.”",
+        "Dictātor iuvenī id permisit.",
+        "Gallus ingēns erat; Mānlius autem fortis erat. Rōmānus hostem interfēcit. Torquem ex collō hostis dētrāxit et suō collō imposuit.",
+        "Ex hōc factō Torquātus appellātus est.",
+        "Multīs annīs post, Mānlius Torquātus cōnsul bellum contrā Latīnōs gerēbat. Cōnsul omnibus mīlitibus mandāvit: “Extrā ōrdinem nōn pugnābitis.”",
+        "Fīlius autem cōnsulis, ab hoste ad certāmen provocātus, immemor mandātōrum patris, cum eō pugnāvit.",
+        "Hoste victō, iuvenis spolia ad patrem portāvit.",
+        "“Pater,” inquit, “ecce spolia hostis! Nunc omnēs sciunt: tuus fīlius sum!”",
+        "Cōnsul, fīliō vīsō, exercitum convocāvit.",
+        "“Tū,” inquit, “neque imperium cōnsulis neque maiestātem patris timuistī. Virtūtem tuam laudō, sed disciplīnam mīlitārem servāre dēbeō.”",
+        "Tum līctōrī imperāvit: “Ī, līctor, dēligā ad pālum.”",
+        "Ita fīlius iussū patris necātus est. Inde apud Rōmānōs Mānliāna imperia in prōverbium vēnērunt."
+      ],
+      "textSource": "contextual-review-batch-05.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15
+      }
+    },
+    {
+      "id": "rs30",
+      "L": 30,
+      "title": "A Pyrrhic Victory",
+      "sub": "Adapted from Plutarch, Pyrrhus 20–21",
+      "lines": [
+        "Pyrrhus, rēx Ēpīrī, cum elephantīs et magnō exercitū in Ītaliam vēnit; Tarentīnī eum vocāverant.",
+        "Prope Asculum Rōmānōs vīcit, sed multōs mīlitēs āmīsit.",
+        "Amīcī eum laudābant: “Victor es, rēx!”",
+        "Pyrrhus, quī in castrīs sedēbat, tristis erat: “Sī Rōmānōs iterum vīcerimus, perībimus!",
+        "Amīcōs meōs, ducēs et mīlitēs fortēs, āmīsī; Rōmānī autem semper novōs mīlitēs habent.”",
+        "Ante hanc pugnam Rōmānī Fabricium, lēgātum fortem, ad Pyrrhum mīsērunt.",
+        "Pyrrhus eī multum aurum dare cupiēbat, sed Fabricius aurum nōn accēpit.",
+        "Tum Pyrrhus elephantum post aulaeum cēlāvit; subitō elephantus clāmāvit, sed Fabricius nōn timuit.",
+        "Pyrrhus dīxit: “Hic vir nōn aurō, nōn timōre vincitur.”"
+      ],
+      "textSource": "contextual-review-batch-05.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "gt30",
+      "L": 30,
+      "title": "Gate: Pyrrhus and the Elephants",
+      "sub": "Told by a Roman cavalryman. Adapted from Plutarch, Pyrrhus 16–21. Grammar through Lesson XXIX.",
+      "lines": [
+        "Eques Rōmānus sum, nōmine Gāius.",
+        "Pyrrhus, rēx Ēpīrī, ā Tarentīnīs vocātus, cum exercitū in Ītaliam vēnit.",
+        "Nōs, Rōmānī, ad flūmen Sirim contrā eum castra posuimus.",
+        "Prīmō diē, hostibus in aciē stantibus, nōs impetum fēcimus.",
+        "Diū pugnābāmus; neque nōs neque hostēs fugiēbāmus.",
+        "Subitō, elephantīs in aciem missīs, equī nostrī bestiās numquam vīsās timentēs fūgērunt.",
+        "Ego quoque equum retinēre nōn potuī; equus meus, timōre captus, in flūmen cucurrit.",
+        "Multī Rōmānī, quī in aciē manēbant, ab elephantīs oppressī sunt.",
+        "Pyrrhus victor erat, sed multōs amīcōs āmīserat.",
+        "Annō proximō Pyrrhus iterum Rōmānōs vīcit; mortuōs amīcōs vidēns, “Sī iterum ita vīcerimus,” inquit, “perībimus.”",
+        "Ante hanc pugnam Fabricius, lēgātus Rōmānus, aurum Pyrrhī recūsāvit.",
+        "Rōmānī numquam pācem fēcērunt, hoste in Ītaliā manente.",
+        "Tandem Pyrrhus, Ītaliā relictā, in Siciliam nāvigāvit.",
+        "Ego tamen, quī equum āmīseram, domum pedibus ambulāvī."
+      ],
+      "textSource": "contextual-review-batch-05.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14
+      }
+    },
+    {
+      "id": "rs31",
+      "L": 31,
+      "title": "The Death of Darius",
+      "sub": "Adapted from Curtius Rufus, Historiae 5.12–13; Plutarch, Alexander 43",
+      "lines": [
+        "Dārēus, rēx Persārum, ab Alexandrō victus, per Āsiam fugiēbat.",
+        "Bēssus, satrapa rēgis, eum vīnxit et in plaustrō trahēbat.",
+        "Alexander Dārēum sequēbātur; mīlitēs Alexandrī ad plaustrum vēnērunt.",
+        "Mīlitēs Macedonēs in plaustrō rēgem invēnērunt; multa vulnera habēbat.",
+        "Dārēus aquam petiit; Polystratus, mīles, aquam frīgidam eī dedit.",
+        "“Hoc,” inquit Dārēus, “est maximum malum meum: tibi praemium dare nōn possum, sed Alexander tibi praemium dabit.”",
+        "“Dīcite Alexandrō: ego eī grātiās agō, quod mātrem, uxōrem līberōsque meōs servāvit.”",
+        "Dextram Polystratō dedit: “Per tē Alexandrō dextram dō.”",
+        "Brevī tempore Dārēus mortuus est; Alexander, ubi corpus vīdit, vestem suam super corpus rēgis posuit et eum magnō honōre sepelīvit."
+      ],
+      "textSource": "contextual-review-batch-06.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "rs32",
+      "L": 32,
+      "title": "The Sacred Chickens",
+      "sub": "Adapted from Cicero, de Natura Deorum 2.3.7, and Valerius Maximus 1.4.3 (epitome tradition; edition verification pending)",
+      "lines": [
+        "Pūblius Claudius Pulcher, cōnsul Rōmānus, ad Drepana nāvēs Poenōrum petēbat.",
+        "Ante proelium auspicium capiēbat: pullī sacrī cibum nōn ēdēbant.",
+        "Augurēs “Cavē, cōnsul!” inquiunt. “Dī proelium nōn probant.”",
+        "Pulcher, vir superbissimus, rīsit et pullōs in mare iacī iussit.",
+        "“Sī edere nōlunt,” inquit, “bibant!”",
+        "Classis Poenōrum celerior erat quam classis Rōmāna; Poenī Rōmānōs vīcērunt.",
+        "Plūrimae nāvēs Rōmānae captae sunt aut dēlētae sunt.",
+        "Pulcher, nōn pullī, damnātus est."
+      ],
+      "textSource": "contextual-review-batch-06.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Exact separately approved Drepana override from effective-text-overlay-batch-07.json; assessmentPatch remains staged in that file."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs33",
+      "L": 33,
+      "title": "Elephants on the Rhône",
+      "sub": "Adapted from Livy, ab Urbe Condita 21.28",
+      "lines": [
+        "Hannibal ad flūmen Rhodanum vēnerat; multī elephantī cum exercitū erant.",
+        "Flūmen lātum erat et magna erat vīs flūminis; elephantī aquam magnopere timēbant.",
+        "Hannibal ratēs magnās parāvit et eās terrā tēxit; elephantī enim in terrā sine timōre ambulābant.",
+        "Elephantī per ratem tamquam per viam ambulābant.",
+        "Ratēs lentē trāns flūmen trahēbantur, sed elephantī aquam vīdērunt et ācriter clāmāvērunt.",
+        "Aliī in flūmen cecidērunt, et rectōrēs ē tergīs elephantōrum cecidērunt.",
+        "Elephantī tamen propter pondus suum in flūmine nōn periērunt; loca minus alta petēbant.",
+        "Tandem ad alteram rīpam pervēnērunt."
+      ],
+      "textSource": "contextual-review-batch-06.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs34",
+      "L": 34,
+      "title": "The Rings of Cannae",
+      "sub": "Adapted from Livy, Ab Urbe Condita 23.11–13",
+      "lines": [
+        "Post pugnam Cannēnsem, Hannibal frātrem Magōnem Carthāginem mīsit.",
+        "Magō in senātum vēnit et dē victōriā nārrāvit.",
+        "“Cum sex ducibus Rōmānīs,” inquit, “in Ītaliā pugnāvimus.",
+        "Quattuor ex hīs ducibus cōnsulēs erant.”",
+        "Deinde ānulōs aureōs in vestibulō cūriae effūdit. Hōs ānulōs equitēs Rōmānī gerēbant.",
+        "Senātōrēs magnum acervum laetī spectābant.",
+        "Quot modiōs ānulī explēbant? Scrīptōrēs nōn cōnsentiunt: aliī “plūs quam trēs modiōs,” aliī “nōn plūs quam ūnum modium” dīcunt.",
+        "Hannō tamen rogāvit: “Sī Hannibal tantam victōriam reportāvit, cūr adhūc pecūniam et mīlitēs petit?”",
+        "Hannibal tamen Rōmam numquam cēpit, et bellum multōs annōs dūrāvit."
+      ],
+      "textSource": "contextual-review-batch-06.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "rs35",
+      "L": 35,
+      "title": "Cato and the Fig",
+      "sub": "Adapted from Pliny the Elder, Naturalis Historia 15.74–75",
+      "lines": [
+        "Catō Maior, senātor senex, Carthāginem ōderat.",
+        "Quondam in senātum vēnit et fīcum recentem in togā habēbat.",
+        "“Quid novī?” inquit. “Quandō haec fīcus ex arbore lecta est?”",
+        "“Recēns est,” respondērunt senātōrēs.",
+        "“Haec fīcus,” inquit Catō, “tertium ante diem Carthāgine lecta est.",
+        "Quantum spatiī inter Carthāginem et Rōmam est? Iter trium diērum tantum!",
+        "Hostis tam prope est, et nōs satis cūrae nōn habēmus.”",
+        "Haec verba Rōmānī memoriā tenent: “Carthāgō dēlenda est!”"
+      ],
+      "textSource": "contextual-review-batch-06.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs36",
+      "L": 36,
+      "title": "Hannibal and Scipio at Ephesus",
+      "sub": "Adapted from Livy, ab Urbe Condita 35.14",
+      "lines": [
+        "Hannibal, post bellum, ad Antiochum rēgem Ephesum fūgit.",
+        "Ibi etiam Scīpiō Āfricānus, lēgātus Rōmānus, erat.",
+        "Hannibal et Scīpiō multās hōrās dē bellīs disputābant.",
+        "Scīpiō “Quis, Hannibal,” inquit, “maximus imperātor erat?”",
+        "“Alexander Magnus,” respondit Hannibal, “quod parvā manū plūrimōs exercitūs vīcit.",
+        "Secundus Pyrrhus erat; prīmus castra pōnere docuit.”",
+        "Scīpiō rīdēns “Quem tertium?” rogāvit.",
+        "“Mē ipsum,” respondit Hannibal.",
+        "Scīpiō rīdēns rogāvit: “Quid dīcerēs, sī mē vīcissēs?”",
+        "“Tum,” respondit Hannibal, “mē ante Alexandrum et Pyrrhum pōnerem.”"
+      ],
+      "textSource": "contextual-review-batch-06.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      }
+    },
+    {
+      "id": "gt36",
+      "L": 36,
+      "title": "Gate: Carthage Falls, as a Mother Tells It",
+      "sub": "Fictional Carthaginian narrator; adapted from Polybius 38 and Appian, Punica 128–132",
+      "lines": [
+        "Māter Poena sum, in urbe Carthāgine habitō. Urbs nostra erat magna et dīves.",
+        "Per trēs annōs Rōmānī urbem obsidēbant. Scīpiō Aemiliānus, dux Rōmānus, mūrōs altissimōs oppugnābat.",
+        "Famēs erat gravior quam gladius; multī līberī et senēs periērunt.",
+        "Sex diēs et noctēs in viīs pugnābāmus.",
+        "Rōmānī, quī validiōrēs et numerōsiōrēs erant, plūrimās domōs incendērunt.",
+        "Hasdrubal, dux noster, ad Scīpiōnem fūgit et vītam rogāvit.",
+        "Ego, māter trium fīliōrum, in urbe mānsī.",
+        "Posteā, ut audīvī, Scīpiō, ubi urbem ārdentem vīdit, flēvit.",
+        "Versum Homēricum recitāvit: “Aliquandō sacra Trōia peribit.”",
+        "Rōmānī Carthāginem dēlēvērunt; multī Poenī servī factī sunt.",
+        "Ego cum fīliō minimō Rōmam ducta sum.",
+        "In urbe aliēnā nunc serva sum; in patriā lībera fuī.",
+        "Cūr Rōma Carthāginem dēlēvit? Nōn sciō. Sed verba Homērī memoriā teneō: “Aliquandō sacra Trōia peribit.”"
+      ],
+      "textSource": "contextual-review-batch-06.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Retain accepted VI proposed wording multī Poenī servī factī sunt pending VI-S5 exact alternative captīvī adjudication; no source-critical closure implied."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13
+      }
+    },
+    {
+      "id": "rs37",
+      "L": 37,
+      "title": "The Women and the Oppian Law",
+      "sub": "Livy, Ab Urbe Condita 34.1–8",
+      "lines": [
+        "Post bellum Pūnicum Rōma flōrēbat, sed lēx Oppia fēminās vetābat plūs quam semunciam aurī habēre aut vestem versicolōrem gerere.",
+        "Cōnsul Catō, vir sevērus, lēgem dēfendēbat.",
+        "Fēminae tamen domōs suās relīquērunt et sē in viīs urbis collocāvērunt.",
+        "Etiam ad Forum vēnērunt et iānuās duōrum tribūnōrum plēbis obsidēbant.",
+        "“Cūr,” inquiunt, “vestēs pulchrās habēre nōn possumus?”",
+        "Catō īrātus dīxit: “Fēminae in pūblicum currunt et virōs suōs in Forō appellant!”",
+        "Diū Rōmānī dē lēge disputābant.",
+        "Tandem lēx abrogāta est: fēminae iterum vestēs pulchrās habēbant."
+      ],
+      "textSource": "effective-text-overlay-batch-07.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Dialogue lines 5–6 reconstructed; identify in introduction. Carriage restriction belongs in introduction, not graded passage comprehension.",
+        "Check l.6 elliptical Catō īrātus; add speech verb only as editorial copyedit after review.",
+        "semuncia, versicolor, vetō with accusative + infinitive; revise gold restriction and door-target questions; keep reflexives."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs38",
+      "L": 38,
+      "title": "Verres and the Goddess of Segesta",
+      "sub": "Cicero, In Verrem 2.4.72–83",
+      "lines": [
+        "Verrēs, praetor Siciliae, statuās pulcherrimās amābat.",
+        "Ā Segestānīs statuam Diānae petere cōnstituit; Scīpiō enim post Carthāginem dēlētam eam statuam Segestānīs reddiderat.",
+        "“Mihi placet hanc statuam habēre,” inquit Verrēs. “Da mihi eam!”",
+        "Segestānī Scīpiōnem magnopere honōrābant et respondērunt: “Nōn licet! Scīpiō ipse hanc statuam nōbīs dedit.”",
+        "Verrēs īrātus magistrātūs Segestānōrum multōs diēs vexāvit.",
+        "Tandem Segestānī, quod timēbant, iussīs Verris pārēre cōnstituērunt.",
+        "Mātrōnae virginēsque flēbant et statuam odōribus ungēbant.",
+        "Posteā Cicerō Verrem dē hāc iniūriā accūsāvit."
+      ],
+      "textSource": "effective-text-overlay-batch-07.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "pāreō with dative iussīs: gloss the construction as a preview of LI; do not grade its case before formal instruction.",
+        "Identify Scipio Aemilianus and external workers in introduction; do not ask who physically removed statue unless added to Latin.",
+        "Verify Verrēs/Verris quantities and name spelling against chosen edition."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs39",
+      "L": 39,
+      "title": "Tiberius Gracchus and the Wild Beasts",
+      "sub": "Plutarch, Tiberius Gracchus 9, 19",
+      "lines": [
+        "Tiberius Gracchus, tribūnus plēbis, ad populum ōrātiōnem habēbat.",
+        "Multī Rōmānī agrōs nōn habēbant; dīvitēs terram pūblicam tenēbant.",
+        "“Ferae,” inquit Tiberius, “quae in Ītaliā vīvunt, cubīlia habent.",
+        "Virī autem, quī prō Ītaliā pugnant et moriuntur, nihil habent nisi āerem et lūcem.",
+        "Sine domō, sine tēctō cum līberīs uxōribusque errant.",
+        "Dīcunt sē esse dominōs orbis terrārum, sed nūllam glaebam suam habent.”",
+        "Multī Tiberium laudābant; multī ex dīvitibus eī inimīcī erant.",
+        "Tiberius putābat lēgem agrāriam plēbem iuvātūram esse.",
+        "Eōdem annō ā manū virōrum cui Scīpiō Nāsīca praeerat interfectus est."
+      ],
+      "textSource": "effective-text-overlay-batch-07.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "moriuntur deponent preview (XLIX); praesum + dative preview (LI), antecedent cui = manū.",
+        "Future active infinitive iuvātūram esse and reflexive ACI sē appropriate at XXXIX. Review rhetorical metaphor, not claimed location or immediate reaction."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9
+      }
+    },
+    {
+      "id": "rs40",
+      "L": 40,
+      "title": "Jugurtha Leaves Rome",
+      "sub": "Sallust, Bellum Iugurthinum 35–36, 43, 73, 113–114; Plutarch, Marius 12",
+      "lines": [
+        "Iugurtha, rēx Numidiae, Rōmam vēnerat; multōs Rōmānōs pecūniā corrūperat.",
+        "Rōmae etiam Massīvam, alterum Numidam, necārī iussit.",
+        "Sed senātus eum ex Ītaliā exīre iussit.",
+        "Ille Rōmā exiit et saepe respiciēbat.",
+        "Tum, ut aiunt, “Ō urbem vēnālem,” inquit, “et mātūrē peritūram, sī ēmptōrem invēnerit!”",
+        "Ita Iugurtha in Āfricam rediit, et bellum cum Rōmānīs renovātum est.",
+        "Itaque Rōmānī prīmum Metellum, deinde Marium, in Numidiam mīsērunt.",
+        "Posteā Iugurtha ā Bocchō, socerō suō, Sullae trāditus est.",
+        "Rōmam ductus est et in carcere periit."
+      ],
+      "textSource": "effective-text-overlay-batch-07.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Massiva addition working default, approved direction includes context; quote untouched.",
+        "invēnerit best read as future perfect indicative in recast direct speech, formally ambiguous with perfect subjunctive; no forced-choice item without context. Conditions taught LIII; future participle gloss if necessary.",
+        "Line insertion requires explicit old-to-new mapping for all questions."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 3,
+        "3": 4,
+        "4": 5,
+        "5": 6,
+        "6": 7,
+        "7": 8,
+        "8": 9
+      }
+    },
+    {
+      "id": "rs41",
+      "L": 41,
+      "title": "Spartacus and the Kitchen Knives",
+      "sub": "Plutarch, Crassus 8–9",
+      "lines": [
+        "Spartacus, Thrāx, gladiātor erat in lūdō Lentulī Batiātī, Capuae.",
+        "Aliquis dīxit: “Quisque nostrum mortem in arēnā exspectat. Cūr nōn fugimus?”",
+        "Multī cōnsilium laudāvērunt, sed quisque timēbat.",
+        "In culīnā gladiātōrēs aliquid ferrī invēnērunt: cultrōs et verua.",
+        "Cultrōs portābant et ē lūdō fūgērunt; septuāgintā octō erant.",
+        "In viā plaustrum arma gladiātōria vehēns vīdērunt et arma cēpērunt.",
+        "Trēs ducēs creātī sunt; Spartacus prīmus erat.",
+        "Aliī servī ad eum vēnērunt, et mox ingēns exercitus erat; multī Rōmānī eum timēbant."
+      ],
+      "textSource": "effective-text-overlay-batch-07.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "78 is preferred working default rather than separately confirmed decision; attribute to Plutarch, other accounts differ.",
+        "Capuae locative; preserve aliquis, quisque, aliquid, aliī; remove any question testing deleted quisquis or sole leadership. Dialogue reconstructed."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs42",
+      "L": 42,
+      "title": "Caesar and the Statue of Alexander",
+      "sub": "Suetonius, Divus Iulius 7, 19",
+      "lines": [
+        "Iūlius Caesar, quaestor in Hispāniā ulteriōre, Gādēs vēnit.",
+        "Ibi in templō Herculis statuam Alexandrī Magnī vīdit.",
+        "Caesar diū statuam spectāvit et suspīrāvit.",
+        "Caesar putābat Alexandrum iam tōtum orbem terrārum vīcisse, sē autem nihil memorābile fēcisse.",
+        "Veniam petīvit, quod Rōmae māiōra facere cupiēbat.",
+        "Rōmam rediit et ibi iterum honōrēs et glōriam petīvit.",
+        "Posteā cum Pompēiō et Crassō foedus fēcit, quod “Triumvirātus Prīmus” appellātur.",
+        "Ita ille, quī in Hispāniā suspīrāverat, ūnus ex tribus potentissimīs virīs in urbe factus est."
+      ],
+      "textSource": "effective-text-overlay-batch-07.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "l.6 is dependent connective copyedit to preserve eventual return from the preferred l.5; not claim immediate discharge.",
+        "Explain modern First Triumvirate label, rhetoric of world conquest; test ACI contrast and perfect infinitives."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "gt42",
+      "L": 42,
+      "title": "Gate: Caesar and the Pirates, as a Slave Tells It",
+      "sub": "Suetonius, Divus Iulius 4, 74.1; Plutarch, Caesar 1–2",
+      "lines": [
+        "Servus sum Caesaris. Caesar iuvenis erat.",
+        "Ad īnsulam Rhodum nāvigābāmus; Caesar ibi artem ōrātōriam discere cupiēbat.",
+        "Subitō nāvēs pīrātārum nōs cēpērunt.",
+        "Pīrātae, quī Cilicēs erant, vīgintī talenta prō Caesare postulāvērunt.",
+        "Caesar rīsit et dīxit sē plūris esse. “Quīnquāgintā talenta prō mē accipiētis,” inquit.",
+        "Mē et aliōs servōs ad urbēs maritimās mīsit; pecūniam colligere dēbēbāmus.",
+        "Duodēquadrāgintā diēs inter pīrātās mānsit. Cum eīs lūdēbat, et ōrātiōnēs aliquās eīs recitābat.",
+        "“Ego vōs in crucem agam!” inquit, rīdēns.",
+        "Pīrātae putābant eum iocum facere. Quīdam rīsit.",
+        "Ubi pecūnia vēnit, Caesar līber erat et ad Mīlētum nāvigāvit.",
+        "Ibi nāvēs parāvit et ad pīrātās rediit.",
+        "Eōs cēpit et Pergamum dūxit; ibi poenās dedērunt.",
+        "Caesar eōs ante supplicium necārī iussit.",
+        "Ego omnia vīdī, sed nēmō mē rogāvit.",
+        "Servus sum; nōn iocum sed vērum vīdī: Caesar dīxit, et fēcit."
+      ],
+      "textSource": "effective-text-overlay-batch-07.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Pergamum and neutral punishment are preferred working defaults, optional detail; preserve fictional narrator and final contrast.",
+        "Suetonius' interpretation belongs in introduction, not narrator's voice. 38 days follows Plutarch, not exact Suetonius figure.",
+        "Do not ask whether Caesar was merciful as historical fact; preserve Gate IDs, requirements and rewards."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15
+      }
+    },
+    {
+      "id": "rs43",
+      "L": 43,
+      "title": "Cicero Goes into Exile",
+      "sub": "Adapted from Cicero, Epistulae ad Atticum 3 (58 B.C.) and Plutarch, Cicero 31–33",
+      "lines": [
+        "Cicerō cōnsul coniūrātiōnem Catilīnae dētēxerat; nōnnūllōs coniūrātōrēs sine iūdiciō necārī iusserat.",
+        "Clōdius lēgem tulerat contrā eōs quī cīvēs Rōmānōs sine iūdiciō necāverant.",
+        "Cicerō itaque per Ītaliam Brundisium iter fēcit, tristis et sōlus.",
+        "Ad Atticum, amīcum fidēlissimum, scrīpsit: “Quid faciam? Quō eam? Ubi maneam?",
+        "Nesciō quid agam; nesciō quōmodo vīvam. Animus meus miser est.”",
+        "Postquam Cicerō ex Ītaliā discessit, Clōdius domum eius dēlēvit et in eōdem locō templum Lībertātis dēdicāvit.",
+        "Sed sextō decimō mēnse Cicerō in patriam revocātus est.",
+        "Ille Rōmam laetissimus rediit; populus eum per viās salūtābat."
+      ],
+      "textSource": "effective-text-overlay-batch-08.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Reconstructed questions explicitly not verbatim Cicero; preserve deliberative versus indirect question distinction. Ferō (tulerat) preview XLVIII. No premature scoring.",
+        "Update all causal, chronology, shrine and final-speech questions."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs44",
+      "L": 44,
+      "title": "Panic at Vesontio",
+      "sub": "Adapted from Caesar, de Bello Gallico 1.39–41",
+      "lines": [
+        "Caesar cum exercitū ad Vesontiōnem, oppidum Gallicum, vēnit.",
+        "Ibi mīlitēs dē Germānīs multa ā Gallīs mercātōribusque audiērunt: hominēs ingentī corpore et incrēdibilī virtūte erant.",
+        "Tantus timor omnem exercitum occupāvit ut multī flērent et testāmenta scrīberent.",
+        "Caesar centuriōnēs convocāvit et ōrātiōnem habuit: “Cūr dē vestrā virtūte aut dē meā dīligentiā dēspērātis?",
+        "Sī cēterī nōn ībunt, tamen cum decimā legiōne sōlā ībō; ea legiō mea cohors praetōria erit.”",
+        "Mīlitēs decimae legiōnis Caesarī grātiās ēgērunt; reliquae legiōnēs tribūnōs ad Caesarem mīsērunt ut dīcerent sē ad bellum parātās esse.",
+        "Caesar castra mōvit ut ad hostēs pervenīret.",
+        "Ita ōrātiō ducis timōrem sustulit."
+      ],
+      "textSource": "effective-text-overlay-batch-08.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Preferred title Panic at Vesontio; same ID. Use simpler approved-direction l.6 with dīcerent. Parātās agrees with reliquae legiōnēs; purpose versus result.",
+        "Update possessive answer, legion response, removed Ariovistus/winter details; conditional preview."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs45",
+      "L": 45,
+      "title": "Vercingetorix Surrenders",
+      "sub": "Adapted from Caesar, de Bello Gallico 7.89, Plutarch, Caesar 27, and Cassius Dio 40.41, 43.19",
+      "lines": [
+        "Post clādem apud Alesiam, Vercingetorīx, dux Gallōrum, sē Caesarī dēdere cōnstituit.",
+        "Ut Plūtarchus nārrat, optimīs armīs indūtus equum ascendit et circum tribūnal Caesaris equitāvit.",
+        "Deinde dēscendit, arma dēposuit et ad pedēs Caesaris sēdit.",
+        "Ibi immōtus mānsit.",
+        "Caesar eum custōdīrī iussit.",
+        "Sex ferē annōs captīvus mānsit.",
+        "Tandem in triumphō Caesaris Rōmae ductus est.",
+        "Posteā Gallus necātus est; sīc dux Gallōrum periit."
+      ],
+      "textSource": "effective-text-overlay-batch-08.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Preferred eight-line version; preserve Plutarch attribution and add Dio. Baseline vincīre active conflicts with intended passive; replaced by custōdīrī.",
+        "No specific prison, universal silence or precise six-year duration item."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "gt45",
+      "L": 45,
+      "title": "Gate: Alesia and the Woman of the Mandubii",
+      "sub": "Fictional narrator; adapted from Caesar, De Bello Gallico 7.78, 7.89",
+      "lines": [
+        "Mandubiī sumus, cīvēs Alesiae. Ego, mulier pauper, cum parvō fīliō in oppidō habitābam.",
+        "Cum Caesar oppidum obsidēret, Gallī nōs ex oppidō expulērunt nē cibus dēficeret.",
+        "Itaque nōs, mulierēs līberīque, per portās ēiectī sumus.",
+        "Ad mūnītiōnēs Rōmānōrum vēnimus ut cibum acciperēmus.",
+        "Rōmānōs ōrābāmus: “Accipite nōs ut servōs et cibum date!”",
+        "Caesar custōdēs in vallō posuerat; nōs in castra nōn admittēbāmur.",
+        "Tam multī erāmus ut locus inter castra et oppidum plēnus esset.",
+        "Diū inter duōs exercitūs stetimus, et nēmō nōbīs cibum dedit.",
+        "Fīlius meus, “Māter,” inquit, “domum redīre cupiō!”",
+        "“Domum redīre nōn possumus,” respondī.",
+        "Vidēbam fīlium meum pallēre.",
+        "Nesciēbam quid malī fēcissemus.",
+        "Posteā audīvī Vercingetorīcem sē Caesarī dēdidisse.",
+        "Multōs captīvōs Caesar mīlitibus dedit.",
+        "Quid nōbīs accidet? Nesciō."
+      ],
+      "textSource": "effective-text-overlay-batch-08.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Retain preferred glossed circumstantial cum preview, direct plea, fictional narrator and unresolved fate; no premature hortatory/fīō/indirect command grading.",
+        "Question anchors revised for collective decision, plea and refusal, pluperfect subjunctive and uncertainty. Preserve gates/rewards."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15
+      }
+    },
+    {
+      "id": "rs46",
+      "L": 46,
+      "title": "Cato Chooses Death",
+      "sub": "Adapted from Plutarch, Cato Minor 66–72",
+      "lines": [
+        "Post pugnam apud Thapsum, Catō Uticēnsis Uticae manēbat.",
+        "Fīliō et amīcīs dīxit: “Caesar vincit. Nōlīte timēre; nōlīte dēspērāre!",
+        "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”",
+        "Vesperī cēnāvit cum amīcīs et dē lībertāte disputāvit.",
+        "Deinde in cubiculum iit et librum Platōnis dē animā lēgit.",
+        "Catō Caesaris veniam petere nōluit; posteā sibi mortem conscīvit.",
+        "Caesar, ubi hoc audīvit, ut aiunt, “Ō Catō,” inquit, “invideō tibi mortem tuam; mē enim tibi parcere nōluistī.”"
+      ],
+      "textSource": "effective-text-overlay-batch-08.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Reconstructed speech; keep mālō practice as choice to remain. Explicit non-graphic death; no endorsement. Gloss invideō/parcō (LI) and deponent mortuus where relevant to earlier baseline only.",
+        "Revise Cato speech and Caesar's reported response; no graphic/procedural questions."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      }
+    },
+    {
+      "id": "rs47",
+      "L": 47,
+      "title": "The Ides of March",
+      "sub": "Adapted from Suetonius, Divus Iulius 81, and Valerius Maximus 8.11.2",
+      "lines": [
+        "Spurinna, haruspex, Caesarem monuit: “Cavē perīculum Īdibus Mārtiīs!”",
+        "Etiam Calpurnia, uxor Caesaris, noctū somnium terribile vīderat; nōlēbat Caesarem domō exīre.",
+        "Caesar tamen in cūriam Pompēiī īre cōnstituit.",
+        "Eō diē Spurinnam vīdit et rīdēns dīxit: “Īdūs Mārtiae vēnērunt!”",
+        "“Vēnērunt,” respondit haruspex, “sed nōndum abiērunt.”",
+        "Coniūrātī Caesarem occīdērunt; multī enim putābant eum rēgem esse velle.",
+        "Ita Caesar Īdibus Mārtiīs necātus est.",
+        "Posteā multī crēdidērunt prōdigia mortem ducis praedīxisse."
+      ],
+      "textSource": "effective-text-overlay-batch-08.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Neutral encounter location, indirect statement of political motive and interpretation of omens. Spurinna quantities unresolved, spelling without unverified macron.",
+        "Remove wound count and location questions; retain temporal ablative and reported belief."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "gt47",
+      "L": 47,
+      "title": "Gate: The Ides of March, as Calpurnia Tells It",
+      "sub": "Fictional narrator; based on ancient accounts of Calpurnia’s dream",
+      "lines": [
+        "Calpurnia sum, uxor Caesaris. Nocte ante Īdūs Mārtiās somnium terribile vīdī.",
+        "Fastīgium domūs nostrae cadere et Caesarem in sinū meō morientem vīdī.",
+        "Māne Caesarem rogāvī: “Nōlī hodiē exīre, marīte!",
+        "Tot praesāgia sunt ut magnopere timeam.”",
+        "Haruspex Spurinna dīxerat perīculum Īdibus Mārtiīs esse.",
+        "Caesar tamen, “Nōlō timidus vidērī,” inquit.",
+        "“Quid Rōmānī dīcent sī domī manēbō propter somnium mulieris?”",
+        "Ego eum retinēbam. Rogābam, “Maneāmus domī hodiē!”",
+        "Sed Dēcimus Brūtus, amīcus Caesaris, domum vēnit ut eum ad cūriam dūceret.",
+        "Brūtus Caesarem rogāvit cūr propter somnium meum domī manēre vellet.",
+        "Caesar, postquam haec audīvit, ex domō exiit.",
+        "Ego domī mānsī et exspectābam dum nūntius venīret.",
+        "Mox servus ad mē cucurrit et “Caesar in cūriā occīsus est,” inquit.",
+        "Tum dē somniō meō cōgitābam.",
+        "Corpus Caesaris domum portāvērunt."
+      ],
+      "textSource": "effective-text-overlay-batch-08.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Preserve preferred 15-line draft and fictional perspective. Fastīgium as pediment, morientem deponent preview; postquam rather than cum; dum + subjunctive anticipated event.",
+        "No unglossed deponent or ferō scoring. Preserve Temple of Divus Iulius gate/reward."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15
+      }
+    },
+    {
+      "id": "rs48",
+      "L": 48,
+      "title": "The Death of Cicero",
+      "sub": "Adapted from Plutarch, Cicero 47–48, and Livy (in Seneca the Elder, Suasoriae 6)",
+      "lines": [
+        "Antōnius, Octāviānus et Lepidus multōs inimīcōs prōscrīpsērunt; inter eōs erat Cicerō.",
+        "Cicerō fugere cōnstituit; servī eum in lectīcā ad nāvem ferēbant.",
+        "Mīlitēs vēnērunt, inter quōs erant Herennius centuriō et Popillius tribūnus.",
+        "Servī eum dēfendere parātī erant, sed Cicerō eōs ōrāvit ut lectīcam dēpōnerent.",
+        "Cicerō interfectus est; ut Plūtarchus nārrat, Herennius id facinus fēcit.",
+        "Antōnius etiam manūs ōrātōris, quibus Philippicās scrīpserat, in Rōstrīs pōnī iussit.",
+        "Ibi caput quoque Cicerōnis positum est, ubi ille ōrātiōnēs clārissimās habuerat.",
+        "Ita multī Rōmānī ōrātōrem suum vidēbant et flēbant."
+      ],
+      "textSource": "effective-text-overlay-batch-09.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Plutarch's account named explicitly; l.8 optional multī selected to avoid generalization. Non-graphic historical compression.",
+        "ferēbant, indirect command, quibus instrument; remove questions on deleted details."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs49",
+      "L": 49,
+      "title": "The Death of Cleopatra",
+      "sub": "Adapted from Plutarch, Antony 76–86",
+      "lines": [
+        "Post victōriam Octāviānī apud Actium, Antōnius et Cleopātra in Aegyptum rediērunt.",
+        "Octāviānus eōs secūtus est et Alexandrēam oppugnāvit.",
+        "Antōnius, falsō nūntiō dē Cleopātrae morte audītō, sē ipsum vulnerāvit.",
+        "Ante mortem cognōvit eam vīvere; ad eam portātus est et ibi mortuus est.",
+        "Cleopātra, quae ā Octāviānō in triumphō dūcī nōlēbat, mortem sibi cōnscīvit.",
+        "Quō modō mortua sit, etiam Plūtarchus nescīre fatētur.",
+        "Octāviānus, quamquam mortem eius aegrē ferēbat, animum rēgīnae mīrātus est et corpora ambōrum ūnā sepelī iussit.",
+        "Ita Aegyptus prōvincia Rōmāna facta est, et ultima rēgīna stirpis Ptolemaeōrum periit."
+      ],
+      "textSource": "effective-text-overlay-batch-09.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Narrative past option selected in l.8; preserve reported uncertainty and avoid questions on manner of death.",
+        "Gloss aegrē ferre, fatērī, sepelī; no endorsement of suicide."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "rs50",
+      "L": 50,
+      "title": "The Dinner of Nasidienus",
+      "sub": "Adapted from Horace, Sermones 2.8",
+      "lines": [
+        "Nasidiēnus, vir dīves sed rīdiculus, Maecēnātem et amīcōs ad cēnam invītāvit.",
+        "Cum hospitēs vēnissent, servī aprum ingentem in mēnsā posuērunt.",
+        "Nasidiēnus diū dē cibīs et vīnīs disputābat; convīvīs omnia explicāre cupiēbat.",
+        "Cum dominus dē pisce disputāret, subitō aulaea dē tēctō in patinam cecidērunt et cibum pulvere ātrō tēxērunt.",
+        "Nasidiēnus flēbat; Varius autem vix rīsum reprimere poterat.",
+        "Cum dominus novōs cibōs porrigeret et iterum dē eīs diū disputāret, hospitēs discessērunt neque hōs cibōs gustāvērunt.",
+        "Fundānius, quī inter hospitēs erat, haec Horātiō nārrat; Horātius autem rem versibus dēscripsit."
+      ],
+      "textSource": "effective-text-overlay-batch-09.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Exact preferred satire draft; distinguish temporal/causal readings where plausible.",
+        "Replace canopy and departure questions; identify literary satire rather than eyewitness historical report."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7
+      }
+    },
+    {
+      "id": "rs51",
+      "L": 51,
+      "title": "Silius Italicus and the Tomb of Vergil",
+      "sub": "Adapted from Pliny, Epistulae 3.7",
+      "lines": [
+        "Silius Italicus, vir dīves et ōlim cōnsul, Vergiliō maximē studēbat.",
+        "Multōs librōs, multās statuās, multās imāginēs habēbat.",
+        "Inter omnēs poētās Vergilium maximē venerābātur.",
+        "Diem nātālem Vergiliī religiōsius quam suum celebrābat.",
+        "Sepulcrum poētae Neāpolī ut templum colēbat.",
+        "Poētae nōn sōlum favēbat, sed etiam ipse carmina scrībēbat.",
+        "Plīnius, cum dē morte Siliī scrīberet, dē brevitāte vītae hūmānae cōgitābat."
+      ],
+      "textSource": "effective-text-overlay-batch-09.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Seven source-adapted lines; editorial reflection stored separately, not attributed to Pliny. Contracted genitives pending textbook convention.",
+        "Map is semantic only, not permission to reuse questions; removed invented fear and command. Reflection may be assessed only when visibly labeled."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": null,
+        "3": 5,
+        "4": 4,
+        "5": 6,
+        "6": null,
+        "7": null,
+        "8": 3
+      },
+      "editorialReflection": {
+        "label": "Editorial reflection — not Pliny's text",
+        "text": "Nōs quoque timēmus nē facta nostra oblīviōne pereant.",
+        "assessmentPolicy": "only when visibly presented as separate reflection; not a numbered adapted line"
+      }
+    },
+    {
+      "id": "rs52",
+      "L": 52,
+      "title": "Mushrooms and Gods",
+      "sub": "Adapted from Suetonius, Claudius 44 and Nero 33; Cassius Dio 61.35; Seneca, Apocolocyntosis",
+      "lines": [
+        "Claudius, imperātor Rōmānus, ut multī antīquī scrīptōrēs nārrant, venēnō necātus est.",
+        "Aliī Agrippīnam huius sceleris auctōrem fuisse dīcunt; inter scrīptōrēs tamen nōn omnia cōnveniunt.",
+        "Agrippīna, ut nārrātur, fīlium suum Nerōnem imperātōrem creāre cupiēbat.",
+        "Senātus Claudium inter deōs rettulit; Nerō autem iocābātur.",
+        "Fungōs cibum deōrum esse dīcēbat; per fungōs enim Claudius deus factus erat.",
+        "Senecae tribuitur fābula rīdicula dē Claudiō mortuō; ea Apocolocyntōsis appellātur.",
+        "In hāc fābulā Claudius ad caelum ascendit, sed deī eum nōn accipiunt; dēnique ad īnferōs dēscendit.",
+        "Ita etiam imperātōrēs mortuī ab hominibus dērīdēbantur."
+      ],
+      "textSource": "effective-text-overlay-batch-09.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Distinguish traditions and satire. Source label expanded; avoid treating disputed poisoning as fact.",
+        "Check iocor, referō, tribuō, fīō and source-attribution questions."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8
+      }
+    },
+    {
+      "id": "gt52",
+      "L": 52,
+      "title": "Gate: The Great Fire, as a Vigil Tells It",
+      "sub": "Fictional narrator; adapted principally from Tacitus, Annales 15.38–44; compare Suetonius, Nero 38",
+      "lines": [
+        "Vigil sum. Augustus cohortēs nostrās creāvit ut urbem ab ignī servārēmus.",
+        "Mēnse Iūliō, cum tabernae prope Circum Maximum ārdērent, ignis ortus est.",
+        "Ventus flammās per urbem ferēbat; ignī resistere nōn poterāmus.",
+        "Cīvibus subvenīre cōnābāmur.",
+        "Timēbāmus nē ignis ad Forum et templa perveniret.",
+        "Domōs dēmolīrī iussī sumus, nē flammae latius sērperent.",
+        "Diū labōrābāmus; multī cīvēs domōs suās relīquērunt.",
+        "Aliī, cum parentēs līberōsve reperīre nōn possent, flēbant.",
+        "Sextō diē prīmum incendium fīnītum est; mox tamen ignis iterum ortus est.",
+        "Ex quattuordecim regiōnibus urbis quattuor tantum integrae mānsērunt.",
+        "Nerō, ut audīvī, Antiī erat cum incendium ortum est; posteā Rōmam rediit et cīvibus auxilium tulit.",
+        "Posteā in locīs igne vāstātīs nova domus Nerōnis aedificāta est, quae Domus Aurea appellābātur.",
+        "Quīdam dīcēbant Nerōnem, dum urbs ārdēbat, dē excidiō Trōiae cantāvisse.",
+        "Nerō Chrīstiānōs culpāvit et multōs eōrum poenīs affēcit.",
+        "Ego tamen nesciō utrum ignis cāsū an hominum cōnsiliō ortus sit.",
+        "Nōs vigilēs nōn cantāvimus; labōrāvimus."
+      ],
+      "textSource": "effective-text-overlay-batch-09.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Preferred 16 lines; map is semantic only, new regions and relief lines 10–11. Preserve exact final sentence, narrator, rewards and Via.",
+        "Remap all gate questions; distinguish relief, rumors, two outbreaks and unknown cause."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": [
+          7,
+          8
+        ],
+        "9": 9,
+        "10": 12,
+        "11": [
+          13,
+          14
+        ],
+        "12": 13,
+        "13": 15,
+        "14": 16
+      }
+    },
+    {
+      "id": "rs53",
+      "L": 53,
+      "title": "A Letter to Calpurnia",
+      "sub": "Adapted from Pliny, Epistula 6.4; reconstructed Latin, not a verbatim letter",
+      "lines": [
+        "Plīnius Calpurniae, uxōrī suae, quae valētūdinis causā in Campāniā manēbat, epistulam scrīpsit.",
+        "“Numquam magis dē negōtiīs meīs questus sum; tē enim in Campāniam sequī nōn potuī.",
+        "Sī valēs, laetus sum; sī aegrōtās, ānxius sum.",
+        "Cupiō oculīs meīs vidēre quōmodo valeās.",
+        "Rogō ut mihi cotīdiē semel vel etiam bis scrībās.",
+        "Sī litterās tuās lēgerō, ad breve tempus sēcūrior erō; sed statim rūrsus timēbō. Valē.”",
+        "Ita Plīnius timōrem suum et amōrem litterīs ostendit."
+      ],
+      "textSource": "effective-text-overlay-batch-09.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Use coherent preferred 6.4 adaptation; authentic closing optional comparison only. Check ānxius quantity before release.",
+        "Remap condition questions, one or two letters, remove invented love condition and misattributed 4.19."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 5,
+        "5": 6,
+        "6": null,
+        "7": 7
+      },
+      "optionalAuthenticComparison": {
+        "label": "Pliny, Epistulae 6.4, optional source comparison",
+        "text": "Erō enim sēcūrior dum lēgō, statimque timēbō cum lēgerō.",
+        "assessmentPolicy": "not required or included in effective passage count"
+      }
+    },
+    {
+      "id": "ld54",
+      "L": 54,
+      "title": "Masada",
+      "sub": "Adapted from Josephus, Bellum Iudaicum 7",
+      "lines": [
+        "Postquam Hierosolyma capta sunt, Iūdaeī quī in arce Masadā manēbant Rōmānīs resistēbant.",
+        "Dux Rōmānus, Flāvius Silva, mūrum circum arcem aedificāvit nē quis fugeret.",
+        "Deinde agger ad mūrōs arcis crēscēbat.",
+        "Alterō mūrō tandem ignī incēnsō, Rōmānī nocte quiēvērunt, postrīdiē arcem intrātūrī.",
+        "Iōsēphus nārrat Eleazārem suōs hortātum esse nē Rōmānīs servīrent.",
+        "Secundum Iōsēphum, multī hominēs in arce eā nocte periērunt, etiam mulierēs līberīque.",
+        "Postrīdiē mīlitēs Rōmānī arcem intrāvērunt. Silentium erat; nēmō vīvus appārēbat.",
+        "Tum duae fēminae et quīnque līberī, quī in cavō sē cēlāverant, ex latebrīs exiērunt.",
+        "Ex eīs Rōmānī cognōvērunt quid in arce factum esset, ut Iōsēphus nārrat.",
+        "Nisi hae fēminae cum līberīs superfuissent, Rōmānī rem ex eīs cognōscere nōn potuissent.",
+        "Haec Iōsēphus nārrat. Quid autem certē scīre possumus?"
+      ],
+      "textSource": "effective-text-overlay-batch-10.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Use pure past counterfactual, intrātūrī and alterō mūrō preferred alternatives; survivors called līberī; historical testimony attributed to Josephus. Do not grade graphic details or imply collective consent.",
+        "Hierosolyma in l.1 chosen feminine singular convention pending proper-name check; check names and quantities. L.5 reconstructed indirect exhortation."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11
+      }
+    },
+    {
+      "id": "ld55",
+      "L": 55,
+      "title": "The Young Reader at Misenum",
+      "sub": "Adapted from Pliny the Younger, Epistula 6.20",
+      "lines": [
+        "Plīnius adulēscēns cum mātre Mīsēnī manēbat; avunculus enim nāvibus profectus erat.",
+        "Terra saepe tremēbat, tēcta nūtābant.",
+        "Plīnius tamen librum Līviī poposcit et quasi per ōtium lēgit.",
+        "Amīcus avunculī, quī nūper ex Hispāniā vēnerat, eum et mātrem reprehendit.",
+        "Postrīdiē, cum oppidum relīquissent, idem amīcus dīxit: “Sī avunculus tuus vīvit, vult vōs esse salvōs; sī periit, vōs superstitēs esse voluit.”",
+        "“Cūr cunctāminī? Vōbīs statim fugiendum est!”",
+        "Māter, quae aetāte et corpore gravis erat, nōn facile fugere poterat.",
+        "Itaque ōrāvit fīlium ut sine sē fugeret.",
+        "Plīnius autem sine mātre salvus esse nōluit; manum eius prehendit et eam sēcum dūxit.",
+        "Nūbēs nigra post eōs veniēbat; mox tenebrae tam dēnsae erant ut nihil vidēre possent."
+      ],
+      "textSource": "effective-text-overlay-batch-10.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Vōbīs statim fugiendum est selected for impersonal passive periphrastic and dative of agent. Keep self-questioning as optional source comparison.",
+        "Chronological reconstruction; l.5 postrīdiē after departure; confirm paragraph numbering and proper-name conventions. Do not present delaying evacuation as exemplary."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      },
+      "optionalAuthenticComparison": {
+        "label": "Pliny, Epistulae 6.20, optional source comparison",
+        "text": "nesciō utrum cōnstantiam vocāre an imprūdentiam dēbeam",
+        "assessmentPolicy": "optional source excerpt, not a numbered adapted line"
+      }
+    },
+    {
+      "id": "ld56",
+      "L": 56,
+      "title": "The Rain Among the Quadi",
+      "sub": "Adapted from Cassius Dio 72(71).8–10, Xiphilinus' epitome and Historia Augusta, Marcus 24.4; compare Eusebius, Historia ecclesiastica 5.5",
+      "lines": [
+        "Marcus Aurelius, imperātor Rōmānus, trāns Danuvium contrā Quadōs bellum gerēbat.",
+        "Quadī exercitum Rōmānum in locō angustō circumvēnērunt, ubi mīlitēs aquam invenīre nōn poterant.",
+        "Aestās erat, et sōl ācriter ārdēbat; mīlitēs, siti dēfessī, vix pugnāre poterant.",
+        "Nēmō erat quīn timēret nē tōtus exercitus perīret.",
+        "Auxilium deōrum exspectābant.",
+        "Subitō nūbēs ingentēs caelum tēxērunt, et imber magnus dēcidit.",
+        "Mīlitēs aquam ōre excēpērunt; scūta galeāsque ad aquam excipiendam sustulērunt et equīs quoque aquam dedērunt.",
+        "Hostēs, dum Rōmānī bibēbant, impetum fēcērunt; sed, ut Diō nārrat, fulmina et grandō hostēs terruērunt.",
+        "Aliī dīcēbant magum Aegyptium deōs precātum esse; aliī Mārcum ipsum, aliī mīlitēs Chrīstiānōs imbrem precibus impetrāvisse.",
+        "Etiam in columnā Mārcī Aurēliī figūra ālāta aquam in mīlitēs fundere vidētur."
+      ],
+      "textSource": "effective-text-overlay-batch-10.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Source traditions differentiated; no identified deity asserted on column. L.9 parallel ACI compressed; antecedents and ellipsis must be explained.",
+        "Check Mārcus/Aurēlius naming and quantities; l.7 gerundive agreement; l.4 quīn and fear clause."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      }
+    },
+    {
+      "id": "ld57",
+      "L": 57,
+      "title": "The Dream before the Milvian Bridge",
+      "sub": "Adapted from Lactantius, De mortibus persecutorum 44, 48; compare Eusebius, Vita Constantini 1.28–31",
+      "lines": [
+        "Cōnstantīnus, imperātor Rōmānus, prope Pontem Mulvium cum Maxentiō, alterō imperātōre, bellum gerēbat.",
+        "Nocte ante proelium Cōnstantīnus somnium vīdit.",
+        "Ut Lactantius nārrat, in somniō monitus est ut signum caeleste dei in scūtīs mīlitum scrīberet et ita proelium committeret.",
+        "Cōnstantīnus, ut Lactantius nārrat, iussīs pāruit.",
+        "Lactantius litteram X trānsversam, summō capite circumflexō, dēscrībit.",
+        "Mīlitēs signum in scūtīs suīs nōtāvērunt; deinde proelium commissum est.",
+        "Maxentius, cum fūgeret, in Tiberim cecidit et periit.",
+        "Cōnstantīnus victor Rōmam intrāvit; multī Chrīstiānī novam spem habēbant.",
+        "Annō proximō Cōnstantīnus et Licinius Mediōlānī convēnērunt; omnibus lībertātem religiōnis concessērunt.",
+        "Ita imperium Rōmānum ad novam aetātem vēnit."
+      ],
+      "textSource": "effective-text-overlay-batch-10.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "Simpler approved l.9 lībertātem religiōnis concessērunt selected; keep lowercase dei from baseline until house style decided; optional quīn review outside passage only if later authorized.",
+        "Compare Eusebius in introduction, not blended with Lactantius. Do not assert certainty about sign shape or instantaneous conversion."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10
+      }
+    },
+    {
+      "id": "gt57",
+      "L": 57,
+      "title": "Gate: The Crisis, as an Old Man Tells It",
+      "sub": "Fictional retrospective narrator, c. AD 274–275; intentional flashback before Constantine",
+      "lines": [
+        "Senex sum et in urbe Rōmā habitō. Avus meus sub Antōnīnō Piō vīxit, quī pācem et ōtium multīs cīvibus dedit.",
+        "Ego ipse vīdī quam celeriter imperātōrēs mūtārentur.",
+        "Cum Alexander Sevērus ā mīlitibus necātus esset, multī imperātōrēs ab exercitibus creātī sunt; nōnnūllī paucōs mēnsēs rēgnābant.",
+        "Pestilentia magna Rōmam premēbat; multī cīvēs ob morbum periērunt.",
+        "Gothōs Danuvium trānsīsse et prōvinciās vāstāvisse audīvimus.",
+        "In Galliā et in oriente aliī prīncipēs imperium sibi vindicāvērunt; Rōma iam nōn omnibus prōvinciīs imperābat.",
+        "Sī inter Rōmānōs concordia fuisset, fortasse minus passī essēmus.",
+        "Tandem Aurēliānus Palmyram vīcit et Galliās recēpit.",
+        "Ille mūrum novum circum urbem aedificārī iussit nē hostēs ad Rōmam pervenīrent.",
+        "Ego, quī ōlim pācem aeternam esse putābam, nunc operāriōs mūrum aedificantēs videō.",
+        "Utinam avus meus mē vidēret! Quid dīceret?",
+        "“Rōma aeterna est.” Hoc fortasse vērum est, sed nōn eōdem modō.",
+        "Quis imperium servābit? Nesciō."
+      ],
+      "textSource": "effective-text-overlay-batch-10.json",
+      "editorialStatus": "Phase E approved narrative; final gloss and assessment validation pending",
+      "notes": [
+        "274–275 flashback explicit in introduction; preserve final three lines exactly. Select operāriōs in l.10; distinction between witnessed and reported events.",
+        "Narrator opinion in counterfactual, no new gate/reward changes; check historical names and quantities."
+      ],
+      "oldToNewLine": {
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13
+      }
+    }
+  ],
+  "changedLineCounts": [
+    {
+      "id": "rs7",
+      "line": 4,
+      "oldCount": 10,
+      "newCount": 10
+    },
+    {
+      "id": "rs8",
+      "line": 3,
+      "oldCount": 12,
+      "newCount": 12
+    },
+    {
+      "id": "rs9",
+      "line": 1,
+      "oldCount": 10,
+      "newCount": 10
+    },
+    {
+      "id": "rs10",
+      "line": 4,
+      "oldCount": 10,
+      "newCount": 10
+    },
+    {
+      "id": "gt10",
+      "line": 7,
+      "oldCount": 9,
+      "newCount": 9
+    },
+    {
+      "id": "gt10",
+      "line": 9,
+      "oldCount": 11,
+      "newCount": 11
+    },
+    {
+      "id": "rs21",
+      "line": 8,
+      "oldCount": 21,
+      "newCount": 21
+    },
+    {
+      "id": "rs25",
+      "line": 7,
+      "oldCount": 9,
+      "newCount": 8
+    },
+    {
+      "id": "rs28",
+      "line": 3,
+      "oldCount": 9,
+      "newCount": 11
+    },
+    {
+      "id": "rs29",
+      "line": 2,
+      "oldCount": 8,
+      "newCount": 8
+    },
+    {
+      "id": "rs37",
+      "line": 6,
+      "oldCount": 12,
+      "newCount": 13
+    },
+    {
+      "id": "rs38",
+      "line": 3,
+      "oldCount": 10,
+      "newCount": 10
+    },
+    {
+      "id": "rs44",
+      "line": 5,
+      "oldCount": 15,
+      "newCount": 16
+    },
+    {
+      "id": "rs46",
+      "line": 3,
+      "oldCount": 14,
+      "newCount": 14
+    },
+    {
+      "id": "ld54",
+      "line": 1,
+      "oldCount": 12,
+      "newCount": 12
+    }
+  ],
+  "parseOnly": [
+    {
+      "id": "rs8",
+      "line": 3,
+      "position": 5,
+      "surface": "estō",
+      "before": "estō:future.imp.2s",
+      "after": "sum:future imperative 2sg",
+      "status": "owner-approved Phase E"
+    },
+    {
+      "id": "rs8",
+      "line": 4,
+      "position": 3,
+      "surface": "memor",
+      "after": "memor:nom sg m secondary predicative adjective with genitive complement",
+      "status": "owner-approved Phase E"
+    },
+    {
+      "id": "rs8",
+      "line": 4,
+      "position": 9,
+      "surface": "memor",
+      "after": "memor:nom sg m secondary predicative adjective with genitive complement",
+      "status": "owner-approved Phase E"
+    },
+    {
+      "id": "rs10",
+      "line": 4,
+      "position": 2,
+      "surface": "laetus",
+      "after": "laetus:nom sg m depictive secondary predicate",
+      "status": "owner-approved Phase E"
+    }
+  ],
+  "open": [
+    "Mechanically reconcile approved line patches and parse-only changes to effective token positions; review only affected context/evidence",
+    "Phase D residual lexical evidence: use conservative gloss when prior encounter/sense not established; check construction before suppressing support or grading",
+    "Material lexical quantities or uncertain source attributions to resolve as encountered during F; minor edition/nomenclature variants may be documented without blocking F",
+    "No final assessment/gloss or runtime integration claims; F and G acceptance still required"
+  ]
+}
