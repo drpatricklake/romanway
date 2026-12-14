@@ -11427,8 +11427,53 @@ const expansion = window.__tabernae = (function () {
   });
   const stale=()=>staleKey===LS;
   const writable=()=>!stale() && !!S.user && CLOUD.ready && !CLOUD.conflict;
+  // A boxed XVIII.2 puzzle used to occupy w182 in Classroom and was bundled
+  // with the house in Forum. Split submitted fields once, using the stored
+  // results. Never grade draft answers or run the submission/reward handlers.
+  function reconcileCuisine(state){
+    const house=state?.ws?.w182, original=house?.sub;
+    if(!original?.res?.fn2 || house.cuisineSeparated)return;
+    const entries=Object.entries(original.res);
+    const puzzleKey=k=>/^(cl[0-9]+|fn[123])$/.test(k);
+    const puzzle=entries.filter(([key])=>puzzleKey(key));
+    const home=entries.filter(([key])=>key.startsWith('h18'));
+    // Leave unfamiliar or incomplete records available for individual review.
+    const expected=Array.from({length:12},(_,i)=>'cl'+i).concat('fn1','fn2','fn3');
+    if(!expected.every(id=>Object.hasOwn(original.res,id)) ||
+        puzzle.length!==15 || (home.length!==0 && home.length!==18) ||
+        entries.length!==home.length+puzzle.length ||
+        !entries.every(([,r])=>['ok','bad'].includes(r?.state)))return;
+    const subset=fields=>({...original,res:Object.fromEntries(fields),total:fields.length,
+      correct:fields.filter(([,r])=>r.state==='ok').length});
+    house.priorCuisine ||= original;
+    const puzzleAnswers={}, houseAnswers={};
+    for(const [key,value] of Object.entries(house.vals||{})){
+      (puzzleKey(key)?puzzleAnswers:houseAnswers)[key]=value;
+    }
+    house.priorCuisineAnswers=puzzleAnswers;
+    house.vals=houseAnswers;
+    const target=state.ws.w183;
+    // Forum's house form also contained prefilled puzzle letters. Those alone
+    // do not establish a second submission.
+    const boxes=wsById('w183')?.items.find(i=>i.custom==='boxes');
+    const entered=[...(boxes?.rows||[]), ...(boxes?.finals||[])].some(field=>
+      Array.from(String(puzzleAnswers[field.id]||'')).some((ch,i)=>ch.trim()&&!field.pre?.[i+1]));
+    if(!target?.sub && (!home.length || entered || puzzle.some(([,r])=>r.state==='ok'))){
+      const record=state.ws.w183 ||= {};
+      record.vals={...puzzleAnswers,...record.vals};
+      record.sub=subset(puzzle);
+    }
+    // Preserve existing house answers, including free text. All-blank house
+    // fields in a combined record are not a separate house submission.
+    const attempted=home.some(([,r])=>r.state==='ok'||r.empty===false) ||
+      Object.entries(houseAnswers).some(([k,v])=>k.startsWith('h18')&&String(v||'').trim());
+    if(home.length && attempted)house.sub=subset(home);
+    else delete house.sub;
+    house.cuisineSeparated=true;
+  }
   function restore(){
     remember();
+    reconcileCuisine(S);
     const a=S.av;
     if(!a?.owned || !a.worn)return;
     // An old or imported save can contain a dangling slot or an obsolete room.
@@ -11441,7 +11486,7 @@ const expansion = window.__tabernae = (function () {
     }
   }
   function solved(){
-    return ['w183','w182'].some(id=>S.ws?.[id]?.sub?.res?.fn2?.state==='ok');
+    return S.ws?.w182?.priorCuisine?.res?.fn2?.state==='ok' || ['w183','w182'].some(id=>S.ws?.[id]?.sub?.res?.fn2?.state==='ok');
   }
   function remember(){
     if(solved()) S.glirariumSolved=true;
@@ -11629,7 +11674,7 @@ const expansion = window.__tabernae = (function () {
     return '<div class="te-row te-mini">'+icon(id)+button('inspect',id,latn(items.get(id))+' · Arca')+'</div>';
   }
   return {marketIcon:id=>icon(id).replace("te-icon","avitem-img te-market-icon"),eligible,lock,has:id=>items.has(id),room,inventory,inspect,shelf,faction,prompt,
-    restore,stale,writable,remember,recoverDraft,install,move,where,auxiliary};
+    restore,reconcileCuisine,stale,writable,remember,recoverDraft,install,move,where,auxiliary};
 })();
 
  function tabWardrobe(a){
