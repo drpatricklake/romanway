@@ -1,0 +1,1526 @@
+{
+  "status": "Phase G targeted question reconciliation — eight pre-existing draft sets, first-pass manual review; not runtime-ready",
+  "corpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
+  "priorDraftBlob": "f3a426610f80a0d3a9a16cc7d4fcb775bcff6961",
+  "inventoryBlob": "31562e1602b3f9ce479010eeeaf35124404d093e",
+  "reviewed": [
+    {
+      "id": "rs7",
+      "L": 6,
+      "title": "Hector and Andromache",
+      "questions": [
+        {
+          "candidateId": "rs7:candidate:0",
+          "category": "read",
+          "prompt": "What are the Greeks preparing to do? (line 1)",
+          "options": [
+            "Destroy Troy",
+            "Defend Troy",
+            "Leave Greece",
+            "Build a city"
+          ],
+          "correctIndex": 0,
+          "explanation": "Parant + infinitive indicates what they intend to do. Latin: Trōiam dēlēre parant",
+          "evidence": {
+            "line": 1,
+            "latin": "Graecī Trōiam dēlēre parant. Hector, fīlius Priamī, ad portās urbis properat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:1",
+          "category": "read",
+          "prompt": "With whom does Andromache stand? (line 2)",
+          "options": [
+            "Her son",
+            "Priam",
+            "A Greek soldier",
+            "Her brother"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cum identifies the person accompanying her. Latin: cum fīliō stat",
+          "evidence": {
+            "line": 2,
+            "latin": "Ibi Andromacha, fēmina Hectoris, cum fīliō stat. Lacrimat et marītum vocat:"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:2",
+          "category": "grammar",
+          "prompt": "What does cum fīliō express? (line 2)",
+          "options": [
+            "With her son",
+            "To her son",
+            "Of her son",
+            "Without her son"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cum + ablative expresses accompaniment. Latin: cum fīliō",
+          "evidence": {
+            "line": 2,
+            "latin": "Ibi Andromacha, fēmina Hectoris, cum fīliō stat. Lacrimat et marītum vocat:"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:3",
+          "category": "read",
+          "prompt": "What does Andromache ask Hector to do? (line 3)",
+          "options": [
+            "Remain here",
+            "Go to Greece",
+            "Call Priam",
+            "Give her a helmet"
+          ],
+          "correctIndex": 0,
+          "explanation": "Manē is the command to stay. Latin: Manē hīc",
+          "evidence": {
+            "line": 3,
+            "latin": "“Ō Hector, cūr ad bellum properās? Tū mihi es pater et māter et frāter et marītus. Manē hīc, cāre marīte!”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:4",
+          "category": "read",
+          "prompt": "How does Andromache describe Hector's place in her life? (line 3)",
+          "options": [
+            "Father, mother, brother, and husband",
+            "Father and king only",
+            "A brother but not a husband",
+            "A friend of Priam"
+          ],
+          "correctIndex": 0,
+          "explanation": "The repeated conjunction links the four family roles. Latin: pater et māter et frāter et marītus",
+          "evidence": {
+            "line": 3,
+            "latin": "“Ō Hector, cūr ad bellum properās? Tū mihi es pater et māter et frāter et marītus. Manē hīc, cāre marīte!”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:5",
+          "category": "read",
+          "prompt": "Why does Hector believe he must depart? (line 4)",
+          "options": [
+            "He must protect his country",
+            "He does not love Andromache",
+            "He fears Priam",
+            "He seeks a new home"
+          ],
+          "correctIndex": 0,
+          "explanation": "His obligation is to save his country. Latin: patriam servāre dēbeō",
+          "evidence": {
+            "line": 4,
+            "latin": "“Cāra Andromacha,” Hector rēspondet, “amō tē, sed patriam servāre dēbeō.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:6",
+          "category": "grammar",
+          "prompt": "What is servāre? (line 4)",
+          "options": [
+            "Present active infinitive, to save",
+            "A command to save",
+            "A present passive verb",
+            "A plural noun"
+          ],
+          "correctIndex": 0,
+          "explanation": "The infinitive follows dēbeō. Latin: servāre",
+          "evidence": {
+            "line": 4,
+            "latin": "“Cāra Andromacha,” Hector rēspondet, “amō tē, sed patriam servāre dēbeō.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:7",
+          "category": "read",
+          "prompt": "What frightens the child? (line 5)",
+          "options": [
+            "His father's helmet",
+            "His mother",
+            "The city gates",
+            "Jupiter"
+          ],
+          "correctIndex": 0,
+          "explanation": "The child's fear concerns the helmet. Latin: galeam patris timet",
+          "evidence": {
+            "line": 5,
+            "latin": "Tum Hector fīlium portāre parat. Puer autem galeam patris timet et clāmat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:8",
+          "category": "read",
+          "prompt": "What does Hector do before kissing his son? (line 6)",
+          "options": [
+            "Places the helmet on the ground",
+            "Calls the Greek army",
+            "Gives the helmet to Priam",
+            "Sends the child away"
+          ],
+          "correctIndex": 0,
+          "explanation": "The helmet is set aside. Latin: galeam in terrā pōnit",
+          "evidence": {
+            "line": 6,
+            "latin": "Rīdent pater māterque. Hector galeam in terrā pōnit et fīlium ōsculātur."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:9",
+          "category": "read",
+          "prompt": "What does Hector ask Jupiter to give his son? (line 7)",
+          "options": [
+            "Great glory",
+            "A ship",
+            "A new country",
+            "A palace"
+          ],
+          "correctIndex": 0,
+          "explanation": "The prayer asks for glory. Latin: da fīliō meō magnam glōriam",
+          "evidence": {
+            "line": 7,
+            "latin": "“Ō Iuppiter,” inquit, “da fīliō meō magnam glōriam!”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs7:candidate:10",
+          "category": "read",
+          "prompt": "How does the episode end? (line 8)",
+          "options": [
+            "Hector goes to war and Andromache weeps",
+            "Both leave for battle",
+            "Hector remains at home",
+            "The Greeks surrender"
+          ],
+          "correctIndex": 0,
+          "explanation": "The final parallel clauses contrast their actions. Latin: Hector ad bellum properat; Andromacha lacrimat",
+          "evidence": {
+            "line": 8,
+            "latin": "Hector ad bellum properat; Andromacha lacrimat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        }
+      ],
+      "legacyQuestionCount": 12,
+      "releaseReady": false
+    },
+    {
+      "id": "rs8",
+      "L": 7,
+      "title": "Achilles and the Two Jars",
+      "questions": [
+        {
+          "candidateId": "rs8:candidate:0",
+          "category": "read",
+          "prompt": "Who travels to the Greek camp? (line 1)",
+          "options": [
+            "Priam, king of Troy",
+            "Hector, son of Priam",
+            "Paris, a Trojan prince",
+            "Ulysses, a Greek commander"
+          ],
+          "correctIndex": 0,
+          "explanation": "The apposition identifies Priam. Latin: Priamus, senex rēx Trōiae",
+          "evidence": {
+            "line": 1,
+            "latin": "Noctū Priamus, senex rēx Trōiae, ad castra Graecōrum properat. Multa dōna portat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs8:candidate:1",
+          "category": "read",
+          "prompt": "What does Priam bring? (line 1)",
+          "options": [
+            "Many gifts",
+            "A message from Jupiter",
+            "A Greek prisoner",
+            "A jar of water"
+          ],
+          "correctIndex": 0,
+          "explanation": "The gifts accompany his supplication. Latin: Multa dōna portat",
+          "evidence": {
+            "line": 1,
+            "latin": "Noctū Priamus, senex rēx Trōiae, ad castra Graecōrum properat. Multa dōna portat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs8:candidate:2",
+          "category": "grammar",
+          "prompt": "What is the number of multa dōna? (line 1)",
+          "options": [
+            "Plural",
+            "Singular",
+            "Dual",
+            "Indeclinable"
+          ],
+          "correctIndex": 0,
+          "explanation": "The neuter plural adjective agrees with dōna. Latin: Multa dōna",
+          "evidence": {
+            "line": 1,
+            "latin": "Noctū Priamus, senex rēx Trōiae, ad castra Graecōrum properat. Multa dōna portat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs8:candidate:3",
+          "category": "read",
+          "prompt": "What gesture does Priam make? (line 2)",
+          "options": [
+            "Embraces Achilles's knees and kisses his hands",
+            "Strikes Achilles with a sword",
+            "Raises a jar to Jupiter",
+            "Refuses to approach Achilles"
+          ],
+          "correctIndex": 0,
+          "explanation": "Priam embraces Achilles's knees and kisses his hands. Latin: genua Achillis complectitur et manūs saevās Achillis ōsculātur.",
+          "evidence": {
+            "line": 2,
+            "latin": "Ibi genua Achillis complectitur et manūs saevās Achillis ōsculātur."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs8:candidate:4",
+          "category": "read",
+          "prompt": "Whom does Priam ask Achilles to remember? (line 3)",
+          "options": [
+            "His father",
+            "His commander",
+            "His mother",
+            "Hector's wife"
+          ],
+          "correctIndex": 0,
+          "explanation": "Patris tuī is the genitive complement. Latin: memor estō patris tuī",
+          "evidence": {
+            "line": 3,
+            "latin": "“Ō Achillē,” inquit, “memor estō patris tuī! Da mihi corpus fīlī meī!”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs8:candidate:5",
+          "category": "read",
+          "prompt": "What does Priam request? (line 3)",
+          "options": [
+            "His son's body",
+            "A share of Achilles's wealth",
+            "The Greek camp",
+            "A return to battle"
+          ],
+          "correctIndex": 0,
+          "explanation": "The request is for Hector's body. Latin: Da mihi corpus fīliī meī",
+          "evidence": {
+            "line": 3,
+            "latin": "“Ō Achillē,” inquit, “memor estō patris tuī! Da mihi corpus fīlī meī!”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs8:candidate:6",
+          "category": "read",
+          "prompt": "Why do the two men weep? (line 4)",
+          "options": [
+            "Priam remembers Hector; Achilles remembers his own father",
+            "Both remember Priam",
+            "Both have lost their wealth",
+            "Neither understands Jupiter"
+          ],
+          "correctIndex": 0,
+          "explanation": "The parallel clauses show different but related grief. Latin: Priamus Hectoris memor lacrimat; Achillēs autem patris suī memor lacrimat",
+          "evidence": {
+            "line": 4,
+            "latin": "Priamus Hectoris memor lacrimat; Achillēs autem patris suī memor lacrimat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs8:candidate:7",
+          "category": "read",
+          "prompt": "What is in Jupiter's jars? (line 6)",
+          "options": [
+            "Good things in one and bad things in the other",
+            "Wine in both",
+            "Gold in one and water in the other",
+            "Only good things"
+          ],
+          "correctIndex": 0,
+          "explanation": "The jars represent different fortunes. Latin: in alterō bona, in alterō mala",
+          "evidence": {
+            "line": 6,
+            "latin": "“Duo vāsa in domō Iovis sunt: in alterō bona, in alterō mala. Aliīs Iuppiter bona malaque dat; aliīs mala tantum. Multa mala hominēs habent.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs8:candidate:8",
+          "category": "read",
+          "prompt": "What does Jupiter give some people? (line 6)",
+          "options": [
+            "Both good and bad things",
+            "Only good things",
+            "Nothing at all",
+            "Two physical jars"
+          ],
+          "correctIndex": 0,
+          "explanation": "The story describes a mixture of fortunes. Latin: Aliīs Iuppiter bona malaque dat",
+          "evidence": {
+            "line": 6,
+            "latin": "“Duo vāsa in domō Iovis sunt: in alterō bona, in alterō mala. Aliīs Iuppiter bona malaque dat; aliīs mala tantum. Multa mala hominēs habent.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs8:candidate:9",
+          "category": "read",
+          "prompt": "What does Achilles do at the end? (line 7)",
+          "options": [
+            "Lays aside anger and returns Hector's body",
+            "Returns to battle",
+            "Keeps the gifts and refuses Priam",
+            "Leaves Troy with Priam"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Īram tandem dēpōnit Achillēs et corpus Hectoris Priamō reddit.",
+          "evidence": {
+            "line": 7,
+            "latin": "Īram tandem dēpōnit Achillēs et corpus Hectoris Priamō reddit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        }
+      ],
+      "legacyQuestionCount": 12,
+      "releaseReady": false
+    },
+    {
+      "id": "rs6",
+      "L": 8,
+      "title": "Ulysses and the Bag of Winds",
+      "questions": [
+        {
+          "candidateId": "rs6:candidate:0",
+          "category": "read",
+          "prompt": "Who welcomes the Greeks? (line 1)",
+          "options": [
+            "Aeolus",
+            "Zephyrus",
+            "Priam",
+            "Hector"
+          ],
+          "correctIndex": 0,
+          "explanation": "Aeolus is the subject of salūtat. Latin: Graecōs benignē salūtat",
+          "evidence": {
+            "line": 1,
+            "latin": "Ulixēs, post multa perīcula, per aquās cum nautīs nāvigat. Ad īnsulam Aeolī properant. Aeolus, ventōrum dominus, Graecōs benignē salūtat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:1",
+          "category": "grammar",
+          "prompt": "What does cum nautīs mean? (line 1)",
+          "options": [
+            "With sailors",
+            "To sailors",
+            "Of sailors",
+            "Without sailors"
+          ],
+          "correctIndex": 0,
+          "explanation": "Cum takes the ablative. Latin: cum nautīs",
+          "evidence": {
+            "line": 1,
+            "latin": "Ulixēs, post multa perīcula, per aquās cum nautīs nāvigat. Ad īnsulam Aeolī properant. Aeolus, ventōrum dominus, Graecōs benignē salūtat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:2",
+          "category": "read",
+          "prompt": "What is hidden in the bag? (line 2)",
+          "options": [
+            "Winds",
+            "Gold",
+            "Silver",
+            "Water"
+          ],
+          "correctIndex": 0,
+          "explanation": "The companions later mistake the contents. Latin: in saccō ventī cēlantur",
+          "evidence": {
+            "line": 2,
+            "latin": "Saccum Ulixī dat; in saccō ventī cēlantur."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:3",
+          "category": "grammar",
+          "prompt": "Which translation matches cēlantur? (line 2)",
+          "options": [
+            "are hidden",
+            "hide",
+            "will be hidden",
+            "were hiding"
+          ],
+          "correctIndex": 0,
+          "explanation": "Present passive, third-person plural: cēlantur.",
+          "evidence": {
+            "line": 2,
+            "latin": "Saccum Ulixī dat; in saccō ventī cēlantur."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:4",
+          "category": "read",
+          "prompt": "Which wind will carry Ulysses home? (line 3)",
+          "options": [
+            "Zephyrus",
+            "The north wind",
+            "All the winds",
+            "No wind"
+          ],
+          "correctIndex": 0,
+          "explanation": "Aeolus names the helpful west wind. Latin: Zephyrus tē ad patriam portābit",
+          "evidence": {
+            "line": 3,
+            "latin": "“Saccum servā, Ulixēs! Zephyrus tē ad patriam portābit.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:5",
+          "category": "read",
+          "prompt": "When do the Greeks see the shores? (line 4)",
+          "options": [
+            "On the tenth day",
+            "On the first day",
+            "After a month",
+            "Before leaving the island"
+          ],
+          "correctIndex": 0,
+          "explanation": "The number expression marks the time. Latin: decimō diē ōrās patriae vident",
+          "evidence": {
+            "line": 4,
+            "latin": "Novem diēs nāvigant Graecī; decimō diē ōrās patriae vident."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:6",
+          "category": "read",
+          "prompt": "What does Ulysses do after working for many days? (line 5)",
+          "options": [
+            "Sleeps",
+            "Opens the bag",
+            "Hides the gold",
+            "Calls Aeolus"
+          ],
+          "correctIndex": 0,
+          "explanation": "His exhaustion provides the opportunity. Latin: tandem dormit",
+          "evidence": {
+            "line": 5,
+            "latin": "Ulixēs multōs diēs labōrat; tandem dormit. Nautae saccum spectant:"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:7",
+          "category": "read",
+          "prompt": "What do the sailors believe Ulysses possesses? (line 6)",
+          "options": [
+            "Gold and silver",
+            "Only food",
+            "A letter",
+            "A sword"
+          ],
+          "correctIndex": 0,
+          "explanation": "Their suspicion is expressed in direct speech. Latin: aurum argentumque habet",
+          "evidence": {
+            "line": 6,
+            "latin": "“Ulixēs aurum argentumque habet; nōbīs autem pecūnia nōn est!”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:8",
+          "category": "grammar",
+          "prompt": "What is the subject of aperītur? (line 7)",
+          "options": [
+            "Saccus",
+            "Nautīs",
+            "Ventī",
+            "Saccō"
+          ],
+          "correctIndex": 0,
+          "explanation": "The bag is the grammatical subject of the passive. Latin: Saccus ā nautīs aperītur",
+          "evidence": {
+            "line": 7,
+            "latin": "Saccus ā nautīs aperītur; statim ē saccō properant ventī."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:9",
+          "category": "read",
+          "prompt": "Where are the Greeks carried back? (line 8)",
+          "options": [
+            "The island of Aeolus",
+            "Troy",
+            "Carthage",
+            "The Greek camp"
+          ],
+          "correctIndex": 0,
+          "explanation": "The storm reverses their progress. Latin: ad īnsulam Aeolī reportantur",
+          "evidence": {
+            "line": 8,
+            "latin": "Magnā tempestāte Graecī ad īnsulam Aeolī reportantur."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs6:candidate:10",
+          "category": "read",
+          "prompt": "What does the last sentence emphasize? (line 9)",
+          "options": [
+            "The homeland was near but is no longer near",
+            "They have reached home",
+            "The sailors were never near home",
+            "Aeolus has lost his island"
+          ],
+          "correctIndex": 0,
+          "explanation": "The antithesis contrasts past proximity and present distance. Latin: Patria iam prope erat; nunc nōn prope est",
+          "evidence": {
+            "line": 9,
+            "latin": "Patria iam prope erat; nunc nōn prope est."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        }
+      ],
+      "legacyQuestionCount": 12,
+      "releaseReady": false
+    },
+    {
+      "id": "rs21",
+      "L": 21,
+      "title": "The Poppy Heads at Gabii",
+      "questions": [
+        {
+          "candidateId": "rs21:candidate:0",
+          "category": "read",
+          "prompt": "Why does Tarquin resort to deception? (line 1)",
+          "options": [
+            "He cannot capture Gabii by force",
+            "He wants to leave Rome",
+            "His son has defeated him",
+            "He has no garden"
+          ],
+          "correctIndex": 0,
+          "explanation": "The opening contrasts force and deception. Latin: armīs expugnāre nōn potuit.",
+          "evidence": {
+            "line": 1,
+            "latin": "Tarquinius Superbus Gabiōs armīs expugnāre nōn potuit; itaque dolō urbem expugnāre cupiēbat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs21:candidate:1",
+          "category": "read",
+          "prompt": "Whose alleged wrongdoing does Sextus describe? (line 2)",
+          "options": [
+            "His father's",
+            "The Gabinians'",
+            "Brutus's",
+            "The messenger's"
+          ],
+          "correctIndex": 0,
+          "explanation": "Sextus claims to be a victim of his father. Latin: dē malīs factīs patris",
+          "evidence": {
+            "line": 2,
+            "latin": "Sextus Tarquinius, fīlius rēgis, ad Gabiōs fūgit et dē malīs factīs patris nārrāvit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs21:candidate:2",
+          "category": "read",
+          "prompt": "Whom does Sextus claim his father harms? (line 3)",
+          "options": [
+            "Enemies and even his own children",
+            "Only Roman soldiers",
+            "Only his own servants",
+            "The people of Gabii alone"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: nōn sōlum hostibus sed etiam līberīs suīs nocet. Noceō takes a dative object; the construction is glossed, not formally assessed.",
+          "evidence": {
+            "line": 3,
+            "latin": "“Pater meus,” inquit, “nōn sōlum hostibus sed etiam līberīs suīs nocet. Apud vōs salūtem petō.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs21:candidate:3",
+          "category": "read",
+          "prompt": "How do the Gabinians initially respond to Sextus? (line 4)",
+          "options": [
+            "Trust his words",
+            "Expel him",
+            "Capture Tarquin",
+            "Ask Rome for help"
+          ],
+          "correctIndex": 0,
+          "explanation": "They believe his claims. Latin: Gabīnī verbīs iuvenis crēdidērunt",
+          "evidence": {
+            "line": 4,
+            "latin": "Gabīnī verbīs iuvenis crēdidērunt. Mox Sextus apud eōs magnam auctōritātem habēbat et prīnceps urbis erat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs21:candidate:4",
+          "category": "read",
+          "prompt": "Why is a messenger sent to Rome? (line 5)",
+          "options": [
+            "To ask what Sextus should do next",
+            "To buy poppies",
+            "To declare war",
+            "To surrender Sextus"
+          ],
+          "correctIndex": 0,
+          "explanation": "The direct question asks for instruction. Latin: Quid nunc facere dēbeō?",
+          "evidence": {
+            "line": 5,
+            "latin": "Tum nūntium Rōmam ad patrem mīsit: “Quid nunc facere dēbeō?”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs21:candidate:5",
+          "category": "read",
+          "prompt": "How does Tarquin answer? (line 6)",
+          "options": [
+            "He strikes off the tallest poppy heads",
+            "He gives a written reply",
+            "He orders the messenger to return at once",
+            "He says he will surrender"
+          ],
+          "correctIndex": 0,
+          "explanation": "His actions replace spoken instructions. Latin: summōrum papāverum capita baculō dēcussit",
+          "evidence": {
+            "line": 6,
+            "latin": "Rēx nūntiō nihil respondit. In hortum trānsiit, ibique summōrum papāverum capita baculō dēcussit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs21:candidate:6",
+          "category": "grammar",
+          "prompt": "What does baculō express? (line 6)",
+          "options": [
+            "Means or instrument",
+            "Personal agent",
+            "Place to which",
+            "Direct object"
+          ],
+          "correctIndex": 0,
+          "explanation": "The ablative indicates the instrument. Latin: baculō",
+          "evidence": {
+            "line": 6,
+            "latin": "Rēx nūntiō nihil respondit. In hortum trānsiit, ibique summōrum papāverum capita baculō dēcussit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs21:candidate:7",
+          "category": "read",
+          "prompt": "What does the messenger report? (line 7)",
+          "options": [
+            "Everything he has observed",
+            "A written command",
+            "The king's spoken speech",
+            "Nothing at all"
+          ],
+          "correctIndex": 0,
+          "explanation": "He reports the event to Sextus. Latin: Sextō omnia nārrāvit",
+          "evidence": {
+            "line": 7,
+            "latin": "Nūntius respōnsum frūstrā exspectāvit, tandem Gabiōs rediit et Sextō omnia nārrāvit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs21:candidate:8",
+          "category": "read",
+          "prompt": "How does Sextus interpret the gesture? (line 8)",
+          "options": [
+            "As instructions against the leading citizens",
+            "As advice to cultivate a garden",
+            "As a demand to return to Rome",
+            "As a sign that the war is over"
+          ],
+          "correctIndex": 0,
+          "explanation": "The symbolic action guides his conduct. Latin: Prīmōrēs cīvitātis aliōs necāvit",
+          "evidence": {
+            "line": 8,
+            "latin": "Sextus tacita patris mandāta intellēxit. Prīmōrēs cīvitātis aliōs necāvit, aliōs in exsilium ēgit. Ita Gabiī sine proeliō in potestātem Tarquiniī vēnērunt."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs21:candidate:9",
+          "category": "read",
+          "prompt": "What ultimately happens to Gabii? (line 8)",
+          "options": [
+            "It comes under Tarquin's control without battle",
+            "It conquers Rome",
+            "It remains independent",
+            "It elects Brutus king"
+          ],
+          "correctIndex": 0,
+          "explanation": "Deception succeeds where force failed. Latin: sine proeliō in potestātem Tarquiniī vēnērunt",
+          "evidence": {
+            "line": 8,
+            "latin": "Sextus tacita patris mandāta intellēxit. Prīmōrēs cīvitātis aliōs necāvit, aliōs in exsilium ēgit. Ita Gabiī sine proeliō in potestātem Tarquiniī vēnērunt."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        }
+      ],
+      "legacyQuestionCount": 12,
+      "releaseReady": false
+    },
+    {
+      "id": "rs25",
+      "L": 25,
+      "title": "Cloelia and the Etruscan King",
+      "questions": [
+        {
+          "candidateId": "rs25:candidate:0",
+          "category": "read",
+          "prompt": "Why are Roman hostages with Porsenna? (line 1)",
+          "options": [
+            "Peace has been made with him",
+            "Rome is celebrating a festival",
+            "They have enlisted as soldiers",
+            "They are visiting their families"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Rōmānī cum Porsennā pācem fēcērunt et obsidēs rēgī Etrūscōrum dedērunt.",
+          "evidence": {
+            "line": 1,
+            "latin": "Rōmānī cum Porsennā pācem fēcērunt et obsidēs rēgī Etrūscōrum dedērunt. Inter obsidēs erat puella, Cloelia nōmine, ēgregiā virtūte."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs25:candidate:1",
+          "category": "read",
+          "prompt": "What quality distinguishes Cloelia? (line 1)",
+          "options": [
+            "Outstanding courage",
+            "Great wealth",
+            "Skill in farming",
+            "Royal birth"
+          ],
+          "correctIndex": 0,
+          "explanation": "The ablative phrase describes her character. Latin: ēgregiā virtūte",
+          "evidence": {
+            "line": 1,
+            "latin": "Rōmānī cum Porsennā pācem fēcērunt et obsidēs rēgī Etrūscōrum dedērunt. Inter obsidēs erat puella, Cloelia nōmine, ēgregiā virtūte."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs25:candidate:2",
+          "category": "read",
+          "prompt": "Where does Cloelia say their homeland lies? (line 2)",
+          "options": [
+            "Across the river",
+            "Beyond the sea",
+            "In Etruria",
+            "In the camp"
+          ],
+          "correctIndex": 0,
+          "explanation": "The river separates them from home. Latin: Patria nostra trāns flūmen est",
+          "evidence": {
+            "line": 2,
+            "latin": "Castra hostium haud procul ā Tiberī erant. Cloelia cōnsilium iniit. “Cūr,” inquit, “apud hostēs manēmus? Patria nostra trāns flūmen est!”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs25:candidate:3",
+          "category": "read",
+          "prompt": "How does Cloelia bring the maidens to safety? (line 3)",
+          "options": [
+            "She leads them across the Tiber",
+            "She obtains a boat from Rome",
+            "She negotiates with the guards",
+            "She waits for a Roman army"
+          ],
+          "correctIndex": 0,
+          "explanation": "The episode recounts their daring swim. Latin: Tiberim trānāvit",
+          "evidence": {
+            "line": 3,
+            "latin": "Cloelia, dux agminis virginum, inter tēla hostium Tiberim trānāvit, virginēsque omnēs incolumēs Rōmam redūxit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs25:candidate:4",
+          "category": "grammar",
+          "prompt": "What case is virginum in dux agminis virginum? (line 3)",
+          "options": [
+            "Genitive plural",
+            "Dative singular",
+            "Accusative plural",
+            "Ablative singular"
+          ],
+          "correctIndex": 0,
+          "explanation": "It identifies the maidens composing the band. Latin: virginum",
+          "evidence": {
+            "line": 3,
+            "latin": "Cloelia, dux agminis virginum, inter tēla hostium Tiberim trānāvit, virginēsque omnēs incolumēs Rōmam redūxit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs25:candidate:5",
+          "category": "read",
+          "prompt": "How does Porsenna's reaction change? (line 4)",
+          "options": [
+            "From anger to admiration",
+            "From joy to fear",
+            "From pity to contempt",
+            "From indifference to anger"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Porsenna prīmō īrātus erat; deinde virtūtem puellae laudāvit.",
+          "evidence": {
+            "line": 4,
+            "latin": "Porsenna prīmō īrātus erat; deinde virtūtem puellae laudāvit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs25:candidate:6",
+          "category": "read",
+          "prompt": "Why does Porsenna ask Rome to return Cloelia? (line 5)",
+          "options": [
+            "The Romans must honor their agreement",
+            "He wants to attack Rome again",
+            "He denies her courage",
+            "He has lost his own daughter"
+          ],
+          "correctIndex": 0,
+          "explanation": "Fidēs is central to the agreement. Latin: fidem servāre dēbētis",
+          "evidence": {
+            "line": 5,
+            "latin": "“Hoc factum,” inquit, “Coclitis Mūciīque factīs maius est. Sed fidem servāre dēbētis, Rōmānī. Cloeliam mihi reddite!”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs25:candidate:7",
+          "category": "read",
+          "prompt": "How do the Romans respond? (line 6)",
+          "options": [
+            "Send Cloelia back to the king",
+            "Declare war",
+            "Keep all hostages",
+            "Refuse to answer"
+          ],
+          "correctIndex": 0,
+          "explanation": "They honor the agreement. Latin: Cloeliam ad rēgem remīsērunt",
+          "evidence": {
+            "line": 6,
+            "latin": "Rōmānī fidem servāre cupiēbant; itaque Cloeliam ad rēgem remīsērunt. Porsenna autem puellam laudāvit et partem obsidum eī dedit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs25:candidate:8",
+          "category": "read",
+          "prompt": "Whom does Cloelia choose to return with her? (line 7)",
+          "options": [
+            "Young boys",
+            "The oldest men",
+            "The Etruscan guards",
+            "Only her own family"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Cloelia parvōs puerōs lēgit et sēcum Rōmam redūxit. Parvōs does not specify the youngest.",
+          "evidence": {
+            "line": 7,
+            "latin": "Cloelia parvōs puerōs lēgit et sēcum Rōmam redūxit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs25:candidate:9",
+          "category": "read",
+          "prompt": "What honor does Rome give her? (line 8)",
+          "options": [
+            "An equestrian statue",
+            "A consulship",
+            "A crown of gold",
+            "A new temple"
+          ],
+          "correctIndex": 0,
+          "explanation": "Her honor is a statue on horseback. Latin: statua virginis in equō posita est",
+          "evidence": {
+            "line": 8,
+            "latin": "Rōmānī tantam in virgine virtūtem novō genere honōris celebrāvērunt: in summā Sacrā Viā statua virginis in equō posita est."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        }
+      ],
+      "legacyQuestionCount": 12,
+      "releaseReady": false
+    },
+    {
+      "id": "rs26",
+      "L": 26,
+      "title": "Cincinnatus and the Plow",
+      "questions": [
+        {
+          "candidateId": "rs26:candidate:0",
+          "category": "read",
+          "prompt": "Why is a dictator needed? (line 1)",
+          "options": [
+            "The Roman army is trapped",
+            "Rome lacks farmers",
+            "The Senate wants to abolish the Republic",
+            "The Aequi request peace"
+          ],
+          "correctIndex": 0,
+          "explanation": "The crisis is the trapped army. Latin: in angustiīs clausus erat",
+          "evidence": {
+            "line": 1,
+            "latin": "Exercitus Rōmānus ab Aequīs in angustiīs clausus erat, neque cōnsul mīlitēs suōs servāre poterat. Patrēs igitur Lūcium Quīnctium Cincinnātum dictātōrem creāvērunt."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs26:candidate:1",
+          "category": "read",
+          "prompt": "What is Cincinnatus doing? (line 2)",
+          "options": [
+            "Cultivating a small field",
+            "Commanding an army",
+            "Speaking in the Forum",
+            "Buying a toga"
+          ],
+          "correctIndex": 0,
+          "explanation": "Livy's description juxtaposes Roman power with humble farm work. Latin: agrum parvum trāns Tiberim colēbat",
+          "evidence": {
+            "line": 2,
+            "latin": "Spēs ūnica imperiī Rōmānī agrum parvum trāns Tiberim colēbat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs26:candidate:2",
+          "category": "read",
+          "prompt": "Who comes to the field? (line 3)",
+          "options": [
+            "The Senate's envoys",
+            "The defeated Aequi",
+            "His soldiers",
+            "Roman merchants"
+          ],
+          "correctIndex": 0,
+          "explanation": "The envoys arrive to deliver official news. Latin: Lēgātī senātūs ad agrum vēnērunt",
+          "evidence": {
+            "line": 3,
+            "latin": "Lēgātī senātūs ad agrum vēnērunt. Ibi Quīnctium operī agrestī intentum invēnērunt."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs26:candidate:3",
+          "category": "read",
+          "prompt": "What do the envoys tell him to put on? (line 4)",
+          "options": [
+            "His toga",
+            "His armor",
+            "His sandals",
+            "His crown"
+          ],
+          "correctIndex": 0,
+          "explanation": "The toga marks a formal civic occasion. Latin: Togam indue",
+          "evidence": {
+            "line": 4,
+            "latin": "“Togam indue, Lūcī Quīnctī,” inquiunt, “et mandāta senātūs audī.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs26:candidate:4",
+          "category": "read",
+          "prompt": "Whom does Cincinnatus order to bring his toga from the house? (line 5)",
+          "options": [
+            "Racilia, his wife",
+            "A Roman consul",
+            "A messenger",
+            "A captured soldier"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Rāciliam uxōrem togam ē casā prōferre iussit.",
+          "evidence": {
+            "line": 5,
+            "latin": "Quīnctius, reī novae causam nesciēns, Rāciliam uxōrem togam ē casā prōferre iussit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs26:candidate:5",
+          "category": "read",
+          "prompt": "What is Racilia ordered to bring out of the house? (line 5)",
+          "options": [
+            "A toga",
+            "A shield",
+            "A plow",
+            "A letter"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: togam ē casā prōferre iussit. Do not test accusative-and-infinitive as a formal construction before its lesson.",
+          "evidence": {
+            "line": 5,
+            "latin": "Quīnctius, reī novae causam nesciēns, Rāciliam uxōrem togam ē casā prōferre iussit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs26:candidate:6",
+          "category": "read",
+          "prompt": "How do the envoys greet Cincinnatus? (line 6)",
+          "options": [
+            "As dictator",
+            "As king",
+            "As farmer only",
+            "As consul"
+          ],
+          "correctIndex": 0,
+          "explanation": "The greeting formally identifies his new office. Latin: dictātōrem salūtāvērunt",
+          "evidence": {
+            "line": 6,
+            "latin": "Togātum eum lēgātī dictātōrem salūtāvērunt et perīculum exercitūs exposuērunt."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs26:candidate:7",
+          "category": "read",
+          "prompt": "Whom does Cincinnatus rescue? (line 7)",
+          "options": [
+            "The consul and the Roman soldiers",
+            "The envoys",
+            "The inhabitants of Gabii",
+            "The Etruscan king"
+          ],
+          "correctIndex": 0,
+          "explanation": "The mission has succeeded. Latin: cōnsulem mīlitēsque Rōmānōs līberāvit",
+          "evidence": {
+            "line": 7,
+            "latin": "Quīnctius statim Rōmam vēnit. Novum exercitum parāvit et ad hostēs contendit. Aequōs vīcit et cōnsulem mīlitēsque Rōmānōs līberāvit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs26:candidate:8",
+          "category": "read",
+          "prompt": "When does he relinquish the dictatorship? (line 8)",
+          "options": [
+            "On the sixteenth day",
+            "After six months",
+            "After a year",
+            "Before leaving his farm"
+          ],
+          "correctIndex": 0,
+          "explanation": "He resigns long before the ordinary limit. Latin: Sextō decimō diē dictātūrā sē abdicāvit",
+          "evidence": {
+            "line": 8,
+            "latin": "Sextō decimō diē dictātūrā sē abdicāvit, quamquam sex mēnsēs summum imperium habēre poterat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs26:candidate:9",
+          "category": "read",
+          "prompt": "Where does he return? (line 9)",
+          "options": [
+            "His field",
+            "The Senate",
+            "The Aequi's camp",
+            "A royal palace"
+          ],
+          "correctIndex": 0,
+          "explanation": "The final sentence emphasizes his return to private life. Latin: Ad agrum suum rediit",
+          "evidence": {
+            "line": 9,
+            "latin": "Ad agrum suum rediit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        }
+      ],
+      "legacyQuestionCount": 10,
+      "releaseReady": false
+    },
+    {
+      "id": "rs-manlius",
+      "L": 29,
+      "title": "Titus Manlius Torquatus",
+      "questions": [
+        {
+          "candidateId": "rs-manlius:candidate:0",
+          "category": "read",
+          "prompt": "What does the Gaul challenge the Romans to do? (line 1)",
+          "options": [
+            "Send a champion for single combat",
+            "Surrender their camp",
+            "Give him a necklace",
+            "Choose a new consul"
+          ],
+          "correctIndex": 0,
+          "explanation": "The challenge is to individual combat. Latin: ad singulāre certāmen provocābat",
+          "evidence": {
+            "line": 1,
+            "latin": "Gallus ingentī corpore in ponte super Aniēnem stābat et Rōmānōs ad singulāre certāmen provocābat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs-manlius:candidate:1",
+          "category": "read",
+          "prompt": "What does Manlius promise his commander? (line 4)",
+          "options": [
+            "Never to fight without his orders",
+            "Always to avoid danger",
+            "To fight without permission",
+            "To return to Rome"
+          ],
+          "correctIndex": 0,
+          "explanation": "His first concern is obedience. Latin: Iniussū tuō",
+          "evidence": {
+            "line": 4,
+            "latin": "“Iniussū tuō,” inquit, “numquam contrā hostem pugnābō. Sed, sī tū probās, huic Gallō occurram.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs-manlius:candidate:2",
+          "category": "read",
+          "prompt": "What does the dictator grant? (line 5)",
+          "options": [
+            "Permission to fight",
+            "A golden necklace",
+            "The consulship",
+            "A farm"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Dictātor iuvenī id permisit. The pronoun id refers back to the proposed fight.",
+          "evidence": {
+            "line": 5,
+            "latin": "Dictātor iuvenī id permisit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs-manlius:candidate:3",
+          "category": "read",
+          "prompt": "What is the contrast between the two fighters? (line 6)",
+          "options": [
+            "The Gaul is huge, but Manlius is brave",
+            "Manlius is physically larger",
+            "Both are afraid",
+            "The Gaul is a Roman citizen"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Gallus ingēns erat; Mānlius autem fortis erat.",
+          "evidence": {
+            "line": 6,
+            "latin": "Gallus ingēns erat; Mānlius autem fortis erat. Rōmānus hostem interfēcit. Torquem ex collō hostis dētrāxit et suō collō imposuit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs-manlius:candidate:4",
+          "category": "read",
+          "prompt": "What name does Manlius earn? (line 7)",
+          "options": [
+            "Torquatus",
+            "Scaevola",
+            "Cocles",
+            "Africanus"
+          ],
+          "correctIndex": 0,
+          "explanation": "The cognomen comes from the neck-ring. Latin: Torquātus appellātus est",
+          "evidence": {
+            "line": 7,
+            "latin": "Ex hōc factō Torquātus appellātus est."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs-manlius:candidate:5",
+          "category": "read",
+          "prompt": "What does Manlius later forbid? (line 8)",
+          "options": [
+            "Combat outside the ranks",
+            "Returning to camp",
+            "Speaking to the consul",
+            "Wearing a neck-ring"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Extrā ōrdinem nōn pugnābitis.",
+          "evidence": {
+            "line": 8,
+            "latin": "Multīs annīs post, Mānlius Torquātus cōnsul bellum contrā Latīnōs gerēbat. Cōnsul omnibus mīlitibus mandāvit: “Extrā ōrdinem nōn pugnābitis.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs-manlius:candidate:6",
+          "category": "read",
+          "prompt": "How does the son behave? (line 9)",
+          "options": [
+            "He fights despite his father's orders",
+            "He refuses a challenge",
+            "He asks his father's permission first",
+            "He becomes dictator"
+          ],
+          "correctIndex": 0,
+          "explanation": "The son's failure contrasts with the father's earlier conduct. Latin: immemor mandātōrum patris",
+          "evidence": {
+            "line": 9,
+            "latin": "Fīlius autem cōnsulis, ab hoste ad certāmen provocātus, immemor mandātōrum patris, cum eō pugnāvit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs-manlius:candidate:7",
+          "category": "read",
+          "prompt": "What does the son bring to his father? (line 10)",
+          "options": [
+            "Spoils",
+            "A letter",
+            "A plow",
+            "A shield from heaven"
+          ],
+          "correctIndex": 0,
+          "explanation": "He expects the spoils to demonstrate his achievement. Latin: iuvenis spolia ad patrem portāvit",
+          "evidence": {
+            "line": 10,
+            "latin": "Hoste victō, iuvenis spolia ad patrem portāvit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs-manlius:candidate:8",
+          "category": "read",
+          "prompt": "What does the father say he must preserve? (line 13)",
+          "options": [
+            "Military discipline",
+            "The son's possessions",
+            "The peace treaty",
+            "His family's wealth"
+          ],
+          "correctIndex": 0,
+          "explanation": "He places discipline above individual achievement. Latin: disciplīnam mīlitārem servāre dēbeō",
+          "evidence": {
+            "line": 13,
+            "latin": "“Tū,” inquit, “neque imperium cōnsulis neque maiestātem patris timuistī. Virtūtem tuam laudō, sed disciplīnam mīlitārem servāre dēbeō.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs-manlius:candidate:9",
+          "category": "read",
+          "prompt": "What expression becomes proverbial? (line 15)",
+          "options": [
+            "Mānliāna imperia",
+            "Vae victīs",
+            "Carthāgō dēlenda est",
+            "Ō urbem vēnālem"
+          ],
+          "correctIndex": 0,
+          "explanation": "The proverb recalls the severity of Manlius's orders. Latin: Mānliāna imperia",
+          "evidence": {
+            "line": 15,
+            "latin": "Ita fīlius iussū patris necātus est. Inde apud Rōmānōs Mānliāna imperia in prōverbium vēnērunt."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        }
+      ],
+      "legacyQuestionCount": 10,
+      "releaseReady": false
+    },
+    {
+      "id": "rs32",
+      "L": 32,
+      "title": "The Sacred Chickens",
+      "questions": [
+        {
+          "candidateId": "rs32:candidate:0",
+          "category": "read",
+          "prompt": "Who is the Roman consul? (line 1)",
+          "options": [
+            "Publius Claudius Pulcher",
+            "Scipio Africanus",
+            "Hannibal",
+            "Cato the Elder"
+          ],
+          "correctIndex": 0,
+          "explanation": "The name identifies the consul. Latin: Pūblius Claudius Pulcher",
+          "evidence": {
+            "line": 1,
+            "latin": "Pūblius Claudius Pulcher, cōnsul Rōmānus, ad Drepana nāvēs Poenōrum petēbat."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs32:candidate:1",
+          "category": "read",
+          "prompt": "What unfavorable sign occurs? (line 2)",
+          "options": [
+            "The sacred chickens do not eat",
+            "The soldiers refuse to march",
+            "A fleet disappears",
+            "The consul is ill"
+          ],
+          "correctIndex": 0,
+          "explanation": "The omen concerns the birds' feeding. Latin: pullī sacrī cibum nōn ēdēbant",
+          "evidence": {
+            "line": 2,
+            "latin": "Ante proelium auspicium capiēbat: pullī sacrī cibum nōn ēdēbant."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs32:candidate:2",
+          "category": "read",
+          "prompt": "What do the interpreters warn? (line 3)",
+          "options": [
+            "The gods do not approve the battle",
+            "The Carthaginians have surrendered",
+            "The chickens are hungry",
+            "The battle is already over"
+          ],
+          "correctIndex": 0,
+          "explanation": "They interpret the sign negatively. Latin: Dī proelium nōn probant",
+          "evidence": {
+            "line": 3,
+            "latin": "Augurēs “Cavē, cōnsul!” inquiunt. “Dī proelium nōn probant.”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs32:candidate:3",
+          "category": "read",
+          "prompt": "What does Pulcher order? (line 4)",
+          "options": [
+            "The chickens to be thrown into the sea",
+            "The fleet to retreat",
+            "The augurs to feed the birds",
+            "The soldiers to build a temple"
+          ],
+          "correctIndex": 0,
+          "explanation": "He treats the unfavorable omen with contempt. Latin: pullōs in mare iacī iussit",
+          "evidence": {
+            "line": 4,
+            "latin": "Pulcher, vir superbissimus, rīsit et pullōs in mare iacī iussit."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs32:candidate:4",
+          "category": "read",
+          "prompt": "What is Pulcher's reply? (line 5)",
+          "options": [
+            "If they are unwilling to eat, let them drink",
+            "If they eat, let us fight",
+            "If they drink, let us leave",
+            "Let the soldiers eat"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Sī edere nōlunt, inquit, bibant! The glossary supplies the later nōlō and jussive construction; neither is a morphology target.",
+          "evidence": {
+            "line": 5,
+            "latin": "“Sī edere nōlunt,” inquit, “bibant!”"
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs32:candidate:5",
+          "category": "read",
+          "prompt": "Which fleet was faster at Drepana? (line 6)",
+          "options": [
+            "The Carthaginian fleet",
+            "The Roman fleet",
+            "Both were equally fast",
+            "Neither fleet moved"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Classis Poenōrum celerior erat quam classis Rōmāna; Poenī Rōmānōs vīcērunt.",
+          "evidence": {
+            "line": 6,
+            "latin": "Classis Poenōrum celerior erat quam classis Rōmāna; Poenī Rōmānōs vīcērunt."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs32:candidate:6",
+          "category": "grammar",
+          "prompt": "Which translation matches captae sunt? (line 7)",
+          "options": [
+            "were captured",
+            "are captured",
+            "were capturing",
+            "will capture"
+          ],
+          "correctIndex": 0,
+          "explanation": "Latin: Plūrimae nāvēs Rōmānae captae sunt aut dēlētae sunt. Perfect passive: participle + sum.",
+          "evidence": {
+            "line": 7,
+            "latin": "Plūrimae nāvēs Rōmānae captae sunt aut dēlētae sunt."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        },
+        {
+          "candidateId": "rs32:candidate:7",
+          "category": "read",
+          "prompt": "Who is condemned afterward? (line 8)",
+          "options": [
+            "Pulcher, not the chickens",
+            "The chickens, not Pulcher",
+            "The Carthaginians",
+            "Jupiter"
+          ],
+          "correctIndex": 0,
+          "explanation": "The ending makes a pointed verbal contrast. Latin: Pulcher, nōn pullī, damnātus est",
+          "evidence": {
+            "line": 8,
+            "latin": "Pulcher, nōn pullī, damnātus est."
+          },
+          "status": "editorial candidate reviewed against Phase E; runtime and owner approval pending"
+        }
+      ],
+      "legacyQuestionCount": 12,
+      "releaseReady": false
+    }
+  ],
+  "limitations": [
+    "Review covers candidate items in eight readings, including two new reading IDs; not full legacy inventory adjudication.",
+    "Options retain candidate correct-first encoding; runtime must use existing deterministic shuffle and identity rules.",
+    "No translation grading key or independent NLE bank audit certified.",
+    "No assessment activated."
+  ]
+}
