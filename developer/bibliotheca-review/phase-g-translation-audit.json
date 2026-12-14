@@ -1,0 +1,3452 @@
+{
+  "status": "Translation pathway audit; not an automatic grading key",
+  "corpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
+  "reconciliationBlob": "c34429fc3b9dfabbea657e097023ccfc7cd72d59",
+  "policy": "Existing translation completion uses learner work and word-count threshold, not semantic scoring. Keep saved translations unchanged. Reference translations are optional teacher/editor aids; accept equivalent renderings. Do not implement automatic grading or expose answer texts in learner mode without approval. Full reference translations for the other 504 lines are not prepared.",
+  "readings": [
+    {
+      "id": "rs7",
+      "L": 6,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Graecī Trōiam dēlēre parant. Hector, fīlius Priamī, ad portās urbis properat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ibi Andromacha, fēmina Hectoris, cum fīliō stat. Lacrimat et marītum vocat:",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Ō Hector, cūr ad bellum properās? Tū mihi es pater et māter et frāter et marītus. Manē hīc, cāre marīte!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "“Cāra Andromacha,” Hector rēspondet, “amō tē, sed patriam servāre dēbeō.”",
+          "referenceTranslation": "“Dear Andromache,” Hector replies, “I love you, but I must save my fatherland.”",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 5,
+          "latin": "Tum Hector fīlium portāre parat. Puer autem galeam patris timet et clāmat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Rīdent pater māterque. Hector galeam in terrā pōnit et fīlium ōsculātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "“Ō Iuppiter,” inquit, “da fīliō meō magnam glōriam!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Hector ad bellum properat; Andromacha lacrimat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs8",
+      "L": 7,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Noctū Priamus, senex rēx Trōiae, ad castra Graecōrum properat. Multa dōna portat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ibi genua Achillis complectitur et manūs saevās Achillis ōsculātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Ō Achillē,” inquit, “memor estō patris tuī! Da mihi corpus fīlī meī!”",
+          "referenceTranslation": "“O Achilles,” he says, “remember your father! Give me the body of my son!”",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 4,
+          "latin": "Priamus Hectoris memor lacrimat; Achillēs autem patris suī memor lacrimat.",
+          "referenceTranslation": "Priam weeps as he remembers Hector; Achilles, however, weeps as he remembers his own father.",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 5,
+          "latin": "Tum Achillēs Priamum verbīs plācat:",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "“Duo vāsa in domō Iovis sunt: in alterō bona, in alterō mala. Aliīs Iuppiter bona malaque dat; aliīs mala tantum. Multa mala hominēs habent.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Īram tandem dēpōnit Achillēs et corpus Hectoris Priamō reddit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs6",
+      "L": 8,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Ulixēs, post multa perīcula, per aquās cum nautīs nāvigat. Ad īnsulam Aeolī properant. Aeolus, ventōrum dominus, Graecōs benignē salūtat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Saccum Ulixī dat; in saccō ventī cēlantur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Saccum servā, Ulixēs! Zephyrus tē ad patriam portābit.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Novem diēs nāvigant Graecī; decimō diē ōrās patriae vident.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Ulixēs multōs diēs labōrat; tandem dormit. Nautae saccum spectant:",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "“Ulixēs aurum argentumque habet; nōbīs autem pecūnia nōn est!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Saccus ā nautīs aperītur; statim ē saccō properant ventī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Magnā tempestāte Graecī ad īnsulam Aeolī reportantur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Patria iam prope erat; nunc nōn prope est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs9",
+      "L": 9,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Dīdō, rēgīna Carthāginis, Aenēān amat; Aenēās in rēgīnae tēctō manet.",
+          "referenceTranslation": "Dido, queen of Carthage, loves Aeneas; Aeneas remains in the queen's house.",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 2,
+          "latin": "Iarbās, rēx Gaetūlōrum, Dīdōnem amat, sed Dīdō eum nōn amat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Iarbās Iovī, patrī suō, multās hostiās dat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "“Iuppiter,” inquit, “ego tibi multa dōna dō; cūr rēgīna nōn mē, sed Aenēān Trōiānum amat?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Tibi fulmina sunt: cūr nihil facis?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Iuppiter verba Iarbae audit et Mercurium ad Aenēān mittit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "“Ō Aenēā,” inquit Mercurius, “tibi est Ītalia, nōn Carthāgō! Nāvigā statim!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Aenēās verbīs deōrum movētur et sociōs suōs vocat; Dīdō sōla manet.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs10",
+      "L": 10,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Nīsus et Euryalus, duo amīcī Trōiānī, in castrīs sunt; Aenēās ipse abest.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Rutulī, hostēs, castra oppugnant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Ō Euryale,” inquit Nīsus, “ego Aenēān exspectāre nōn possum. Ad eum per hostēs ambulō! Vīs mēcum venīre?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Euryalus laetus rēspondet: “Tēcum veniō, amīce! Nōn timeō; tē amō.”",
+          "referenceTranslation": "Euryalus replies gladly: “I am coming with you, friend! I am not afraid; I love you.”",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 5,
+          "latin": "Noctū per castra hostium ambulant; Rutulī dormiunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Nīsus et Euryalus multōs hostēs necant, sed Euryalus galeam capit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Lūna galeam illūstrat; hostēs Euryalum vident!",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Euryalus ab hostibus capitur et necātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Nīsus gladiō hostēs necat; tum ipse super amīcum cadit et necātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt10",
+      "L": 10,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Aenēās cum nautīs Trōiānīs ad lītus Latiī nāvigat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Terram novam vident et laetī sunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Rēx Latīnus Trōiānōs in rēgiā magnā salūtat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Lāvīnia, fīlia rēgis, in rēgiā stat; pulchra est, et multī virī eam amant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "“Mihi est fīlia,” inquit rēx, “et Aenēae fīliam dabō.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Sed Iūnō, rēgīna deōrum, Trōiānōs nōn amat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Iūnō Allectō, furiam, vocat, et furia ad Turnum properat.",
+          "referenceTranslation": "Juno summons Allecto, a Fury, and the Fury hastens to Turnus.",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 8,
+          "latin": "Turnus, rēx Rutulōrum, Lāvīniam amat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Furia Turnum incitat: “Trōiānī terram nostram habent, et Lāvīnia Aenēae dabitur!”",
+          "referenceTranslation": "The Fury urges Turnus on: “The Trojans possess our land, and Lavinia will be given to Aeneas!”",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 10,
+          "latin": "Turnus īrā movētur et arma parat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Mīlitēs ā Turnō vocantur, et bellum parātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "Latīnī et Rutulī terram servant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Aenēās in lītore stat et deōs vocat: “Cūr terram mihi datis?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 14,
+          "latin": "Bellum nōn amō!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs13",
+      "L": 13,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Faustulus, pāstor rēgis, prope flūmen Tiberim cum ovibus ambulābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Fortūnā lupam magnam vīdit; illa lupa duōs parvōs puerōs lactābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Hī puerī nōn flēbant, sed laetī erant; lupa eīs nōn nocēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Faustulus lupam spectābat et stupēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Tum lupa discessit; Faustulus puerōs ad casam suam portāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Ibi fēmina eius, Acca Lārentia, puerōs magnā cum dīligentiā servābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Puerī Rōmulus et Remus appellātī sunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Illī puerī ā Faustulō et Lārentiā ēducātī sunt. Validī erant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Posteā Rōmulus Rōmam condidit; fāma eius magna est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Multī tamen Lārentiam ipsam lupam appellātam esse dīcunt. Ita, ut Līvius nārrat, aliī lupae, aliī mulierī salūtem puerōrum tribuunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs15",
+      "L": 15,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Post Rōmulī mortem, cīvēs Rōmānī rēgem novum nōn habēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Numa Pompilius, vir sapiēns et pius, in Sabīnīs habitābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Rōmānī lēgātōs ad Numam mīsērunt: “Tū,” inquiunt, “rēx noster erīs!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Numa nōn laetus erat; ille pācem amābat, nōn bellum.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Tandem tamen Rōmam vēnit et rēx factus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "In silvā Numa cum nymphā Ēgeriā multa verba habēbat, ut ferunt; Ēgeria, dea pulchra, eum multa dē deīs docēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Numa templa aedificāvit et sacerdōtēs creāvit; cīvēs deōs timēbant et amābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Per multōs annōs pāx erat; Iānus clausus erat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Numae virtūs et amor pācis Rōmam servāvērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs16",
+      "L": 16,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Propter pestilentiam magnam multī cīvēs in Ītaliā morbō necātī sunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Numa deōs ōrābat: “Ō Iuppiter, iuvā Rōmānōs!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Subitō ē caelō scūtum parvum, ancīle, cecidit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Numa: “Hoc scūtum est mūnus deōrum! Rōmam servābit.” Pestilentia statim cessāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Sed Numa timēbat; fūrēs enim scūtum rapere poterant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Itaque Mamurius, faber sapiēns, ūndecim scūta similia fēcit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Duodecim scūta servābantur; nēmō scūtum vērum ā cēterīs distinguere poterat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Sacerdōtēs, Saliī appellātī, scūta cum carminibus portābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs17",
+      "L": 17,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Tarquinius Superbus, rēx Rōmānus, in rēgiā sedēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Subitō anus ad rēgem ambulāvit et novem librōs portābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Hōs librōs,” inquit, “tibi vendō. In hīs librīs fāta Rōmae sunt.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Rēx rīsit: “Pretium magnum est!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Anus trēs librōs in ignem iēcit et: “Nunc sex librōs habeō,” inquit; “pretium idem est.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Rēx iterum rīsit; anus alterōs trēs librōs combussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "“Trēs librī sōlī manent,” inquit anus, “et pretium idem est.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Rēx tōtum pretium dedit, sed anus statim discessit et numquam iterum vīsa est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Librī in Capitōliō servābantur; Rōmānī, in magnīs perīculīs, librōs ex senātūs cōnsultō adībant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt17",
+      "L": 17,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Pater sum Horātiōrum. Trēs fīliōs et ūnam fīliam habēbam.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Rōma et Alba bellum gerēbant; itaque rēx Tullus et Mettius Fufētius, dux Albānus, trēs frātrēs ex utrāque parte vocāvērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Fīliī meī, trēs Horātiī, prō Rōmā pugnāvērunt; Cūriātiī, trēs quoque frātrēs, prō Albā.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Fīlia mea ūnum ex Cūriātiīs amābat; sponsa eius erat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Postquam pugna incēpit, duo ex fīliīs meīs necātī sunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Tum tertius, Horātius, fūgit. Cūriātiī vulnerātī erant et lentē ambulābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Ubi Horātius eōs sēparātōs vīdit, ūnum post alterum oppugnāvit et necāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Ita magnum erat gaudium Rōmae propter virtūtem fīlī meī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Fīlius meus ad urbem ambulāvit cum spoliīs frātrum Cūriātiōrum.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Ante portam sorōrem vīdit. Ea vestem sponsī in spoliīs vīdit et flēvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Fīlius īrātus erat quod soror hostem flēbat; eam gladiō necāvit!",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "Cīvēs fīlium meum ad iūdicium vocāvērunt, sed ego prō fīliō verba fēcī, et populus eum līberāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Duo fīliī meī et fīlia mea necātī sunt; ūnus fīlius servātus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 14,
+          "latin": "Rōma victrīx est; cūr ego nōn laetus sum?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs21",
+      "L": 21,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Tarquinius Superbus Gabiōs armīs expugnāre nōn potuit; itaque dolō urbem expugnāre cupiēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Sextus Tarquinius, fīlius rēgis, ad Gabiōs fūgit et dē malīs factīs patris nārrāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Pater meus,” inquit, “nōn sōlum hostibus sed etiam līberīs suīs nocet. Apud vōs salūtem petō.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Gabīnī verbīs iuvenis crēdidērunt. Mox Sextus apud eōs magnam auctōritātem habēbat et prīnceps urbis erat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Tum nūntium Rōmam ad patrem mīsit: “Quid nunc facere dēbeō?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Rēx nūntiō nihil respondit. In hortum trānsiit, ibique summōrum papāverum capita baculō dēcussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Nūntius respōnsum frūstrā exspectāvit, tandem Gabiōs rediit et Sextō omnia nārrāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Sextus tacita patris mandāta intellēxit. Prīmōrēs cīvitātis aliōs necāvit, aliōs in exsilium ēgit. Ita Gabiī sine proeliō in potestātem Tarquiniī vēnērunt.",
+          "referenceTranslation": "Sextus understood his father's unspoken instructions. He killed some of the leading citizens and drove others into exile. Thus Gabii came under Tarquin's control without a battle.",
+          "status": "editorial reference candidate for changed line"
+        }
+      ]
+    },
+    {
+      "id": "rs22",
+      "L": 22,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Fīliī Tarquiniī ad Delphōs īre cōnstituērunt; ibi erat templum Apollinis.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Cum eīs ībat Brūtus, quem omnēs stultum appellābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Brūtus Apollinī baculum ligneum dōnum dedit; baculum aureum in baculō ligneō cavō cēlāverat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Fīliī Tarquiniī ōrāculum rogāvērunt: “Quis post patrem nostrum Rōmae rēgnābit?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Ōrāculum respondit: “Imperium Rōmae habēbit quī vestrum prīmus mātrī ōsculum dederit.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Fīliī inter sē rogāvērunt: “Quis prīmus mātrem ōsculābitur? Cūr nōn sortem iacimus?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Sed Brūtus verba deī aliter intellēxit; in terram quasi imprūdēns cecidit et terram ōsculātus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "“Terra,” inquit, “commūnis māter omnium mortālium est!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Posteā Brūtus Rōmānōs līberāvit et ūnus ex prīmīs cōnsulibus factus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt24",
+      "L": 24,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Agricola sum, quī prope Iāniculum habitō.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Hostēs veniunt! Porsenna, rēx Etrūscōrum, cum magnō exercitū adest.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Quis eum timēre nōn potest? Etrūscī, quōs multī Rōmānī timent, agrōs nostrōs vāstant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Ego cum uxōre et līberīs in urbem fugiō; bovēs, quōs habeō, ante mē agō.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Omnēs agricolae in urbem veniunt, et urbs plēna est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Cibus nōn sufficit; quid edēmus?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Ūnus vir, Horātius Coclēs, in ponte stat et hostēs prohibet.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Pōns frangitur, et Horātius in Tiberim dēsiluit; nunc natat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Sed Porsenna obsidiōnem nōn dīmittit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Famēs urbem premit; fīlius meus aegrōtat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Ego, quī agricola sum, sine cibō mortem timeō.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "Iuvenis quīdam, Mūcius, patrēs vocat et dīcit: “Ad castra hostium ambulābō!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Quis eum retinet?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs25",
+      "L": 25,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Rōmānī cum Porsennā pācem fēcērunt et obsidēs rēgī Etrūscōrum dedērunt. Inter obsidēs erat puella, Cloelia nōmine, ēgregiā virtūte.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Castra hostium haud procul ā Tiberī erant. Cloelia cōnsilium iniit. “Cūr,” inquit, “apud hostēs manēmus? Patria nostra trāns flūmen est!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Cloelia, dux agminis virginum, inter tēla hostium Tiberim trānāvit, virginēsque omnēs incolumēs Rōmam redūxit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Porsenna prīmō īrātus erat; deinde virtūtem puellae laudāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "“Hoc factum,” inquit, “Coclitis Mūciīque factīs maius est. Sed fidem servāre dēbētis, Rōmānī. Cloeliam mihi reddite!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Rōmānī fidem servāre cupiēbant; itaque Cloeliam ad rēgem remīsērunt. Porsenna autem puellam laudāvit et partem obsidum eī dedit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Cloelia parvōs puerōs lēgit et sēcum Rōmam redūxit.",
+          "referenceTranslation": "Cloelia chose young boys and led them back to Rome with her.",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 8,
+          "latin": "Rōmānī tantam in virgine virtūtem novō genere honōris celebrāvērunt: in summā Sacrā Viā statua virginis in equō posita est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs26",
+      "L": 26,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Exercitus Rōmānus ab Aequīs in angustiīs clausus erat, neque cōnsul mīlitēs suōs servāre poterat. Patrēs igitur Lūcium Quīnctium Cincinnātum dictātōrem creāvērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Spēs ūnica imperiī Rōmānī agrum parvum trāns Tiberim colēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Lēgātī senātūs ad agrum vēnērunt. Ibi Quīnctium operī agrestī intentum invēnērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "“Togam indue, Lūcī Quīnctī,” inquiunt, “et mandāta senātūs audī.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Quīnctius, reī novae causam nesciēns, Rāciliam uxōrem togam ē casā prōferre iussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Togātum eum lēgātī dictātōrem salūtāvērunt et perīculum exercitūs exposuērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Quīnctius statim Rōmam vēnit. Novum exercitum parāvit et ad hostēs contendit. Aequōs vīcit et cōnsulem mīlitēsque Rōmānōs līberāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Sextō decimō diē dictātūrā sē abdicāvit, quamquam sex mēnsēs summum imperium habēre poterat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Ad agrum suum rediit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs29",
+      "L": 27,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Postquam urbem cēpērunt, Gallī Capitōlium oppugnābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Rōmānī in Capitōliō erant; inter eōs erat Mānlius.",
+          "referenceTranslation": "The Romans were on the Capitol; Manlius was among them.",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 3,
+          "latin": "Nocte Gallī sine sonō per saxa ascendēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Nec custōdēs nec canēs hostēs sēnsērunt; ānserēs autem Iūnōnī sacrī clāmōre ālīsque excitāvērunt Mānlium.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Mānlius clāmōrem audīvit, ē somnō surrēxit et prīmum Gallum dē rūpe dēiēcit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Ita Capitōlium ab ānseribus servātum est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Posteā Rōmānī aurum Gallīs dare dēbēbant; Brennus, dux Gallōrum, gladium in lancem iēcit et: “Vae victīs!” inquit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Sed, ut Līvius nārrat, Camillus, dictātor Rōmānus, cum exercitū vēnit et Gallōs fugāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs28",
+      "L": 28,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "In Forō Rōmānō magnus hiātus subitō apertus est; omnēs cīvēs timēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Haruspicēs respondērunt: “In hiātum iacite rem optimam Rōmae.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Anteā cīvēs terram in hiātum iēcerant; hiātus tamen nōn clausus erat.",
+          "referenceTranslation": "Previously the citizens had thrown earth into the chasm; the chasm, however, had not closed.",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 4,
+          "latin": "Mārcus Curtius, iuvenis fortis, quī armātus erat, clāmāvit: “Quae rēs est optima Rōmae?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Nōnne arma et virtūs? Spēs urbis in manibus nostrīs est!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Mārcus equum ascendit et in hiātum saluit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Statim hiātus clausus est; Mārcus numquam rediit, sed fāma eius manet.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Locus ille Lacus Curtius ad hunc diem appellātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs-manlius",
+      "L": 29,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Gallus ingentī corpore in ponte super Aniēnem stābat et Rōmānōs ad singulāre certāmen provocābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "“Ō Rōmānī,” inquit, “mittite ad mē virum fortem!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Diū nēmō prōcessit. Tandem Titus Mānlius, iuvenis nōbilis, ad dictātōrem vēnit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "“Iniussū tuō,” inquit, “numquam contrā hostem pugnābō. Sed, sī tū probās, huic Gallō occurram.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Dictātor iuvenī id permisit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Gallus ingēns erat; Mānlius autem fortis erat. Rōmānus hostem interfēcit. Torquem ex collō hostis dētrāxit et suō collō imposuit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Ex hōc factō Torquātus appellātus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Multīs annīs post, Mānlius Torquātus cōnsul bellum contrā Latīnōs gerēbat. Cōnsul omnibus mīlitibus mandāvit: “Extrā ōrdinem nōn pugnābitis.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Fīlius autem cōnsulis, ab hoste ad certāmen provocātus, immemor mandātōrum patris, cum eō pugnāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Hoste victō, iuvenis spolia ad patrem portāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "“Pater,” inquit, “ecce spolia hostis! Nunc omnēs sciunt: tuus fīlius sum!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "Cōnsul, fīliō vīsō, exercitum convocāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "“Tū,” inquit, “neque imperium cōnsulis neque maiestātem patris timuistī. Virtūtem tuam laudō, sed disciplīnam mīlitārem servāre dēbeō.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 14,
+          "latin": "Tum līctōrī imperāvit: “Ī, līctor, dēligā ad pālum.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 15,
+          "latin": "Ita fīlius iussū patris necātus est. Inde apud Rōmānōs Mānliāna imperia in prōverbium vēnērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs30",
+      "L": 30,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Pyrrhus, rēx Ēpīrī, cum elephantīs et magnō exercitū in Ītaliam vēnit; Tarentīnī eum vocāverant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Prope Asculum Rōmānōs vīcit, sed multōs mīlitēs āmīsit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Amīcī eum laudābant: “Victor es, rēx!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Pyrrhus, quī in castrīs sedēbat, tristis erat: “Sī Rōmānōs iterum vīcerimus, perībimus!",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Amīcōs meōs, ducēs et mīlitēs fortēs, āmīsī; Rōmānī autem semper novōs mīlitēs habent.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Ante hanc pugnam Rōmānī Fabricium, lēgātum fortem, ad Pyrrhum mīsērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Pyrrhus eī multum aurum dare cupiēbat, sed Fabricius aurum nōn accēpit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Tum Pyrrhus elephantum post aulaeum cēlāvit; subitō elephantus clāmāvit, sed Fabricius nōn timuit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Pyrrhus dīxit: “Hic vir nōn aurō, nōn timōre vincitur.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt30",
+      "L": 30,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Eques Rōmānus sum, nōmine Gāius.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Pyrrhus, rēx Ēpīrī, ā Tarentīnīs vocātus, cum exercitū in Ītaliam vēnit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Nōs, Rōmānī, ad flūmen Sirim contrā eum castra posuimus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Prīmō diē, hostibus in aciē stantibus, nōs impetum fēcimus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Diū pugnābāmus; neque nōs neque hostēs fugiēbāmus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Subitō, elephantīs in aciem missīs, equī nostrī bestiās numquam vīsās timentēs fūgērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Ego quoque equum retinēre nōn potuī; equus meus, timōre captus, in flūmen cucurrit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Multī Rōmānī, quī in aciē manēbant, ab elephantīs oppressī sunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Pyrrhus victor erat, sed multōs amīcōs āmīserat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Annō proximō Pyrrhus iterum Rōmānōs vīcit; mortuōs amīcōs vidēns, “Sī iterum ita vīcerimus,” inquit, “perībimus.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Ante hanc pugnam Fabricius, lēgātus Rōmānus, aurum Pyrrhī recūsāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "Rōmānī numquam pācem fēcērunt, hoste in Ītaliā manente.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Tandem Pyrrhus, Ītaliā relictā, in Siciliam nāvigāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 14,
+          "latin": "Ego tamen, quī equum āmīseram, domum pedibus ambulāvī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs31",
+      "L": 31,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Dārēus, rēx Persārum, ab Alexandrō victus, per Āsiam fugiēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Bēssus, satrapa rēgis, eum vīnxit et in plaustrō trahēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Alexander Dārēum sequēbātur; mīlitēs Alexandrī ad plaustrum vēnērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Mīlitēs Macedonēs in plaustrō rēgem invēnērunt; multa vulnera habēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Dārēus aquam petiit; Polystratus, mīles, aquam frīgidam eī dedit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "“Hoc,” inquit Dārēus, “est maximum malum meum: tibi praemium dare nōn possum, sed Alexander tibi praemium dabit.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "“Dīcite Alexandrō: ego eī grātiās agō, quod mātrem, uxōrem līberōsque meōs servāvit.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Dextram Polystratō dedit: “Per tē Alexandrō dextram dō.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Brevī tempore Dārēus mortuus est; Alexander, ubi corpus vīdit, vestem suam super corpus rēgis posuit et eum magnō honōre sepelīvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs32",
+      "L": 32,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Pūblius Claudius Pulcher, cōnsul Rōmānus, ad Drepana nāvēs Poenōrum petēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ante proelium auspicium capiēbat: pullī sacrī cibum nōn ēdēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Augurēs “Cavē, cōnsul!” inquiunt. “Dī proelium nōn probant.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Pulcher, vir superbissimus, rīsit et pullōs in mare iacī iussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "“Sī edere nōlunt,” inquit, “bibant!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Classis Poenōrum celerior erat quam classis Rōmāna; Poenī Rōmānōs vīcērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Plūrimae nāvēs Rōmānae captae sunt aut dēlētae sunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Pulcher, nōn pullī, damnātus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs33",
+      "L": 33,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Hannibal ad flūmen Rhodanum vēnerat; multī elephantī cum exercitū erant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Flūmen lātum erat et magna erat vīs flūminis; elephantī aquam magnopere timēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Hannibal ratēs magnās parāvit et eās terrā tēxit; elephantī enim in terrā sine timōre ambulābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Elephantī per ratem tamquam per viam ambulābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Ratēs lentē trāns flūmen trahēbantur, sed elephantī aquam vīdērunt et ācriter clāmāvērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Aliī in flūmen cecidērunt, et rectōrēs ē tergīs elephantōrum cecidērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Elephantī tamen propter pondus suum in flūmine nōn periērunt; loca minus alta petēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Tandem ad alteram rīpam pervēnērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs34",
+      "L": 34,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Post pugnam Cannēnsem, Hannibal frātrem Magōnem Carthāginem mīsit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Magō in senātum vēnit et dē victōriā nārrāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Cum sex ducibus Rōmānīs,” inquit, “in Ītaliā pugnāvimus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Quattuor ex hīs ducibus cōnsulēs erant.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Deinde ānulōs aureōs in vestibulō cūriae effūdit. Hōs ānulōs equitēs Rōmānī gerēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Senātōrēs magnum acervum laetī spectābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Quot modiōs ānulī explēbant? Scrīptōrēs nōn cōnsentiunt: aliī “plūs quam trēs modiōs,” aliī “nōn plūs quam ūnum modium” dīcunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Hannō tamen rogāvit: “Sī Hannibal tantam victōriam reportāvit, cūr adhūc pecūniam et mīlitēs petit?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Hannibal tamen Rōmam numquam cēpit, et bellum multōs annōs dūrāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs35",
+      "L": 35,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Catō Maior, senātor senex, Carthāginem ōderat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Quondam in senātum vēnit et fīcum recentem in togā habēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Quid novī?” inquit. “Quandō haec fīcus ex arbore lecta est?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "“Recēns est,” respondērunt senātōrēs.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "“Haec fīcus,” inquit Catō, “tertium ante diem Carthāgine lecta est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Quantum spatiī inter Carthāginem et Rōmam est? Iter trium diērum tantum!",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Hostis tam prope est, et nōs satis cūrae nōn habēmus.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Haec verba Rōmānī memoriā tenent: “Carthāgō dēlenda est!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs36",
+      "L": 36,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Hannibal, post bellum, ad Antiochum rēgem Ephesum fūgit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ibi etiam Scīpiō Āfricānus, lēgātus Rōmānus, erat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Hannibal et Scīpiō multās hōrās dē bellīs disputābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Scīpiō “Quis, Hannibal,” inquit, “maximus imperātor erat?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "“Alexander Magnus,” respondit Hannibal, “quod parvā manū plūrimōs exercitūs vīcit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Secundus Pyrrhus erat; prīmus castra pōnere docuit.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Scīpiō rīdēns “Quem tertium?” rogāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "“Mē ipsum,” respondit Hannibal.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Scīpiō rīdēns rogāvit: “Quid dīcerēs, sī mē vīcissēs?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "“Tum,” respondit Hannibal, “mē ante Alexandrum et Pyrrhum pōnerem.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt36",
+      "L": 36,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Māter Poena sum, in urbe Carthāgine habitō. Urbs nostra erat magna et dīves.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Per trēs annōs Rōmānī urbem obsidēbant. Scīpiō Aemiliānus, dux Rōmānus, mūrōs altissimōs oppugnābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Famēs erat gravior quam gladius; multī līberī et senēs periērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Sex diēs et noctēs in viīs pugnābāmus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Rōmānī, quī validiōrēs et numerōsiōrēs erant, plūrimās domōs incendērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Hasdrubal, dux noster, ad Scīpiōnem fūgit et vītam rogāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Ego, māter trium fīliōrum, in urbe mānsī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Posteā, ut audīvī, Scīpiō, ubi urbem ārdentem vīdit, flēvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Versum Homēricum recitāvit: “Aliquandō sacra Trōia peribit.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Rōmānī Carthāginem dēlēvērunt; multī Poenī servī factī sunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Ego cum fīliō minimō Rōmam ducta sum.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "In urbe aliēnā nunc serva sum; in patriā lībera fuī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Cūr Rōma Carthāginem dēlēvit? Nōn sciō. Sed verba Homērī memoriā teneō: “Aliquandō sacra Trōia peribit.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs37",
+      "L": 37,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Post bellum Pūnicum Rōma flōrēbat, sed lēx Oppia fēminās vetābat plūs quam semunciam aurī habēre aut vestem versicolōrem gerere.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Cōnsul Catō, vir sevērus, lēgem dēfendēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Fēminae tamen domōs suās relīquērunt et sē in viīs urbis collocāvērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Etiam ad Forum vēnērunt et iānuās duōrum tribūnōrum plēbis obsidēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "“Cūr,” inquiunt, “vestēs pulchrās habēre nōn possumus?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Catō īrātus dīxit: “Fēminae in pūblicum currunt et virōs suōs in Forō appellant!”",
+          "referenceTranslation": "Angry, Cato said: “Women rush into public and call out to their husbands in the Forum!”",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 7,
+          "latin": "Diū Rōmānī dē lēge disputābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Tandem lēx abrogāta est: fēminae iterum vestēs pulchrās habēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs38",
+      "L": 38,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Verrēs, praetor Siciliae, statuās pulcherrimās amābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ā Segestānīs statuam Diānae petere cōnstituit; Scīpiō enim post Carthāginem dēlētam eam statuam Segestānīs reddiderat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Mihi placet hanc statuam habēre,” inquit Verrēs. “Da mihi eam!”",
+          "referenceTranslation": "“I would like to have this statue,” said Verres. “Give it to me!”",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 4,
+          "latin": "Segestānī Scīpiōnem magnopere honōrābant et respondērunt: “Nōn licet! Scīpiō ipse hanc statuam nōbīs dedit.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Verrēs īrātus magistrātūs Segestānōrum multōs diēs vexāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Tandem Segestānī, quod timēbant, iussīs Verris pārēre cōnstituērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Mātrōnae virginēsque flēbant et statuam odōribus ungēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Posteā Cicerō Verrem dē hāc iniūriā accūsāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs39",
+      "L": 39,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Tiberius Gracchus, tribūnus plēbis, ad populum ōrātiōnem habēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Multī Rōmānī agrōs nōn habēbant; dīvitēs terram pūblicam tenēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "“Ferae,” inquit Tiberius, “quae in Ītaliā vīvunt, cubīlia habent.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Virī autem, quī prō Ītaliā pugnant et moriuntur, nihil habent nisi āerem et lūcem.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Sine domō, sine tēctō cum līberīs uxōribusque errant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Dīcunt sē esse dominōs orbis terrārum, sed nūllam glaebam suam habent.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Multī Tiberium laudābant; multī ex dīvitibus eī inimīcī erant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Tiberius putābat lēgem agrāriam plēbem iuvātūram esse.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Eōdem annō ā manū virōrum cui Scīpiō Nāsīca praeerat interfectus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs40",
+      "L": 40,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Iugurtha, rēx Numidiae, Rōmam vēnerat; multōs Rōmānōs pecūniā corrūperat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Rōmae etiam Massīvam, alterum Numidam, necārī iussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Sed senātus eum ex Ītaliā exīre iussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Ille Rōmā exiit et saepe respiciēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Tum, ut aiunt, “Ō urbem vēnālem,” inquit, “et mātūrē peritūram, sī ēmptōrem invēnerit!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Ita Iugurtha in Āfricam rediit, et bellum cum Rōmānīs renovātum est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Itaque Rōmānī prīmum Metellum, deinde Marium, in Numidiam mīsērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Posteā Iugurtha ā Bocchō, socerō suō, Sullae trāditus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Rōmam ductus est et in carcere periit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs41",
+      "L": 41,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Spartacus, Thrāx, gladiātor erat in lūdō Lentulī Batiātī, Capuae.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Aliquis dīxit: “Quisque nostrum mortem in arēnā exspectat. Cūr nōn fugimus?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Multī cōnsilium laudāvērunt, sed quisque timēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "In culīnā gladiātōrēs aliquid ferrī invēnērunt: cultrōs et verua.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Cultrōs portābant et ē lūdō fūgērunt; septuāgintā octō erant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "In viā plaustrum arma gladiātōria vehēns vīdērunt et arma cēpērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Trēs ducēs creātī sunt; Spartacus prīmus erat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Aliī servī ad eum vēnērunt, et mox ingēns exercitus erat; multī Rōmānī eum timēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs42",
+      "L": 42,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Iūlius Caesar, quaestor in Hispāniā ulteriōre, Gādēs vēnit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ibi in templō Herculis statuam Alexandrī Magnī vīdit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Caesar diū statuam spectāvit et suspīrāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Caesar putābat Alexandrum iam tōtum orbem terrārum vīcisse, sē autem nihil memorābile fēcisse.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Veniam petīvit, quod Rōmae māiōra facere cupiēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Rōmam rediit et ibi iterum honōrēs et glōriam petīvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Posteā cum Pompēiō et Crassō foedus fēcit, quod “Triumvirātus Prīmus” appellātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Ita ille, quī in Hispāniā suspīrāverat, ūnus ex tribus potentissimīs virīs in urbe factus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt42",
+      "L": 42,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Servus sum Caesaris. Caesar iuvenis erat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ad īnsulam Rhodum nāvigābāmus; Caesar ibi artem ōrātōriam discere cupiēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Subitō nāvēs pīrātārum nōs cēpērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Pīrātae, quī Cilicēs erant, vīgintī talenta prō Caesare postulāvērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Caesar rīsit et dīxit sē plūris esse. “Quīnquāgintā talenta prō mē accipiētis,” inquit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Mē et aliōs servōs ad urbēs maritimās mīsit; pecūniam colligere dēbēbāmus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Duodēquadrāgintā diēs inter pīrātās mānsit. Cum eīs lūdēbat, et ōrātiōnēs aliquās eīs recitābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "“Ego vōs in crucem agam!” inquit, rīdēns.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Pīrātae putābant eum iocum facere. Quīdam rīsit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Ubi pecūnia vēnit, Caesar līber erat et ad Mīlētum nāvigāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Ibi nāvēs parāvit et ad pīrātās rediit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "Eōs cēpit et Pergamum dūxit; ibi poenās dedērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Caesar eōs ante supplicium necārī iussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 14,
+          "latin": "Ego omnia vīdī, sed nēmō mē rogāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 15,
+          "latin": "Servus sum; nōn iocum sed vērum vīdī: Caesar dīxit, et fēcit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs43",
+      "L": 43,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Cicerō cōnsul coniūrātiōnem Catilīnae dētēxerat; nōnnūllōs coniūrātōrēs sine iūdiciō necārī iusserat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Clōdius lēgem tulerat contrā eōs quī cīvēs Rōmānōs sine iūdiciō necāverant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Cicerō itaque per Ītaliam Brundisium iter fēcit, tristis et sōlus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Ad Atticum, amīcum fidēlissimum, scrīpsit: “Quid faciam? Quō eam? Ubi maneam?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Nesciō quid agam; nesciō quōmodo vīvam. Animus meus miser est.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Postquam Cicerō ex Ītaliā discessit, Clōdius domum eius dēlēvit et in eōdem locō templum Lībertātis dēdicāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Sed sextō decimō mēnse Cicerō in patriam revocātus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Ille Rōmam laetissimus rediit; populus eum per viās salūtābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs44",
+      "L": 44,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Caesar cum exercitū ad Vesontiōnem, oppidum Gallicum, vēnit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ibi mīlitēs dē Germānīs multa ā Gallīs mercātōribusque audiērunt: hominēs ingentī corpore et incrēdibilī virtūte erant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Tantus timor omnem exercitum occupāvit ut multī flērent et testāmenta scrīberent.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Caesar centuriōnēs convocāvit et ōrātiōnem habuit: “Cūr dē vestrā virtūte aut dē meā dīligentiā dēspērātis?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Sī cēterī nōn ībunt, tamen cum decimā legiōne sōlā ībō; ea legiō mea cohors praetōria erit.”",
+          "referenceTranslation": "If the others do not go, I shall nevertheless go with the Tenth Legion alone; that legion will be my praetorian cohort.",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 6,
+          "latin": "Mīlitēs decimae legiōnis Caesarī grātiās ēgērunt; reliquae legiōnēs tribūnōs ad Caesarem mīsērunt ut dīcerent sē ad bellum parātās esse.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Caesar castra mōvit ut ad hostēs pervenīret.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Ita ōrātiō ducis timōrem sustulit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs45",
+      "L": 45,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Post clādem apud Alesiam, Vercingetorīx, dux Gallōrum, sē Caesarī dēdere cōnstituit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ut Plūtarchus nārrat, optimīs armīs indūtus equum ascendit et circum tribūnal Caesaris equitāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Deinde dēscendit, arma dēposuit et ad pedēs Caesaris sēdit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Ibi immōtus mānsit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Caesar eum custōdīrī iussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Sex ferē annōs captīvus mānsit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Tandem in triumphō Caesaris Rōmae ductus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Posteā Gallus necātus est; sīc dux Gallōrum periit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt45",
+      "L": 45,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Mandubiī sumus, cīvēs Alesiae. Ego, mulier pauper, cum parvō fīliō in oppidō habitābam.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Cum Caesar oppidum obsidēret, Gallī nōs ex oppidō expulērunt nē cibus dēficeret.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Itaque nōs, mulierēs līberīque, per portās ēiectī sumus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Ad mūnītiōnēs Rōmānōrum vēnimus ut cibum acciperēmus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Rōmānōs ōrābāmus: “Accipite nōs ut servōs et cibum date!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Caesar custōdēs in vallō posuerat; nōs in castra nōn admittēbāmur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Tam multī erāmus ut locus inter castra et oppidum plēnus esset.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Diū inter duōs exercitūs stetimus, et nēmō nōbīs cibum dedit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Fīlius meus, “Māter,” inquit, “domum redīre cupiō!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "“Domum redīre nōn possumus,” respondī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Vidēbam fīlium meum pallēre.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "Nesciēbam quid malī fēcissemus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Posteā audīvī Vercingetorīcem sē Caesarī dēdidisse.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 14,
+          "latin": "Multōs captīvōs Caesar mīlitibus dedit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 15,
+          "latin": "Quid nōbīs accidet? Nesciō.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs46",
+      "L": 46,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Post pugnam apud Thapsum, Catō Uticēnsis Uticae manēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Fīliō et amīcīs dīxit: “Caesar vincit. Nōlīte timēre; nōlīte dēspērāre!",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”",
+          "referenceTranslation": "You go to the ships; I shall not seek Caesar's pardon. I prefer to remain here rather than flee.",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 4,
+          "latin": "Vesperī cēnāvit cum amīcīs et dē lībertāte disputāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Deinde in cubiculum iit et librum Platōnis dē animā lēgit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Catō Caesaris veniam petere nōluit; posteā sibi mortem conscīvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Caesar, ubi hoc audīvit, ut aiunt, “Ō Catō,” inquit, “invideō tibi mortem tuam; mē enim tibi parcere nōluistī.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs47",
+      "L": 47,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Spurinna, haruspex, Caesarem monuit: “Cavē perīculum Īdibus Mārtiīs!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Etiam Calpurnia, uxor Caesaris, noctū somnium terribile vīderat; nōlēbat Caesarem domō exīre.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Caesar tamen in cūriam Pompēiī īre cōnstituit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Eō diē Spurinnam vīdit et rīdēns dīxit: “Īdūs Mārtiae vēnērunt!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "“Vēnērunt,” respondit haruspex, “sed nōndum abiērunt.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Coniūrātī Caesarem occīdērunt; multī enim putābant eum rēgem esse velle.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Ita Caesar Īdibus Mārtiīs necātus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Posteā multī crēdidērunt prōdigia mortem ducis praedīxisse.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt47",
+      "L": 47,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Calpurnia sum, uxor Caesaris. Nocte ante Īdūs Mārtiās somnium terribile vīdī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Fastīgium domūs nostrae cadere et Caesarem in sinū meō morientem vīdī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Māne Caesarem rogāvī: “Nōlī hodiē exīre, marīte!",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Tot praesāgia sunt ut magnopere timeam.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Haruspex Spurinna dīxerat perīculum Īdibus Mārtiīs esse.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Caesar tamen, “Nōlō timidus vidērī,” inquit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "“Quid Rōmānī dīcent sī domī manēbō propter somnium mulieris?”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Ego eum retinēbam. Rogābam, “Maneāmus domī hodiē!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Sed Dēcimus Brūtus, amīcus Caesaris, domum vēnit ut eum ad cūriam dūceret.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Brūtus Caesarem rogāvit cūr propter somnium meum domī manēre vellet.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Caesar, postquam haec audīvit, ex domō exiit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "Ego domī mānsī et exspectābam dum nūntius venīret.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Mox servus ad mē cucurrit et “Caesar in cūriā occīsus est,” inquit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 14,
+          "latin": "Tum dē somniō meō cōgitābam.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 15,
+          "latin": "Corpus Caesaris domum portāvērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs48",
+      "L": 48,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Antōnius, Octāviānus et Lepidus multōs inimīcōs prōscrīpsērunt; inter eōs erat Cicerō.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Cicerō fugere cōnstituit; servī eum in lectīcā ad nāvem ferēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Mīlitēs vēnērunt, inter quōs erant Herennius centuriō et Popillius tribūnus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Servī eum dēfendere parātī erant, sed Cicerō eōs ōrāvit ut lectīcam dēpōnerent.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Cicerō interfectus est; ut Plūtarchus nārrat, Herennius id facinus fēcit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Antōnius etiam manūs ōrātōris, quibus Philippicās scrīpserat, in Rōstrīs pōnī iussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Ibi caput quoque Cicerōnis positum est, ubi ille ōrātiōnēs clārissimās habuerat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Ita multī Rōmānī ōrātōrem suum vidēbant et flēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs49",
+      "L": 49,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Post victōriam Octāviānī apud Actium, Antōnius et Cleopātra in Aegyptum rediērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Octāviānus eōs secūtus est et Alexandrēam oppugnāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Antōnius, falsō nūntiō dē Cleopātrae morte audītō, sē ipsum vulnerāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Ante mortem cognōvit eam vīvere; ad eam portātus est et ibi mortuus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Cleopātra, quae ā Octāviānō in triumphō dūcī nōlēbat, mortem sibi cōnscīvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Quō modō mortua sit, etiam Plūtarchus nescīre fatētur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Octāviānus, quamquam mortem eius aegrē ferēbat, animum rēgīnae mīrātus est et corpora ambōrum ūnā sepelī iussit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Ita Aegyptus prōvincia Rōmāna facta est, et ultima rēgīna stirpis Ptolemaeōrum periit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs50",
+      "L": 50,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Nasidiēnus, vir dīves sed rīdiculus, Maecēnātem et amīcōs ad cēnam invītāvit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Cum hospitēs vēnissent, servī aprum ingentem in mēnsā posuērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Nasidiēnus diū dē cibīs et vīnīs disputābat; convīvīs omnia explicāre cupiēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Cum dominus dē pisce disputāret, subitō aulaea dē tēctō in patinam cecidērunt et cibum pulvere ātrō tēxērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Nasidiēnus flēbat; Varius autem vix rīsum reprimere poterat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Cum dominus novōs cibōs porrigeret et iterum dē eīs diū disputāret, hospitēs discessērunt neque hōs cibōs gustāvērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Fundānius, quī inter hospitēs erat, haec Horātiō nārrat; Horātius autem rem versibus dēscripsit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs51",
+      "L": 51,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Silius Italicus, vir dīves et ōlim cōnsul, Vergiliō maximē studēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Multōs librōs, multās statuās, multās imāginēs habēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Inter omnēs poētās Vergilium maximē venerābātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Diem nātālem Vergiliī religiōsius quam suum celebrābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Sepulcrum poētae Neāpolī ut templum colēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Poētae nōn sōlum favēbat, sed etiam ipse carmina scrībēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Plīnius, cum dē morte Siliī scrīberet, dē brevitāte vītae hūmānae cōgitābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs52",
+      "L": 52,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Claudius, imperātor Rōmānus, ut multī antīquī scrīptōrēs nārrant, venēnō necātus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Aliī Agrippīnam huius sceleris auctōrem fuisse dīcunt; inter scrīptōrēs tamen nōn omnia cōnveniunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Agrippīna, ut nārrātur, fīlium suum Nerōnem imperātōrem creāre cupiēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Senātus Claudium inter deōs rettulit; Nerō autem iocābātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Fungōs cibum deōrum esse dīcēbat; per fungōs enim Claudius deus factus erat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Senecae tribuitur fābula rīdicula dē Claudiō mortuō; ea Apocolocyntōsis appellātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "In hāc fābulā Claudius ad caelum ascendit, sed deī eum nōn accipiunt; dēnique ad īnferōs dēscendit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Ita etiam imperātōrēs mortuī ab hominibus dērīdēbantur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt52",
+      "L": 52,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Vigil sum. Augustus cohortēs nostrās creāvit ut urbem ab ignī servārēmus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Mēnse Iūliō, cum tabernae prope Circum Maximum ārdērent, ignis ortus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Ventus flammās per urbem ferēbat; ignī resistere nōn poterāmus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Cīvibus subvenīre cōnābāmur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Timēbāmus nē ignis ad Forum et templa perveniret.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Domōs dēmolīrī iussī sumus, nē flammae latius sērperent.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Diū labōrābāmus; multī cīvēs domōs suās relīquērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Aliī, cum parentēs līberōsve reperīre nōn possent, flēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Sextō diē prīmum incendium fīnītum est; mox tamen ignis iterum ortus est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Ex quattuordecim regiōnibus urbis quattuor tantum integrae mānsērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Nerō, ut audīvī, Antiī erat cum incendium ortum est; posteā Rōmam rediit et cīvibus auxilium tulit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "Posteā in locīs igne vāstātīs nova domus Nerōnis aedificāta est, quae Domus Aurea appellābātur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Quīdam dīcēbant Nerōnem, dum urbs ārdēbat, dē excidiō Trōiae cantāvisse.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 14,
+          "latin": "Nerō Chrīstiānōs culpāvit et multōs eōrum poenīs affēcit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 15,
+          "latin": "Ego tamen nesciō utrum ignis cāsū an hominum cōnsiliō ortus sit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 16,
+          "latin": "Nōs vigilēs nōn cantāvimus; labōrāvimus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "rs53",
+      "L": 53,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Plīnius Calpurniae, uxōrī suae, quae valētūdinis causā in Campāniā manēbat, epistulam scrīpsit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "“Numquam magis dē negōtiīs meīs questus sum; tē enim in Campāniam sequī nōn potuī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Sī valēs, laetus sum; sī aegrōtās, ānxius sum.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Cupiō oculīs meīs vidēre quōmodo valeās.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Rogō ut mihi cotīdiē semel vel etiam bis scrībās.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Sī litterās tuās lēgerō, ad breve tempus sēcūrior erō; sed statim rūrsus timēbō. Valē.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Ita Plīnius timōrem suum et amōrem litterīs ostendit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "ld54",
+      "L": 54,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Postquam Hierosolyma capta sunt, Iūdaeī quī in arce Masadā manēbant Rōmānīs resistēbant.",
+          "referenceTranslation": "After Jerusalem had been captured, the Jews who remained in the fortress of Masada resisted the Romans.",
+          "status": "editorial reference candidate for changed line"
+        },
+        {
+          "line": 2,
+          "latin": "Dux Rōmānus, Flāvius Silva, mūrum circum arcem aedificāvit nē quis fugeret.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Deinde agger ad mūrōs arcis crēscēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Alterō mūrō tandem ignī incēnsō, Rōmānī nocte quiēvērunt, postrīdiē arcem intrātūrī.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Iōsēphus nārrat Eleazārem suōs hortātum esse nē Rōmānīs servīrent.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Secundum Iōsēphum, multī hominēs in arce eā nocte periērunt, etiam mulierēs līberīque.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Postrīdiē mīlitēs Rōmānī arcem intrāvērunt. Silentium erat; nēmō vīvus appārēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Tum duae fēminae et quīnque līberī, quī in cavō sē cēlāverant, ex latebrīs exiērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Ex eīs Rōmānī cognōvērunt quid in arce factum esset, ut Iōsēphus nārrat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Nisi hae fēminae cum līberīs superfuissent, Rōmānī rem ex eīs cognōscere nōn potuissent.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Haec Iōsēphus nārrat. Quid autem certē scīre possumus?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "ld55",
+      "L": 55,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Plīnius adulēscēns cum mātre Mīsēnī manēbat; avunculus enim nāvibus profectus erat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Terra saepe tremēbat, tēcta nūtābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Plīnius tamen librum Līviī poposcit et quasi per ōtium lēgit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Amīcus avunculī, quī nūper ex Hispāniā vēnerat, eum et mātrem reprehendit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Postrīdiē, cum oppidum relīquissent, idem amīcus dīxit: “Sī avunculus tuus vīvit, vult vōs esse salvōs; sī periit, vōs superstitēs esse voluit.”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "“Cūr cunctāminī? Vōbīs statim fugiendum est!”",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Māter, quae aetāte et corpore gravis erat, nōn facile fugere poterat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Itaque ōrāvit fīlium ut sine sē fugeret.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Plīnius autem sine mātre salvus esse nōluit; manum eius prehendit et eam sēcum dūxit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Nūbēs nigra post eōs veniēbat; mox tenebrae tam dēnsae erant ut nihil vidēre possent.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "ld56",
+      "L": 56,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Marcus Aurelius, imperātor Rōmānus, trāns Danuvium contrā Quadōs bellum gerēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Quadī exercitum Rōmānum in locō angustō circumvēnērunt, ubi mīlitēs aquam invenīre nōn poterant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Aestās erat, et sōl ācriter ārdēbat; mīlitēs, siti dēfessī, vix pugnāre poterant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Nēmō erat quīn timēret nē tōtus exercitus perīret.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Auxilium deōrum exspectābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Subitō nūbēs ingentēs caelum tēxērunt, et imber magnus dēcidit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Mīlitēs aquam ōre excēpērunt; scūta galeāsque ad aquam excipiendam sustulērunt et equīs quoque aquam dedērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Hostēs, dum Rōmānī bibēbant, impetum fēcērunt; sed, ut Diō nārrat, fulmina et grandō hostēs terruērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Aliī dīcēbant magum Aegyptium deōs precātum esse; aliī Mārcum ipsum, aliī mīlitēs Chrīstiānōs imbrem precibus impetrāvisse.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Etiam in columnā Mārcī Aurēliī figūra ālāta aquam in mīlitēs fundere vidētur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "ld57",
+      "L": 57,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Cōnstantīnus, imperātor Rōmānus, prope Pontem Mulvium cum Maxentiō, alterō imperātōre, bellum gerēbat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Nocte ante proelium Cōnstantīnus somnium vīdit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Ut Lactantius nārrat, in somniō monitus est ut signum caeleste dei in scūtīs mīlitum scrīberet et ita proelium committeret.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Cōnstantīnus, ut Lactantius nārrat, iussīs pāruit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Lactantius litteram X trānsversam, summō capite circumflexō, dēscrībit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "Mīlitēs signum in scūtīs suīs nōtāvērunt; deinde proelium commissum est.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Maxentius, cum fūgeret, in Tiberim cecidit et periit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Cōnstantīnus victor Rōmam intrāvit; multī Chrīstiānī novam spem habēbant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Annō proximō Cōnstantīnus et Licinius Mediōlānī convēnērunt; omnibus lībertātem religiōnis concessērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Ita imperium Rōmānum ad novam aetātem vēnit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    },
+    {
+      "id": "gt57",
+      "L": 57,
+      "lines": [
+        {
+          "line": 1,
+          "latin": "Senex sum et in urbe Rōmā habitō. Avus meus sub Antōnīnō Piō vīxit, quī pācem et ōtium multīs cīvibus dedit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 2,
+          "latin": "Ego ipse vīdī quam celeriter imperātōrēs mūtārentur.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 3,
+          "latin": "Cum Alexander Sevērus ā mīlitibus necātus esset, multī imperātōrēs ab exercitibus creātī sunt; nōnnūllī paucōs mēnsēs rēgnābant.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 4,
+          "latin": "Pestilentia magna Rōmam premēbat; multī cīvēs ob morbum periērunt.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 5,
+          "latin": "Gothōs Danuvium trānsīsse et prōvinciās vāstāvisse audīvimus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 6,
+          "latin": "In Galliā et in oriente aliī prīncipēs imperium sibi vindicāvērunt; Rōma iam nōn omnibus prōvinciīs imperābat.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 7,
+          "latin": "Sī inter Rōmānōs concordia fuisset, fortasse minus passī essēmus.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 8,
+          "latin": "Tandem Aurēliānus Palmyram vīcit et Galliās recēpit.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 9,
+          "latin": "Ille mūrum novum circum urbem aedificārī iussit nē hostēs ad Rōmam pervenīrent.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 10,
+          "latin": "Ego, quī ōlim pācem aeternam esse putābam, nunc operāriōs mūrum aedificantēs videō.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 11,
+          "latin": "Utinam avus meus mē vidēret! Quid dīceret?",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 12,
+          "latin": "“Rōma aeterna est.” Hoc fortasse vērum est, sed nōn eōdem modō.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        },
+        {
+          "line": 13,
+          "latin": "Quis imperium servābit? Nesciō.",
+          "referenceTranslation": null,
+          "status": "no reference translation prepared"
+        }
+      ]
+    }
+  ]
+}
