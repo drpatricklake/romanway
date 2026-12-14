@@ -1,0 +1,538 @@
+{
+  "status": "Phase F complete first-pass editorial register; structural validation passed; curriculum, semantic and runtime certification pending",
+  "sources": [
+    {
+      "file": "phase-f-annotation-batch-01.json",
+      "blob": "7349991cff5e58ce562a571965746c065de9b14e"
+    },
+    {
+      "file": "phase-f-annotation-batch-02.json",
+      "blob": "096dac3c9afb466bd8ef0aa219250eed2fcb3fc5"
+    },
+    {
+      "file": "phase-f-annotation-batch-03.json",
+      "blob": "7820f7f8d1643705c7650e6a3199bea440d8ed38"
+    },
+    {
+      "file": "phase-f-annotation-batch-04.json",
+      "blob": "b1613e8102b7724b71c7a79b5f46bb83bed84ed5"
+    },
+    {
+      "file": "phase-f-annotation-batch-05.json",
+      "blob": "5cd604564bb8bd24a09c2756b3e7b5a6d9eecec8"
+    },
+    {
+      "file": "phase-f-annotation-batches-06-07.json",
+      "blob": "f40d42d5c832a4b9530fabca5dc5baadc36c3cfd"
+    }
+  ],
+  "corpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
+  "reconciliationBlob": "c34429fc3b9dfabbea657e097023ccfc7cd72d59",
+  "introductionBlob": "16dc735005217bdd9491d7b952b9687813fb61be",
+  "counts": {
+    "positions": 5150,
+    "annotations": 1081,
+    "lines": 520,
+    "noRoutine": 3258,
+    "conditional": 53,
+    "annotate": 1839
+  },
+  "density": [
+    {
+      "batch": 1,
+      "readings": 6,
+      "positions": 524,
+      "annotations": 149,
+      "per100": 28.435114503816795
+    },
+    {
+      "batch": 2,
+      "readings": 9,
+      "positions": 938,
+      "annotations": 252,
+      "per100": 26.865671641791046
+    },
+    {
+      "batch": 3,
+      "readings": 9,
+      "positions": 914,
+      "annotations": 208,
+      "per100": 22.75711159737418
+    },
+    {
+      "batch": 4,
+      "readings": 9,
+      "positions": 749,
+      "annotations": 142,
+      "per100": 18.958611481975968
+    },
+    {
+      "batch": 5,
+      "readings": 9,
+      "positions": 831,
+      "annotations": 145,
+      "per100": 17.448856799037305
+    },
+    {
+      "batch": 6,
+      "readings": 7,
+      "positions": 619,
+      "annotations": 94,
+      "per100": 15.18578352180937
+    },
+    {
+      "batch": 7,
+      "readings": 5,
+      "positions": 575,
+      "annotations": 91,
+      "per100": 15.826086956521738
+    }
+  ],
+  "readings": [
+    {
+      "id": "rs7",
+      "L": 6,
+      "positions": 89,
+      "annotations": 26,
+      "noRoutine": 57,
+      "conditional": 0
+    },
+    {
+      "id": "rs8",
+      "L": 7,
+      "positions": 81,
+      "annotations": 27,
+      "noRoutine": 27,
+      "conditional": 0
+    },
+    {
+      "id": "rs6",
+      "L": 8,
+      "positions": 85,
+      "annotations": 25,
+      "noRoutine": 50,
+      "conditional": 0
+    },
+    {
+      "id": "rs9",
+      "L": 9,
+      "positions": 79,
+      "annotations": 20,
+      "noRoutine": 55,
+      "conditional": 6
+    },
+    {
+      "id": "rs10",
+      "L": 10,
+      "positions": 83,
+      "annotations": 31,
+      "noRoutine": 46,
+      "conditional": 0
+    },
+    {
+      "id": "gt10",
+      "L": 10,
+      "positions": 107,
+      "annotations": 20,
+      "noRoutine": 81,
+      "conditional": 0
+    },
+    {
+      "id": "rs13",
+      "L": 13,
+      "positions": 97,
+      "annotations": 25,
+      "noRoutine": 52,
+      "conditional": 13
+    },
+    {
+      "id": "rs15",
+      "L": 15,
+      "positions": 90,
+      "annotations": 18,
+      "noRoutine": 65,
+      "conditional": 0
+    },
+    {
+      "id": "rs16",
+      "L": 16,
+      "positions": 68,
+      "annotations": 33,
+      "noRoutine": 33,
+      "conditional": 0
+    },
+    {
+      "id": "rs17",
+      "L": 17,
+      "positions": 91,
+      "annotations": 32,
+      "noRoutine": 52,
+      "conditional": 2
+    },
+    {
+      "id": "gt17",
+      "L": 17,
+      "positions": 156,
+      "annotations": 39,
+      "noRoutine": 90,
+      "conditional": 10
+    },
+    {
+      "id": "rs21",
+      "L": 21,
+      "positions": 110,
+      "annotations": 33,
+      "noRoutine": 43,
+      "conditional": 0
+    },
+    {
+      "id": "rs22",
+      "L": 22,
+      "positions": 97,
+      "annotations": 23,
+      "noRoutine": 47,
+      "conditional": 0
+    },
+    {
+      "id": "gt24",
+      "L": 24,
+      "positions": 108,
+      "annotations": 17,
+      "noRoutine": 86,
+      "conditional": 0
+    },
+    {
+      "id": "rs25",
+      "L": 25,
+      "positions": 121,
+      "annotations": 32,
+      "noRoutine": 58,
+      "conditional": 0
+    },
+    {
+      "id": "rs26",
+      "L": 26,
+      "positions": 106,
+      "annotations": 27,
+      "noRoutine": 49,
+      "conditional": 0
+    },
+    {
+      "id": "rs29",
+      "L": 27,
+      "positions": 83,
+      "annotations": 21,
+      "noRoutine": 51,
+      "conditional": 0
+    },
+    {
+      "id": "rs28",
+      "L": 28,
+      "positions": 79,
+      "annotations": 19,
+      "noRoutine": 42,
+      "conditional": 0
+    },
+    {
+      "id": "rs-manlius",
+      "L": 29,
+      "positions": 170,
+      "annotations": 46,
+      "noRoutine": 86,
+      "conditional": 7
+    },
+    {
+      "id": "rs30",
+      "L": 30,
+      "positions": 96,
+      "annotations": 13,
+      "noRoutine": 74,
+      "conditional": 0
+    },
+    {
+      "id": "gt30",
+      "L": 30,
+      "positions": 130,
+      "annotations": 28,
+      "noRoutine": 76,
+      "conditional": 0
+    },
+    {
+      "id": "rs31",
+      "L": 31,
+      "positions": 101,
+      "annotations": 19,
+      "noRoutine": 67,
+      "conditional": 0
+    },
+    {
+      "id": "rs32",
+      "L": 32,
+      "positions": 65,
+      "annotations": 17,
+      "noRoutine": 33,
+      "conditional": 0
+    },
+    {
+      "id": "rs33",
+      "L": 33,
+      "positions": 84,
+      "annotations": 18,
+      "noRoutine": 48,
+      "conditional": 0
+    },
+    {
+      "id": "rs34",
+      "L": 34,
+      "positions": 90,
+      "annotations": 21,
+      "noRoutine": 62,
+      "conditional": 0
+    },
+    {
+      "id": "rs35",
+      "L": 35,
+      "positions": 69,
+      "annotations": 21,
+      "noRoutine": 30,
+      "conditional": 0
+    },
+    {
+      "id": "rs36",
+      "L": 36,
+      "positions": 73,
+      "annotations": 10,
+      "noRoutine": 47,
+      "conditional": 0
+    },
+    {
+      "id": "gt36",
+      "L": 36,
+      "positions": 124,
+      "annotations": 16,
+      "noRoutine": 92,
+      "conditional": 0
+    },
+    {
+      "id": "rs37",
+      "L": 37,
+      "positions": 80,
+      "annotations": 16,
+      "noRoutine": 51,
+      "conditional": 0
+    },
+    {
+      "id": "rs38",
+      "L": 38,
+      "positions": 74,
+      "annotations": 19,
+      "noRoutine": 40,
+      "conditional": 0
+    },
+    {
+      "id": "rs39",
+      "L": 39,
+      "positions": 86,
+      "annotations": 12,
+      "noRoutine": 57,
+      "conditional": 0
+    },
+    {
+      "id": "rs40",
+      "L": 40,
+      "positions": 78,
+      "annotations": 14,
+      "noRoutine": 50,
+      "conditional": 0
+    },
+    {
+      "id": "rs41",
+      "L": 41,
+      "positions": 75,
+      "annotations": 13,
+      "noRoutine": 51,
+      "conditional": 0
+    },
+    {
+      "id": "rs42",
+      "L": 42,
+      "positions": 77,
+      "annotations": 17,
+      "noRoutine": 53,
+      "conditional": 0
+    },
+    {
+      "id": "gt42",
+      "L": 42,
+      "positions": 130,
+      "annotations": 28,
+      "noRoutine": 85,
+      "conditional": 4
+    },
+    {
+      "id": "rs43",
+      "L": 43,
+      "positions": 87,
+      "annotations": 15,
+      "noRoutine": 54,
+      "conditional": 0
+    },
+    {
+      "id": "rs44",
+      "L": 44,
+      "positions": 97,
+      "annotations": 16,
+      "noRoutine": 63,
+      "conditional": 1
+    },
+    {
+      "id": "rs45",
+      "L": 45,
+      "positions": 60,
+      "annotations": 9,
+      "noRoutine": 45,
+      "conditional": 0
+    },
+    {
+      "id": "gt45",
+      "L": 45,
+      "positions": 115,
+      "annotations": 17,
+      "noRoutine": 84,
+      "conditional": 0
+    },
+    {
+      "id": "rs46",
+      "L": 46,
+      "positions": 77,
+      "annotations": 14,
+      "noRoutine": 42,
+      "conditional": 0
+    },
+    {
+      "id": "rs47",
+      "L": 47,
+      "positions": 66,
+      "annotations": 11,
+      "noRoutine": 49,
+      "conditional": 2
+    },
+    {
+      "id": "gt47",
+      "L": 47,
+      "positions": 122,
+      "annotations": 18,
+      "noRoutine": 91,
+      "conditional": 2
+    },
+    {
+      "id": "rs48",
+      "L": 48,
+      "positions": 83,
+      "annotations": 10,
+      "noRoutine": 68,
+      "conditional": 0
+    },
+    {
+      "id": "rs49",
+      "L": 49,
+      "positions": 88,
+      "annotations": 11,
+      "noRoutine": 58,
+      "conditional": 0
+    },
+    {
+      "id": "rs50",
+      "L": 50,
+      "positions": 86,
+      "annotations": 17,
+      "noRoutine": 62,
+      "conditional": 0
+    },
+    {
+      "id": "rs51",
+      "L": 51,
+      "positions": 56,
+      "annotations": 10,
+      "noRoutine": 35,
+      "conditional": 0
+    },
+    {
+      "id": "rs52",
+      "L": 52,
+      "positions": 86,
+      "annotations": 15,
+      "noRoutine": 56,
+      "conditional": 0
+    },
+    {
+      "id": "gt52",
+      "L": 52,
+      "positions": 149,
+      "annotations": 22,
+      "noRoutine": 94,
+      "conditional": 0
+    },
+    {
+      "id": "rs53",
+      "L": 53,
+      "positions": 71,
+      "annotations": 9,
+      "noRoutine": 56,
+      "conditional": 0
+    },
+    {
+      "id": "ld54",
+      "L": 54,
+      "positions": 118,
+      "annotations": 20,
+      "noRoutine": 85,
+      "conditional": 0
+    },
+    {
+      "id": "ld55",
+      "L": 55,
+      "positions": 110,
+      "annotations": 18,
+      "noRoutine": 87,
+      "conditional": 6
+    },
+    {
+      "id": "ld56",
+      "L": 56,
+      "positions": 113,
+      "annotations": 21,
+      "noRoutine": 71,
+      "conditional": 0
+    },
+    {
+      "id": "ld57",
+      "L": 57,
+      "positions": 96,
+      "annotations": 19,
+      "noRoutine": 60,
+      "conditional": 0
+    },
+    {
+      "id": "gt57",
+      "L": 57,
+      "positions": 138,
+      "annotations": 13,
+      "noRoutine": 112,
+      "conditional": 0
+    }
+  ],
+  "validation": [
+    "54 unique readings in corpus order",
+    "520 lines, 5150 exact token positions",
+    "annotation spans in bounds, exact surfaces, nonempty glosses",
+    "no overlaps, duplicated positions or missing decisions",
+    "15 approved introductions unchanged"
+  ],
+  "limitations": [
+    "Semantic gloss review is editorial, not independent certification.",
+    "Phase D curricular evidence remains incomplete; flag review needed before scoring.",
+    "39 introduction drafts still not approved.",
+    "No runtime integration or build/regression executed."
+  ]
+}
