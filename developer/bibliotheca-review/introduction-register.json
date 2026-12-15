@@ -6,7 +6,7 @@
     "Owner states no introductions after scroll 15 edited; do not infer all first 15 present or approved. Seven earlier slots absent from this attachment; recover prior approved text by ID, not ordinal.",
     "13 December 2026: owner explicitly supplied final prose for ordinals 1–5. Only escaped paste artifact after memorem iram normalized to a space; no substantive or stylistic changes. Earlier eight approved entries preserved; 12 and 15 still unrecovered/unapproved; 16–54 draft file remains separate.",
     "13 December 2026: owner supplied final prose for rs21 (ordinal 12) and rs25 (ordinal 15), completing first fifteen. Preserve prose verbatim, including Markdown emphasis and apostrophes. Source metadata supplied by editor, not part of author's prose.",
-    "Author supplied revisions for steps 16–18. Preserve prose and paragraph breaks. These revisions supersede the corresponding working drafts."
+    "Author supplied revisions for steps 16–19. Preserve prose and paragraph breaks. These revisions supersede the corresponding working drafts."
   ],
   "records": [
     {
@@ -196,7 +196,11 @@
       "id": "rs-manlius",
       "ordinal": 19,
       "title": "Titus Manlius Torquatus",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Livy, Ab Urbe Condita 7.9–10; 8.7",
+      "paragraphs": [
+        "Titus Manlius’s cognomen *Torquātus* derives from the *torquis*, the metal neck ornament Manlius claimed as a prize after defeating his Gallic opponent in single combat. In Livy's account, earning this title depends as much upon the young soldier’s obedience to military authority as it does upon his martial prowess. Years later, when Manlius himself held supreme command, a member of his own family found that the line between courage and obedience was far less forgiving. Livy's juxtaposition of these two episodes permits his readers to consider both the virtues and the costs of Roman military discipline. The name Torquatus, which became an honor for the family, thus acquired associations with a particularly severe conception of the obligations of a Roman commander."
+      ]
     },
     {
       "id": "rs30",
