@@ -1,8 +1,12 @@
 # Tabernae Expansion I · Release review
 
-14 December 2026 · Private review · No production changes
+14 December 2026 · Release review
 
-## Decision
+## Release outcome
+
+[Forum #47](https://github.com/drpatricklake/romanway/pull/47) shipped first at `610a99a`. Commit `3d24674` updated two tests for the Tabernae manifest and image loading without changing the reviewed runtime. [Classroom #46](https://github.com/drpatricklake/romanway/pull/46) followed at `fd6e770` after the owner verified Google sign-in. Both deployments succeeded. The owner confirmed the [device and Safari checks](../tabernae-master-catalogue.md#verification).
+
+## Original pre-release decision
 
 Proceed to separate pull request reviews for Classroom and Forum. Keep production on hold until the hosted checks and release authorization are complete. The earlier implementation packages at 6b99538 and 63a1f42 are superseded.
 
