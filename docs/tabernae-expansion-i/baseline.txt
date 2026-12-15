@@ -1,0 +1,7 @@
+PASS: verified 28 sprite sheets, 14 textbook sheets and 218 figures and six worksheet PDFs; release source ready
+[LS Filter] loaded
+[LS Filter] loaded
+PASS teacher authorization, live roster, expanded progress columns, unified settings, real assignment publishing, Tablinum integration, read-only work, role revocation, and unchanged grading/Sentence Lab with 601 lesson tabs.
+PASS: verified 28 sprite sheets, 14 textbook sheets and 218 figures and six worksheet PDFs; release source ready
+PASS Forum home: onboarding, next task, civic reward, Via, Codex notice, marketplace, ledger, honors, and reload.
+PASS Public Practice: account-free start, 592 lesson tabs, 1195 Sentence Lab sentences, local reload of work/avatar/settings, account isolation, storage failures/retry, damaged-save protection, and no identity/database adapter startup.

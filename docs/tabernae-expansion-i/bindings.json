@@ -1,0 +1,550 @@
+{
+  "rules": {
+    "egnatius_mouthwash": {
+      "gate": "lesson",
+      "destinations": [
+        "tablinum",
+        "thermae"
+      ],
+      "alt": "A cream bottle sealed with red wax and marked EGNATI."
+    },
+    "xylospongium": {
+      "gate": "lesson",
+      "destinations": [
+        "thermae"
+      ],
+      "alt": "A sponge on a wooden stick rests in a terracotta basin."
+    },
+    "gladiator_cup": {
+      "gate": "arena",
+      "destinations": [
+        "atrium"
+      ],
+      "alt": "Two gladiators face each other on pale green glass beneath the names SPICVLVS and COLVMBVS."
+    },
+    "glirarium": {
+      "gate": "clue",
+      "destinations": [
+        "culina"
+      ],
+      "alt": "A lidded terracotta jar with rows of air holes. The cutaway shows a dormouse and an inner ledge."
+    },
+    "garum_amphora": {
+      "gate": "lesson",
+      "destinations": [
+        "culina"
+      ],
+      "alt": "A sealed two-handled amphora painted with a fish and GARVM."
+    },
+    "poppaeanum": {
+      "gate": "lesson",
+      "destinations": [
+        "thermae"
+      ],
+      "alt": "An open ivory-colored jar with gold decoration and a small applicator."
+    },
+    "faction_scarf_prasina": {
+      "gate": "faction",
+      "destinations": [
+        "persona"
+      ],
+      "alt": "A green scarf with fine gold edging, knotted at the neck.",
+      "slot": "neck",
+      "color": "green",
+      "cell": 0
+    },
+    "faction_scarf_veneta": {
+      "gate": "faction",
+      "destinations": [
+        "persona"
+      ],
+      "alt": "A blue scarf with fine gold edging, knotted at the neck.",
+      "slot": "neck",
+      "color": "blue",
+      "cell": 1
+    },
+    "faction_scarf_russata": {
+      "gate": "faction",
+      "destinations": [
+        "persona"
+      ],
+      "alt": "A red scarf with fine gold edging, knotted at the neck.",
+      "slot": "neck",
+      "color": "red",
+      "cell": 2
+    },
+    "faction_scarf_albata": {
+      "gate": "faction",
+      "destinations": [
+        "persona"
+      ],
+      "alt": "A white scarf with fine gold edging, knotted at the neck.",
+      "slot": "neck",
+      "color": "white",
+      "cell": 3
+    },
+    "roman_dodecahedron": {
+      "gate": "lesson",
+      "destinations": [
+        "tablinum"
+      ],
+      "alt": "A hollow bronze-colored object with perforated pentagonal faces and knobs at the corners."
+    },
+    "roman_multitool": {
+      "gate": "lesson",
+      "destinations": [
+        "tablinum"
+      ],
+      "alt": "An open silver travel utensil with a spoon and several folding implements."
+    },
+    "sacred_chickens": {
+      "gate": "lesson",
+      "destinations": [
+        "lararium"
+      ],
+      "alt": "Two chickens share a wicker cage. Their poses show eating, refusing grain and sleeping."
+    },
+    "defixio_lead_tablet": {
+      "gate": "lesson",
+      "destinations": [
+        "lararium",
+        "tablinum"
+      ],
+      "alt": "A folded lead sheet opens to reveal an appeal to Sulis about a stolen cloak."
+    },
+    "bronze_strigil": {
+      "gate": "lesson",
+      "destinations": [
+        "thermae",
+        "persona"
+      ],
+      "alt": "A curved bronze scraper with a narrow handle.",
+      "slot": "hand"
+    }
+  },
+  "SH": {
+    "exp1_egnatius_mouthwash": {
+      "w": 627,
+      "h": 627,
+      "u": "art/layers/egnatius_mouthwash.png"
+    },
+    "exp1_xylospongium": {
+      "w": 627,
+      "h": 627,
+      "u": "art/layers/xylospongium.png"
+    },
+    "exp1_gladiator_cup": {
+      "w": 627,
+      "h": 627,
+      "u": "art/cup.png"
+    },
+    "exp1_glirarium": {
+      "w": 627,
+      "h": 627,
+      "u": "art/layers/glirarium.png"
+    },
+    "exp1_garum_amphora": {
+      "w": 627,
+      "h": 627,
+      "u": "art/garum.png"
+    },
+    "exp1_poppaeanum": {
+      "w": 627,
+      "h": 627,
+      "u": "art/cream.png"
+    },
+    "exp1_faction_scarf_prasina": {
+      "w": 627,
+      "h": 627,
+      "u": "art/faction_scarf_prasina.png"
+    },
+    "exp1_faction_scarf_veneta": {
+      "w": 627,
+      "h": 627,
+      "u": "art/faction_scarf_veneta.png"
+    },
+    "exp1_faction_scarf_russata": {
+      "w": 627,
+      "h": 627,
+      "u": "art/faction_scarf_russata.png"
+    },
+    "exp1_faction_scarf_albata": {
+      "w": 627,
+      "h": 627,
+      "u": "art/faction_scarf_albata.png"
+    },
+    "exp1_roman_dodecahedron": {
+      "w": 627,
+      "h": 627,
+      "u": "art/layers/roman_dodecahedron.png"
+    },
+    "exp1_roman_multitool": {
+      "w": 1510,
+      "h": 1041,
+      "u": "art/roman_multitool-approved.png"
+    },
+    "exp1_sacred_chickens": {
+      "w": 627,
+      "h": 627,
+      "u": "art/layers/sacred_chickens.png"
+    },
+    "exp1_defixio_lead_tablet": {
+      "w": 627,
+      "h": 627,
+      "u": "art/layers/defixio_lead_tablet.png"
+    },
+    "exp1_bronze_strigil": {
+      "w": 627,
+      "h": 627,
+      "u": "art/strigil.png"
+    }
+  },
+  "AT": {
+    "shop_egnatius_mouthwash": [
+      "exp1_egnatius_mouthwash",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_xylospongium": [
+      "exp1_xylospongium",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_gladiator_cup": [
+      "exp1_gladiator_cup",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_glirarium": [
+      "exp1_glirarium",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_garum_amphora": [
+      "exp1_garum_amphora",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_poppaeanum": [
+      "exp1_poppaeanum",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_faction_scarf_prasina": [
+      "exp1_faction_scarf_prasina",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_faction_scarf_veneta": [
+      "exp1_faction_scarf_veneta",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_faction_scarf_russata": [
+      "exp1_faction_scarf_russata",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_faction_scarf_albata": [
+      "exp1_faction_scarf_albata",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_roman_dodecahedron": [
+      "exp1_roman_dodecahedron",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_roman_multitool": [
+      "exp1_roman_multitool",
+      0,
+      0,
+      1510,
+      1041
+    ],
+    "shop_sacred_chickens": [
+      "exp1_sacred_chickens",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_defixio_lead_tablet": [
+      "exp1_defixio_lead_tablet",
+      0,
+      0,
+      627,
+      627
+    ],
+    "shop_bronze_strigil": [
+      "exp1_bronze_strigil",
+      0,
+      0,
+      627,
+      627
+    ]
+  },
+  "rooms": [
+    {
+      "id": "atrium",
+      "name": "Ātrium",
+      "future": false,
+      "background": "backgrounds/atrium.png",
+      "width": 1672,
+      "height": 941,
+      "bannerRatio": 3,
+      "bannerPositionY": 60,
+      "items": [
+        {
+          "id": "gladiator_cup",
+          "layer": "aligned/atrium/gladiator_cup.png",
+          "box": [
+            47,
+            263,
+            703,
+            743
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tablinum",
+      "name": "Tablīnum",
+      "future": false,
+      "background": "backgrounds/tablinum.png",
+      "width": 1671,
+      "height": 941,
+      "bannerRatio": 3,
+      "bannerPositionY": 76,
+      "items": [
+        {
+          "id": "egnatius_mouthwash",
+          "layer": "aligned/tablinum/egnatius_mouthwash.png",
+          "box": [
+            270,
+            423,
+            507,
+            766
+          ]
+        },
+        {
+          "id": "roman_dodecahedron",
+          "layer": "aligned/tablinum/roman_dodecahedron.png",
+          "box": [
+            665,
+            496,
+            917,
+            760
+          ]
+        },
+        {
+          "id": "roman_multitool",
+          "layer": "aligned/tablinum/roman_multitool.png",
+          "box": [
+            1035,
+            609,
+            1561,
+            818
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lararium",
+      "name": "Larārium",
+      "future": false,
+      "background": "backgrounds/lararium.png",
+      "width": 1672,
+      "height": 941,
+      "bannerRatio": 3,
+      "bannerPositionY": 48,
+      "items": [
+        {
+          "id": "defixio_lead_tablet",
+          "layer": "aligned/lararium/defixio_lead_tablet.png",
+          "box": [
+            589,
+            466,
+            754,
+            551
+          ]
+        },
+        {
+          "id": "sacred_chickens",
+          "layer": "aligned/lararium/sacred_chickens.png",
+          "box": [
+            1015,
+            306,
+            1375,
+            618
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culina",
+      "name": "Culīna",
+      "future": true,
+      "background": "backgrounds/culina.png",
+      "width": 1672,
+      "height": 941,
+      "bannerRatio": 2.5,
+      "bannerPositionY": 40,
+      "items": [
+        {
+          "id": "glirarium",
+          "layer": "aligned/culina/glirarium.png",
+          "box": [
+            391,
+            294,
+            780,
+            733
+          ]
+        },
+        {
+          "id": "garum_amphora",
+          "layer": "aligned/culina/garum_amphora.png",
+          "box": [
+            1046,
+            148,
+            1309,
+            736
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thermae",
+      "name": "Thermae",
+      "future": true,
+      "background": "backgrounds/thermae.png",
+      "width": 1672,
+      "height": 941,
+      "bannerRatio": 3,
+      "bannerPositionY": 74,
+      "items": [
+        {
+          "id": "poppaeanum",
+          "layer": "aligned/thermae/poppaeanum.png",
+          "box": [
+            80,
+            375,
+            519,
+            789
+          ]
+        },
+        {
+          "id": "bronze_strigil",
+          "layer": "aligned/thermae/bronze_strigil.png",
+          "box": [
+            584,
+            474,
+            1027,
+            792
+          ]
+        },
+        {
+          "id": "xylospongium",
+          "layer": "aligned/thermae/xylospongium.png",
+          "box": [
+            1123,
+            409,
+            1553,
+            740
+          ]
+        }
+      ]
+    }
+  ],
+  "alternate": {
+    "tablinum": {
+      "defixio_lead_tablet": [
+        536,
+        760,
+        670,
+        831
+      ]
+    },
+    "thermae": {
+      "egnatius_mouthwash": [
+        552,
+        391,
+        702,
+        608
+      ]
+    }
+  },
+  "details": {
+    "glirarium": [
+      "inside.png"
+    ],
+    "roman_dodecahedron": [
+      "turn/view-0001.png",
+      "turn/view-0002.png",
+      "turn/view-0003.png",
+      "turn/view-0004.png",
+      "turn/view-0005.png",
+      "turn/view-0006.png",
+      "turn/view-0007.png",
+      "turn/view-0008.png",
+      "turn/view-0009.png",
+      "turn/view-0010.png",
+      "turn/view-0011.png",
+      "turn/view-0012.png",
+      "turn/view-0013.png",
+      "turn/view-0014.png",
+      "turn/view-0015.png",
+      "turn/view-0016.png",
+      "turn/view-0017.png",
+      "turn/view-0018.png",
+      "turn/view-0019.png",
+      "turn/view-0020.png",
+      "turn/view-0021.png",
+      "turn/view-0022.png",
+      "turn/view-0023.png",
+      "turn/view-0024.png"
+    ],
+    "roman_multitool": [
+      "multitool-folds.png"
+    ],
+    "sacred_chickens": [
+      "refusing.png",
+      "sleeping.png"
+    ],
+    "defixio_lead_tablet": [
+      "unfolded.png"
+    ],
+    "poppaeanum": [
+      "milk.png",
+      "comp.webp"
+    ]
+  },
+  "wear": [
+    "scarf-fronts.png",
+    "baths.png"
+  ],
+  "inscription": "DEAE SVLI QVI PALLIVM MEVM SVBRIPVIT ID REDDAT",
+  "grammar": "Quī is the subject of subripuit, “stole.” Id refers back to pallium, “cloak.” Reddat is a present subjunctive expressing a command, “let that person return it.”"
+}
