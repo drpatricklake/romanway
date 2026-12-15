@@ -22,6 +22,12 @@ const ids=new Set();for(const r of g){const base=byId.get(r.id);check(r.L===base
 check(counts.questions===612&&counts.gates===10&&counts.gateQuestions===100,"assessment totals");check(inv.readings.reduce((n,r)=>n+r.questionRecords.length,0)===624,"inventory count");check(intro.records.length===54&&new Set(intro.records.map(r=>r.id)).size===54&&intro.records.every(x=>byId.has(x.id)),"intro coverage");counts.approvedIntroductions=intro.records.filter(r=>r.status==="author-approved assembled").length;check(counts.approvedIntroductions===15,"approved intro count");
 check(tr.readings.length===54&&new Set(tr.readings.map(x=>x.id)).size===54,"translation coverage");for(const r of tr.readings){const base=byId.get(r.id);check(r.lines.length===base.lines.length,"translation line count "+r.id);for(const x of r.lines){check(base.lines[x.line-1]===x.latin,"translation anchor "+r.id+":"+x.line);if(x.referenceTranslation)counts.referenceTranslations++;}}
 for(const k of ["positions","annotations","noRoutine","conditional","annotate"])check(counts[k]===summary.counts[k],"summary count "+k);
-holds.push("39 introductions await author approval","Independent semantic/grammar and curricular verification pending","504 model reference translations not prepared (optional; not automatic grading)","Runtime integration, browser regressions, and migration verification not executed","Release and merge require owner approval");
+counts.revisedIntroductions=intro.records.filter(r=>r.status==="author revision awaiting confirmation").length;
+for(const r of intro.records.filter(r=>["author-approved assembled","author revision awaiting confirmation"].includes(r.status))){
+  check(Array.isArray(r.paragraphs)&&r.paragraphs.length>0&&r.paragraphs.every(p=>p.trim()),"missing introduction "+r.id);
+}
+const drafts=intro.records.length-counts.approvedIntroductions-counts.revisedIntroductions;
+if(counts.revisedIntroductions||drafts)holds.push(`${counts.revisedIntroductions} author revisions await confirmation and ${drafts} working drafts remain`);
+holds.push("Independent semantic/grammar and curricular verification pending","504 model reference translations not prepared (optional; not automatic grading)","Runtime integration, browser regressions, and migration verification not executed","Release and merge require owner approval");
 return {counts,errors,holds};}
 const report=validate(data,hashes);console.log(JSON.stringify(report,null,2));if(report.errors.length||(process.argv.includes('--release')&&report.holds.length))process.exitCode=1;

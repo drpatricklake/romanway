@@ -1,11 +1,12 @@
 {
-  "status": "Author-approved introductions assembled from owner submissions; not yet runtime integrated.",
+  "status": "Author-approved introductions and author revisions awaiting confirmation. No runtime integration.",
   "source": "Owner attachment 2026-12-13",
   "notes": [
     "Markdown emphasis and article hyperlink preserved; escaped paste markup normalized. No new substantive edits. Gate I Allecto retained in narrative, not inserted into author's introduction.",
     "Owner states no introductions after scroll 15 edited; do not infer all first 15 present or approved. Seven earlier slots absent from this attachment; recover prior approved text by ID, not ordinal.",
     "13 December 2026: owner explicitly supplied final prose for ordinals 1–5. Only escaped paste artifact after memorem iram normalized to a space; no substantive or stylistic changes. Earlier eight approved entries preserved; 12 and 15 still unrecovered/unapproved; 16–54 draft file remains separate.",
-    "13 December 2026: owner supplied final prose for rs21 (ordinal 12) and rs25 (ordinal 15), completing first fifteen. Preserve prose verbatim, including Markdown emphasis and apostrophes. Source metadata supplied by editor, not part of author's prose."
+    "13 December 2026: owner supplied final prose for rs21 (ordinal 12) and rs25 (ordinal 15), completing first fifteen. Preserve prose verbatim, including Markdown emphasis and apostrophes. Source metadata supplied by editor, not part of author's prose.",
+    "Author supplied revisions for steps 16–18. Preserve prose and paragraph breaks. These revisions supersede the corresponding working drafts."
   ],
   "records": [
     {
@@ -164,19 +165,32 @@
       "id": "rs26",
       "ordinal": 16,
       "title": "Cincinnatus and the Plow",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Livy, Ab Urbe Condita 3.26–29",
+      "paragraphs": [
+        "During a public emergency, the Roman Republic could temporarily entrust considerable powers to a single man, the *dictātor*, whose authority was normally limited to a particular undertaking and a period of no more than six months. The Romans regarded Lucius Quinctius Cincinnatus as one of the most exemplary occupants of this office, not merely because of what he accomplished with his power but because of what he did with it once the emergency that called him to duty had passed. Livy's account places the plow and the implements of warfare in close proximity to one another. To his Roman readers, the movement between the two was an illustration of an ideal balance between private life and public service. This story is worth remembering when, further along the Roman way, you encounter statesmen who are not only unwilling to relinquish authority, but are also ruthlessly ambitious in obtaining it."
+      ]
     },
     {
       "id": "rs29",
       "ordinal": 17,
       "title": "The Gauls and the Geese of Juno",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Livy, Ab Urbe Condita 5.47–49",
+      "paragraphs": [
+        "The Romans attributed their continued possession of the Capitol during the Gallic occupation of Rome to the vigilance of some rather unlikely guardians. The sacred precinct on the Capitoline Hill was a place of refuge as well as a center of Roman religious life, and its Roman defenders found themselves obliged to guard it even as they suffered from a severe scarcity of provisions. Yet, as Livy relates, they refused to eat the geese there sacred to Juno.",
+        "The anecdote captures a unique feature of the Roman character: an act of religious observance, which appeared to be a practical disadvantage, ultimately proved to be the opposite. The story also preserves the memory of a very real humiliation in the early history of the Republic, beneath the more reassuring narrative of divine favor and Roman recovery."
+      ]
     },
     {
       "id": "rs28",
       "ordinal": 18,
       "title": "Marcus Curtius",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Livy, Ab Urbe Condita 7.6",
+      "paragraphs": [
+        "In the Roman Forum there was a place known as the *Lacus Curtius*. The origin of its name was a matter of dispute among the ancient Romans themselves. Livy preserves an explanation centered on a prodigious event: a great chasm once opened in the Forum. When attempts to fill it with earth failed, seers declared that the Roman Republic would only endure forever if they sacrificed \"what constituted the greatest strength of the Roman people\" into the pit. While the citizens debated the meaning of the oracle, the answer was revealed in dramatic fashion by a young Roman soldier, the embodiment, as it were, of the values that Livy's contemporaries associated with the early Republic. Like a number of the stories that you have already encountered, this anecdote allows an otherwise unremarkable feature of the Roman landscape to bear the memory of an extraordinary act."
+      ]
     },
     {
       "id": "rs-manlius",

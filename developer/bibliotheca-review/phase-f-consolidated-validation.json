@@ -28,7 +28,7 @@
   ],
   "corpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
   "reconciliationBlob": "c34429fc3b9dfabbea657e097023ccfc7cd72d59",
-  "introductionBlob": "16dc735005217bdd9491d7b952b9687813fb61be",
+  "introductionBlob": "fe4ab98bfdb170f0f12e9e51e42b1fc9ca52f676",
   "counts": {
     "positions": 5150,
     "annotations": 1081,
@@ -532,7 +532,7 @@
   "limitations": [
     "Semantic gloss review is editorial, not independent certification.",
     "Phase D curricular evidence remains incomplete; flag review needed before scoring.",
-    "39 introduction drafts still not approved.",
+    "Three author revisions await confirmation and 36 working drafts remain.",
     "No runtime integration or build/regression executed."
   ]
 }
