@@ -37,6 +37,42 @@ for(const [id,value] of Object.entries({'pilot-assignment':material,'pilot-audie
 await action(p,'pilot-assign');assert.equal(assigned.due,'2026-11-21');assert.deepEqual(JSON.parse(JSON.stringify(assigned.audience)),[]);
 callbacks.assignments([assigned]);
 action(p,'open-domus');assert.ok(p.markup().includes('Assigned by your instructor'));
+const scroll = p.context.__bibRungs()[0];
+const worksheet = p.model.worksheets.find(w => w.id === 'w115');
+const savedField = worksheet.items.flatMap(item => item.f || []).find(field => field.k === 'text');
+const pupilAssignments = [
+  {id:'reading', kind:'reading', source:'biblioteca', targetId:scroll.id, title:scroll.title, lesson:scroll.L, audience:['student']},
+  {id:'essay', kind:'project', source:'worksheet', targetId:worksheet.id, title:worksheet.title, lesson:11, audience:[]},
+  {id:'crossword', kind:'project', source:'project', targetId:'cw47', title:'Caesar Dicit', lesson:47, audience:[]},
+  {id:'worksheet', kind:'worksheet', source:'worksheet', targetId:'w112', title:'Assigned worksheet', lesson:11, audience:[]},
+];
+callbacks.assignments(pupilAssignments);
+p.model.state.reads = {tr:{[scroll.id]:'My existing translation'}};
+for (const mode of ['mc','tr','both']) {
+  p.context.__pilot.settings.biblioteca.task = mode;
+  action(p,'pilot-open-assignment',{id:'reading'});
+  assert.equal(p.model.view.screen,'biblioteca');
+  assert.equal(p.markup().includes('My existing translation'),mode!=='mc',mode);
+  assert.equal(p.markup().includes('data-act="nle-pick"'),mode!=='tr',mode);
+}
+const existingWork = {vals:{[savedField.id]:'My existing project draft'},sub:{at:clock}};
+p.model.state.ws[worksheet.id] = existingWork;
+action(p,'pilot-open-assignment',{id:'essay'});
+assert.equal(p.model.view.screen,'domus');
+assert.equal(p.model.view.ws,worksheet.id);
+assert.match(p.markup(),/My existing project draft/);
+assert.match(p.markup(),/>All projects</);
+assert.equal(p.model.state.ws[worksheet.id],existingWork);
+action(p,'ws-back');
+action(p,'pilot-open-assignment',{id:'crossword'});
+assert.equal(p.model.view.screen,'domus');
+assert.match(p.markup(),/Caesar Dicit/);
+assert.match(p.markup(),/data-act="dm-sub" data-s="proj">All projects/);
+action(p,'pilot-open-assignment',{id:'worksheet'});
+assert.equal(p.model.view.screen,'domus');
+assert.equal(p.model.view.ws,'w112');
+assert.match(p.markup(),/>All worksheets</);
+console.log('PASS Classroom assigned reading modes, saved work, and Tablīnum destinations');
 action(p,'open-circus');assert.ok(!p.markup().includes('Live rounds with your classmates</b> <span class="chip">Coming soon'));
 action(p,'login-instructor');await new Promise(resolve=>setImmediate(resolve));
 action(p,'pilot-teacher-tab',{tab:'roster'});
