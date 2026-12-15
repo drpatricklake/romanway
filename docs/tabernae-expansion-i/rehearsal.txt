@@ -1,0 +1,4 @@
+PASS 15 candidates, 462 denarii, 64 artwork hashes, 5 room canvases, 36 shared pose keys
+[LS Filter] loaded
+PASS Classroom native test harness, notes, 36 calling/presentation combinations, eligibility, both graded clues, exact balance, duplicate attempts, placement state, blocked local write and retry, snapshot reapply
+PASS Forum native test harness, notes, 36 calling/presentation combinations, eligibility, both graded clues, exact balance, duplicate attempts, placement state, blocked local write and retry, local reload

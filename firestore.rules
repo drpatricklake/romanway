@@ -46,7 +46,7 @@ service cloud.firestore {
     }
     function validCircus(c) {
       return c.keys().hasOnly(['assign','stakes','paidRounds','liveEnabled','ghostEnabled'])
-        && c.assign in ['calling','even'] && c.stakes is bool
+        && c.assign in ['calling','even','choice'] && c.stakes is bool
         && c.paidRounds is int && c.paidRounds >= 0 && c.paidRounds <= 50
         && c.liveEnabled is bool && c.ghostEnabled is bool;
     }

@@ -78,6 +78,17 @@ action(p,'login-instructor');await new Promise(resolve=>setImmediate(resolve));
 action(p,'pilot-teacher-tab',{tab:'roster'});
 const own=p.model.state;
 await action(p,'teacher-student',{uid:'student'});assert.equal(p.model.state,own);assert.ok(p.markup().includes('Circus, Biblioteca, and virtues'));
+// Review a historical submission before the learner has opened the new build.
+const ids=[...Array.from({length:12},(_,i)=>'cl'+i),'fn1','fn2','fn3'];
+const res=Object.fromEntries(ids.map(id=>[id,id==='fn2'?{state:'ok'}:{state:'bad',empty:true}]));
+const historical={attempts:[],ws:{w182:{vals:{fn2:'glirarium'},sub:{t:100,correct:1,total:15,res}}},drafts:{},pilot:{events:[]}};
+const untouched=JSON.stringify(historical);
+p.context.RomanWayData.student=async()=>historical;
+await action(p,'teacher-student',{uid:'student'});
+assert.match(p.markup(),/XVIII\.2<\/span> Cognātus Ergō Sum [^>]*>auto 1 of 15/);
+assert.doesNotMatch(p.markup(),/XVIII\.1<\/span> Mea Casa, Tua Casa [^>]*>auto 1 of 15/);
+assert.equal(JSON.stringify(historical),untouched);
+assert.equal(p.model.state,own);
 app.databaseHooks.teacher(false);assert.equal(p.model.view.screen,'signin');assert.ok(!p.markup().includes('one@example.test</td>'));
 assert.ok(queued>0);
 console.log(`PASS teacher authorization, live roster, expanded progress columns, unified settings, real assignment publishing, Tablinum integration, read-only work, role revocation, and unchanged grading/Sentence Lab with ${all.captures.length} lesson tabs.`);

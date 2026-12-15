@@ -110,3 +110,6 @@ replace_once(chart_end, "\n" + discussion + chart_end)
 # Render assigned readings and open course projects within the Tablīnum.
 runpy.run_path(str(root / 'apply-bibliotheca-options.py'), run_name='__main__')
 runpy.run_path(str(root / 'apply-tablinum-projects.py'), run_name='__main__')
+
+# Register the approved market entries after edition-specific transforms.
+runpy.run_path(str(root / "tabernae/apply.py"), run_name="__main__")
