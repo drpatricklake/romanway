@@ -19,7 +19,7 @@
     "phase-g-reviewed-scrolls-c.json": "11ff50e38f586db371144af1fe6e18c8f1950eff",
     "phase-g-translation-audit.json": "2a1fb518ab0fe25926b060f1f5377d090f9c4d23"
   },
-  "executed": "Node structural preflight against pinned inputs. Application build and browser tests remain outstanding.",
+  "executed": "Node preflight on pinned editorial inputs with the staged chronology and manifest overrides. Annotation totals describe Phase F before the four supplemental glosses. Application build and browser tests remain outstanding.",
   "counts": {
     "readings": 54,
     "lines": 520,
@@ -38,7 +38,7 @@
   },
   "errors": [],
   "holds": [
-    "Confirm unlock policy for reordered steps 26–29 before activation",
+    "Verify staged XXXV supports, replacement questions and XXXVI ordering in both editions",
     "gt17:candidate:8 source verification",
     "gt24:candidate:8 source verification",
     "gt24:candidate:9 source verification",

@@ -4,17 +4,25 @@ Status: editorial candidate package staged; structural preflight passed against 
 
 ## Reading order at steps 25–29
 
-Use the integration manifest and introduction register for the editorial sequence. Join earlier evidence by stable ID, since the pinned Phase E and F files retain their original order. The lesson numbers below are the existing unlocks.
+Use the integration manifest and introduction register for the editorial sequence. Join earlier evidence by stable ID, since the pinned Phase E and F files retain their original order. The lesson numbers below are staged unlocks. See the [54-reading chronology](phase-h-chronology.md).
 
 | Step | Reading | Historical setting | Lesson |
 |---|---|---|---|
 | 25 | The Rings of Cannae (`rs34`) | 216 BC and its aftermath | XXXIV |
-| 26 | The Women and the Oppian Law (`rs37`) | Enacted in 215 BC, debated and repealed in 195 BC (Livy 34.1–8) | XXXVII |
+| 26 | The Women and the Oppian Law (`rs37`) | Enacted in 215 BC, debated and repealed in 195 BC (Livy 34.1–8) | XXXV |
 | 27 | Hannibal and Scipio at Ephesus (`rs36`) | Reported meeting around 193 BC (Livy 35.14) | XXXVI |
-| 28 | Cato and the Fig (`rs35`) | Shortly before the Third Punic War (Pliny, Natural History 15.74–75) | XXXV |
+| 28 | Cato and the Fig (`rs35`) | Shortly before the Third Punic War (Pliny, Natural History 15.74–75) | XXXVI |
 | 29 | Carthage Falls, as a Mother Tells It (`gt36`) | 146 BC | XXXVI |
 
-Before activation, decide whether to align unlocks with reading order. Moving the Oppian Law to XXXV requires a fresh vocabulary, grammar and assessment review. Moving the Gate to XXXVII would also require approval of changes to Via progression. Preserve earned access and use stable IDs for saved work.
+Use the manifest’s L for new unlocks. Phase E–G lesson fields describe the earlier review. At XXXVI keep Ephesus, Cato and the Gate in that order. Check both editions for single-reading lookups, ordering of ties and an empty new-reading slot at XXXVII. Never require both optional readings for the Gate. Keep the existing Gate ID, Via requirements, rewards and access for learners who already unlocked Cato at XXXV.
+
+### Prerequisite review
+
+The [grammar evidence](phase-d-curricular-evidence.json) places numerals at XXXIV, partitive genitives at XXXV and reflexives at XXXVII. Cato’s partitives and numerals are available by XXXVI. Keep the existing support for dēlenda est and Hannibal’s counterfactual. Neither becomes a new grammar target. Ephesus and the Gate retain their original lessons and Gate exclusions.
+
+For rs37, compare the [vocabulary audit](phase-d-token-vocabulary-audit.csv) with the [effective text](phase-e-effective-corpus.json). The older list has 79 tokens. The 80th token added in revision, dīxit on line 6, is attested by XVIII. The four occurrences newly beyond the cutoff are suās, sē, suōs and iterum. Keep the existing phrase gloss for sē in viīs urbis collocāvērunt. Apply supplementalGlosses from the manifest alongside the existing annotations. Retain support for later words including vestem, vestēs, plēbis and inquiunt. Read vetābat with its object and complementary infinitives as a prohibition. Do not assess it as indirect statement.
+
+Apply assessmentReplacements by candidate ID before shuffling. Three questions directly assess reflexives. Substitute the new passage questions for fresh attempts only and retain the original items for historical results. Never infer equivalence from an index. Review the twelve resulting items, including the near-duplicate outcome questions, before release.
 
 ## Inputs and procedure
 

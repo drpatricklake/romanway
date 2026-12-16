@@ -442,7 +442,7 @@
     {
       "id": "rs37",
       "title": "The Women and the Oppian Law",
-      "L": 37,
+      "L": 35,
       "sourceLabel": "Livy, Ab Urbe Condita 34.1–8",
       "lines": 8,
       "introStatus": "not author-edited; draft required or recover existing draft",
@@ -453,7 +453,84 @@
       "baselineLesson": 37,
       "sourceType": "canonical pre-NLE data",
       "gate": false,
-      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration.",
+      "supplementalGlosses": [
+        {
+          "line": 1,
+          "start": 10,
+          "end": 10,
+          "surface": "vetābat",
+          "gloss": "forbade the women to have or wear"
+        },
+        {
+          "line": 3,
+          "start": 4,
+          "end": 4,
+          "surface": "suās",
+          "gloss": "their own"
+        },
+        {
+          "line": 6,
+          "start": 10,
+          "end": 10,
+          "surface": "suōs",
+          "gloss": "their own"
+        },
+        {
+          "line": 8,
+          "start": 6,
+          "end": 6,
+          "surface": "iterum",
+          "gloss": "again"
+        }
+      ],
+      "assessmentReplacements": [
+        {
+          "replaces": "rs37:candidate:3",
+          "candidateId": "rs37:xxxv:v1:3",
+          "category": "read",
+          "line": 3,
+          "prompt": "Where did the women go after leaving home (line 3)?",
+          "options": [
+            "Into the senate house",
+            "Into the city streets",
+            "Outside the city walls",
+            "Into the temple"
+          ],
+          "correctIndex": 1,
+          "explanation": "In viīs urbis places the women in the streets of the city."
+        },
+        {
+          "replaces": "rs37:candidate:4",
+          "candidateId": "rs37:xxxv:v1:4",
+          "category": "read",
+          "line": 4,
+          "prompt": "What does etiam add to the account of the protest (line 4)?",
+          "options": [
+            "The women also reached the Forum.",
+            "The women left before dawn.",
+            "The women returned home alone.",
+            "The women stayed indoors."
+          ],
+          "correctIndex": 0,
+          "explanation": "Etiam ad Forum vēnērunt adds the Forum to the places they reached."
+        },
+        {
+          "replaces": "rs37:candidate:9",
+          "candidateId": "rs37:xxxv:v1:9",
+          "category": "read",
+          "line": 7,
+          "prompt": "What does diū tell us about the debate (line 7)?",
+          "options": [
+            "It took place at night.",
+            "It ended immediately.",
+            "It continued for a long time.",
+            "It happened twice."
+          ],
+          "correctIndex": 2,
+          "explanation": "Diū describes how long the Romans debated the law."
+        }
+      ]
     },
     {
       "id": "rs36",
@@ -474,7 +551,7 @@
     {
       "id": "rs35",
       "title": "Cato and the Fig",
-      "L": 35,
+      "L": 36,
       "sourceLabel": "Adapted from Pliny the Elder, Naturalis Historia 15.74–75",
       "lines": 8,
       "introStatus": "not author-edited; draft required or recover existing draft",
