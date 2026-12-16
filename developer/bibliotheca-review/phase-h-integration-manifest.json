@@ -2,15 +2,15 @@
   "status": "Staged integration manifest only; not approved for runtime or migration",
   "sourcePins": {
     "phase-e-effective-corpus.json": "d598bcf4987867a25f3cb39000432f7837b234d3",
-    "phase-f-consolidated-validation.json": "f0a333db3e9ad9dd89e3f236b2d7e1635a9d941f",
-    "introduction-register.json": "d974076747315f7addc0d72e7aa0d1222e7bdcde",
+    "phase-f-consolidated-validation.json": "3c86566c94c5c2070e2d9db0ab515865a848ebca",
+    "introduction-register.json": "2f3bebdf6b4435e77c26857d929338172ffe2e8c",
     "phase-g-assessment-inventory.json": "31562e1602b3f9ce479010eeeaf35124404d093e",
     "phase-g-reviewed-draft-sets.json": "c1b02ec4781859f4521d8f4f9dbb385b9211a955",
     "phase-g-reviewed-gate-sets.json": "d7d7b9cb775fbf019515ccf0ee881e3887ba80bd",
     "phase-g-reviewed-scrolls-a.json": "181e84b68f576c2a98bf7651d8982710fcc01bac",
     "phase-g-reviewed-scrolls-b.json": "9221d5ba62e49c67e69c373d621a20a2f5c04bf2",
     "phase-g-reviewed-scrolls-c.json": "11ff50e38f586db371144af1fe6e18c8f1950eff",
-    "phase-h-preflight-report.json": "e8b5a41b55620ad964fdad55b0974b2ce31dd9b5",
+    "phase-h-preflight-report.json": "b115cda87be79e5246a1d0ae81fc2782120d132b",
     "phase-h-regulus.json": "a9427e616376c2b804b34890427ea074b5b28371"
   },
   "annotationPins": [
@@ -398,7 +398,7 @@
       "L": 32,
       "sourceLabel": "Cicero, De officiis 3.99–115. Compare Horace, Odes 3.5 and Polybius 1.34–35.",
       "lines": 10,
-      "introStatus": "draft awaiting author revision",
+      "introStatus": "author revision awaiting confirmation",
       "annotations": "phase-h-regulus.json",
       "assessment": "phase-h-regulus.json",
       "corpus": "phase-h-regulus.json",
