@@ -1,0 +1,355 @@
+{
+  "id": "rs-regulus",
+  "title": "Regulus and His Oath",
+  "L": 32,
+  "latinTitle": "Rēgulus et Fidēs",
+  "status": "Editorial draft. Direct speech composed for this adaptation.",
+  "sourceLabel": "Cicero, De officiis 3.99–115. Compare Horace, Odes 3.5 and Polybius 1.34–35.",
+  "lines": [
+    "Prīmō bellō Pūnicō M. Atīlius Rēgulus in Āfricā ā Poenīs captus est.",
+    "Post aliquot annōs Poenī eum Rōmam mīsērunt.",
+    "Ante discessum Rēgulus iūrāvit: “Sī Rōmānī captīvōs vestrōs nōn reddent, Carthāginem redībō.”",
+    "Rōmae Rēgulus verba Poenōrum ad senātum rettulit.",
+    "Senātōrēs sententiam eius rogāvērunt.",
+    "“Ego,” inquit, “iam senex sum. Captīvī autem vestrī iuvenēs sunt et ducēs fortissimī.”",
+    "“Nōlīte tot ducēs prō ūnō sene reddere!”",
+    "Senātus cōnsilium Rēgulī probāvit et captīvōs retinuit.",
+    "Amīcī Rēgulum in urbe retinēre temptāvērunt.",
+    "Rēgulus autem fidem servāvit et Carthāginem rediit."
+  ],
+  "translations": [
+    "In the First Punic War Marcus Atilius Regulus was captured in Africa by the Carthaginians.",
+    "After several years the Carthaginians sent him to Rome.",
+    "Before leaving Regulus swore, “If the Romans do not return your prisoners, I shall return to Carthage.”",
+    "At Rome Regulus reported the Carthaginians’ message to the Senate.",
+    "The senators asked his opinion.",
+    "“I am already an old man,” he said. “Your prisoners, however, are young men and very brave commanders.”",
+    "“Do not give back so many commanders for one old man!”",
+    "The Senate approved Regulus’s advice and kept the prisoners.",
+    "His friends tried to keep Regulus in the city.",
+    "Regulus, however, kept his word and returned to Carthage."
+  ],
+  "annotations": [
+    {
+      "line": 1,
+      "start": 10,
+      "end": 10,
+      "surface": "Poenīs",
+      "gloss": "Carthaginians"
+    },
+    {
+      "line": 2,
+      "start": 2,
+      "end": 2,
+      "surface": "aliquot",
+      "gloss": "several"
+    },
+    {
+      "line": 2,
+      "start": 6,
+      "end": 6,
+      "surface": "Rōmam",
+      "gloss": "to Rome"
+    },
+    {
+      "line": 3,
+      "start": 1,
+      "end": 2,
+      "surface": "Ante discessum",
+      "gloss": "before leaving"
+    },
+    {
+      "line": 3,
+      "start": 4,
+      "end": 4,
+      "surface": "iūrāvit",
+      "gloss": "swore"
+    },
+    {
+      "line": 3,
+      "start": 5,
+      "end": 10,
+      "surface": "Sī Rōmānī captīvōs vestrōs nōn reddent",
+      "gloss": "if the Romans do not give back your prisoners"
+    },
+    {
+      "line": 3,
+      "start": 11,
+      "end": 12,
+      "surface": "Carthāginem redībō",
+      "gloss": "I shall return to Carthage"
+    },
+    {
+      "line": 4,
+      "start": 1,
+      "end": 1,
+      "surface": "Rōmae",
+      "gloss": "at Rome"
+    },
+    {
+      "line": 4,
+      "start": 7,
+      "end": 7,
+      "surface": "rettulit",
+      "gloss": "reported"
+    },
+    {
+      "line": 5,
+      "start": 2,
+      "end": 2,
+      "surface": "sententiam",
+      "gloss": "opinion"
+    },
+    {
+      "line": 6,
+      "start": 2,
+      "end": 2,
+      "surface": "inquit",
+      "gloss": "he said"
+    },
+    {
+      "line": 7,
+      "start": 1,
+      "end": 1,
+      "surface": "Nōlīte",
+      "gloss": "do not, with reddere"
+    },
+    {
+      "line": 7,
+      "start": 4,
+      "end": 6,
+      "surface": "prō ūnō sene",
+      "gloss": "in exchange for one old man"
+    },
+    {
+      "line": 8,
+      "start": 7,
+      "end": 7,
+      "surface": "retinuit",
+      "gloss": "kept"
+    },
+    {
+      "line": 9,
+      "start": 5,
+      "end": 5,
+      "surface": "retinēre",
+      "gloss": "to keep"
+    },
+    {
+      "line": 10,
+      "start": 3,
+      "end": 4,
+      "surface": "fidem servāvit",
+      "gloss": "kept his word"
+    },
+    {
+      "line": 10,
+      "start": 6,
+      "end": 7,
+      "surface": "Carthāginem rediit",
+      "gloss": "returned to Carthage"
+    }
+  ],
+  "questions": [
+    {
+      "candidateId": "rs-regulus:v1:0",
+      "category": "read",
+      "prompt": "Where was Regulus captured? (line 1)",
+      "options": [
+        "In Africa",
+        "In Sicily",
+        "At Rome",
+        "In Spain"
+      ],
+      "correctIndex": 0,
+      "explanation": "In Āfricā identifies the place of capture.",
+      "evidence": [
+        {
+          "line": 1,
+          "latin": "Prīmō bellō Pūnicō M. Atīlius Rēgulus in Āfricā ā Poenīs captus est."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "rs-regulus:v1:1",
+      "category": "read",
+      "prompt": "Who sent Regulus to Rome? (line 2)",
+      "options": [
+        "The prisoners",
+        "The Carthaginians",
+        "His friends",
+        "The Roman senators"
+      ],
+      "correctIndex": 1,
+      "explanation": "Poenī is the subject of mīsērunt.",
+      "evidence": [
+        {
+          "line": 2,
+          "latin": "Post aliquot annōs Poenī eum Rōmam mīsērunt."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "rs-regulus:v1:2",
+      "category": "read",
+      "prompt": "What would oblige Regulus to return? (line 3)",
+      "options": [
+        "The end of the war",
+        "A request from his friends",
+        "Rome’s refusal to return the prisoners",
+        "A new Roman victory"
+      ],
+      "correctIndex": 2,
+      "explanation": "The condition includes nōn reddent.",
+      "evidence": [
+        {
+          "line": 3,
+          "latin": "Ante discessum Rēgulus iūrāvit: “Sī Rōmānī captīvōs vestrōs nōn reddent, Carthāginem redībō.”"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "rs-regulus:v1:3",
+      "category": "read",
+      "prompt": "To whom did he report the message? (line 4)",
+      "options": [
+        "The consul’s family",
+        "The prisoners",
+        "His army",
+        "The Senate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ad senātum identifies the audience.",
+      "evidence": [
+        {
+          "line": 4,
+          "latin": "Rōmae Rēgulus verba Poenōrum ad senātum rettulit."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "rs-regulus:v1:4",
+      "category": "read",
+      "prompt": "What did the senators ask for? (line 5)",
+      "options": [
+        "His opinion",
+        "His name",
+        "His oath",
+        "His age"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sententiam eius means his opinion.",
+      "evidence": [
+        {
+          "line": 5,
+          "latin": "Senātōrēs sententiam eius rogāvērunt."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "rs-regulus:v1:5",
+      "category": "grammar",
+      "prompt": "What does fortissimī describe? (line 6)",
+      "options": [
+        "The senators",
+        "The commanders",
+        "The old man",
+        "The friends"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fortissimī agrees with ducēs in the superlative.",
+      "evidence": [
+        {
+          "line": 6,
+          "latin": "“Ego,” inquit, “iam senex sum. Captīvī autem vestrī iuvenēs sunt et ducēs fortissimī.”"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "rs-regulus:v1:6",
+      "category": "read",
+      "prompt": "Whom does ūnō sene represent? (line 7)",
+      "options": [
+        "A young commander",
+        "A friend",
+        "Regulus",
+        "A senator"
+      ],
+      "correctIndex": 2,
+      "explanation": "Regulus has just described himself as senex.",
+      "evidence": [
+        {
+          "line": 7,
+          "latin": "“Nōlīte tot ducēs prō ūnō sene reddere!”"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "rs-regulus:v1:7",
+      "category": "read",
+      "prompt": "What did the Senate decide? (line 8)",
+      "options": [
+        "To send the prisoners home",
+        "To recall the army",
+        "To reject the advice",
+        "To keep the prisoners"
+      ],
+      "correctIndex": 3,
+      "explanation": "Retinuit means kept.",
+      "evidence": [
+        {
+          "line": 8,
+          "latin": "Senātus cōnsilium Rēgulī probāvit et captīvōs retinuit."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "rs-regulus:v1:8",
+      "category": "read",
+      "prompt": "Who tried to keep Regulus in Rome? (line 9)",
+      "options": [
+        "His friends",
+        "The prisoners",
+        "The Carthaginians",
+        "The young commanders"
+      ],
+      "correctIndex": 0,
+      "explanation": "Amīcī is the subject of temptāvērunt.",
+      "evidence": [
+        {
+          "line": 9,
+          "latin": "Amīcī Rēgulum in urbe retinēre temptāvērunt."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "rs-regulus:v1:9",
+      "category": "read",
+      "prompt": "What does fidem servāvit mean here? (line 10)",
+      "options": [
+        "He changed his mind.",
+        "He kept his word.",
+        "He guarded the city.",
+        "He saved his friends."
+      ],
+      "correctIndex": 1,
+      "explanation": "By returning, he fulfilled the oath in line 3.",
+      "evidence": [
+        {
+          "line": 10,
+          "latin": "Rēgulus autem fidem servāvit et Carthāginem rediit."
+        }
+      ],
+      "status": "draft"
+    }
+  ]
+}

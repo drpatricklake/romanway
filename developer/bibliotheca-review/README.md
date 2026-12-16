@@ -1,6 +1,8 @@
-# Bibliothēca B1–B2: 54-reading editorial staging
+# Bibliothēca B1–B2: 55-reading editorial staging
 
 **Not release-ready.** This branch contains editorial data and a structural validator, not an activated application change. Follow [Issue #22](../../issues/22). It is based on `fix/restore-forum-assets`. The canonical build remains unchanged; do not merge or deploy this work to production.
+
+The [current 55-reading order](phase-h-chronology.md) adds [Regulus](phase-h-regulus.json) to the earlier 54-reading snapshot. Use `node phase-h-preflight.mjs` here for the combined draft. Earlier phase counts describe their original evidence.
 
 ## Source and approved decisions
 

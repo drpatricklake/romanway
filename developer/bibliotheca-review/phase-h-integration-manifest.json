@@ -2,15 +2,16 @@
   "status": "Staged integration manifest only; not approved for runtime or migration",
   "sourcePins": {
     "phase-e-effective-corpus.json": "d598bcf4987867a25f3cb39000432f7837b234d3",
-    "phase-f-consolidated-validation.json": "ab3380b4a6eb3330b5133395fc267d2e6620a0b4",
-    "introduction-register.json": "33551f0248cf3b616d924dc5e868c5c7f90a72df",
+    "phase-f-consolidated-validation.json": "1556f25b807f920ea1b2500ed48228653682ca9c",
+    "introduction-register.json": "2f167cfd6dbbeb4df07c60ee135e5dd5d80f1c82",
     "phase-g-assessment-inventory.json": "31562e1602b3f9ce479010eeeaf35124404d093e",
     "phase-g-reviewed-draft-sets.json": "c1b02ec4781859f4521d8f4f9dbb385b9211a955",
     "phase-g-reviewed-gate-sets.json": "d7d7b9cb775fbf019515ccf0ee881e3887ba80bd",
     "phase-g-reviewed-scrolls-a.json": "181e84b68f576c2a98bf7651d8982710fcc01bac",
     "phase-g-reviewed-scrolls-b.json": "9221d5ba62e49c67e69c373d621a20a2f5c04bf2",
     "phase-g-reviewed-scrolls-c.json": "11ff50e38f586db371144af1fe6e18c8f1950eff",
-    "phase-h-preflight-report.json": "74a631c9f5d1b8ae4e18e9407e3f96980afbbb94"
+    "phase-h-preflight-report.json": "cd217b02f83f306ce23d89900a8b2bf7c76d3e1c",
+    "phase-h-regulus.json": "72244f22df10e70eb3fa578ad4344797371f88e1"
   },
   "annotationPins": [
     {
@@ -390,6 +391,23 @@
       "sourceType": "canonical pre-NLE data",
       "gate": false,
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+    },
+    {
+      "id": "rs-regulus",
+      "title": "Regulus and His Oath",
+      "L": 32,
+      "sourceLabel": "Cicero, De officiis 3.99–115. Compare Horace, Odes 3.5 and Polybius 1.34–35.",
+      "lines": 10,
+      "introStatus": "draft awaiting author revision",
+      "annotations": "phase-h-regulus.json",
+      "assessment": "phase-h-regulus.json",
+      "corpus": "phase-h-regulus.json",
+      "questionCount": 10,
+      "legacyQuestionCount": 0,
+      "baselineLesson": null,
+      "sourceType": "New adaptation",
+      "gate": false,
+      "migrationPolicy": "New ID. Preserve rs32 independently."
     },
     {
       "id": "rs32",
