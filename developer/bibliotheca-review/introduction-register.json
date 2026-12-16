@@ -102,23 +102,23 @@
       ]
     },
     {
-      "id": "rs17",
-      "ordinal": 10,
-      "title": "The Sibyl’s Books",
-      "status": "author-approved assembled",
-      "source": "Aulus Gellius, Noctes Atticae 1.19",
-      "paragraphs": [
-        "In Roman religion, the interpretation of the will of the gods was entrusted to various colleges of priests, each of which possessed its own particular responsibilities. One such college, known in the later Republic as the *quindecimviri sacris faciundis*, was charged with the preservation and consultation of a collection of prophetic utterances written in Greek hexameter verses known as the Sibylline Books. Unlike an ordinary collection of books, these were not available to the Roman public, nor were their custodians at liberty to consult them whenever they pleased. The Senate alone could authorize their consultation, principally in times of extraordinary public distress or following alarming prodigies. According to an anecdote preserved by the second-century Roman author Aulus Gellius, the Romans came into possession of these books during the reign of their last king, Tarquinius Superbus. The circumstances of their acquisition suggest that the Romans, for all their celebrated acumen in matters of business, did not always recognize a bargain when they encountered one."
-      ]
-    },
-    {
       "id": "gt17",
-      "ordinal": 11,
+      "ordinal": 10,
       "title": "Gate: Alba Longa and the Horatii",
       "status": "author-approved assembled",
       "source": "Livy 1.24–26",
       "paragraphs": [
         "The Romans traced their ancestry to the inhabitants of Alba Longa, a city said to have been founded by Aeneas’s son Ascanius. It may not be unexpected, given the circumstances of Rome’s own foundation, that the relationship between the two cities should eventually resemble a quarrel between brothers. As you have already read in the story of the Oath of the Horatii, according to Livy, the Romans and Albans agreed to settle their differences through a contest between two sets of triplets, the Roman Horatii and the Alban Curiatii. The story has traditionally been regarded as an illustration of Roman patriotism, though the consequences of that patriotism were rather more complicated for the family of the victorious Roman than they were for Rome itself. In the account that follows, you will encounter the story from the perspective of the father of the Horatii. His understanding of victory may be somewhat different from that of his fellow citizens."
+      ]
+    },
+    {
+      "id": "rs17",
+      "ordinal": 11,
+      "title": "The Sibyl’s Books",
+      "status": "author-approved assembled",
+      "source": "Aulus Gellius, Noctes Atticae 1.19",
+      "paragraphs": [
+        "In Roman religion, the interpretation of the will of the gods was entrusted to various colleges of priests, each of which possessed its own particular responsibilities. One such college, known in the later Republic as the *quindecimviri sacris faciundis*, was charged with the preservation and consultation of a collection of prophetic utterances written in Greek hexameter verses known as the Sibylline Books. Unlike an ordinary collection of books, these were not available to the Roman public, nor were their custodians at liberty to consult them whenever they pleased. The Senate alone could authorize their consultation, principally in times of extraordinary public distress or following alarming prodigies. According to an anecdote preserved by the second-century Roman author Aulus Gellius, the Romans came into possession of these books during the reign of their last king, Tarquinius Superbus. The circumstances of their acquisition suggest that the Romans, for all their celebrated acumen in matters of business, did not always recognize a bargain when they encountered one."
       ]
     },
     {
@@ -203,15 +203,15 @@
       ]
     },
     {
-      "id": "rs30",
+      "id": "gt30",
       "ordinal": 20,
-      "title": "A Pyrrhic Victory",
+      "title": "Gate: Pyrrhus and the Elephants",
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
-      "id": "gt30",
+      "id": "rs30",
       "ordinal": 21,
-      "title": "Gate: Pyrrhus and the Elephants",
+      "title": "A Pyrrhic Victory",
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
@@ -263,27 +263,27 @@
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
-      "id": "rs38",
-      "ordinal": 30,
-      "title": "Verres and the Goddess of Segesta",
-      "status": "not author-edited; draft required or recover existing draft"
-    },
-    {
       "id": "rs39",
-      "ordinal": 31,
+      "ordinal": 30,
       "title": "Tiberius Gracchus and the Wild Beasts",
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
       "id": "rs40",
-      "ordinal": 32,
+      "ordinal": 31,
       "title": "Jugurtha Leaves Rome",
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
       "id": "rs41",
-      "ordinal": 33,
+      "ordinal": 32,
       "title": "Spartacus and the Kitchen Knives",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs38",
+      "ordinal": 33,
+      "title": "Verres and the Goddess of Segesta",
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
@@ -359,39 +359,39 @@
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
-      "id": "rs51",
-      "ordinal": 46,
-      "title": "Silius Italicus and the Tomb of Vergil",
-      "status": "not author-edited; draft required or recover existing draft"
-    },
-    {
       "id": "rs52",
-      "ordinal": 47,
+      "ordinal": 46,
       "title": "Mushrooms and Gods",
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
       "id": "gt52",
-      "ordinal": 48,
+      "ordinal": 47,
       "title": "Gate: The Great Fire, as a Vigil Tells It",
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
-      "id": "rs53",
-      "ordinal": 49,
-      "title": "A Letter to Calpurnia",
-      "status": "not author-edited; draft required or recover existing draft"
-    },
-    {
       "id": "ld54",
-      "ordinal": 50,
+      "ordinal": 48,
       "title": "Masada",
       "status": "not author-edited; draft required or recover existing draft"
     },
     {
       "id": "ld55",
-      "ordinal": 51,
+      "ordinal": 49,
       "title": "The Young Reader at Misenum",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs51",
+      "ordinal": 50,
+      "title": "Silius Italicus and the Tomb of Vergil",
+      "status": "not author-edited; draft required or recover existing draft"
+    },
+    {
+      "id": "rs53",
+      "ordinal": 51,
+      "title": "A Letter to Calpurnia",
       "status": "not author-edited; draft required or recover existing draft"
     },
     {

@@ -2,7 +2,9 @@
 ## Proposed English introductions: Steps 16–54
 Author revision copy · 13 December 2026
 
-**Editorial note (not for publication):** These 39 introductions are newly prepared working drafts for your revision, in the exact order of the 54-reading ladder. Each heading preserves the stable reading ID and lesson number so that your revised prose can be imported without disturbing progression. Sources are supplied beneath the headings for editorial reference, not as part of the proposed student-facing introduction. The first fifteen steps are deliberately excluded: eight exact approved introductions are preserved in the GitHub introduction register; the exact earlier prose for steps 1–5, 12 and 15 remains to be recovered and must not be overwritten. The proposals reflect approved Batch VI–IX decisions and the pending Batch X recommendations; the final linguistic/source audit may require narrowly targeted corrections. You may revise the prose directly beneath each heading; retaining the heading is sufficient for handoff.
+**Editorial note (not for publication)**
+
+Use the stable reading ID in each heading when submitting revisions. The order and lesson numbers follow the [integration manifest](phase-h-integration-manifest.json). Source references are for editorial use only. The [introduction register](introduction-register.json) preserves the fifteen approved introductions and supersedes the original drafts below for steps 16–19.
 
 ---
 
@@ -26,15 +28,15 @@ In the Roman Forum there was a place known as the *Lacus Curtius*, the origin of
 
 The cognomen *Torquātus* derives from the *torquis*, the metal neck ornament that a young Roman named Titus Manlius acquired from a Gallic opponent. In Livy's account, the acquisition of this name depends as much upon the young man's obedience to military authority as it does upon his prowess. Years later, when Manlius himself exercised military authority, a member of his own family found that the relationship between obedience and courage was rather less straightforward. Livy's juxtaposition of these two episodes permits his readers to consider both the virtues and the costs of Roman military discipline. The name Torquatus, which became an honor for the family, thus acquired associations with a particularly severe conception of the obligations of a Roman commander.
 
-### 20 · A Pyrrhic Victory (rs30 · XXX)
-*Source: Plutarch, Pyrrhus 20–21.*
-
-Among the many ancient expressions that have survived in our own language is the phrase “Pyrrhic victory,” a victory whose cost is so considerable that the victor can scarcely afford another. Pyrrhus, king of Epirus, came to Italy in the early third century B.C. to assist the Greek city of Tarentum in its conflict with Rome. He brought with him the military resources of the Hellenistic world, which included a kind of cavalry with which the Romans were as yet little acquainted: war elephants. Plutarch's biography of Pyrrhus is interested not simply in the succession of the king's victories and defeats, but in the apparent inability of a remarkably capable man to make his successes serve a lasting purpose. The anecdote that follows invites us to distinguish the winning of a battle from the accomplishment of the undertaking for which it is fought.
-
-### 21 · Gate: Pyrrhus and the Elephants (gt30 · XXX)
+### 20 · Gate: Pyrrhus and the Elephants (gt30 · XXX)
 *Source: Plutarch, Pyrrhus 16–21; fictional Roman cavalryman.*
 
 The elephant was one of the more conspicuous legacies of the conquests of Alexander the Great to the armies of his Hellenistic successors. An animal of such size, unfamiliar to many of the men and horses against whom it was employed, was capable of producing an effect considerably greater than that of its weapons alone. In Italy, Pyrrhus confronted the Romans with this unfamiliar instrument of warfare. It is easy, when reading a historian's account of a battle, to understand the significance of an event in a manner that would have been quite impossible for the men experiencing it. In the fictional account that follows, you will encounter the war with Pyrrhus from the perspective of a Roman cavalryman who must make sense of something he has never seen before. Your journey through the early Republic has brought you to an obstacle that requires you to draw upon all the Latin you have acquired thus far.
+
+### 21 · A Pyrrhic Victory (rs30 · XXX)
+*Source: Plutarch, Pyrrhus 20–21.*
+
+Among the many ancient expressions that have survived in our own language is the phrase “Pyrrhic victory,” a victory whose cost is so considerable that the victor can scarcely afford another. Pyrrhus, king of Epirus, came to Italy in the early third century B.C. to assist the Greek city of Tarentum in its conflict with Rome. He brought with him the military resources of the Hellenistic world, which included a kind of cavalry with which the Romans were as yet little acquainted: war elephants. Plutarch's biography of Pyrrhus is interested not simply in the succession of the king's victories and defeats, but in the apparent inability of a remarkably capable man to make his successes serve a lasting purpose. The anecdote that follows invites us to distinguish the winning of a battle from the accomplishment of the undertaking for which it is fought.
 
 ### 22 · The Death of Darius (rs31 · XXXI)
 *Source: Curtius Rufus, Historiae 5.12–13; Plutarch, Alexander 43.*
@@ -76,25 +78,25 @@ The Roman statesman Marcus Porcius Cato, known to us as Cato the Elder or Cato t
 
 One of the most affecting episodes associated with the destruction of Carthage in 146 B.C. concerns the conduct of the victorious Roman commander, Scipio Aemilianus. According to a tradition preserved by the ancient historians, the sight of the ruined city caused him to reflect upon the fate that might one day await his own. In the Homeric verses that he was said to have recalled, a Trojan addresses the possibility of the destruction of Troy. For the Carthaginians who experienced the destruction of their city, however, the catastrophe was not primarily an occasion for philosophical reflection upon the mutability of human affairs. In the fictional narrative that follows, you will experience the closing of the Third Punic War from the perspective of a Carthaginian mother. Her understanding of what the Romans have accomplished may differ considerably from that of the men who celebrate a Roman victory.
 
-### 30 · Verres and the Goddess of Segesta (rs38 · XXXVIII)
-*Source: Cicero, In Verrem 2.4.72–83.*
-
-The extension of Roman power throughout the Mediterranean presented the Romans with opportunities for the acquisition of works of art that might otherwise never have come into their possession. A Roman governor's opportunities in this regard were particularly considerable, though the inhabitants of his province might possess rather different opinions concerning what constituted a legitimate acquisition. In his prosecution of Gaius Verres, who had governed Sicily, Cicero devoted an entire speech to the defendant's acquisition of works of art. Among the objects whose removal he describes was an image of Diana at Segesta that possessed both a religious significance and a history closely associated with Rome's own relations with Carthage. Cicero's account invites us to consider the difference between the monetary or aesthetic value of an object and the value it possesses for the community to which it belongs.
-
-### 31 · Tiberius Gracchus and the Wild Beasts (rs39 · XXXIX)
+### 30 · Tiberius Gracchus and the Wild Beasts (rs39 · XXXIX)
 *Source: Plutarch, Tiberius Gracchus 9.*
 
 The conquests of the Roman Republic had brought considerable wealth into Italy, though the benefits of those conquests had not been distributed equally among the Romans responsible for them. Tiberius Sempronius Gracchus, a tribune of the plebs in 133 B.C., attempted to address the circumstances of citizens whose access to land had become increasingly precarious. Plutarch preserves an account of a speech in which Tiberius contrasted the condition of the men who fought Rome's wars with that of certain inhabitants of the Italian countryside who had no obligation to fight for Rome at all. The effectiveness of the comparison depends upon the apparent absurdity of the distinction between the two. It is one of the more memorable ancient illustrations of the difficulty of reconciling the interests of an expanding state with those of its individual citizens.
 
-### 32 · Jugurtha Leaves Rome (rs40 · XL)
+### 31 · Jugurtha Leaves Rome (rs40 · XL)
 *Source: Sallust, Bellum Iugurthinum 35.*
 
 The Numidian king Jugurtha possessed, according to the Roman historian Sallust, an unusually perceptive understanding of one of the less admirable characteristics of the Roman governing class. His experiences of Roman politics convinced him that the wealth he had at his disposal might prove of more assistance to him than the armies under his command. After the murder of Massiva, another claimant to the Numidian throne, Jugurtha was compelled to leave Italy. Sallust attributes to him, as he departed, a particularly concise judgment upon the city in which he had conducted so much of his business. Although the judgment belongs to a foreign king, it expresses rather well the concerns of the Roman historian himself. Sallust's account of the Jugurthine War is in many respects as much a study of the condition of the Roman Republic as it is a history of Roman military operations in Africa.
 
-### 33 · Spartacus and the Kitchen Knives (rs41 · XLI)
+### 32 · Spartacus and the Kitchen Knives (rs41 · XLI)
 *Source: Plutarch, Crassus 8.*
 
 The existence of a considerable enslaved population in Italy was one of the consequences of the expansion of Roman power. Among the people held in slavery were the gladiators whose performances provided the Romans with one of their most distinctive forms of public entertainment. A gladiatorial school was an institution in which men trained in the use of arms were deprived of the liberty to determine the purposes for which those arms were to be used. In 73 B.C., a group of gladiators at Capua escaped under the leadership of several men, the most celebrated of whom was Spartacus. The account that follows, adapted from Plutarch's biography of Crassus, concerns the rather modest beginnings of a rebellion that would prove exceptionally difficult for the Roman Republic to suppress. Its significance is not exhausted by the military reputations of the Romans who eventually confronted it.
+
+### 33 · Verres and the Goddess of Segesta (rs38 · XLI)
+*Source: Cicero, In Verrem 2.4.72–83.*
+
+The extension of Roman power throughout the Mediterranean presented the Romans with opportunities for the acquisition of works of art that might otherwise never have come into their possession. A Roman governor's opportunities in this regard were particularly considerable, though the inhabitants of his province might possess rather different opinions concerning what constituted a legitimate acquisition. In his prosecution of Gaius Verres, who had governed Sicily, Cicero devoted an entire speech to the defendant's acquisition of works of art. Among the objects whose removal he describes was an image of Diana at Segesta that possessed both a religious significance and a history closely associated with Rome's own relations with Carthage. Cicero's account invites us to consider the difference between the monetary or aesthetic value of an object and the value it possesses for the community to which it belongs.
 
 ### 34 · Caesar and the Statue of Alexander (rs42 · XLII)
 *Source: Suetonius, Divus Iulius 7.*
@@ -156,35 +158,35 @@ The victory of Octavian at Actium and the subsequent conquest of Egypt brought t
 
 The Latin word *sermō*, from which we derive our word “sermon,” may designate a conversation rather less solemn than the English word generally suggests. Horace employed the plural *Sermōnēs* for poems that are commonly known to us as his Satires. In the eighth poem of the second book, the poet's interlocutor Fundanius recounts a dinner to which the wealthy Nasidienus had invited Maecenas and other guests. The host's desire to impress his company is the principal source of the comedy. So considerable is his interest in explaining the refinements of his dinner that it is open to question whether the refinements themselves furnish his guests with much pleasure. The episode offers a particularly entertaining glimpse of the relationship between wealth, taste, and social ambition in the Rome of Augustus, as well as an example of the capacity of Roman literature to make a rather ordinary human failing memorable.
 
-### 46 · Silius Italicus and the Tomb of Vergil (rs51 · LI)
-*Source: Pliny, Epistulae 3.7; compare Martial, Epigrammata 11.48, 11.50.*
-
-The Roman poet Silius Italicus composed an epic poem upon the Second Punic War, a subject with which you have already become familiar on your road. His literary ambitions were closely associated with his admiration for Vergil, whose poetry had exercised a profound influence upon subsequent generations of Roman poets. Pliny the Younger, writing upon the death of Silius, describes a man who took considerable pleasure in books, works of art, and the commemoration of those whose talents he admired. His observance of Vergil's birthday and his reverence for Vergil's tomb give a particularly personal character to that account. Pliny concludes his letter with a reflection upon the limited time allotted to us and the possibility of extending the memory of our lives through our accomplishments. The poet whose tomb Silius visited had himself furnished the Romans with some of their most enduring expressions of this hope.
-
-### 47 · Mushrooms and Gods (rs52 · LII)
+### 46 · Mushrooms and Gods (rs52 · LII)
 *Source: Suetonius, Nero 33; Cassius Dio 60.35; Seneca, Apocolocyntosis.*
 
 The Roman practice of conferring divine honors upon deceased emperors presented a number of interesting possibilities to men whose estimation of an emperor during his lifetime had not been altogether favorable. The death of Claudius in A.D. 54 furnished both his successor and the philosopher Seneca with an opportunity for humor at the expense of a newly deified man. The ancient historians associate Claudius's death with a dish of mushrooms, though their accounts differ concerning the circumstances of his alleged poisoning. The satirical work generally attributed to Seneca, known by the curious Greek title *Apocolocyntosis*, imagines a rather less favorable reception for the deceased emperor among the gods than that which might have been expected from the official decision of the Roman Senate. The distinction between the two kinds of source is important: a report of an emperor's death is not the same sort of literary undertaking as a satire about his arrival in heaven.
 
-### 48 · Gate: The Great Fire, as a Vigil Tells It (gt52 · LII)
+### 47 · Gate: The Great Fire, as a Vigil Tells It (gt52 · LII)
 *Source: Tacitus, Annales 15.38–44; compare Suetonius, Nero 38 and Dio 62.16–18; fictional narrator.*
 
 Augustus had established a body of men known as the *vigilēs*, among whose principal responsibilities was the protection of the Roman population from fire. The dangers against which they were obliged to guard were considerable in a city in which so many people lived in close proximity to one another. In July of A.D. 64, during the reign of Nero, a fire of extraordinary magnitude devastated Rome. The subsequent accounts of the emperor's conduct have been responsible for one of the most persistent images of imperial Rome, though the evidence for the various allegations made against him is considerably less straightforward than the familiarity of that image might suggest. Tacitus records both the measures taken to relieve the suffering of the inhabitants and the suspicions that continued to circulate. In the fictional account that follows, you will experience the fire through the eyes of a member of the *vigilēs*, whose responsibilities did not permit him the leisure to contemplate the disaster as a spectacle.
 
-### 49 · A Letter to Calpurnia (rs53 · LIII)
-*Source: Pliny, Epistulae 6.4; compare 4.19 and 7.5.*
-
-Among the many privileges that we enjoy as readers of the letters of Pliny the Younger is access to a side of Roman life that is rather less accessible to us in the public monuments and histories of the Empire. His correspondence with his wife Calpurnia — not, of course, the Calpurnia who had been the wife of Julius Caesar — provides us with some particularly engaging examples. While Calpurnia was away from Rome on account of her health, Pliny found that the obligations which prevented him from accompanying her weighed considerably upon his mind. The desire for news of an absent loved one is a circumstance with which a modern reader can readily sympathize, though the means of obtaining that news were rather less immediate in the Roman world. The passage that follows is an adaptation of his correspondence, particularly of letter 6.4, whose closing expression of anxiety is of considerable literary as well as personal interest.
-
-### 50 · Masada (ld54 · LIV)
+### 48 · Masada (ld54 · LIV)
 *Source: Josephus, Bellum Iudaicum 7.8–9; compare archaeological evidence.*
 
 The Flavian emperors commemorated the Roman victory in Judaea in some of the most conspicuous monuments of imperial Rome. Yet the capture of Jerusalem in A.D. 70 did not bring an immediate end to the resistance of the Jews who continued to occupy the fortress of Masada, high above the western shore of the Dead Sea. Our principal literary account of the final siege is the work of Flavius Josephus, a Jewish historian whose own experiences of the war and subsequent relationship with the Flavian house make his position as a narrator especially interesting. The remains of the Roman siege works provide an opportunity to compare the evidence of the landscape with the evidence of the historian, though they cannot by themselves establish the accuracy of every detail of his account of the deaths within the fortress. The passage that follows adapts Josephus' testimony, including the report of those who survived. In considering it, distinguish the tragedy of the people involved from the purposes for which their story has subsequently been told.
 
-### 51 · The Young Reader at Misenum (ld55 · LV)
+### 49 · The Young Reader at Misenum (ld55 · LV)
 *Source: Pliny, Epistulae 6.20.*
 
 You have already encountered Pliny the Younger's account of the eruption of Vesuvius in the letter in which he describes the last undertaking of his uncle, Pliny the Elder. The historian Tacitus, to whom that letter was addressed, appears to have been sufficiently interested in its contents to request an account of what happened to its author, who had remained behind with his mother at Misenum. In the second letter, Pliny remembers himself at the age of seventeen, reading Livy and taking notes at a time when other people were beginning to regard the situation as considerably more serious than he did. The older Pliny, looking back upon his conduct, is not entirely certain whether to characterize it as constancy or imprudence. That uncertainty gives a rather more attractive quality to the portrait of the young reader than an unqualified account of his courage would have done. The account that follows also concerns a relationship to which his reading ultimately had to yield precedence.
+
+### 50 · Silius Italicus and the Tomb of Vergil (rs51 · LV)
+*Source: Pliny, Epistulae 3.7; compare Martial, Epigrammata 11.48, 11.50.*
+
+The Roman poet Silius Italicus composed an epic poem upon the Second Punic War, a subject with which you have already become familiar on your road. His literary ambitions were closely associated with his admiration for Vergil, whose poetry had exercised a profound influence upon subsequent generations of Roman poets. Pliny the Younger, writing upon the death of Silius, describes a man who took considerable pleasure in books, works of art, and the commemoration of those whose talents he admired. His observance of Vergil's birthday and his reverence for Vergil's tomb give a particularly personal character to that account. Pliny concludes his letter with a reflection upon the limited time allotted to us and the possibility of extending the memory of our lives through our accomplishments. The poet whose tomb Silius visited had himself furnished the Romans with some of their most enduring expressions of this hope.
+
+### 51 · A Letter to Calpurnia (rs53 · LV)
+*Source: Pliny, Epistulae 6.4; compare 4.19 and 7.5.*
+
+Among the many privileges that we enjoy as readers of the letters of Pliny the Younger is access to a side of Roman life that is rather less accessible to us in the public monuments and histories of the Empire. His correspondence with his wife Calpurnia — not, of course, the Calpurnia who had been the wife of Julius Caesar — provides us with some particularly engaging examples. While Calpurnia was away from Rome on account of her health, Pliny found that the obligations which prevented him from accompanying her weighed considerably upon his mind. The desire for news of an absent loved one is a circumstance with which a modern reader can readily sympathize, though the means of obtaining that news were rather less immediate in the Roman world. The passage that follows is an adaptation of his correspondence, particularly of letter 6.4, whose closing expression of anxiety is of considerable literary as well as personal interest.
 
 ### 52 · The Rain Among the Quadi (ld56 · LVI)
 *Source: Cassius Dio 72(71).8–10; Historia Augusta, Marcus 24.4; compare Eusebius, Historia ecclesiastica 5.5.*

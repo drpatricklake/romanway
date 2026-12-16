@@ -13,10 +13,31 @@ const corpus=data["phase-e-effective-corpus.json"],summary=data["phase-f-consoli
 const cr=corpus.readings,byId=new Map(cr.map(x=>[x.id,x])),f=summary.sources.flatMap(s=>{check(hashes[s.file]===s.blob,"annotation pin "+s.file);return data[s.file].readings}),g=Object.keys(data).filter(x=>x.startsWith("phase-g-reviewed-")).flatMap(x=>data[x].reviewed),tokenize=s=>s.normalize("NFC").match(/[\p{L}\p{M}]+/gu)||[];
 check(cr.length===54&&byId.size===54,"corpus IDs");check(cr.reduce((n,r)=>n+r.lines.length,0)===520,"line total");check(summary.corpusBlob===hashes["phase-e-effective-corpus.json"],"corpus pin");check(summary.reconciliationBlob===hashes["phase-f-contextual-reconciliation.json"],"reconciliation pin");check(summary.introductionBlob===hashes["introduction-register.json"],"intro pin");
 check(JSON.stringify(f.map(x=>x.id))===JSON.stringify(cr.map(x=>x.id)),"annotation order");check(new Set(g.map(x=>x.id)).size===54&&g.length===54&&g.every(x=>byId.has(x.id)),"assessment coverage");
-const ladder=JSON.parse(readFileSync(join(root,"phase-h-integration-manifest.json"),"utf8")).readings;
-const unlocks=new Map([["rs37",35],["rs35",36]]);
+const integration=JSON.parse(readFileSync(join(root,"phase-h-integration-manifest.json"),"utf8"));
+const ladder=integration.readings;
+for(const [file,pin] of Object.entries(integration.sourcePins)){
+  const bytes=readFileSync(join(root,file));
+  check(createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex")===pin,"integration source "+file);
+}
+const unlocks=new Map([["rs37",35],["rs35",36],["rs38",41],["rs51",55],["rs53",55]]);
 check(ladder.length===54&&ladder.every((r,n)=>r.id===intro.records[n]?.id&&intro.records[n].ordinal===n+1&&r.L===(unlocks.get(r.id)??byId.get(r.id)?.L)&&(!n||r.L>=ladder[n-1].L)),"reading order, ordinal or unlock mismatch");
-check(ladder.slice(24,29).map(r=>r.id).join(",")==="rs34,rs37,rs36,rs35,gt36","Cannae to Carthage chronology");
+for(const [step,ids] of [
+  [10,["gt17","rs17"]],
+  [20,["gt30","rs30","rs31"]],
+  [25,["rs34","rs37","rs36","rs35","gt36"]],
+  [30,["rs39","rs40","rs41","rs38","rs42","gt42"]],
+  [46,["rs52","gt52","ld54","ld55","rs51","rs53"]]
+]){
+  check(ids.every((id,i)=>ladder[step-1+i]?.id===id),"chronology at step "+step);
+}
+check(ladder[21]?.L===31,"Darius accompanies Alexander in XXXI");
+const headings=readFileSync(join(root,"proposed-introductions-16-54.md"),"utf8").match(/^### .*$/gm)||[];
+function lessonLabel(n){
+  return ["","X","XX","XXX","XL","L"][Math.floor(n/10)]+["","I","II","III","IV","V","VI","VII","VIII","IX"][n%10];
+}
+check(headings.length===39&&ladder.slice(15).every((r,n)=>
+  headings[n]===`### ${n+16} · ${r.title} (${r.id} · ${lessonLabel(r.L)})`
+),"author revision headings");
 const chronology=readFileSync(join(root,"phase-h-chronology.md"),"utf8").split("\n").filter(x=>/^\| \d+ \|/.test(x));
 check(chronology.length===54&&ladder.every((r,n)=>chronology[n]?.startsWith("| "+(n+1)+" | "+r.title+" (`"+r.id+"`) |")),"chronology coverage");
 const oppian=ladder.find(r=>r.id==="rs37");

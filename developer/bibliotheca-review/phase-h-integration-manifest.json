@@ -2,15 +2,15 @@
   "status": "Staged integration manifest only; not approved for runtime or migration",
   "sourcePins": {
     "phase-e-effective-corpus.json": "d598bcf4987867a25f3cb39000432f7837b234d3",
-    "phase-f-consolidated-validation.json": "ad7fba75d0cc6e0d8767a478d2e5a79efdcd4621",
-    "introduction-register.json": "173d139de3766632fe5d5885776a1a9be2eb2279",
+    "phase-f-consolidated-validation.json": "ab3380b4a6eb3330b5133395fc267d2e6620a0b4",
+    "introduction-register.json": "33551f0248cf3b616d924dc5e868c5c7f90a72df",
     "phase-g-assessment-inventory.json": "31562e1602b3f9ce479010eeeaf35124404d093e",
     "phase-g-reviewed-draft-sets.json": "c1b02ec4781859f4521d8f4f9dbb385b9211a955",
     "phase-g-reviewed-gate-sets.json": "d7d7b9cb775fbf019515ccf0ee881e3887ba80bd",
     "phase-g-reviewed-scrolls-a.json": "181e84b68f576c2a98bf7651d8982710fcc01bac",
     "phase-g-reviewed-scrolls-b.json": "9221d5ba62e49c67e69c373d621a20a2f5c04bf2",
     "phase-g-reviewed-scrolls-c.json": "11ff50e38f586db371144af1fe6e18c8f1950eff",
-    "phase-h-preflight-report.json": "79f906a28cf06eb911acb5810af126e52f2c7921"
+    "phase-h-preflight-report.json": "74a631c9f5d1b8ae4e18e9407e3f96980afbbb94"
   },
   "annotationPins": [
     {
@@ -184,22 +184,6 @@
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
-      "id": "rs17",
-      "title": "The Sibyl’s Books",
-      "L": 17,
-      "sourceLabel": "Adapted from Aulus Gellius, Noctēs Atticae 1.19",
-      "lines": 9,
-      "introStatus": "author-approved assembled",
-      "annotations": "phase-f-annotation-batch-02.json",
-      "assessment": "phase-g-reviewed-scrolls-a.json",
-      "questionCount": 12,
-      "legacyQuestionCount": 12,
-      "baselineLesson": 17,
-      "sourceType": "canonical pre-NLE data",
-      "gate": false,
-      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
-    },
-    {
       "id": "gt17",
       "title": "Gate: Alba Longa and the Horatii",
       "L": 17,
@@ -213,6 +197,22 @@
       "baselineLesson": 17,
       "sourceType": "canonical pre-NLE data",
       "gate": true,
+      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+    },
+    {
+      "id": "rs17",
+      "title": "The Sibyl’s Books",
+      "L": 17,
+      "sourceLabel": "Adapted from Aulus Gellius, Noctēs Atticae 1.19",
+      "lines": 9,
+      "introStatus": "author-approved assembled",
+      "annotations": "phase-f-annotation-batch-02.json",
+      "assessment": "phase-g-reviewed-scrolls-a.json",
+      "questionCount": 12,
+      "legacyQuestionCount": 12,
+      "baselineLesson": 17,
+      "sourceType": "canonical pre-NLE data",
+      "gate": false,
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
@@ -344,22 +344,6 @@
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
-      "id": "rs30",
-      "title": "A Pyrrhic Victory",
-      "L": 30,
-      "sourceLabel": "Adapted from Plutarch, Pyrrhus 20–21",
-      "lines": 9,
-      "introStatus": "not author-edited; draft required or recover existing draft",
-      "annotations": "phase-f-annotation-batch-03.json",
-      "assessment": "phase-g-reviewed-scrolls-a.json",
-      "questionCount": 12,
-      "legacyQuestionCount": 12,
-      "baselineLesson": 30,
-      "sourceType": "canonical pre-NLE data",
-      "gate": false,
-      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
-    },
-    {
       "id": "gt30",
       "title": "Gate: Pyrrhus and the Elephants",
       "L": 30,
@@ -373,6 +357,22 @@
       "baselineLesson": 30,
       "sourceType": "canonical pre-NLE data",
       "gate": true,
+      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+    },
+    {
+      "id": "rs30",
+      "title": "A Pyrrhic Victory",
+      "L": 30,
+      "sourceLabel": "Adapted from Plutarch, Pyrrhus 20–21",
+      "lines": 9,
+      "introStatus": "not author-edited; draft required or recover existing draft",
+      "annotations": "phase-f-annotation-batch-03.json",
+      "assessment": "phase-g-reviewed-scrolls-a.json",
+      "questionCount": 12,
+      "legacyQuestionCount": 12,
+      "baselineLesson": 30,
+      "sourceType": "canonical pre-NLE data",
+      "gate": false,
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
@@ -581,22 +581,6 @@
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
-      "id": "rs38",
-      "title": "Verres and the Goddess of Segesta",
-      "L": 38,
-      "sourceLabel": "Cicero, In Verrem 2.4.72–83",
-      "lines": 8,
-      "introStatus": "not author-edited; draft required or recover existing draft",
-      "annotations": "phase-f-annotation-batch-04.json",
-      "assessment": "phase-g-reviewed-scrolls-b.json",
-      "questionCount": 12,
-      "legacyQuestionCount": 12,
-      "baselineLesson": 38,
-      "sourceType": "canonical pre-NLE data",
-      "gate": false,
-      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
-    },
-    {
       "id": "rs39",
       "title": "Tiberius Gracchus and the Wild Beasts",
       "L": 39,
@@ -640,6 +624,22 @@
       "questionCount": 12,
       "legacyQuestionCount": 12,
       "baselineLesson": 41,
+      "sourceType": "canonical pre-NLE data",
+      "gate": false,
+      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+    },
+    {
+      "id": "rs38",
+      "title": "Verres and the Goddess of Segesta",
+      "L": 41,
+      "sourceLabel": "Cicero, In Verrem 2.4.72–83",
+      "lines": 8,
+      "introStatus": "not author-edited; draft required or recover existing draft",
+      "annotations": "phase-f-annotation-batch-04.json",
+      "assessment": "phase-g-reviewed-scrolls-b.json",
+      "questionCount": 12,
+      "legacyQuestionCount": 12,
+      "baselineLesson": 38,
       "sourceType": "canonical pre-NLE data",
       "gate": false,
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
@@ -837,22 +837,6 @@
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
-      "id": "rs51",
-      "title": "Silius Italicus and the Tomb of Vergil",
-      "L": 51,
-      "sourceLabel": "Adapted from Pliny, Epistulae 3.7",
-      "lines": 7,
-      "introStatus": "not author-edited; draft required or recover existing draft",
-      "annotations": "phase-f-annotation-batches-06-07.json",
-      "assessment": "phase-g-reviewed-scrolls-c.json",
-      "questionCount": 12,
-      "legacyQuestionCount": 12,
-      "baselineLesson": 51,
-      "sourceType": "canonical pre-NLE data",
-      "gate": false,
-      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
-    },
-    {
       "id": "rs52",
       "title": "Mushrooms and Gods",
       "L": 52,
@@ -885,22 +869,6 @@
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
-      "id": "rs53",
-      "title": "A Letter to Calpurnia",
-      "L": 53,
-      "sourceLabel": "Adapted from Pliny, Epistula 6.4; reconstructed Latin, not a verbatim letter",
-      "lines": 7,
-      "introStatus": "not author-edited; draft required or recover existing draft",
-      "annotations": "phase-f-annotation-batches-06-07.json",
-      "assessment": "phase-g-reviewed-scrolls-c.json",
-      "questionCount": 12,
-      "legacyQuestionCount": 12,
-      "baselineLesson": 53,
-      "sourceType": "canonical pre-NLE data",
-      "gate": false,
-      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
-    },
-    {
       "id": "ld54",
       "title": "Masada",
       "L": 54,
@@ -928,6 +896,38 @@
       "questionCount": 12,
       "legacyQuestionCount": 12,
       "baselineLesson": 55,
+      "sourceType": "canonical pre-NLE data",
+      "gate": false,
+      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+    },
+    {
+      "id": "rs51",
+      "title": "Silius Italicus and the Tomb of Vergil",
+      "L": 55,
+      "sourceLabel": "Adapted from Pliny, Epistulae 3.7",
+      "lines": 7,
+      "introStatus": "not author-edited; draft required or recover existing draft",
+      "annotations": "phase-f-annotation-batches-06-07.json",
+      "assessment": "phase-g-reviewed-scrolls-c.json",
+      "questionCount": 12,
+      "legacyQuestionCount": 12,
+      "baselineLesson": 51,
+      "sourceType": "canonical pre-NLE data",
+      "gate": false,
+      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+    },
+    {
+      "id": "rs53",
+      "title": "A Letter to Calpurnia",
+      "L": 55,
+      "sourceLabel": "Adapted from Pliny, Epistula 6.4; reconstructed Latin, not a verbatim letter",
+      "lines": 7,
+      "introStatus": "not author-edited; draft required or recover existing draft",
+      "annotations": "phase-f-annotation-batches-06-07.json",
+      "assessment": "phase-g-reviewed-scrolls-c.json",
+      "questionCount": 12,
+      "legacyQuestionCount": 12,
+      "baselineLesson": 53,
       "sourceType": "canonical pre-NLE data",
       "gate": false,
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."

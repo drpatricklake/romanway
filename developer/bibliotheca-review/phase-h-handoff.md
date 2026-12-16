@@ -2,6 +2,26 @@
 
 Status: editorial candidate package staged; structural preflight passed against repository blobs. **Not release-ready.** No application build, activation, migration, browser test, merge, or deployment performed.
 
+## Chronology and lesson prerequisites
+
+Use the [reviewed order](phase-h-chronology.md) and the manifest lesson field for new access. Earlier audit files retain their original order. Join on stable ID. Never derive an unlock from the digits in an ID.
+
+| Steps | Lesson order | Curricular reason |
+|---|---|---|
+| 10–11 | XVII, Horatii Gate then the Sibyl’s Books | Keep the Gate through XVI. The story under Tullus Hostilius precedes the one under Tarquinius Superbus. |
+| 20–22 | XXX, Heraclea Gate then Asculum. XXXI, Darius | Keep the Gate through XXIX. Darius remains with the main Alexander reading by author decision. |
+| 30–31 | XXXIX, Gracchus. XL, Jugurtha | Gracchus tests indirect statement and uses putābat. Jugurtha tests expressions of place and exīre, exiit and rediit. |
+| 32–33 | XLI, Spartacus then Verres | Spartacus tests aliquis, quisque and aliquid in XLI. Verres uses licet and posteā and tests infinitives and impersonal expressions from XXXVIII. |
+| 34–35 | XLII, Caesar at Gades then the pirates Gate | The Gate returns to the kidnapping. Preserve the XLII boundary and existing exclusions. |
+| 46–48 | LII, Claudius then the fire Gate. LIV, Masada | Masada uses crēscēbat and tests a past contrary-to-fact condition in LIV. |
+| 49–51 | LV, Misenum then Silius then Calpurnia | Misenum uses nūbēs and tests fugiendum est with a dative of agent in LV. Silius tests special datives in LI. The letter tests a simple condition in LIII. |
+
+The [vocabulary audit](phase-d-token-vocabulary-audit.csv), [grammar thresholds](phase-d-curricular-evidence.json) and Phase G question sets support retaining the current prerequisite lessons. Only Verres (XXXVIII to XLI), Silius (LI to LV) and Calpurnia (LIII to LV) move to later lessons in this revision. No new reading opens in XXXVIII, LI or LIII. The earlier Oppian change also leaves XXXVII without a new reading. These are changes to optional reading availability only.
+
+The current Bibliothēca unlock check falls back to completion of the reading’s assigned lesson. A learner who finished the old lesson may have neither opened nor completed its reading. Test this case explicitly before moving any unlock later.
+
+During integration, test every reading in a shared lesson in manifest order. Neither the XVII nor the XXX Gate may require its paired optional reading. Test fresh accounts and existing accounts at both old and new unlock boundaries. Preserve prior access, assignments, drafts, submissions and rewards by ID, including previously available but unfinished readings. Respect teacher access restrictions. Check that no title, assignment or saved answer follows a changed ordinal.
+
 ## Reading order at steps 25–29
 
 Use the integration manifest and introduction register for the editorial sequence. Join earlier evidence by stable ID, since the pinned Phase E and F files retain their original order. The lesson numbers below are staged unlocks. See the [54-reading chronology](phase-h-chronology.md).
