@@ -6,7 +6,8 @@
     "Owner states no introductions after scroll 15 edited; do not infer all first 15 present or approved. Seven earlier slots absent from this attachment; recover prior approved text by ID, not ordinal.",
     "13 December 2026: owner explicitly supplied final prose for ordinals 1–5. Only escaped paste artifact after memorem iram normalized to a space; no substantive or stylistic changes. Earlier eight approved entries preserved; 12 and 15 still unrecovered/unapproved; 16–54 draft file remains separate.",
     "13 December 2026: owner supplied final prose for rs21 (ordinal 12) and rs25 (ordinal 15), completing first fifteen. Preserve prose verbatim, including Markdown emphasis and apostrophes. Source metadata supplied by editor, not part of author's prose.",
-    "Author supplied revisions for steps 16–19. Preserve prose and paragraph breaks. These revisions supersede the corresponding working drafts."
+    "Author supplied revisions for steps 16–19. Preserve prose and paragraph breaks. These revisions supersede the corresponding working drafts.",
+    "Author revisions for gt30, rs30, rs31, rs32 and rs33 matched by ID. The Regulus reading is approved. Its introduction awaits review."
   ],
   "records": [
     {
@@ -206,42 +207,66 @@
       "id": "gt30",
       "ordinal": 20,
       "title": "Gate: Pyrrhus and the Elephants",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Plutarch, Pyrrhus 16–21; fictional Roman cavalryman",
+      "paragraphs": [
+        "The elephant was one of the more conspicuous legacies of the conquests of Alexander the Great to the armies of his Hellenistic successors. An animal of such size, unfamiliar to many of the men and horses fighting it, was an ancient “shock and awe” tactic.",
+        "In Italy, Pyrrhus deployed this terrifying weapon against the Romans. It is easy, when reading a historian's account of a battle, to understand its significance in a manner that would have been impossible for the men living through it. In the fictional account that follows, you will encounter the war with Pyrrhus from the perspective of a Roman cavalryman who must make sense of a novel and fear-inducing adversary. Your journey through the early Republic has brought you to a formidable obstacle—one that will require you to draw upon all the Latin you have acquired thus far."
+      ]
     },
     {
       "id": "rs30",
       "ordinal": 21,
       "title": "A Pyrrhic Victory",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Plutarch, Pyrrhus 20–21",
+      "paragraphs": [
+        "Among the many ancient expressions that have survived today is the phrase “Pyrrhic victory,” a victory whose cost is so considerable that the victor can scarcely afford another. Pyrrhus, king of Epirus, came to Italy in the early third century B.C. to assist the Greek city of Tarentum in its conflict with Rome. He brought with him the military resources of the Hellenistic world, which included a kind of cavalry with which the Romans were as yet little acquainted: war elephants. Plutarch's biography of Pyrrhus chronicles the king’s shifting fortunes in war, but its deeper focus is on why such a capable commander struggled to turn his successes into something more lasting. The anecdote that follows invites us to distinguish between winning a battle and fulfilling the broader purpose for which it is fought."
+      ]
     },
     {
       "id": "rs31",
       "ordinal": 22,
       "title": "The Death of Darius",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Curtius Rufus, Historiae 5.12–13; Plutarch, Alexander 43",
+      "paragraphs": [
+        "While the defeat of Darius III by Alexander the Great effectively extinguished the hegemony of the Achaemenid dynasty, it did not immediately conclude the Persian monarch’s personal plight. Fleeing into the eastern satrapies of his disintegrating empire, Darius had to navigate a treacherous landscape in which the boundary between loyalist and usurper grew increasingly indistinct.",
+        "The Greek and Roman biographers and historians of Alexander devoted considerable attention to the Macedonian conqueror’s conduct toward his vanquished rival, recognizing that how a ruler exercises power over a fallen adversary often reveals more about his character than the methods by which he secures dominion. The story of the death of Darius, as preserved in different forms by the ancient authors, invites critical reflection on what it means to be a king once virtually every conventional apparatus of kingship has been stripped away."
+      ]
     },
     {
       "id": "rs-regulus",
       "title": "Regulus and His Oath",
       "ordinal": 23,
       "status": "draft awaiting author revision",
-      "source": "Cicero, De officiis 3.99–115. Compare Horace, Odes 3.5 and Polybius 1.34–35.",
+      "source": "Cicero, De officiis 3.99–115. Compare Horace, Odes 3.5 and Polybius 1.34–35",
       "paragraphs": [
-        "What does a man owe to an enemy? The Romans used the word *fidēs* both for the confidence one placed in another person and for the quality that made a person worthy of that confidence. In the first of the wars between Rome and Carthage, the Roman commander Marcus Atilius Regulus was taken prisoner in Africa. Of his capture in 255 B.C. there is little doubt. What followed belongs to a tradition especially dear to Roman writers.",
-        "In the third book of his work *On Duties*, addressed to his son Marcus, Cicero asks his reader to consider the case of Regulus. The Carthaginians, we are told, allowed their prisoner to go to Rome on a mission to the Senate. Before he left Africa, however, they took the precaution of binding him by an oath. As you read, consider how much freedom the Carthaginians had in fact given him."
+        "In 255 B.C., during the First Punic War, the Carthaginians defeated a Roman army in Africa and took its commander, Marcus Atilius Regulus, prisoner. For an account of the battle we are indebted to the Greek historian Polybius. What chiefly interested later Roman writers about Regulus, however, was a decision he was said to have made several years after his defeat.",
+        "According to the tradition preserved by Cicero, the Carthaginians sent Regulus to Rome to negotiate an exchange of prisoners. Before allowing him to depart, they required him to swear that he would return to Carthage if the Senate declined to release their men. It may occur to you that the Carthaginians had chosen an unusually persuasive advocate for their proposal. What Roman could have had a greater personal interest in the success of the negotiations? In the third book of *On Duties*, addressed to his son Marcus, Cicero invites us to consider just how far the obligations of *fidēs* extended, even in dealings with an enemy."
       ]
     },
     {
       "id": "rs32",
       "ordinal": 24,
       "title": "The Sacred Chickens",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Cicero, De Natura Deorum 2.7; Valerius Maximus 1.4.3; Polybius 1.49–51 for naval context",
+      "paragraphs": [
+        "Before undertaking any significant public action, Roman magistrates were required to ascertain whether the gods appeared to favor it. One established method, particularly convenient for a commander on campaign, was to observe the feeding behavior of sacred chickens. The auspices were deemed favorable if the birds ate in the prescribed manner, though an obvious predicament arose when the birds declined to eat at all.",
+        "During the First Punic War, the consul Publius Claudius Pulcher encountered precisely this impasse before the naval engagement at Drepana. The retort attributed to him by Roman tradition was ingenious as a piece of wordplay, though sorely deficient as an expression of religious observance. Ancient authors routinely employ this anecdote as a cautionary tale regarding a magistrate's obligations to the gods, duties that superseded his own private convictions."
+      ]
     },
     {
       "id": "rs33",
       "ordinal": 25,
       "title": "Elephants on the Rhône",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Livy, Ab Urbe Condita 21.28",
+      "paragraphs": [
+        "When Hannibal resolved to carry the Second Punic War into Italy, he elected to march his army through terrain that posed logistical difficulties vastly different from those of a pitched battle. Among the more peculiar difficulties was ferrying his war elephants across the Rhône. Livy preserves more than one explanation of how the Carthaginians contrived to get the animals across the river, and it is characteristic of the historian that he pauses in the narration of such an important military undertaking to consider a problem rooted in animal behavior.",
+        "Having already encountered the psychological effect of elephants upon Roman soldiers in the Pyrrhic War, you will now encounter them as a logistical challenge for the men responsible for their care and transport. Ultimately, this episode illustrates how practical ingenuity undergirded the celebrated achievements of ancient commanders."
+      ]
     },
     {
       "id": "rs34",

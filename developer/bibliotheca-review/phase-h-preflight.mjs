@@ -22,7 +22,7 @@ check(reg.translations.length===reg.lines.length&&reg.translations.every(x=>x.tr
 for(const a of reg.annotations){
   check(a.start>=1&&a.end>=a.start&&tokenize(reg.lines[a.line-1]).slice(a.start-1,a.end).join(" ")===a.surface&&a.gloss.trim(),"Regulus gloss "+a.surface);
 }
-holds.push("Regulus needs author, source, vocabulary, morphology and assessment review");
+holds.push("Regulus needs introduction approval, source, vocabulary, morphology and assessment review");
 const integration=JSON.parse(readFileSync(join(root,"phase-h-integration-manifest.json"),"utf8"));
 const ladder=integration.readings;
 for(const [file,pin] of Object.entries(integration.sourcePins)){

@@ -4,7 +4,7 @@ Status: editorial candidate package staged; structural preflight passed against 
 
 ## Regulus supplement
 
-Use [Regulus and His Oath](phase-h-regulus.json) at step 23 before The Sacred Chickens, both in XXXII. Merge by ID with the frozen 54-reading Phase E–G evidence. The supplement supplies the new Latin, ten draft translations, provisional glosses and ten assessment candidates. The introduction register contains the proposed English text. The historical filename of the revision copy is unchanged.
+Use [Regulus and His Oath](phase-h-regulus.json) at step 23 before The Sacred Chickens, both in XXXII. Merge by ID with the frozen 54-reading Phase E–G evidence. The supplement supplies the new Latin, ten draft translations, provisional glosses and ten assessment candidates. The author approved the reading. The introduction register contains the proposed English text for separate review. The historical filename of the revision copy is unchanged.
 
 Check the oath as a literary tradition. Direct speech is composed. Preview place expressions and the future condition with contextual glosses. Test the superlative at XXXII. The original Phase F decision counts exclude the new passage pending full token review. Preserve every existing saved ID including rs32. Test both readings independently and check that only the chicken reading controls its existing interactions.
 
@@ -54,7 +54,7 @@ Apply assessmentReplacements by candidate ID before shuffling. Three questions d
 
 1. Read Issue #22, this directory's README, the Phase E corpus, F consolidated validation, G assessment inventory and five reviewed candidate files, translation audit, and H integration manifest. The manifest resolves every reading ID to its current lesson, text, source label, introduction, positional annotations, and question set.
 2. Run `node developer/bibliotheca-review/phase-h-preflight.mjs` from the checkout. The read-only validator verifies Git blob pins and structural consistency. `--release` must currently fail. The Node wrapper passed structural checks and blocked release as expected.
-3. Before activation: obtain approval of the author revisions for steps 16–19 and the 36 remaining drafts, reconcile eight flagged historical/etymology items, independently adjudicate every retained/revised assessment's key, distractors, explanation and grammar prerequisite against the actual textbook evidence, including Phase D residuals and same-lesson Gate exclusions. Review every annotation semantically. Do not convert first-pass candidate labels into final approvals.
+3. Before activation: obtain approval of the author revisions for steps 16–22 and 24–25 and the 31 remaining drafts, reconcile eight flagged historical/etymology items, independently adjudicate every retained/revised assessment's key, distractors, explanation and grammar prerequisite against the actual textbook evidence, including Phase D residuals and same-lesson Gate exclusions. Review every annotation semantically. Do not convert first-pass candidate labels into final approvals.
 4. Translation currently records learner completion, not semantic grading. Preserve that behavior. The 16 changed-line references are editorial only. The other 504 reference translations have not been written; a full reference bank or automatic grading requires explicit scope and separate validation.
 
 ## Implementation specification (Codex)
