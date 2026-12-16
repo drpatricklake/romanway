@@ -3,8 +3,8 @@
   "pins": {
     "phase-e-effective-corpus.json": "d598bcf4987867a25f3cb39000432f7837b234d3",
     "phase-f-contextual-reconciliation.json": "c34429fc3b9dfabbea657e097023ccfc7cd72d59",
-    "introduction-register.json": "3bbd17a4a443b8ccb5252497687da54270a4d0f6",
-    "phase-f-consolidated-validation.json": "5e1daec177448ef3945385493e6e9e281951782a",
+    "introduction-register.json": "173d139de3766632fe5d5885776a1a9be2eb2279",
+    "phase-f-consolidated-validation.json": "ad7fba75d0cc6e0d8767a478d2e5a79efdcd4621",
     "phase-f-annotation-batch-01.json": "7349991cff5e58ce562a571965746c065de9b14e",
     "phase-f-annotation-batch-02.json": "096dac3c9afb466bd8ef0aa219250eed2fcb3fc5",
     "phase-f-annotation-batch-03.json": "7820f7f8d1643705c7650e6a3199bea440d8ed38",
@@ -38,6 +38,7 @@
   },
   "errors": [],
   "holds": [
+    "Confirm unlock policy for reordered steps 26–29 before activation",
     "gt17:candidate:8 source verification",
     "gt24:candidate:8 source verification",
     "gt24:candidate:9 source verification",

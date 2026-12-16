@@ -2,6 +2,20 @@
 
 Status: editorial candidate package staged; structural preflight passed against repository blobs. **Not release-ready.** No application build, activation, migration, browser test, merge, or deployment performed.
 
+## Reading order at steps 25–29
+
+Use the integration manifest and introduction register for the editorial sequence. Join earlier evidence by stable ID, since the pinned Phase E and F files retain their original order. The lesson numbers below are the existing unlocks.
+
+| Step | Reading | Historical setting | Lesson |
+|---|---|---|---|
+| 25 | The Rings of Cannae (`rs34`) | 216 BC and its aftermath | XXXIV |
+| 26 | The Women and the Oppian Law (`rs37`) | Enacted in 215 BC, debated and repealed in 195 BC (Livy 34.1–8) | XXXVII |
+| 27 | Hannibal and Scipio at Ephesus (`rs36`) | Reported meeting around 193 BC (Livy 35.14) | XXXVI |
+| 28 | Cato and the Fig (`rs35`) | Shortly before the Third Punic War (Pliny, Natural History 15.74–75) | XXXV |
+| 29 | Carthage Falls, as a Mother Tells It (`gt36`) | 146 BC | XXXVI |
+
+Before activation, decide whether to align unlocks with reading order. Moving the Oppian Law to XXXV requires a fresh vocabulary, grammar and assessment review. Moving the Gate to XXXVII would also require approval of changes to Via progression. Preserve earned access and use stable IDs for saved work.
+
 ## Inputs and procedure
 
 1. Read Issue #22, this directory's README, the Phase E corpus, F consolidated validation, G assessment inventory and five reviewed candidate files, translation audit, and H integration manifest. The manifest resolves every reading ID to its current lesson, text, source label, introduction, positional annotations, and question set.

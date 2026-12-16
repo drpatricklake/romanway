@@ -2,8 +2,8 @@
   "status": "Staged integration manifest only; not approved for runtime or migration",
   "sourcePins": {
     "phase-e-effective-corpus.json": "d598bcf4987867a25f3cb39000432f7837b234d3",
-    "phase-f-consolidated-validation.json": "5e1daec177448ef3945385493e6e9e281951782a",
-    "introduction-register.json": "3bbd17a4a443b8ccb5252497687da54270a4d0f6",
+    "phase-f-consolidated-validation.json": "ad7fba75d0cc6e0d8767a478d2e5a79efdcd4621",
+    "introduction-register.json": "173d139de3766632fe5d5885776a1a9be2eb2279",
     "phase-g-assessment-inventory.json": "31562e1602b3f9ce479010eeeaf35124404d093e",
     "phase-g-reviewed-draft-sets.json": "c1b02ec4781859f4521d8f4f9dbb385b9211a955",
     "phase-g-reviewed-gate-sets.json": "d7d7b9cb775fbf019515ccf0ee881e3887ba80bd",
@@ -440,17 +440,17 @@
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
-      "id": "rs35",
-      "title": "Cato and the Fig",
-      "L": 35,
-      "sourceLabel": "Adapted from Pliny the Elder, Naturalis Historia 15.74–75",
+      "id": "rs37",
+      "title": "The Women and the Oppian Law",
+      "L": 37,
+      "sourceLabel": "Livy, Ab Urbe Condita 34.1–8",
       "lines": 8,
       "introStatus": "not author-edited; draft required or recover existing draft",
       "annotations": "phase-f-annotation-batch-04.json",
       "assessment": "phase-g-reviewed-scrolls-b.json",
       "questionCount": 12,
       "legacyQuestionCount": 12,
-      "baselineLesson": 35,
+      "baselineLesson": 37,
       "sourceType": "canonical pre-NLE data",
       "gate": false,
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
@@ -472,6 +472,22 @@
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
+      "id": "rs35",
+      "title": "Cato and the Fig",
+      "L": 35,
+      "sourceLabel": "Adapted from Pliny the Elder, Naturalis Historia 15.74–75",
+      "lines": 8,
+      "introStatus": "not author-edited; draft required or recover existing draft",
+      "annotations": "phase-f-annotation-batch-04.json",
+      "assessment": "phase-g-reviewed-scrolls-b.json",
+      "questionCount": 12,
+      "legacyQuestionCount": 12,
+      "baselineLesson": 35,
+      "sourceType": "canonical pre-NLE data",
+      "gate": false,
+      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+    },
+    {
       "id": "gt36",
       "title": "Gate: Carthage Falls, as a Mother Tells It",
       "L": 36,
@@ -485,22 +501,6 @@
       "baselineLesson": 36,
       "sourceType": "canonical pre-NLE data",
       "gate": true,
-      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
-    },
-    {
-      "id": "rs37",
-      "title": "The Women and the Oppian Law",
-      "L": 37,
-      "sourceLabel": "Livy, Ab Urbe Condita 34.1–8",
-      "lines": 8,
-      "introStatus": "not author-edited; draft required or recover existing draft",
-      "annotations": "phase-f-annotation-batch-04.json",
-      "assessment": "phase-g-reviewed-scrolls-b.json",
-      "questionCount": 12,
-      "legacyQuestionCount": 12,
-      "baselineLesson": 37,
-      "sourceType": "canonical pre-NLE data",
-      "gate": false,
       "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
     },
     {
