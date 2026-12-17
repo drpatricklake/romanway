@@ -88,7 +88,7 @@ After the Second Punic War, Hannibal eventually departed Carthage and sought ref
 ### 29 · Cato and the Fig (rs35 · XXXVI)
 *Source: Pliny the Elder, Naturalis Historia 15.74–75.*
 
-The Roman statesman Marcus Porcius Cato, known to us as Cato the Elder or Cato the Censor, harbored an abiding suspicion of Carthage long after Rome defeated her in the Second Punic War. His conviction that Rome’s still-surviving rival must be destroyed is immortalized in one the most celebrated expressions in Latin political rhetoric, *Carthāgō dēlenda est*.
+The Roman statesman Marcus Porcius Cato, known to us as Cato the Elder or Cato the Censor, harbored an abiding suspicion of Carthage long after Rome defeated her in the Second Punic War. His conviction that Rome’s still-surviving rival must be destroyed is immortalized in one of the most celebrated expressions in Latin political rhetoric, *Carthāgō dēlenda est*.
 
 Pliny the Elder preserves an anecdote in which Cato impressed upon his fellow senators the alarming proximity of their former enemy through a rather ordinary piece of fruit: a fresh fig, still unspoiled from the short, three-day voyage from Carthage. The gesture is noteworthy not simply for the geographical information the fig conveyed, but for the rhetorical restraint with which Cato induced his audience to draw the decisive conclusion for themselves. In Roman literary memory, the agricultural produce of Carthage’s fertile soil thus became an instrument of its political annihilation.
 
