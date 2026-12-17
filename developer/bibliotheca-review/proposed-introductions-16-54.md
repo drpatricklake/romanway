@@ -78,9 +78,9 @@ Livy frames the display as a particularly striking index of the magnitude of the
 ### 27 · The Women and the Oppian Law (rs37 · XXXV)
 *Source: Livy, Ab Urbe Condita 34.1–8.*
 
-Amid the crisis of the Second Punic War, The Romans imposed a series of extraordinary austerity measures upon themselves — most notably the *Lex Oppia*, a sumptuary law proposed by the tribune Gaius Oppius that restricted women’s possession of gold, their wearing of dyed or conspicuous clothing, and their use of carriages within Rome.
+Amid the crisis of the Second Punic War, the Romans imposed a series of extraordinary austerity measures upon themselves — most notably the *Lex Oppia*, a sumptuary law proposed by the tribune Gaius Oppius that restricted women’s possession of gold, their wearing of dyed or conspicuous clothing, and their use of carriages within Rome.
 
-With the war won, the Senate faced a contentious question: whether a law enacted in a time of national distress ought to remain binding in an era of renewed prosperity. Livy's account of the controversy surrounding its repeal in 195 B.C. is especially revealing because the Roman women affected by the statute, though excluded from voting in assemblies, were not altogether excluded from influencing their deliberations. The debate also furnished Livy with a dramatic occasion to contrast the attitudes of two rival statesmen — Cato the Elder and the tribune Lucius Valerius — in pointed opposition over the proper place of women in the public life of the Republic.
+With the war won, the Roman people faced a contentious question: whether a law enacted in a time of national distress ought to remain binding in an era of renewed prosperity. Livy's account of the controversy surrounding its repeal in 195 B.C. is especially revealing because the Roman women affected by the statute, though excluded from voting in assemblies, were not altogether excluded from influencing their deliberations. The debate also furnished Livy with a dramatic occasion to contrast the attitudes of two rival statesmen — Cato the Elder and the tribune Lucius Valerius — in pointed opposition over the proper place of women in the public life of the Republic.
 
 ### 28 · Hannibal and Scipio at Ephesus (rs36 · XXXVI)
 *Source: Livy, Ab Urbe Condita 35.14.*
