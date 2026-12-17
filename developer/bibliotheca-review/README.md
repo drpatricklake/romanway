@@ -4,6 +4,10 @@
 
 The [current 55-reading order](phase-h-chronology.md) adds [Regulus](phase-h-regulus.json) to the earlier 54-reading snapshot. Use `node phase-h-preflight.mjs` here for the combined draft. Earlier phase counts describe their original evidence.
 
+## Latest author review · Phase I
+
+Start with the [December 17 handoff](phase-i-editorial.md) and [revised stories, questions, answer keys and glosses](phase-i-editorial.json). Use this snapshot for the 55 readings, 536 Latin lines, 622 questions and 1,192 glosses. Earlier phase files remain available for provenance. Run `node phase-i-check.mjs` here before importing. Use the [integration report](phase-i-integration-results.md) and [browser tests](phase-i-browser.mjs) to reproduce the pre-integration baseline. The tests use synthetic students. Keep the earlier papers for historical work.
+
 ## Source and approved decisions
 
 - English titles; scholarly introductions in the author's voice; preserve literary diction when a useful expression warrants a gloss. Prefer vocabulary assigned by the unlock lesson or already encountered in annotated textbook readings.
