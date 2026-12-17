@@ -2,15 +2,15 @@
   "status": "Staged integration manifest only; not approved for runtime or migration",
   "sourcePins": {
     "phase-e-effective-corpus.json": "d598bcf4987867a25f3cb39000432f7837b234d3",
-    "phase-f-consolidated-validation.json": "6d90f55c00d727f4161f20fab6f4044a0962186d",
-    "introduction-register.json": "f7e82a75e92d1f28638214f0a6c0294e229d12ae",
+    "phase-f-consolidated-validation.json": "a4c2d92e806b3dbc1fede42eb20244d207caf225",
+    "introduction-register.json": "af476e4b46eb30dd6357115fab63388494c736cf",
     "phase-g-assessment-inventory.json": "31562e1602b3f9ce479010eeeaf35124404d093e",
     "phase-g-reviewed-draft-sets.json": "c1b02ec4781859f4521d8f4f9dbb385b9211a955",
     "phase-g-reviewed-gate-sets.json": "d7d7b9cb775fbf019515ccf0ee881e3887ba80bd",
     "phase-g-reviewed-scrolls-a.json": "181e84b68f576c2a98bf7651d8982710fcc01bac",
     "phase-g-reviewed-scrolls-b.json": "9221d5ba62e49c67e69c373d621a20a2f5c04bf2",
     "phase-g-reviewed-scrolls-c.json": "11ff50e38f586db371144af1fe6e18c8f1950eff",
-    "phase-h-preflight-report.json": "1cbd9e88cb7347426c74b592cf54df468c69a8b1",
+    "phase-h-preflight-report.json": "62ff60c124f90ec6d615f650d08836c33b282c8c",
     "phase-h-regulus.json": "a9427e616376c2b804b34890427ea074b5b28371"
   },
   "annotationPins": [
@@ -463,7 +463,7 @@
       "L": 35,
       "sourceLabel": "Livy, Ab Urbe Condita 34.1–8",
       "lines": 8,
-      "introStatus": "not author-edited; draft required or recover existing draft",
+      "introStatus": "author revision awaiting confirmation",
       "annotations": "phase-f-annotation-batch-04.json",
       "assessment": "phase-g-reviewed-scrolls-b.json",
       "questionCount": 12,

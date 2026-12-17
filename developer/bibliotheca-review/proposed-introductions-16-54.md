@@ -78,7 +78,9 @@ Livy frames the display as a particularly striking index of the magnitude of the
 ### 27 · The Women and the Oppian Law (rs37 · XXXV)
 *Source: Livy, Ab Urbe Condita 34.1–8.*
 
-The Romans of the Second Punic War imposed a number of extraordinary restrictions upon themselves, among them a law proposed by the tribune Gaius Oppius that restricted women's possession of gold, the use of conspicuous clothing, and certain forms of travel by carriage. After the war, the question arose whether a law enacted in a time of national distress ought to remain in force in rather different circumstances. Livy's account of the controversy surrounding its repeal in 195 B.C. is of particular interest because the women whose lives were affected by the law, though excluded from voting in Roman assemblies, were not altogether excluded from influencing their deliberations. The debate also furnished Livy with the occasion to contrast the attitudes of two Roman statesmen toward the place of women in the public life of the Republic.
+Amid the crisis of the Second Punic War, The Romans imposed a series of extraordinary austerity measures upon themselves — most notably the *Lex Oppia*, a sumptuary law proposed by the tribune Gaius Oppius that restricted women’s possession of gold, their wearing of dyed or conspicuous clothing, and their use of carriages within Rome.
+
+With the war won, the Senate faced a contentious question: whether a law enacted in a time of national distress ought to remain binding in an era of renewed prosperity. Livy's account of the controversy surrounding its repeal in 195 B.C. is especially revealing because the Roman women affected by the statute, though excluded from voting in assemblies, were not altogether excluded from influencing their deliberations. The debate also furnished Livy with a dramatic occasion to contrast the attitudes of two rival statesmen — Cato the Elder and the tribune Lucius Valerius — in pointed opposition over the proper place of women in the public life of the Republic.
 
 ### 28 · Hannibal and Scipio at Ephesus (rs36 · XXXVI)
 *Source: Livy, Ab Urbe Condita 35.14.*
@@ -95,7 +97,9 @@ Pliny the Elder preserves an anecdote in which Cato impressed upon his fellow se
 ### 30 · Gate: Carthage Falls, as a Mother Tells It (gt36 · XXXVI)
 *Source: Polybius 38; Appian, Punica 128–132; fictional Carthaginian narrator.*
 
-One of the most affecting episodes associated with the destruction of Carthage in 146 B.C. concerns the conduct of the victorious Roman commander, Scipio Aemilianus. According to a tradition preserved by the ancient historians, the sight of the ruined city caused him to reflect upon the fate that might one day await his own. In the Homeric verses that he was said to have recalled, a Trojan addresses the possibility of the destruction of Troy. For the Carthaginians who experienced the destruction of their city, however, the catastrophe was not primarily an occasion for philosophical reflection upon the mutability of human affairs. In the fictional narrative that follows, you will experience the closing of the Third Punic War from the perspective of a Carthaginian mother. Her understanding of what the Romans have accomplished may differ considerably from that of the men who celebrate a Roman victory.
+One of the most affecting episodes associated with the complete destruction of Carthage in 146 B.C. concerns the conduct of the victorious Roman commander, Scipio Aemilianus. According to a tradition preserved by ancient historians, the sight of the smoldering ruins caused him to reflect upon the fate that might one day overtake Rome itself. In the Homeric verses he is said to have recited, Hector foresees the inevitable fall of Troy — a poignant meditation on the impermanence of empire.
+
+For the Carthaginians who endured the destruction of their city, however, the catastrophe was no occasion for philosophical reflection upon the mutability of human fortune. In the fictional narrative that follows, you will experience the close of the Third Punic War from the perspective of a Carthaginian mother. Her understanding of what the Romans have accomplished stands in stark contrast to the triumph celebrated by the victors.
 
 ### 31 · Tiberius Gracchus and the Wild Beasts (rs39 · XXXIX)
 *Source: Plutarch, Tiberius Gracchus 9.*

@@ -3,8 +3,8 @@
   "pins": {
     "phase-e-effective-corpus.json": "d598bcf4987867a25f3cb39000432f7837b234d3",
     "phase-f-contextual-reconciliation.json": "c34429fc3b9dfabbea657e097023ccfc7cd72d59",
-    "introduction-register.json": "f7e82a75e92d1f28638214f0a6c0294e229d12ae",
-    "phase-f-consolidated-validation.json": "6d90f55c00d727f4161f20fab6f4044a0962186d",
+    "introduction-register.json": "af476e4b46eb30dd6357115fab63388494c736cf",
+    "phase-f-consolidated-validation.json": "a4c2d92e806b3dbc1fede42eb20244d207caf225",
     "phase-f-annotation-batch-01.json": "7349991cff5e58ce562a571965746c065de9b14e",
     "phase-f-annotation-batch-02.json": "096dac3c9afb466bd8ef0aa219250eed2fcb3fc5",
     "phase-f-annotation-batch-03.json": "7820f7f8d1643705c7650e6a3199bea440d8ed38",
@@ -35,7 +35,7 @@
     "sourceHolds": 8,
     "approvedIntroductions": 15,
     "referenceTranslations": 26,
-    "revisedIntroductions": 14
+    "revisedIntroductions": 15
   },
   "errors": [],
   "holds": [
@@ -49,7 +49,7 @@
     "gt42:candidate:9 source verification",
     "gt45:candidate:8 source verification",
     "gt45:candidate:9 source verification",
-    "14 author revisions await confirmation and 26 working drafts remain",
+    "15 author revisions await confirmation and 25 working drafts remain",
     "Independent semantic/grammar and curricular verification pending",
     "504 model reference translations not prepared (optional; not automatic grading)",
     "Runtime integration, browser regressions, and migration verification not executed",
