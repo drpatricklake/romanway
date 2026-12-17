@@ -7,7 +7,8 @@
     "13 December 2026: owner explicitly supplied final prose for ordinals 1–5. Only escaped paste artifact after memorem iram normalized to a space; no substantive or stylistic changes. Earlier eight approved entries preserved; 12 and 15 still unrecovered/unapproved; 16–54 draft file remains separate.",
     "13 December 2026: owner supplied final prose for rs21 (ordinal 12) and rs25 (ordinal 15), completing first fifteen. Preserve prose verbatim, including Markdown emphasis and apostrophes. Source metadata supplied by editor, not part of author's prose.",
     "Author supplied revisions for steps 16–19. Preserve prose and paragraph breaks. These revisions supersede the corresponding working drafts.",
-    "Author revisions for gt30, rs30, rs31, rs32 and rs33 matched by ID. The Regulus reading is approved. The author supplied the revised introduction for step 23."
+    "Author revisions for gt30, rs30, rs31, rs32 and rs33 matched by ID. The Regulus reading is approved. The author supplied the revised introduction for step 23.",
+    "Author revisions for rs34, rs35, rs36 and gt36 matched by ID at steps 26, 29, 28 and 30 respectively."
   ],
   "records": [
     {
@@ -272,7 +273,12 @@
       "id": "rs34",
       "ordinal": 26,
       "title": "The Rings of Cannae",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Livy, Ab Urbe Condita 23.11–13",
+      "paragraphs": [
+        "The gold ring worn by Rome’s governing and military elite was a relatively small object to convey so significant a social status. After Hannibal's victory at Cannae, his brother Mago appeared before the Carthaginian Senate to report on the war’s successes in Italy. Among the trophies he produced to render that success intelligible to his audience were the rings stripped from Roman dead — tangible proof that Hannibal had annihilated not merely common infantry, but members of Rome’s senatorial and equestrian classes.",
+        "Livy frames the display as a particularly striking index of the magnitude of the Roman disaster at Cannae, even as he remains cautious about the numerical claims attached to it. The speech that follows is therefore an opportunity to consider how an apparently tangible piece of evidence may be marshalled to serve political persuasion – and reminds us that what most readily convinces an audience cannot always be securely established by a historian."
+      ]
     },
     {
       "id": "rs37",
@@ -284,19 +290,32 @@
       "id": "rs36",
       "ordinal": 28,
       "title": "Hannibal and Scipio at Ephesus",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Livy, Ab Urbe Condita 35.14",
+      "paragraphs": [
+        "After the Second Punic War, Hannibal eventually departed Carthage and sought refuge in the courts of the eastern Mediterranean. It was there, according to a tradition that Livy records with some guarded skepticism, that he encountered his former adversary, the Roman commander Publius Cornelius Scipio Africanus, who defeated him at Zama. The two men, whose military achievements had so profoundly affected the history of the western Mediterranean, are said to have fallen into a discussion of the relative merits of the greatest commanders of antiquity; predictably, both men were considered in the debate. The exchange endures above all for the diplomatic agility Hannibal employs in answering a question that might otherwise have forced him to concede far more than he wished to his Roman interlocutor."
+      ]
     },
     {
       "id": "rs35",
       "ordinal": 29,
       "title": "Cato and the Fig",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Pliny the Elder, Naturalis Historia 15.74–75",
+      "paragraphs": [
+        "The Roman statesman Marcus Porcius Cato, known to us as Cato the Elder or Cato the Censor, harbored an abiding suspicion of Carthage long after Rome defeated her in the Second Punic War. His conviction that Rome’s still-surviving rival must be destroyed is immortalized in one the most celebrated expressions in Latin political rhetoric, *Carthāgō dēlenda est*.",
+        "Pliny the Elder preserves an anecdote in which Cato impressed upon his fellow senators the alarming proximity of their former enemy through a rather ordinary piece of fruit: a fresh fig, still unspoiled from the short, three-day voyage from Carthage. The gesture is noteworthy not simply for the geographical information the fig conveyed, but for the rhetorical restraint with which Cato induced his audience to draw the decisive conclusion for themselves. In Roman literary memory, the agricultural produce of Carthage’s fertile soil thus became an instrument of its political annihilation."
+      ]
     },
     {
       "id": "gt36",
       "ordinal": 30,
       "title": "Gate: Carthage Falls, as a Mother Tells It",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Polybius 38; Appian, Punica 128–132; fictional Carthaginian narrator",
+      "paragraphs": [
+        "One of the most affecting episodes associated with the destruction of Carthage in 146 B.C. concerns the conduct of the victorious Roman commander, Scipio Aemilianus. According to a tradition preserved by the ancient historians, the sight of the ruined city caused him to reflect upon the fate that might one day await his own. In the Homeric verses that he was said to have recalled, a Trojan addresses the possibility of the destruction of Troy. For the Carthaginians who experienced the destruction of their city, however, the catastrophe was not primarily an occasion for philosophical reflection upon the mutability of human affairs. In the fictional narrative that follows, you will experience the closing of the Third Punic War from the perspective of a Carthaginian mother. Her understanding of what the Romans have accomplished may differ considerably from that of the men who celebrate a Roman victory."
+      ]
     },
     {
       "id": "rs39",
