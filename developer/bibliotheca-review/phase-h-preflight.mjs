@@ -74,7 +74,31 @@ for(const r of f){const base=byId.get(r.id);check(r.L===base.L,"lesson mismatch 
 for(const a of r.annotations){check(Number.isInteger(a.line)&&Number.isInteger(a.start)&&Number.isInteger(a.end)&&a.start>=1&&a.end>=a.start,"span shape "+r.id);const tokens=tokenize(base.lines[a.line-1]||"");check(a.end<=tokens.length&&tokens.slice(a.start-1,a.end).join(" ").normalize("NFC")===a.surface.normalize("NFC")&&!!a.gloss.trim(),"span surface "+r.id+":"+a.line+":"+a.start);for(let p=a.start;p<=a.end;p++){const k=key(a.line,p);check(!covered.has(k)&&seen.has(k),"overlap or missing "+r.id+":"+k);covered.add(k);}counts.annotations++;}
 for(const x of r.positions){const active=covered.has(key(x.line,x.position));check(x.decision==="no routine gloss"?!active:active,"annotation decision/span mismatch "+r.id+":"+x.line+":"+x.position);}
 }
-const ids=new Set();for(const r of g){const base=byId.get(r.id);check(r.L===base.L,"assessment lesson "+r.id);if(r.id.startsWith("gt")){counts.gates++;counts.gateQuestions+=r.questions.length;check(r.questions.length===10,"gate count "+r.id);}for(const q of r.questions){counts.questions++;check(!ids.has(q.candidateId),"duplicate question "+q.candidateId);ids.add(q.candidateId);check(q.options.length===4&&new Set(q.options.map(x=>x.trim().toLowerCase())).size===4&&q.options.every(x=>x.trim())&&Number.isInteger(q.correctIndex)&&q.correctIndex>=0&&q.correctIndex<4&&!!q.prompt&&!!q.explanation,"item "+q.candidateId);const evidence=Array.isArray(q.evidence)?q.evidence:[q.evidence];for(const e of evidence)check(!!e&&base.lines[e.line-1]===e.latin,"question evidence "+q.candidateId);if(!evidence.length||q.status?.startsWith("external")){counts.sourceHolds++;holds.push(q.candidateId+" source verification");}}}
+// Historical E–G pins remain reproducible. Grade only the selected version.
+const active=new Map(byId);
+const retired=new Set(["rs47","gt47"]);
+for(const [id,version,size] of [["rs47","porcia-v1",12],["gt47","artemidorus-v1",10]]){
+  const slot=ladder[id==="rs47"?41:42];
+  const row=data[slot.corpus];
+  check(slot.id===id&&slot.L===47&&slot.gate===(id==="gt47")&&slot.version===version&&slot.corpus===slot.annotations&&slot.corpus===slot.assessment,"XLVII slot "+id);
+  check(row.id===id&&row.version===version&&row.L===47&&row.title===slot.title&&row.lines.length===slot.lines&&row.questions.length===size&&slot.questionCount===size,"XLVII content "+id);
+  check(row.translations.length===row.lines.length&&row.translations.every(x=>x.trim()),"XLVII translation "+id);
+  const used=new Set();
+  for(const a of row.annotations){
+    const words=tokenize(row.lines[a.line-1]||"");
+    check(a.start>=1&&a.end<=words.length&&words.slice(a.start-1,a.end).join(" ")===a.surface&&a.gloss.trim(),"XLVII gloss "+a.surface);
+    for(let j=a.start;j<=a.end;j++){
+      const key=a.line+":"+j;
+      check(!used.has(key),"XLVII overlap "+key);
+      used.add(key);
+    }
+  }
+  check(row.questions.every(q=>q.candidateId.startsWith(id+":"+version+":")&&!originalIds.has(q.candidateId)&&q.evidence.length),"XLVII version "+id);
+  active.set(id,row);
+  g[g.findIndex(x=>x.id===id)]=row;
+}
+holds.push("Review XLVII drafts, curricular coverage and migration of prior attempts before activation");
+const ids=new Set();for(const r of g){const base=active.get(r.id);check(r.L===base.L,"assessment lesson "+r.id);if(r.id.startsWith("gt")){counts.gates++;counts.gateQuestions+=r.questions.length;check(r.questions.length===10,"gate count "+r.id);}for(const q of r.questions){counts.questions++;check(!ids.has(q.candidateId),"duplicate question "+q.candidateId);ids.add(q.candidateId);check(q.options.length===4&&new Set(q.options.map(x=>x.trim().toLowerCase())).size===4&&q.options.every(x=>x.trim())&&Number.isInteger(q.correctIndex)&&q.correctIndex>=0&&q.correctIndex<4&&!!q.prompt&&!!q.explanation,"item "+q.candidateId);const evidence=Array.isArray(q.evidence)?q.evidence:[q.evidence];for(const e of evidence)check(!!e&&base.lines[e.line-1]===e.latin,"question evidence "+q.candidateId);if(!evidence.length||q.status?.startsWith("external")){counts.sourceHolds++;holds.push(q.candidateId+" source verification");}}}
 check(counts.questions===622&&counts.gates===10&&counts.gateQuestions===100,"assessment totals");check(inv.readings.reduce((n,r)=>n+r.questionRecords.length,0)===624,"inventory count");check(intro.records.length===55&&new Set(intro.records.map(r=>r.id)).size===55&&intro.records.every(x=>byId.has(x.id)),"intro coverage");counts.approvedIntroductions=intro.records.filter(r=>r.status==="author-approved assembled").length;check(counts.approvedIntroductions===15,"approved intro count");
 check(tr.readings.length===54&&new Set(tr.readings.map(x=>x.id)).size===54,"translation coverage");for(const r of tr.readings){const base=byId.get(r.id);check(r.lines.length===base.lines.length,"translation line count "+r.id);for(const x of r.lines){check(base.lines[x.line-1]===x.latin,"translation anchor "+r.id+":"+x.line);if(x.referenceTranslation)counts.referenceTranslations++;}}
 for(const k of ["positions","annotations","noRoutine","conditional","annotate"])check(counts[k]===summary.counts[k],"summary count "+k);
@@ -83,12 +107,20 @@ check(entry.gate===false&&entry.questionCount===reg.questions.length&&entry.line
 counts.positions+=reg.lines.reduce((n,line)=>n+tokenize(line).length,0);
 counts.annotations+=reg.annotations.length;
 counts.referenceTranslations+=reg.translations.length;
+// Keep Phase F classification totals separate from the effective span count.
+for(const id of retired){
+  const previous=f.find(r=>r.id===id), next=active.get(id);
+  counts.lines+=next.lines.length-byId.get(id).lines.length;
+  counts.annotations+=next.annotations.length-previous.annotations.length;
+  counts.positions+=next.lines.reduce((n,l)=>n+tokenize(l).length,0)-previous.positions.length;
+}
+counts.referenceTranslations=tr.readings.filter(r=>!retired.has(r.id)).flatMap(r=>r.lines).filter(l=>l.referenceTranslation).length+reg.translations.length+Array.from(retired,id=>active.get(id).translations.length).reduce((a,b)=>a+b,0);
 counts.revisedIntroductions=intro.records.filter(r=>r.status==="author revision awaiting confirmation").length;
 for(const r of intro.records.filter(r=>["author-approved assembled","author revision awaiting confirmation"].includes(r.status))){
   check(Array.isArray(r.paragraphs)&&r.paragraphs.length>0&&r.paragraphs.every(p=>p.trim()),"missing introduction "+r.id);
 }
 const drafts=intro.records.length-counts.approvedIntroductions-counts.revisedIntroductions;
 if(counts.revisedIntroductions||drafts)holds.push(`${counts.revisedIntroductions} author revisions await confirmation and ${drafts} working drafts remain`);
-holds.push("Independent semantic/grammar and curricular verification pending","504 model reference translations not prepared (optional; not automatic grading)","Runtime integration, browser regressions, and migration verification not executed","Release and merge require owner approval");
+holds.push("Independent semantic/grammar and curricular verification pending",`${counts.lines-counts.referenceTranslations} model reference translations not prepared (optional; not automatic grading)`,"Runtime integration, browser regressions, and migration verification not executed","Release and merge require owner approval");
 return {counts,errors,holds};}
 const report=validate(data,hashes);console.log(JSON.stringify(report,null,2));if(report.errors.length||(process.argv.includes('--release')&&report.holds.length))process.exitCode=1;

@@ -8,7 +8,7 @@ Steps refer to the current [integration manifest](phase-h-integration-manifest.j
 - Keep Darius III at step 22 in XXXI by the author’s decision. The episode of 330 BC complements the main reading on Alexander the Great. It deliberately returns to an earlier period.
 - Steps 31–36 follow Gracchus, Jugurtha, Spartacus, Verres and Caesar. The escape and the Sicilian governorship overlap. The prosecution of Verres comes later. The pirates Gate looks back to Caesar’s youth.
 - Steps 47–52 follow Claudius, the Great Fire, Masada, Misenum, Silius and the letter to Calpurnia. Date the eyewitness account of Vesuvius by the eruption.
-- Keep the retrospective Gates at 6, 36, 40 and 55. Step 43 gives Calpurnia’s perspective on the Ides of March. Preserve the approved prose. Use the [handoff](phase-h-handoff.md) for prerequisites and saved progress.
+- Keep the retrospective Gates at 6, 36, 40 and 55. Step 42 pairs Cato’s daughter with the preceding account of Cato. Step 43 follows the warning to Caesar. Preserve the approved prose. Use the [handoff](phase-h-handoff.md) for prerequisites and saved progress.
 
 ## Reading dates
 
@@ -55,8 +55,8 @@ Steps refer to the current [integration manifest](phase-h-integration-manifest.j
 | 39 | Vercingetorix Surrenders (`rs45`) | 52 BC, surrender | After the expulsion of the Mandubii. Adapted from Caesar, de Bello Gallico 7.89, Plutarch, Caesar 27, and Cassius Dio 40.41, 43.19. |
 | 40 | Gate: Alesia and the Woman of the Mandubii (`gt45`) | 52 BC, siege | Gate returns to the civilians before the surrender. Fictional narrator; adapted from Caesar, De Bello Gallico 7.78, 7.89. |
 | 41 | Cato Chooses Death (`rs46`) | 46 BC | Utica after Thapsus. Adapted from Plutarch, Cato Minor 66–72. |
-| 42 | The Ides of March (`rs47`) | 15 March 44 BC | Assassination of Caesar. Adapted from Suetonius, Divus Iulius 81, and Valerius Maximus 8.11.2. |
-| 43 | Gate: The Ides of March, as Calpurnia Tells It (`gt47`) | Same day and preceding night | Parallel narrative from Calpurnia’s perspective. Fictional narrator; based on ancient accounts of Calpurnia’s dream. |
+| 42 | Porcia’s Wound (`rs47`) | Before 15 March 44 BC | Plutarch, Brutus 13. Compare Shakespeare, Julius Caesar II.1. |
+| 43 | Gate: The Unread Warning, as Artemidorus Tells It (`gt47`) | 15 March 44 BC | Plutarch, Caesar 65. Compare Shakespeare, Julius Caesar II.3 and III.1. Fictional first-person reconstruction. |
 | 44 | The Death of Cicero (`rs48`) | 43 BC | Proscriptions and death of Cicero. Adapted from Plutarch, Cicero 47–48, and Livy (in Seneca the Elder, Suasoriae 6). |
 | 45 | The Death of Cleopatra (`rs49`) | 30 BC | Cleopatra dies in Alexandria. Adapted from Plutarch, Antony 76–86. |
 | 46 | The Dinner of Nasidienus (`rs50`) | Late 30s BC, literary setting | Satires II is conventionally dated c. 30 BC. The fictional dinner has no fixed day. Keep at the Republican transition. Adapted from Horace, Sermones 2.8. |

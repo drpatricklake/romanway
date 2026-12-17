@@ -88,3 +88,8 @@ runpy.run_path(str(root/'apply-forum-home.py'),run_name='__main__')
 
 # Apply the focused fixes from the owner’s Forum preview review.
 runpy.run_path(str(root/"apply-forum-audit.py"),run_name="__main__")
+
+# Correct the Ides after the checksum-pinned edition transforms.
+s = (repo / "index.html").read_text()
+replace_once("date of his assassination: March 14, 44 B.C.", "date of his assassination: March 15, 44 B.C.")
+(repo / "index.html").write_text(s)

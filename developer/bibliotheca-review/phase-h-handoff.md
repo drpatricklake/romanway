@@ -2,6 +2,14 @@
 
 Status: editorial candidate package staged; structural preflight passed against repository blobs. **Not release-ready.** No application build, activation, migration, browser test, merge, or deployment performed.
 
+## Lesson XLVII
+
+[Review both new readings](phase-h-xlvii-review.md). Use the manifest corpus overrides for stories, annotations, translations and questions. The [archive](phase-h-xlvii-archive.json) records the original introductions and pointers to the unchanged Phase E stories, Phase F glosses and Phase G questions. The main selection remains Suetonius. Carry the March 15 date correction to both edition builds during integration.
+
+Retain rs47 and gt47 as assignment and progression IDs. Store each attempt with its version. Existing unversioned work belongs to the prior version. Restore it against its original text and question set. Preserve earned completion, Gate passes, scores and payments. Never remap an answer by index, force a second pass or grant a second reward. Keep the Gate at 7/10 through XLVI. Test mixed saves and both teacher and learner views before activation.
+
+The new Latin is composed. Porcia’s argument and Brutus’s prayer follow [Brutus 13](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Brutus*.html#13). Discuss the expectations placed on Porcia without presenting her injury as a model. The Gate adopts the first account in [Caesar 65](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Caesar*.html#65). Shakespeare is a comparison. Check all forms against the curriculum before grading. Treat nātus sum as supported vocabulary.
+
 ## Regulus supplement
 
 Use [Regulus and His Oath](phase-h-regulus.json) at step 23 before The Sacred Chickens, both in XXXII. Merge by ID with the frozen 54-reading Phase E–G evidence. The supplement supplies the new Latin, ten draft translations, provisional glosses and ten assessment candidates. The author approved the reading. The introduction register contains the author’s revised English text for separate review. The historical filename of the revision copy is unchanged.
@@ -54,13 +62,13 @@ Apply assessmentReplacements by candidate ID before shuffling. Three questions d
 
 1. Read Issue #22, this directory's README, the Phase E corpus, F consolidated validation, G assessment inventory and five reviewed candidate files, translation audit, and H integration manifest. The manifest resolves every reading ID to its current lesson, text, source label, introduction, positional annotations, and question set.
 2. Run `node developer/bibliotheca-review/phase-h-preflight.mjs` from the checkout. The read-only validator verifies Git blob pins and structural consistency. `--release` must currently fail. The Node wrapper passed structural checks and blocked release as expected.
-3. Before activation: obtain approval of the author revisions for steps 16–30 and the 25 remaining drafts, reconcile eight flagged historical/etymology items, independently adjudicate every retained/revised assessment's key, distractors, explanation and grammar prerequisite against the actual textbook evidence, including Phase D residuals and same-lesson Gate exclusions. Review every annotation semantically. Do not convert first-pass candidate labels into final approvals.
-4. Translation currently records learner completion, not semantic grading. Preserve that behavior. The 16 changed-line references are editorial only. The other 504 reference translations have not been written; a full reference bank or automatic grading requires explicit scope and separate validation.
+3. Before activation: obtain approval of the author revisions for steps 16–33 and 35–37 and the 19 remaining drafts, reconcile eight flagged historical/etymology items, independently adjudicate every retained/revised assessment's key, distractors, explanation and grammar prerequisite against the actual textbook evidence, including Phase D residuals and same-lesson Gate exclusions. Review every annotation semantically. Do not convert first-pass candidate labels into final approvals.
+4. Translation currently records learner completion, not semantic grading. Preserve that behavior. The 55 active references are editorial only. The other 481 reference translations have not been written; a full reference bank or automatic grading requires explicit scope and separate validation.
 
 ## Implementation specification (Codex)
 
 - Add a canonical transformation invoked by `developer/build.py` after the audited NLE layer, coordinating the Bibliothēca options transformation and later Forum overrides. Never hand-edit generated index.html. Assert the expected source anchors and reject schema drift or incomplete approvals. Build from the pinned baseline; require a clean second build and diff equality.
-- Synchronize LADDER, READINGS, NLESETS, the Gate definitions within their closure, source records and title/lesson/unlock metadata. Use the approved Phase E lines verbatim. Keep all 55 IDs and chronology (including rs26 and rs-manlius), 10 Gates, 10 items each, and 7/10 threshold; verify existing gate identifiers, Via requirements and rewards unchanged. Do not replace unrelated core-text readings.
+- Synchronize LADDER, READINGS, NLESETS, the Gate definitions within their closure, source records and title/lesson/unlock metadata. Use Phase E except where the manifest supplies a corpus override. Keep all 55 IDs and chronology (including rs26 and rs-manlius), 10 Gates, 10 items each, and 7/10 threshold; verify existing gate identifiers, Via requirements and rewards unchanged. Do not replace unrelated core-text readings.
 - Convert positional gloss spans to safe escaped rendered data. Extend readingCard/glossFor if necessary to distinguish identical spellings by occurrence. Phrase help should be available for its entire span; conditional fallback must not be mistaken for ordinary visible gloss. Verify punctuation, macrons, enclitics, repeated forms, phrase ranges, keyboard focus, help toggling and mobile touch. Display approved intro and correct source attribution; no draft intro in released learner mode.
 - Map MC candidate data to canonical q format and existing deterministic answer shuffle only after adjudication. Keep evidence line anchors and explanatory feedback; do not let gloss availability authorize morphology testing. Gate prerequisite is prior lessons, not optional scroll or same-lesson core work. Ensure MC feedback cannot expose unrelated keys. Preserve existing score and completion records.
 - Design explicit versioned old-attempt handling per reading: original answers and earned credit remain interpretable in the old version; no silent reinterpretation of index-based answers. New attempt uses the new version only after owner-approved policy. Do not alter persona, inventory, currency, purchased items, unrelated lesson/module progress, submitted translation, saved task settings, or paid/earned reward ledger. No broad reset. Preserve Classroom roles and cloud isolation, Forum local saves and absence of Classroom access. Migration must be idempotent and reversible or leave original data immutable.
@@ -69,7 +77,7 @@ Apply assessmentReplacements by candidate ID before shuffling. Three questions d
 | Test | Required outcome |
 |---|---|
 | Canonical build twice | Deterministic generated output; no unapproved files or data mutation |
-| Corpus audit | 55 readings, 530 lines, all source labels and approved introductions; 1098 candidate annotation spans reviewed |
+| Corpus audit | 55 readings, 536 lines, all source labels and approved introductions; 1103 candidate annotation spans reviewed |
 | Assessment audit | 622 candidate items reconciled; each four distinct options, one correct key, valid passage anchor and eligible curricular target; all 100 Gate questions and 7/10 pass boundary |
 | Lesson access | Previous/core work requirements respected; optional reading and Gate cannot deadlock; moved readings at correct lessons; legacy completed items remain accessible |
 | Forum modes | Reading-only, translation, MC, both; task choice persists; reading-only no new reward; no accidental cloud requests |
