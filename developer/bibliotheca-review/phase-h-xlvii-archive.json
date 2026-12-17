@@ -1,0 +1,40 @@
+{
+  "rs47": {
+    "manifest": {
+      "id": "rs47",
+      "title": "The Ides of March",
+      "L": 47,
+      "sourceLabel": "Adapted from Suetonius, Divus Iulius 81, and Valerius Maximus 8.11.2",
+      "lines": 8,
+      "introStatus": "not author-edited; draft required or recover existing draft",
+      "annotations": "phase-f-annotation-batch-05.json",
+      "assessment": "phase-g-reviewed-scrolls-c.json",
+      "questionCount": 12,
+      "legacyQuestionCount": 12,
+      "baselineLesson": 47,
+      "sourceType": "canonical pre-NLE data",
+      "gate": false,
+      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+    },
+    "draft": "### 42 · The Ides of March (rs47 · XLVII)\n*Source: Suetonius, Divus Iulius 81–82; Valerius Maximus 8.11.2.*\n\nIn the Roman calendar, the Ides fell on the fifteenth day of March, May, July, and October, and on the thirteenth day of the remaining months. The Ides of March in 44 B.C. acquired a notoriety that few other dates in the ancient calendar have enjoyed. The Roman biographers and collectors of anecdotes who described the last days of Julius Caesar attached particular significance to the warnings that he was said to have received. Among the most memorable of these were the words attributed to the soothsayer Spurinna. It is characteristic of narratives of this kind that a remark which might have seemed of relatively little importance when it was made acquires considerable importance in light of the event that follows it. The account also recalls the extraordinary aversion of the Romans to the title *rēx*, a word whose political associations you have encountered repeatedly on your journey."
+  },
+  "gt47": {
+    "manifest": {
+      "id": "gt47",
+      "title": "Gate: The Ides of March, as Calpurnia Tells It",
+      "L": 47,
+      "sourceLabel": "Fictional narrator; based on ancient accounts of Calpurnia’s dream",
+      "lines": 15,
+      "introStatus": "not author-edited; draft required or recover existing draft",
+      "annotations": "phase-f-annotation-batch-05.json",
+      "assessment": "phase-g-reviewed-gate-sets.json",
+      "questionCount": 10,
+      "legacyQuestionCount": 10,
+      "baselineLesson": 47,
+      "sourceType": "canonical pre-NLE data",
+      "gate": true,
+      "migrationPolicy": "Hold; do not reinterpret saved question index or existing score, revoke completion, or pay rewards again. Preserve original state and use explicitly approved per-set version migration."
+    },
+    "draft": "### 43 · Gate: The Ides of March, as Calpurnia Tells It (gt47 · XLVII)\n*Source: Suetonius, Divus Iulius 81; Plutarch, Caesar 63–65; fictional narration.*\n\nThe ancient biographers of Julius Caesar were particularly interested in the various warnings that appeared to presage his death. Among them was a dream of his wife Calpurnia, concerning whose precise contents the ancient authors are not entirely in agreement. Suetonius associates the dream with the collapse of the ornamental pediment of the house and with the person of Caesar himself. An author writing after the event is in a position to discern a significance in such details that the person experiencing a dream could hardly possess with the same certainty. In the fictional account that follows, the public consequences of the Ides of March recede somewhat from view, and the private concerns of a woman who wishes to persuade her husband to remain at home become the principal subject. The invented dialogue is intended to illuminate that distinction, not to reproduce a conversation recorded by an ancient witness."
+  }
+}

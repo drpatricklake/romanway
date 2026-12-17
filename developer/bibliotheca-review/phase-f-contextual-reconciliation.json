@@ -1,0 +1,1846 @@
+{
+  "status": "Phase F contextual reconciliation delta; replace these complete lines of Phase C map, do not append",
+  "phaseCCorpusBlob": "f9d954998c1d6a42d467184c4bf12c5fc17b6d55",
+  "phaseECorpusBlob": "d598bcf4987867a25f3cb39000432f7837b234d3",
+  "phaseEOverlayBlob": "bdc8d2286ed00d7c6900fe79988a8ded57fe354b",
+  "phaseCTokenMapBlob": "d4d7bf770f8be029643044d2411f9eeb04750c3f",
+  "unchangedPolicy": "All other 504 lines retain prior token positions and contextual parses. For replaced lines use explicit priorPosition only; new/changed semantics get conservative annotation until curricular evidence rechecked. This is not a replacement of Phase D evidence.",
+  "replacements": [
+    {
+      "id": "rs7",
+      "L": 6,
+      "line": 4,
+      "oldCount": 10,
+      "newCount": 10,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Cāra",
+          "parse": "cārus:voc sg f agrees with Andromacha",
+          "priorPosition": 1,
+          "priorSurface": "Cāra",
+          "priorParse": "cārus:voc sg f agrees with Andromacha",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "Andromacha",
+          "parse": "Andromacha:voc sg f",
+          "priorPosition": 2,
+          "priorSurface": "Andromacha",
+          "priorParse": "Andromacha:voc sg f",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 3,
+          "surface": "Hector",
+          "parse": "Hector:nom sg m subject",
+          "priorPosition": 3,
+          "priorSurface": "Hector",
+          "priorParse": "Hector:nom sg m subject",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 4,
+          "surface": "rēspondet",
+          "parse": "rēspondeō:pres act ind 3sg",
+          "priorPosition": 4,
+          "priorSurface": "respondet",
+          "priorParse": "respondeō:pres act ind 3sg",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 5,
+          "surface": "amō",
+          "parse": "amō:pres act ind 1sg",
+          "priorPosition": 5,
+          "priorSurface": "amō",
+          "priorParse": "amō:pres act ind 1sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "tē",
+          "parse": "tū:acc sg personal pronoun direct object",
+          "priorPosition": 6,
+          "priorSurface": "tē",
+          "priorParse": "tū:acc sg personal pronoun direct object",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "sed",
+          "parse": "sed:adversative conj",
+          "priorPosition": 7,
+          "priorSurface": "sed",
+          "priorParse": "sed:adversative conj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "patriam",
+          "parse": "patria:acc sg f direct object of servāre",
+          "priorPosition": 8,
+          "priorSurface": "patriam",
+          "priorParse": "patria:acc sg f direct object of servāre",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "servāre",
+          "parse": "servō:pres act inf complement",
+          "priorPosition": 9,
+          "priorSurface": "servāre",
+          "priorParse": "servō:pres act inf complement",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "dēbeō",
+          "parse": "dēbeō:pres act ind 1sg",
+          "priorPosition": 10,
+          "priorSurface": "dēbeō",
+          "priorParse": "dēbeō:pres act ind 1sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "rs8",
+      "L": 7,
+      "line": 3,
+      "oldCount": 12,
+      "newCount": 12,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Ō",
+          "parse": "ō:interj",
+          "priorPosition": 1,
+          "priorSurface": "Ō",
+          "priorParse": "ō:interj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "Achillē",
+          "parse": "Achillēs:voc sg m Greek name",
+          "priorPosition": 2,
+          "priorSurface": "Achillēs",
+          "priorParse": "Achillēs:Vsm",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 3,
+          "surface": "inquit",
+          "parse": "inquam:pres.3s",
+          "priorPosition": 3,
+          "priorSurface": "inquit",
+          "priorParse": "inquam:pres.3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 4,
+          "surface": "memor",
+          "parse": "memor:nom sg m predicative adjective with genitive complement",
+          "priorPosition": 4,
+          "priorSurface": "memor",
+          "priorParse": "memor:Nsm",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 5,
+          "surface": "estō",
+          "parse": "sum:future imperative 2sg",
+          "priorPosition": 5,
+          "priorSurface": "estō",
+          "priorParse": "estō:future.imp.2s",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 6,
+          "surface": "patris",
+          "parse": "pater:Gsm",
+          "priorPosition": 6,
+          "priorSurface": "patris",
+          "priorParse": "pater:Gsm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "tuī",
+          "parse": "tuus:Gsm",
+          "priorPosition": 7,
+          "priorSurface": "tuī",
+          "priorParse": "tuus:Gsm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "Da",
+          "parse": "dō:pres.imp.2s",
+          "priorPosition": 8,
+          "priorSurface": "Da",
+          "priorParse": "dō:pres.imp.2s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "mihi",
+          "parse": "ego:Ds",
+          "priorPosition": 9,
+          "priorSurface": "mihi",
+          "priorParse": "ego:Ds",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "corpus",
+          "parse": "corpus:Asn",
+          "priorPosition": 10,
+          "priorSurface": "corpus",
+          "priorParse": "corpus:Asn",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 11,
+          "surface": "fīlī",
+          "parse": "fīlius:Gsm-contracted",
+          "priorPosition": 11,
+          "priorSurface": "fīlī",
+          "priorParse": "fīlius:Gsm-contracted",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 12,
+          "surface": "meī",
+          "parse": "meus:Gsm",
+          "priorPosition": 12,
+          "priorSurface": "meī",
+          "priorParse": "meus:Gsm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "rs8",
+      "L": 7,
+      "line": 4,
+      "oldCount": 10,
+      "newCount": 10,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Priamus",
+          "parse": "Priamus:nom sg m subject",
+          "priorPosition": 1,
+          "priorSurface": "Priamus",
+          "priorParse": "Priamus:nom sg m subject",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "Hectoris",
+          "parse": "Hector:gen sg m complement of memor",
+          "priorPosition": 2,
+          "priorSurface": "Hectoris",
+          "priorParse": "Hector:gen sg m complement of memor",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 3,
+          "surface": "memor",
+          "parse": "memor:nom sg m secondary predicative adjective with genitive complement",
+          "priorPosition": 3,
+          "priorSurface": "memor",
+          "priorParse": "memor:nom sg m predicate adjective agreeing with Priamus",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 4,
+          "surface": "lacrimat",
+          "parse": "lacrimō:pres act ind 3sg",
+          "priorPosition": 4,
+          "priorSurface": "lacrimat",
+          "priorParse": "lacrimō:pres act ind 3sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "Achillēs",
+          "parse": "Achillēs:nom sg m subject",
+          "priorPosition": 5,
+          "priorSurface": "Achillēs",
+          "priorParse": "Achillēs:nom sg m subject",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "autem",
+          "parse": "autem:postpositive adversative conj",
+          "priorPosition": 6,
+          "priorSurface": "autem",
+          "priorParse": "autem:postpositive adversative conj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "patris",
+          "parse": "pater:gen sg m complement of memor",
+          "priorPosition": 7,
+          "priorSurface": "patris",
+          "priorParse": "pater:gen sg m complement of memor",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "suī",
+          "parse": "suus:gen sg m reflexive possessive adjective agrees with patris",
+          "priorPosition": 8,
+          "priorSurface": "suī",
+          "priorParse": "suus:gen sg m reflexive possessive adjective agrees with patris",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "memor",
+          "parse": "memor:nom sg m secondary predicative adjective with genitive complement",
+          "priorPosition": 9,
+          "priorSurface": "memor",
+          "priorParse": "memor:nom sg m predicate adjective agrees with Achillēs",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 10,
+          "surface": "lacrimat",
+          "parse": "lacrimō:pres act ind 3sg",
+          "priorPosition": 10,
+          "priorSurface": "lacrimat",
+          "priorParse": "lacrimō:pres act ind 3sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "rs9",
+      "L": 9,
+      "line": 1,
+      "oldCount": 10,
+      "newCount": 10,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Dīdō",
+          "parse": "Dīdō:Nsf",
+          "priorPosition": 1,
+          "priorSurface": "Dīdō",
+          "priorParse": "Dīdō:Nsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "rēgīna",
+          "parse": "rēgīna:Nsf",
+          "priorPosition": 2,
+          "priorSurface": "rēgīna",
+          "priorParse": "rēgīna:Nsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 3,
+          "surface": "Carthāginis",
+          "parse": "Carthāgō:Gsf",
+          "priorPosition": 3,
+          "priorSurface": "Carthāginis",
+          "priorParse": "Carthāgō:Gsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 4,
+          "surface": "Aenēān",
+          "parse": "Aenēās:Asm",
+          "priorPosition": 4,
+          "priorSurface": "Aenēān",
+          "priorParse": "Aenēās:Asm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "amat",
+          "parse": "amō:pres.act.3s",
+          "priorPosition": 5,
+          "priorSurface": "amat",
+          "priorParse": "amō:pres.act.3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "Aenēās",
+          "parse": "Aenēās:Nsm",
+          "priorPosition": 6,
+          "priorSurface": "Aenēās",
+          "priorParse": "Aenēās:Nsm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "in",
+          "parse": "in:prepB",
+          "priorPosition": 7,
+          "priorSurface": "in",
+          "priorParse": "in:prepB",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "rēgīnae",
+          "parse": "rēgīna:Gsf",
+          "priorPosition": 8,
+          "priorSurface": "rēgīnae",
+          "priorParse": "rēgīna:Gsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "tēctō",
+          "parse": "tēctum:Bsn",
+          "priorPosition": 9,
+          "priorSurface": "tectō",
+          "priorParse": "tēctum:Bsn",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 10,
+          "surface": "manet",
+          "parse": "maneō:pres.act.3s",
+          "priorPosition": 10,
+          "priorSurface": "manet",
+          "priorParse": "maneō:pres.act.3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "rs10",
+      "L": 10,
+      "line": 4,
+      "oldCount": 10,
+      "newCount": 10,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Euryalus",
+          "parse": "Euryalus:nom sg m subject",
+          "priorPosition": 1,
+          "priorSurface": "Euryalus",
+          "priorParse": "Euryalus:nom sg m subject",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "laetus",
+          "parse": "laetus:nom sg m depictive secondary predicate",
+          "priorPosition": 2,
+          "priorSurface": "laetus",
+          "priorParse": "laetus:nom sg m predicate adjective",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 3,
+          "surface": "rēspondet",
+          "parse": "rēspondeō:pres act ind 3sg",
+          "priorPosition": 3,
+          "priorSurface": "respondet",
+          "priorParse": "respondeō:pres act ind 3sg",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 4,
+          "surface": "Tēcum",
+          "parse": "tū+cum:abl sg pronoun accompaniment + postposition",
+          "priorPosition": 4,
+          "priorSurface": "Tēcum",
+          "priorParse": "tū+cum:abl sg pronoun accompaniment + postposition",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "veniō",
+          "parse": "veniō:pres act ind 1sg",
+          "priorPosition": 5,
+          "priorSurface": "veniō",
+          "priorParse": "veniō:pres act ind 1sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "amīce",
+          "parse": "amīcus:voc sg m",
+          "priorPosition": 6,
+          "priorSurface": "amīce",
+          "priorParse": "amīcus:voc sg m",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "Nōn",
+          "parse": "nōn:negative adverb",
+          "priorPosition": 7,
+          "priorSurface": "Nōn",
+          "priorParse": "nōn:negative adverb",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "timeō",
+          "parse": "timeō:pres act ind 1sg",
+          "priorPosition": 8,
+          "priorSurface": "timeō",
+          "priorParse": "timeō:pres act ind 1sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "tē",
+          "parse": "tū:acc sg pronoun direct object",
+          "priorPosition": 9,
+          "priorSurface": "tē",
+          "priorParse": "tū:acc sg pronoun direct object",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "amō",
+          "parse": "amō:pres act ind 1sg",
+          "priorPosition": 10,
+          "priorSurface": "amō",
+          "priorParse": "amō:pres act ind 1sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "gt10",
+      "L": 10,
+      "line": 7,
+      "oldCount": 9,
+      "newCount": 9,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Iūnō",
+          "parse": "Iūnō:nom sg f subject",
+          "priorPosition": 1,
+          "priorSurface": "Iūnō",
+          "priorParse": "Iūnō:nom sg f subject",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "Allectō",
+          "parse": "Allectō:acc sg f Greek name direct object",
+          "priorPosition": 2,
+          "priorSurface": "Allectōn",
+          "priorParse": "Allectō:acc sg f Greek form direct object",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 3,
+          "surface": "furiam",
+          "parse": "furia:acc sg f apposition",
+          "priorPosition": 3,
+          "priorSurface": "fūriam",
+          "priorParse": "fūria:acc sg f apposition",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 4,
+          "surface": "vocat",
+          "parse": "vocō:pres act ind 3sg",
+          "priorPosition": 4,
+          "priorSurface": "vocat",
+          "priorParse": "vocō:pres act ind 3sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "et",
+          "parse": "et:coordinating conj",
+          "priorPosition": 5,
+          "priorSurface": "et",
+          "priorParse": "et:coordinating conj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "furia",
+          "parse": "furia:nom sg f subject",
+          "priorPosition": 6,
+          "priorSurface": "fūria",
+          "priorParse": "fūria:nom sg f subject",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 7,
+          "surface": "ad",
+          "parse": "ad:prep + acc",
+          "priorPosition": 7,
+          "priorSurface": "ad",
+          "priorParse": "ad:prep + acc",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "Turnum",
+          "parse": "Turnus:acc sg m object of ad",
+          "priorPosition": 8,
+          "priorSurface": "Turnum",
+          "priorParse": "Turnus:acc sg m object of ad",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "properat",
+          "parse": "properō:pres act ind 3sg",
+          "priorPosition": 9,
+          "priorSurface": "properat",
+          "priorParse": "properō:pres act ind 3sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "gt10",
+      "L": 10,
+      "line": 9,
+      "oldCount": 11,
+      "newCount": 11,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Furia",
+          "parse": "furia:nom sg f subject",
+          "priorPosition": 1,
+          "priorSurface": "Fūria",
+          "priorParse": "fūria:nom sg f subject",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 2,
+          "surface": "Turnum",
+          "parse": "Turnus:acc sg m direct object",
+          "priorPosition": 2,
+          "priorSurface": "Turnum",
+          "priorParse": "Turnus:acc sg m direct object",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 3,
+          "surface": "incitat",
+          "parse": "incitō:pres act ind 3sg",
+          "priorPosition": 3,
+          "priorSurface": "incitat",
+          "priorParse": "incitō:pres act ind 3sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 4,
+          "surface": "Trōiānī",
+          "parse": "Trōiānus:nom pl m substantival subject",
+          "priorPosition": 4,
+          "priorSurface": "Trōiānī",
+          "priorParse": "Trōiānus:nom pl m substantival subject",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "terram",
+          "parse": "terra:acc sg f direct object",
+          "priorPosition": 5,
+          "priorSurface": "terram",
+          "priorParse": "terra:acc sg f direct object",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "nostram",
+          "parse": "noster:acc sg f agrees with terram",
+          "priorPosition": 6,
+          "priorSurface": "nostram",
+          "priorParse": "noster:acc sg f agrees with terram",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "habent",
+          "parse": "habeō:pres act ind 3pl",
+          "priorPosition": 7,
+          "priorSurface": "habent",
+          "priorParse": "habeō:pres act ind 3pl",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "et",
+          "parse": "et:coordinating conj",
+          "priorPosition": 8,
+          "priorSurface": "et",
+          "priorParse": "et:coordinating conj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "Lāvīnia",
+          "parse": "Lāvīnia:nom sg f subject",
+          "priorPosition": 9,
+          "priorSurface": "Lāvīnia",
+          "priorParse": "Lāvīnia:nom sg f subject",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "Aenēae",
+          "parse": "Aenēās:dat sg m recipient",
+          "priorPosition": 10,
+          "priorSurface": "Aenēae",
+          "priorParse": "Aenēās:dat sg m recipient",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 11,
+          "surface": "dabitur",
+          "parse": "dō:fut pass ind 3sg",
+          "priorPosition": 11,
+          "priorSurface": "dabitur",
+          "priorParse": "dō:fut pass ind 3sg",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "rs21",
+      "L": 21,
+      "line": 8,
+      "oldCount": 21,
+      "newCount": 21,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Sextus",
+          "parse": "Sextus:Nsm-sub",
+          "priorPosition": 1,
+          "priorSurface": "Sextus",
+          "priorParse": "Sextus:Nsm-sub",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "tacita",
+          "parse": "tacitus:Apn-adj",
+          "priorPosition": 2,
+          "priorSurface": "tacita",
+          "priorParse": "tacitus:Apn-adj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 3,
+          "surface": "patris",
+          "parse": "pater:Gsm-pos",
+          "priorPosition": 3,
+          "priorSurface": "patris",
+          "priorParse": "pater:Gsm-pos",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 4,
+          "surface": "mandāta",
+          "parse": "mandātum:Apn-obj",
+          "priorPosition": 4,
+          "priorSurface": "mandāta",
+          "priorParse": "mandātum:Apn-obj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "intellēxit",
+          "parse": "intellegō:perf-act-3s",
+          "priorPosition": 5,
+          "priorSurface": "intellēxit",
+          "priorParse": "intellegō:perf-act-3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "Prīmōrēs",
+          "parse": "prīmōrēs:Apm-obj",
+          "priorPosition": 6,
+          "priorSurface": "Prīmōrēs",
+          "priorParse": "prīmōrēs:Apm-obj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "cīvitātis",
+          "parse": "cīvitās:Gsf-pos",
+          "priorPosition": 7,
+          "priorSurface": "cīvitātis",
+          "priorParse": "cīvitās:Gsf-pos",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "aliōs",
+          "parse": "alius:Apm-app",
+          "priorPosition": 8,
+          "priorSurface": "aliōs",
+          "priorParse": "alius:Apm-app",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "necāvit",
+          "parse": "necō:perf-act-3s",
+          "priorPosition": 9,
+          "priorSurface": "necāvit",
+          "priorParse": "necō:perf-act-3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "aliōs",
+          "parse": "alius:Apm-obj",
+          "priorPosition": 10,
+          "priorSurface": "aliōs",
+          "priorParse": "alius:Apm-obj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 11,
+          "surface": "in",
+          "parse": "in:prep-A",
+          "priorPosition": 11,
+          "priorSurface": "in",
+          "priorParse": "in:prep-A",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 12,
+          "surface": "exsilium",
+          "parse": "exsilium:Asn",
+          "priorPosition": 12,
+          "priorSurface": "exsilium",
+          "priorParse": "exsilium:Asn",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 13,
+          "surface": "ēgit",
+          "parse": "agō:perf-act-3s",
+          "priorPosition": 13,
+          "priorSurface": "ēgit",
+          "priorParse": "agō:perf-act-3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 14,
+          "surface": "Ita",
+          "parse": "ita:adv",
+          "priorPosition": 14,
+          "priorSurface": "Ita",
+          "priorParse": "ita:adv",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 15,
+          "surface": "Gabiī",
+          "parse": "Gabiī:nom pl m town name subject",
+          "priorPosition": 15,
+          "priorSurface": "Gabī",
+          "priorParse": "Gabī:Npm-sub",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 16,
+          "surface": "sine",
+          "parse": "sine:prep-B",
+          "priorPosition": 16,
+          "priorSurface": "sine",
+          "priorParse": "sine:prep-B",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 17,
+          "surface": "proeliō",
+          "parse": "proelium:Bsn",
+          "priorPosition": 17,
+          "priorSurface": "proeliō",
+          "priorParse": "proelium:Bsn",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 18,
+          "surface": "in",
+          "parse": "in:prep-A",
+          "priorPosition": 18,
+          "priorSurface": "in",
+          "priorParse": "in:prep-A",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 19,
+          "surface": "potestātem",
+          "parse": "potestās:Asf",
+          "priorPosition": 19,
+          "priorSurface": "potestātem",
+          "priorParse": "potestās:Asf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 20,
+          "surface": "Tarquiniī",
+          "parse": "Tarquinius:Gsm-pos",
+          "priorPosition": 20,
+          "priorSurface": "Tarquiniī",
+          "priorParse": "Tarquinius:Gsm-pos",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 21,
+          "surface": "vēnērunt",
+          "parse": "veniō:perf-act-3p",
+          "priorPosition": 21,
+          "priorSurface": "vēnērunt",
+          "priorParse": "veniō:perf-act-3p",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "rs25",
+      "L": 25,
+      "line": 7,
+      "oldCount": 9,
+      "newCount": 8,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Cloelia",
+          "parse": "Cloelia:Nsf-sub",
+          "priorPosition": 1,
+          "priorSurface": "Cloelia",
+          "priorParse": "Cloelia:Nsf-sub",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "parvōs",
+          "parse": "parvus:acc pl m adjective agrees with puerōs",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 3,
+          "surface": "puerōs",
+          "parse": "puer:acc pl m direct object",
+          "priorPosition": 2,
+          "priorSurface": "puerōs",
+          "priorParse": "puer:Apm-obj",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 4,
+          "surface": "lēgit",
+          "parse": "legō:perf-act-3s",
+          "priorPosition": 5,
+          "priorSurface": "lēgit",
+          "priorParse": "legō:perf-act-3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "et",
+          "parse": "et:conj",
+          "priorPosition": 6,
+          "priorSurface": "et",
+          "priorParse": "et:conj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "sēcum",
+          "parse": "sē:Bs+cum",
+          "priorPosition": 7,
+          "priorSurface": "sēcum",
+          "priorParse": "sē:Bs+cum",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "Rōmam",
+          "parse": "Rōma:Asf-dir",
+          "priorPosition": 8,
+          "priorSurface": "Rōmam",
+          "priorParse": "Rōma:Asf-dir",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "redūxit",
+          "parse": "redūcō:perf-act-3s",
+          "priorPosition": 9,
+          "priorSurface": "redūxit",
+          "priorParse": "redūcō:perf-act-3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "rs29",
+      "L": 27,
+      "line": 2,
+      "oldCount": 8,
+      "newCount": 8,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Rōmānī",
+          "parse": "Rōmānus:Npm-sub",
+          "priorPosition": 1,
+          "priorSurface": "Rōmānī",
+          "priorParse": "Rōmānus:Npm-sub",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "in",
+          "parse": "in:prep-B",
+          "priorPosition": 2,
+          "priorSurface": "in",
+          "priorParse": "in:prep-B",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 3,
+          "surface": "Capitōliō",
+          "parse": "Capitōlium:Bsn",
+          "priorPosition": 3,
+          "priorSurface": "Capitōliō",
+          "priorParse": "Capitōlium:Bsn",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 4,
+          "surface": "erant",
+          "parse": "sum:impf3p",
+          "priorPosition": 4,
+          "priorSurface": "erant",
+          "priorParse": "sum:impf3p",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "inter",
+          "parse": "inter:prep + acc",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 6,
+          "surface": "eōs",
+          "parse": "is:acc pl m pronoun object of inter",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 7,
+          "surface": "erat",
+          "parse": "sum:impf3s",
+          "priorPosition": 7,
+          "priorSurface": "erat",
+          "priorParse": "sum:impf3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "Mānlius",
+          "parse": "Mānlius:nom sg m subject",
+          "priorPosition": 8,
+          "priorSurface": "Mānlius",
+          "priorParse": "Mānlius:Nsm",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        }
+      ],
+      "removedOldPositions": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "rs28",
+      "L": 28,
+      "line": 3,
+      "oldCount": 9,
+      "newCount": 11,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Anteā",
+          "parse": "anteā:temporal adverb",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 2,
+          "surface": "cīvēs",
+          "parse": "cīvis:Npm",
+          "priorPosition": 1,
+          "priorSurface": "Cīvēs",
+          "priorParse": "cīvis:Npm",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 3,
+          "surface": "terram",
+          "parse": "terra:Asf",
+          "priorPosition": 2,
+          "priorSurface": "terram",
+          "priorParse": "terra:Asf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 4,
+          "surface": "in",
+          "parse": "in:prepA",
+          "priorPosition": 3,
+          "priorSurface": "in",
+          "priorParse": "in:prepA",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "hiātum",
+          "parse": "hiātus:Asm",
+          "priorPosition": 4,
+          "priorSurface": "hiātum",
+          "priorParse": "hiātus:Asm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "iēcerant",
+          "parse": "iaciō:plup act ind 3pl",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 7,
+          "surface": "hiātus",
+          "parse": "hiātus:Nsm",
+          "priorPosition": 6,
+          "priorSurface": "hiātus",
+          "priorParse": "hiātus:Nsm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "tamen",
+          "parse": "tamen:adv",
+          "priorPosition": 7,
+          "priorSurface": "tamen",
+          "priorParse": "tamen:adv",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "nōn",
+          "parse": "nōn:adv",
+          "priorPosition": 8,
+          "priorSurface": "nōn",
+          "priorParse": "nōn:adv",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "clausus",
+          "parse": "claudō:perfect passive participle nom sg m with erat",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 11,
+          "surface": "erat",
+          "parse": "sum:impf ind 3sg auxiliary of pluperfect passive",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        }
+      ],
+      "removedOldPositions": [
+        5,
+        9
+      ]
+    },
+    {
+      "id": "rs37",
+      "L": 37,
+      "line": 6,
+      "oldCount": 12,
+      "newCount": 13,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Catō",
+          "parse": "Catō:Nsm",
+          "priorPosition": 1,
+          "priorSurface": "Catō",
+          "priorParse": "Catō:Nsm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "īrātus",
+          "parse": "īrātus:nom sg m depictive adjective",
+          "priorPosition": 2,
+          "priorSurface": "īrātus",
+          "priorParse": "īrātus:Nsm",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 3,
+          "surface": "dīxit",
+          "parse": "dīcō:perf act ind 3sg",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 4,
+          "surface": "Fēminae",
+          "parse": "fēmina:Npf",
+          "priorPosition": 3,
+          "priorSurface": "Fēminae",
+          "priorParse": "fēmina:Npf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "in",
+          "parse": "in:prepA",
+          "priorPosition": 4,
+          "priorSurface": "in",
+          "priorParse": "in:prepA",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "pūblicum",
+          "parse": "pūblicum:Asn",
+          "priorPosition": 5,
+          "priorSurface": "pūblicum",
+          "priorParse": "pūblicum:Asn",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "currunt",
+          "parse": "currō:pres.act.3p",
+          "priorPosition": 6,
+          "priorSurface": "currunt",
+          "priorParse": "currō:pres.act.3p",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "et",
+          "parse": "et:conj",
+          "priorPosition": 7,
+          "priorSurface": "et",
+          "priorParse": "et:conj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "virōs",
+          "parse": "vir:Apm",
+          "priorPosition": 8,
+          "priorSurface": "virōs",
+          "priorParse": "vir:Apm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "suōs",
+          "parse": "suus:Apm",
+          "priorPosition": 9,
+          "priorSurface": "suōs",
+          "priorParse": "suus:Apm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 11,
+          "surface": "in",
+          "parse": "in:prepB",
+          "priorPosition": 10,
+          "priorSurface": "in",
+          "priorParse": "in:prepB",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 12,
+          "surface": "Forō",
+          "parse": "Forum:Bsn",
+          "priorPosition": 11,
+          "priorSurface": "Forō",
+          "priorParse": "Forum:Bsn",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 13,
+          "surface": "appellant",
+          "parse": "appellō:pres.act.3p",
+          "priorPosition": 12,
+          "priorSurface": "appellant",
+          "priorParse": "appellō:pres.act.3p",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "rs38",
+      "L": 38,
+      "line": 3,
+      "oldCount": 10,
+      "newCount": 10,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Mihi",
+          "parse": "ego:Ds",
+          "priorPosition": 1,
+          "priorSurface": "Mihi",
+          "priorParse": "ego:Ds",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "placet",
+          "parse": "placeō:pres.act.3s",
+          "priorPosition": 2,
+          "priorSurface": "placet",
+          "priorParse": "placeō:pres.act.3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 3,
+          "surface": "hanc",
+          "parse": "hic:Asf",
+          "priorPosition": 3,
+          "priorSurface": "hanc",
+          "priorParse": "hic:Asf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 4,
+          "surface": "statuam",
+          "parse": "statua:Asf",
+          "priorPosition": 4,
+          "priorSurface": "statuam",
+          "priorParse": "statua:Asf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "habēre",
+          "parse": "habeō:pres.act.inf",
+          "priorPosition": 5,
+          "priorSurface": "habēre",
+          "priorParse": "habeō:pres.act.inf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "inquit",
+          "parse": "inquam:pres.3s",
+          "priorPosition": 6,
+          "priorSurface": "inquit",
+          "priorParse": "inquam:pres.3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "Verrēs",
+          "parse": "Verrēs:Nsm",
+          "priorPosition": 7,
+          "priorSurface": "Verrēs",
+          "priorParse": "Verrēs:Nsm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "Da",
+          "parse": "dō:pres.act.imp.2s",
+          "priorPosition": 8,
+          "priorSurface": "Dā",
+          "priorParse": "dō:pres.act.imp.2s",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 9,
+          "surface": "mihi",
+          "parse": "ego:Ds",
+          "priorPosition": 9,
+          "priorSurface": "mihi",
+          "priorParse": "ego:Ds",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "eam",
+          "parse": "is:Asf",
+          "priorPosition": 10,
+          "priorSurface": "eam",
+          "priorParse": "is:Asf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "rs44",
+      "L": 44,
+      "line": 5,
+      "oldCount": 15,
+      "newCount": 16,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Sī",
+          "parse": "sī:conj",
+          "priorPosition": 1,
+          "priorSurface": "Sī",
+          "priorParse": "sī:conj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "cēterī",
+          "parse": "cēterī:Npm",
+          "priorPosition": 2,
+          "priorSurface": "cēterī",
+          "priorParse": "cēterī:Npm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 3,
+          "surface": "nōn",
+          "parse": "nōn:negative adverb",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 4,
+          "surface": "ībunt",
+          "parse": "eō:fut act ind 3pl",
+          "priorPosition": null,
+          "priorSurface": null,
+          "priorParse": null,
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 5,
+          "surface": "tamen",
+          "parse": "tamen:adv",
+          "priorPosition": 4,
+          "priorSurface": "tamen",
+          "priorParse": "tamen:adv",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "cum",
+          "parse": "cum:prepB",
+          "priorPosition": 5,
+          "priorSurface": "cum",
+          "priorParse": "cum:prepB",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "decimā",
+          "parse": "decimus:Bsf",
+          "priorPosition": 6,
+          "priorSurface": "decimā",
+          "priorParse": "decimus:Bsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "legiōne",
+          "parse": "legiō:Bsf",
+          "priorPosition": 7,
+          "priorSurface": "legiōne",
+          "priorParse": "legiō:Bsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "sōlā",
+          "parse": "sōlus:Bsf",
+          "priorPosition": 8,
+          "priorSurface": "sōlā",
+          "priorParse": "sōlus:Bsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "ībō",
+          "parse": "eō:fut.act.1s",
+          "priorPosition": 9,
+          "priorSurface": "ībō",
+          "priorParse": "eō:fut.act.1s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 11,
+          "surface": "ea",
+          "parse": "is:Nsf",
+          "priorPosition": 10,
+          "priorSurface": "ea",
+          "priorParse": "is:Nsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 12,
+          "surface": "legiō",
+          "parse": "legiō:Nsf",
+          "priorPosition": 11,
+          "priorSurface": "legiō",
+          "priorParse": "legiō:Nsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 13,
+          "surface": "mea",
+          "parse": "meus:Nsf",
+          "priorPosition": 12,
+          "priorSurface": "mea",
+          "priorParse": "meus:Nsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 14,
+          "surface": "cohors",
+          "parse": "cohors:Nsf",
+          "priorPosition": 13,
+          "priorSurface": "cohors",
+          "priorParse": "cohors:Nsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 15,
+          "surface": "praetōria",
+          "parse": "praetōrius:Nsf",
+          "priorPosition": 14,
+          "priorSurface": "praetōria",
+          "priorParse": "praetōrius:Nsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 16,
+          "surface": "erit",
+          "parse": "sum:fut.3s",
+          "priorPosition": 15,
+          "priorSurface": "erit",
+          "priorParse": "sum:fut.3s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": [
+        3
+      ]
+    },
+    {
+      "id": "rs46",
+      "L": 46,
+      "line": 3,
+      "oldCount": 14,
+      "newCount": 14,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Vōs",
+          "parse": "vōs:Np",
+          "priorPosition": 1,
+          "priorSurface": "Vōs",
+          "priorParse": "vōs:Np",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "ad",
+          "parse": "ad:prepA",
+          "priorPosition": 2,
+          "priorSurface": "ad",
+          "priorParse": "ad:prepA",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 3,
+          "surface": "nāvēs",
+          "parse": "nāvis:Apf",
+          "priorPosition": 3,
+          "priorSurface": "nāvēs",
+          "priorParse": "nāvis:Apf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 4,
+          "surface": "īte",
+          "parse": "eō:pres.act.imp.2p",
+          "priorPosition": 4,
+          "priorSurface": "īte",
+          "priorParse": "eō:pres.act.imp.2p",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 5,
+          "surface": "ego",
+          "parse": "ego:Ns",
+          "priorPosition": 5,
+          "priorSurface": "ego",
+          "priorParse": "ego:Ns",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "Caesaris",
+          "parse": "Caesar:Gsm",
+          "priorPosition": 6,
+          "priorSurface": "Caesaris",
+          "priorParse": "Caesar:Gsm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "veniam",
+          "parse": "venia:Asf",
+          "priorPosition": 7,
+          "priorSurface": "veniam",
+          "priorParse": "venia:Asf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "nōn",
+          "parse": "nōn:adv",
+          "priorPosition": 8,
+          "priorSurface": "nōn",
+          "priorParse": "nōn:adv",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "petam",
+          "parse": "petō:fut.act.1s",
+          "priorPosition": 9,
+          "priorSurface": "petam",
+          "priorParse": "petō:fut.act.1s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "Mālō",
+          "parse": "mālō:pres.act.1s",
+          "priorPosition": 10,
+          "priorSurface": "Mālō",
+          "priorParse": "mālō:pres.act.1s",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 11,
+          "surface": "hīc",
+          "parse": "hīc:adv",
+          "priorPosition": 11,
+          "priorSurface": "hic",
+          "priorParse": "hīc:adv",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 12,
+          "surface": "manēre",
+          "parse": "maneō:pres.act.inf",
+          "priorPosition": 12,
+          "priorSurface": "manēre",
+          "priorParse": "maneō:pres.act.inf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 13,
+          "surface": "quam",
+          "parse": "quam:comparison",
+          "priorPosition": 13,
+          "priorSurface": "quam",
+          "priorParse": "quam:comparison",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 14,
+          "surface": "fugere",
+          "parse": "fugiō:pres.act.inf",
+          "priorPosition": 14,
+          "priorSurface": "fugere",
+          "priorParse": "fugiō:pres.act.inf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    },
+    {
+      "id": "ld54",
+      "L": 54,
+      "line": 1,
+      "oldCount": 12,
+      "newCount": 12,
+      "rows": [
+        {
+          "position": 1,
+          "surface": "Postquam",
+          "parse": "postquam:temporal.conj",
+          "priorPosition": 1,
+          "priorSurface": "Postquam",
+          "priorParse": "postquam:temporal.conj",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 2,
+          "surface": "Hierosolyma",
+          "parse": "Hierosolyma:nom pl n subject",
+          "priorPosition": 2,
+          "priorSurface": "Hierosolyma",
+          "priorParse": "Hierosolyma:Nsf",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 3,
+          "surface": "capta",
+          "parse": "capiō:perfect passive participle nom pl n",
+          "priorPosition": 3,
+          "priorSurface": "capta",
+          "priorParse": "capiō:PPP.Nsf",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 4,
+          "surface": "sunt",
+          "parse": "sum:pres ind 3pl auxiliary of perfect passive",
+          "priorPosition": 4,
+          "priorSurface": "est",
+          "priorParse": "sum:pres.3s-aux",
+          "evidencePolicy": "recheck Phase D sense/form before omission; no automatic evidence transfer"
+        },
+        {
+          "position": 5,
+          "surface": "Iūdaeī",
+          "parse": "Iūdaeus:Npm",
+          "priorPosition": 5,
+          "priorSurface": "Iūdaeī",
+          "priorParse": "Iūdaeus:Npm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 6,
+          "surface": "quī",
+          "parse": "quī:Npm",
+          "priorPosition": 6,
+          "priorSurface": "quī",
+          "priorParse": "quī:Npm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 7,
+          "surface": "in",
+          "parse": "in:prepB",
+          "priorPosition": 7,
+          "priorSurface": "in",
+          "priorParse": "in:prepB",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 8,
+          "surface": "arce",
+          "parse": "arx:Bsf",
+          "priorPosition": 8,
+          "priorSurface": "arce",
+          "priorParse": "arx:Bsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 9,
+          "surface": "Masadā",
+          "parse": "Masada:Bsf",
+          "priorPosition": 9,
+          "priorSurface": "Masadā",
+          "priorParse": "Masada:Bsf",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 10,
+          "surface": "manēbant",
+          "parse": "maneō:impf.act.3p",
+          "priorPosition": 10,
+          "priorSurface": "manēbant",
+          "priorParse": "maneō:impf.act.3p",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 11,
+          "surface": "Rōmānīs",
+          "parse": "Rōmānus:Dpm",
+          "priorPosition": 11,
+          "priorSurface": "Rōmānīs",
+          "priorParse": "Rōmānus:Dpm",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        },
+        {
+          "position": 12,
+          "surface": "resistēbant",
+          "parse": "resistō:impf.act.3p",
+          "priorPosition": 12,
+          "priorSurface": "resistēbant",
+          "priorParse": "resistō:impf.act.3p",
+          "evidencePolicy": "reuse prior evidence by priorPosition; recheck surrounding context"
+        }
+      ],
+      "removedOldPositions": []
+    }
+  ]
+}

@@ -1,0 +1,1178 @@
+{
+  "rs7": {
+    "id": "rs7",
+    "L": 6,
+    "title": "Hector and Andromache",
+    "lines": [
+      "Graecī Trōiam dēlēre parant. Hector, fīlius Priamī, ad portās urbis properat.",
+      "Ibi Andromacha, fēmina Hectoris, cum fīliō stat. Lacrimat et marītum vocat:",
+      "“Ō Hector, cūr ad bellum properās? Tū mihi es pater et māter et frāter et marītus. Manē hīc, cāre marīte!”",
+      "“Cāra Andromacha,” Hector respondet, “amō tē, sed patriam servāre dēbeō.”",
+      "Tum Hector fīlium portāre parat. Puer autem galeam patris timet et clāmat.",
+      "Rīdent pater māterque. Hector galeam in terrā pōnit et fīlium ōsculātur.",
+      "“Ō Iuppiter,” inquit, “da fīliō meō magnam glōriam!”",
+      "Hector ad bellum properat; Andromacha lacrimat."
+    ],
+    "lineGloss": [
+      [
+        1,
+        "Graecī: Greeks; Trōiam: Troy (acc.); Hector, Hectoris: Hector; Priamī: of Priam; urbis: of the city (third declension)."
+      ],
+      [
+        2,
+        "Ibi: there; Andromacha: Andromache; Hectoris: of Hector; fēmina here means wife; lacrimat: weeps; marītum: husband (acc.)."
+      ],
+      [
+        3,
+        "cūr: why; tū mihi es: you are to me; pater / māter / frāter / marītus: father / mother / brother / husband; hīc: here; cāre marīte: dear husband (direct address)."
+      ],
+      [
+        4,
+        "cāra: dear; amō tē: I love you."
+      ],
+      [
+        5,
+        "tum: then; autem: however; galeam: helmet; patris: of his father; timet: fears; clāmat: cries out."
+      ],
+      [
+        6,
+        "rīdent: laugh; pater māterque: father and mother; pōnit: places; ōsculātur: kisses (deponent, passive in form, active in meaning)."
+      ],
+      [
+        7,
+        "Iuppiter: Jupiter; inquit: says; fīliō meō: to my son; magnam glōriam: great glory."
+      ],
+      [
+        8,
+        "lacrimat: weeps."
+      ]
+    ],
+    "q": [
+      [
+        "read",
+        "What are the Greeks preparing to do? (line 1)",
+        "Destroy Troy",
+        "Defend Troy",
+        "Leave Greece",
+        "Build a city",
+        "Parant + infinitive indicates what they intend to do. Latin: Trōiam dēlēre parant"
+      ],
+      [
+        "read",
+        "With whom does Andromache stand? (line 2)",
+        "Her son",
+        "Priam",
+        "A Greek soldier",
+        "Her brother",
+        "Cum identifies the person accompanying her. Latin: cum fīliō stat"
+      ],
+      [
+        "grammar",
+        "What does cum fīliō express? (line 2)",
+        "With her son",
+        "To her son",
+        "Of her son",
+        "Without her son",
+        "Cum + ablative expresses accompaniment. Latin: cum fīliō"
+      ],
+      [
+        "read",
+        "What does Andromache ask Hector to do? (line 3)",
+        "Remain here",
+        "Go to Greece",
+        "Call Priam",
+        "Give her a helmet",
+        "Manē is the command to stay. Latin: Manē hīc"
+      ],
+      [
+        "read",
+        "How does Andromache describe Hector's place in her life? (line 3)",
+        "Father, mother, brother, and husband",
+        "Father and king only",
+        "A brother but not a husband",
+        "A friend of Priam",
+        "The repeated conjunction links the four family roles. Latin: pater et māter et frāter et marītus"
+      ],
+      [
+        "read",
+        "Why does Hector believe he must depart? (line 4)",
+        "He must protect his country",
+        "He does not love Andromache",
+        "He fears Priam",
+        "He seeks a new home",
+        "His obligation is to save his country. Latin: patriam servāre dēbeō"
+      ],
+      [
+        "grammar",
+        "What is servāre? (line 4)",
+        "Present active infinitive, to save",
+        "A command to save",
+        "A present passive verb",
+        "A plural noun",
+        "The infinitive follows dēbeō. Latin: servāre"
+      ],
+      [
+        "read",
+        "What frightens the child? (line 5)",
+        "His father's helmet",
+        "His mother",
+        "The city gates",
+        "Jupiter",
+        "The child's fear concerns the helmet. Latin: galeam patris timet"
+      ],
+      [
+        "read",
+        "What does Hector do before kissing his son? (line 6)",
+        "Places the helmet on the ground",
+        "Calls the Greek army",
+        "Gives the helmet to Priam",
+        "Sends the child away",
+        "The helmet is set aside. Latin: galeam in terrā pōnit"
+      ],
+      [
+        "read",
+        "What does Hector ask Jupiter to give his son? (line 7)",
+        "Great glory",
+        "A ship",
+        "A new country",
+        "A palace",
+        "The prayer asks for glory. Latin: da fīliō meō magnam glōriam"
+      ],
+      [
+        "read",
+        "How does the episode end? (line 8)",
+        "Hector goes to war and Andromache weeps",
+        "Both leave for battle",
+        "Hector remains at home",
+        "The Greeks surrender",
+        "The final parallel clauses contrast their actions. Latin: Hector ad bellum properat; Andromacha lacrimat"
+      ]
+    ],
+    "status": "contextual phrase notes and replacement questions drafted; token gloss map and curriculum/scholarly review still required"
+  },
+  "rs8": {
+    "id": "rs8",
+    "L": 7,
+    "title": "Achilles and the Two Jars",
+    "lines": [
+      "Noctū Priamus, senex rēx Trōiae, ad castra Graecōrum properat. Multa dōna portat.",
+      "Ibi genua Achillis complectitur et manūs saevās Achillis ōsculātur.",
+      "“Ō Achillēs,” inquit, “memor estō patris tuī! Da mihi corpus fīliī meī!”",
+      "Priamus Hectoris memor lacrimat; Achillēs autem patris suī memor lacrimat.",
+      "Tum Achillēs Priamum verbīs plācat:",
+      "“Duo vāsa in domō Iovis sunt: in alterō bona, in alterō mala. Aliīs Iuppiter bona malaque dat; aliīs mala tantum. Multa mala hominēs habent.”",
+      "Iram tandem dēpōnit Achillēs et corpus Hectoris Priamō reddit."
+    ],
+    "lineGloss": [
+      [
+        1,
+        "Noctū: at night; Priamus: Priam; senex rēx Trōiae: the elderly king of Troy; castra: camp; dōna: gifts."
+      ],
+      [
+        2,
+        "genua Achillis complectitur: embraces Achilles's knees; manūs saevās Achillis: Achilles's terrible hands; ōsculātur: kisses."
+      ],
+      [
+        3,
+        "inquit: says; memor estō patris tuī: remember your father (memor with genitive; estō is a future imperative); mihi: to me; corpus fīliī meī: the body of my son."
+      ],
+      [
+        4,
+        "Hectoris memor: remembering Hector; patris suī memor: remembering his own father; lacrimat: weeps; autem: however."
+      ],
+      [
+        5,
+        "Tum: then; verbīs plācat: consoles or calms with words."
+      ],
+      [
+        6,
+        "duo vāsa: two jars; in domō Iovis: in Jupiter's house; in alterō … in alterō: in the one … in the other; aliīs … aliīs: to some … to others; tantum: only; hominēs: human beings."
+      ],
+      [
+        7,
+        "iram dēpōnit: lays aside his anger; tandem: at last; Priamō reddit: returns to Priam."
+      ]
+    ],
+    "q": [
+      [
+        "read",
+        "Who travels to the Greek camp? (line 1)",
+        "Priam, king of Troy",
+        "Hector, son of Priam",
+        "Paris, a Trojan prince",
+        "Ulysses, a Greek commander",
+        "The apposition identifies Priam. Latin: Priamus, senex rēx Trōiae"
+      ],
+      [
+        "read",
+        "What does Priam bring? (line 1)",
+        "Many gifts",
+        "A message from Jupiter",
+        "A Greek prisoner",
+        "A jar of water",
+        "The gifts accompany his supplication. Latin: Multa dōna portat"
+      ],
+      [
+        "grammar",
+        "What is the number of multa dōna? (line 1)",
+        "Plural",
+        "Singular",
+        "Dual",
+        "Indeclinable",
+        "The neuter plural adjective agrees with dōna. Latin: Multa dōna"
+      ],
+      [
+        "read",
+        "What gesture does Priam make? (line 2)",
+        "Embraces Achilles's knees and kisses his hands",
+        "Strikes Achilles with a sword",
+        "Raises a jar to Jupiter",
+        "Refuses to approach Achilles",
+        "He approaches as a suppliant. Latin: genua Achillis complectitur"
+      ],
+      [
+        "read",
+        "Whom does Priam ask Achilles to remember? (line 3)",
+        "His father",
+        "His commander",
+        "His mother",
+        "Hector's wife",
+        "Patris tuī is the genitive complement. Latin: memor estō patris tuī"
+      ],
+      [
+        "read",
+        "What does Priam request? (line 3)",
+        "His son's body",
+        "A share of Achilles's wealth",
+        "The Greek camp",
+        "A return to battle",
+        "The request is for Hector's body. Latin: Da mihi corpus fīliī meī"
+      ],
+      [
+        "read",
+        "Why do the two men weep? (line 4)",
+        "Priam remembers Hector; Achilles remembers his own father",
+        "Both remember Priam",
+        "Both have lost their wealth",
+        "Neither understands Jupiter",
+        "The parallel clauses show different but related grief. Latin: Priamus Hectoris memor lacrimat; Achillēs autem patris suī memor lacrimat"
+      ],
+      [
+        "read",
+        "What is in Jupiter's jars? (line 6)",
+        "Good things in one and bad things in the other",
+        "Wine in both",
+        "Gold in one and water in the other",
+        "Only good things",
+        "The jars represent different fortunes. Latin: in alterō bona, in alterō mala"
+      ],
+      [
+        "read",
+        "What does Jupiter give some people? (line 6)",
+        "Both good and bad things",
+        "Only good things",
+        "Nothing at all",
+        "Two physical jars",
+        "The story describes a mixture of fortunes. Latin: Aliīs Iuppiter bona malaque dat"
+      ],
+      [
+        "read",
+        "What does Achilles do at the end? (line 7)",
+        "Lays aside anger and returns Hector's body",
+        "Returns to battle",
+        "Keeps the gifts and refuses Priam",
+        "Leaves Troy with Priam",
+        "Reconciliation concludes the episode. Latin: Iram tandem dēpōnit Achillēs"
+      ]
+    ],
+    "status": "contextual phrase notes and replacement questions drafted; token gloss map and curriculum/scholarly review still required"
+  },
+  "rs6": {
+    "id": "rs6",
+    "L": 8,
+    "title": "Ulysses and the Bag of Winds",
+    "lines": [
+      "Ulixēs, post multa perīcula, per aquās cum nautīs nāvigat. Ad īnsulam Aeolī properant. Aeolus, ventōrum dominus, Graecōs benignē salūtat.",
+      "Saccum Ulixī dat; in saccō ventī cēlantur.",
+      "“Saccum servā, Ulixēs! Zephyrus tē ad patriam portābit.”",
+      "Novem diēs nāvigant Graecī; decimō diē ōrās patriae vident.",
+      "Ulixēs multōs diēs labōrat; tandem dormit. Nautae saccum spectant:",
+      "“Ulixēs aurum argentumque habet; nōbīs autem pecūnia nōn est!”",
+      "Saccus ā nautīs aperītur; statim ē saccō ruunt ventī.",
+      "Māgnā tempestāte Graecī ad īnsulam Aeolī reportantur.",
+      "Patria iam prope erat; nunc nōn prope est."
+    ],
+    "lineGloss": [
+      [
+        1,
+        "Ulixēs: Ulysses; post: after; Aeolus: Aeolus; Aeolī: of Aeolus; ventōrum dominus: master of the winds; benignē: kindly."
+      ],
+      [
+        2,
+        "saccus: bag; Ulixī: to Ulysses; ventī: winds."
+      ],
+      [
+        3,
+        "Zephyrus: the west wind; tē: you (accusative)."
+      ],
+      [
+        4,
+        "novem: nine; diēs: days; decimō diē: on the tenth day."
+      ],
+      [
+        5,
+        "multōs diēs: for many days; tandem: at last; dormit: sleeps."
+      ],
+      [
+        6,
+        "argentumque: and silver; nōbīs … pecūnia nōn est: we have no money; autem: however."
+      ],
+      [
+        7,
+        "aperītur: is opened; statim: at once; ruunt: rush."
+      ],
+      [
+        8,
+        "tempestāte: by a storm; reportantur: are carried back."
+      ],
+      [
+        9,
+        "iam: already."
+      ]
+    ],
+    "q": [
+      [
+        "read",
+        "Who welcomes the Greeks? (line 1)",
+        "Aeolus",
+        "Zephyrus",
+        "Priam",
+        "Hector",
+        "Aeolus is the subject of salūtat. Latin: Graecōs benignē salūtat"
+      ],
+      [
+        "grammar",
+        "What does cum nautīs mean? (line 1)",
+        "With sailors",
+        "To sailors",
+        "Of sailors",
+        "Without sailors",
+        "Cum takes the ablative. Latin: cum nautīs"
+      ],
+      [
+        "read",
+        "What is hidden in the bag? (line 2)",
+        "Winds",
+        "Gold",
+        "Silver",
+        "Water",
+        "The companions later mistake the contents. Latin: in saccō ventī cēlantur"
+      ],
+      [
+        "grammar",
+        "What voice is cēlantur? (line 2)",
+        "Passive",
+        "Active",
+        "Imperative",
+        "Infinitive",
+        "-ntur marks third-person plural present passive. Latin: cēlantur"
+      ],
+      [
+        "read",
+        "Which wind will carry Ulysses home? (line 3)",
+        "Zephyrus",
+        "The north wind",
+        "All the winds",
+        "No wind",
+        "Aeolus names the helpful west wind. Latin: Zephyrus tē ad patriam portābit"
+      ],
+      [
+        "read",
+        "When do the Greeks see the shores? (line 4)",
+        "On the tenth day",
+        "On the first day",
+        "After a month",
+        "Before leaving the island",
+        "The number expression marks the time. Latin: decimō diē ōrās patriae vident"
+      ],
+      [
+        "read",
+        "What does Ulysses do after working for many days? (line 5)",
+        "Sleeps",
+        "Opens the bag",
+        "Hides the gold",
+        "Calls Aeolus",
+        "His exhaustion provides the opportunity. Latin: tandem dormit"
+      ],
+      [
+        "read",
+        "What do the sailors believe Ulysses possesses? (line 6)",
+        "Gold and silver",
+        "Only food",
+        "A letter",
+        "A sword",
+        "Their suspicion is expressed in direct speech. Latin: aurum argentumque habet"
+      ],
+      [
+        "grammar",
+        "What is the subject of aperītur? (line 7)",
+        "Saccus",
+        "Nautīs",
+        "Ventī",
+        "Saccō",
+        "The bag is the grammatical subject of the passive. Latin: Saccus ā nautīs aperītur"
+      ],
+      [
+        "read",
+        "Where are the Greeks carried back? (line 8)",
+        "The island of Aeolus",
+        "Troy",
+        "Carthage",
+        "The Greek camp",
+        "The storm reverses their progress. Latin: ad īnsulam Aeolī reportantur"
+      ],
+      [
+        "read",
+        "What does the last sentence emphasize? (line 9)",
+        "The homeland was near but is no longer near",
+        "They have reached home",
+        "The sailors were never near home",
+        "Aeolus has lost his island",
+        "The antithesis contrasts past proximity and present distance. Latin: Patria iam prope erat; nunc nōn prope est"
+      ]
+    ],
+    "status": "contextual phrase notes and replacement questions drafted; token gloss map and curriculum/scholarly review still required"
+  },
+  "rs21": {
+    "id": "rs21",
+    "L": 21,
+    "title": "The Poppy Heads at Gabii",
+    "lines": [
+      "Tarquinius Superbus, cum Gabiōs armīs expugnāre nōn posset, dolō urbem expugnāre cupiēbat.",
+      "Sextus Tarquinius, fīlius rēgis, ad Gabiōs fūgit et dē malīs factīs patris nārrāvit.",
+      "“Pater meus,” inquit, “nōn sōlum hostibus sed etiam līberīs suīs nocet. Apud vōs salūtem petō.”",
+      "Gabīnī verbīs iuvenis crēdidērunt. Mox Sextus tantam apud eōs auctōritātem habēbat ut prīnceps urbis esset.",
+      "Tum nūntium Rōmam ad patrem mīsit: “Quid nunc facere dēbeō?”",
+      "Rēx nūntiō nihil respondit. In hortum trānsiit, ibique summōrum papāverum capita baculō dēcussit.",
+      "Nūntius, respōnsum exspectāns, tandem Gabiōs rediit et Sextō omnia nārrāvit.",
+      "Sextus tacita patris mandāta intellēxit. Prīmōrēs cīvitātis aliōs necāvit, aliōs in exsilium ēgit. Ita Gabī sine proeliō in potestātem Tarquiniī vēnērunt."
+    ],
+    "lineGloss": [
+      [
+        1,
+        "Gabī, Gabiōrum: Gabii; cum … nōn posset: since he could not (circumstantial cum); armīs: by force of arms; dolō: by deception; cupiēbat: wished."
+      ],
+      [
+        2,
+        "fūgit: fled; factīs: deeds; nārrāvit: related."
+      ],
+      [
+        3,
+        "nōn sōlum … sed etiam: not only … but also; nocet: harms (takes dative hostibus, līberīs); petō: seek."
+      ],
+      [
+        4,
+        "Gabīnī: inhabitants of Gabii; iuvenis: of the young man; crēdidērunt: trusted; tantam … ut … esset: such great … that he was."
+      ],
+      [
+        5,
+        "quid: what; facere: do."
+      ],
+      [
+        6,
+        "trānsiit: crossed over; ibique: and there; summōrum papāverum capita: the heads of the tallest poppies; baculō: with a stick; dēcussit: struck off."
+      ],
+      [
+        7,
+        "respōnsum: reply; exspectāns: waiting for; tandem: at last; rediit: returned."
+      ],
+      [
+        8,
+        "tacita patris mandāta: his father's silent instructions; intellēxit: understood; prīmōrēs cīvitātis: leading citizens; aliōs … aliōs: some … others; in exsilium ēgit: drove into exile; in potestātem … vēnērunt: came under the control of."
+      ]
+    ],
+    "q": [
+      [
+        "read",
+        "Why does Tarquin resort to deception? (line 1)",
+        "He cannot capture Gabii by force",
+        "He wants to leave Rome",
+        "His son has defeated him",
+        "He has no garden",
+        "The opening contrasts force and deception. Latin: armīs expugnāre nōn posset"
+      ],
+      [
+        "read",
+        "Whose alleged wrongdoing does Sextus describe? (line 2)",
+        "His father's",
+        "The Gabinians'",
+        "Brutus's",
+        "The messenger's",
+        "Sextus claims to be a victim of his father. Latin: dē malīs factīs patris"
+      ],
+      [
+        "grammar",
+        "What is the case of hostibus with nocet? (line 3)",
+        "Dative",
+        "Accusative",
+        "Nominative",
+        "Genitive",
+        "Noceō takes a dative object; this is supplied in the annotation. Latin: hostibus"
+      ],
+      [
+        "read",
+        "How do the Gabinians initially respond to Sextus? (line 4)",
+        "Trust his words",
+        "Expel him",
+        "Capture Tarquin",
+        "Ask Rome for help",
+        "They believe his claims. Latin: Gabīnī verbīs iuvenis crēdidērunt"
+      ],
+      [
+        "read",
+        "Why is a messenger sent to Rome? (line 5)",
+        "To ask what Sextus should do next",
+        "To buy poppies",
+        "To declare war",
+        "To surrender Sextus",
+        "The direct question asks for instruction. Latin: Quid nunc facere dēbeō?"
+      ],
+      [
+        "read",
+        "How does Tarquin answer? (line 6)",
+        "He strikes off the tallest poppy heads",
+        "He gives a written reply",
+        "He orders the messenger to return at once",
+        "He says he will surrender",
+        "His actions replace spoken instructions. Latin: summōrum papāverum capita baculō dēcussit"
+      ],
+      [
+        "grammar",
+        "What does baculō express? (line 6)",
+        "Means or instrument",
+        "Personal agent",
+        "Place to which",
+        "Direct object",
+        "The ablative indicates the instrument. Latin: baculō"
+      ],
+      [
+        "read",
+        "What does the messenger report? (line 7)",
+        "Everything he has observed",
+        "A written command",
+        "The king's spoken speech",
+        "Nothing at all",
+        "He reports the event to Sextus. Latin: Sextō omnia nārrāvit"
+      ],
+      [
+        "read",
+        "How does Sextus interpret the gesture? (line 8)",
+        "As instructions against the leading citizens",
+        "As advice to cultivate a garden",
+        "As a demand to return to Rome",
+        "As a sign that the war is over",
+        "The symbolic action guides his conduct. Latin: Prīmōrēs cīvitātis aliōs necāvit"
+      ],
+      [
+        "read",
+        "What ultimately happens to Gabii? (line 8)",
+        "It comes under Tarquin's control without battle",
+        "It conquers Rome",
+        "It remains independent",
+        "It elects Brutus king",
+        "Deception succeeds where force failed. Latin: sine proeliō in potestātem Tarquiniī vēnērunt"
+      ]
+    ],
+    "status": "contextual phrase notes and replacement questions drafted; token gloss map and curriculum/scholarly review still required"
+  },
+  "rs25": {
+    "id": "rs25",
+    "L": 25,
+    "title": "Cloelia and the Etruscan King",
+    "lines": [
+      "Pāce cum Porsennā factā, Rōmānī obsidēs rēgī Etrūscōrum dedērunt. Inter obsidēs erat puella, Cloelia nōmine, ēgregiā virtūte.",
+      "Cum castra hostium haud procul ā Tiberī essent, Cloelia cōnsilium iniit. “Cūr,” inquit, “apud hostēs manēmus? Patria nostra trāns flūmen est!”",
+      "Dux agminis virginum facta, Cloelia inter tēla hostium Tiberim trānāvit, virginēsque omnēs incolumēs Rōmam redūxit.",
+      "Porsenna prīmō īrā incēnsus est; deinde virtūtem puellae mīrātus est.",
+      "“Hoc factum,” inquit, “Coclitis Mūciīque factīs maius est. Sed fidem servāre dēbētis, Rōmānī. Cloeliam mihi reddite!”",
+      "Rōmānī, fidem servāre cupientēs, Cloeliam ad rēgem remīsērunt. Porsenna autem puellam laudāvit et partem obsidum eī dedit.",
+      "Cloelia puerōs aetāte minimōs lēgit et sēcum Rōmam redūxit.",
+      "Rōmānī tantam in virgine virtūtem novō genere honōris celebrāvērunt: in summā Sacrā Viā statua virginis in equō posita est."
+    ],
+    "lineGloss": [
+      [
+        1,
+        "Pāce cum Porsennā factā: after peace had been made with Porsenna; obsidēs: hostages; nōmine: by name; ēgregiā virtūte: of outstanding courage."
+      ],
+      [
+        2,
+        "cum … essent: since … were; haud procul: not far; Tiberī: the Tiber (ablative); cōnsilium iniit: formed a plan; trāns flūmen: across the river."
+      ],
+      [
+        3,
+        "dux agminis virginum: leader of the band of maidens; tēla: missiles; Tiberim trānāvit: swam across the Tiber; incolumēs: unharmed; redūxit: led back."
+      ],
+      [
+        4,
+        "īrā incēnsus est: was inflamed with anger; mīrātus est: admired."
+      ],
+      [
+        5,
+        "Coclitis Mūciīque factīs: than the deeds of Cocles and Mucius (ablative of comparison); fidem servāre: keep faith; reddite: give back."
+      ],
+      [
+        6,
+        "fidem servāre cupientēs: wishing to keep faith; remīsērunt: sent back; autem: however; partem obsidum: a portion of the hostages."
+      ],
+      [
+        7,
+        "aetāte minimōs: youngest in age; sēcum: with herself."
+      ],
+      [
+        8,
+        "tantam … virtūtem: so great a courage; novō genere honōris: with a new kind of honor; in summā Sacrā Viā: at the upper end of the Sacred Way; statua virginis in equō: statue of the maiden on horseback."
+      ]
+    ],
+    "q": [
+      [
+        "read",
+        "Why are Roman hostages with Porsenna? (line 1)",
+        "Peace has been made with him",
+        "Rome is celebrating a festival",
+        "They have enlisted as soldiers",
+        "They are visiting their families",
+        "Hostages are entrusted to the king. Latin: Rōmānī obsidēs rēgī Etrūscōrum dedērunt"
+      ],
+      [
+        "read",
+        "What quality distinguishes Cloelia? (line 1)",
+        "Outstanding courage",
+        "Great wealth",
+        "Skill in farming",
+        "Royal birth",
+        "The ablative phrase describes her character. Latin: ēgregiā virtūte"
+      ],
+      [
+        "read",
+        "Where does Cloelia say their homeland lies? (line 2)",
+        "Across the river",
+        "Beyond the sea",
+        "In Etruria",
+        "In the camp",
+        "The river separates them from home. Latin: Patria nostra trāns flūmen est"
+      ],
+      [
+        "read",
+        "How does Cloelia bring the maidens to safety? (line 3)",
+        "She leads them across the Tiber",
+        "She obtains a boat from Rome",
+        "She negotiates with the guards",
+        "She waits for a Roman army",
+        "The episode recounts their daring swim. Latin: Tiberim trānāvit"
+      ],
+      [
+        "grammar",
+        "What case is virginum in dux agminis virginum? (line 3)",
+        "Genitive plural",
+        "Dative singular",
+        "Accusative plural",
+        "Ablative singular",
+        "It identifies the maidens composing the band. Latin: virginum"
+      ],
+      [
+        "read",
+        "How does Porsenna's reaction change? (line 4)",
+        "From anger to admiration",
+        "From joy to fear",
+        "From pity to contempt",
+        "From indifference to anger",
+        "Deinde marks the change of attitude. Latin: deinde virtūtem puellae mīrātus est"
+      ],
+      [
+        "read",
+        "Why does Porsenna ask Rome to return Cloelia? (line 5)",
+        "The Romans must honor their agreement",
+        "He wants to attack Rome again",
+        "He denies her courage",
+        "He has lost his own daughter",
+        "Fidēs is central to the agreement. Latin: fidem servāre dēbētis"
+      ],
+      [
+        "read",
+        "How do the Romans respond? (line 6)",
+        "Send Cloelia back to the king",
+        "Declare war",
+        "Keep all hostages",
+        "Refuse to answer",
+        "They honor the agreement. Latin: Cloeliam ad rēgem remīsērunt"
+      ],
+      [
+        "read",
+        "Whom does Cloelia choose to return with her? (line 7)",
+        "The youngest boys",
+        "The oldest men",
+        "The Etruscan guards",
+        "Only her own family",
+        "She chooses the youngest. Latin: puerōs aetāte minimōs lēgit"
+      ],
+      [
+        "read",
+        "What honor does Rome give her? (line 8)",
+        "An equestrian statue",
+        "A consulship",
+        "A crown of gold",
+        "A new temple",
+        "Her honor is a statue on horseback. Latin: statua virginis in equō posita est"
+      ]
+    ],
+    "status": "contextual phrase notes and replacement questions drafted; token gloss map and curriculum/scholarly review still required"
+  },
+  "rs26": {
+    "id": "rs26",
+    "L": 26,
+    "title": "Cincinnatus and the Plow",
+    "lines": [
+      "Exercitus Rōmānus ab Aequīs in angustiīs clausus erat, neque cōnsul mīlitēs suōs servāre poterat. Patrēs igitur Lūcium Quīnctium Cincinnātum dictātōrem dīcī iussērunt.",
+      "Spēs ūnica imperiī Rōmānī agrum parvum trāns Tiberim colēbat.",
+      "Lēgātī senātūs ad agrum vēnērunt. Ibi Quīnctium operī agrestī intentum invēnērunt.",
+      "“Togam indue, Lūcī Quīnctī,” inquiunt, “et mandāta senātūs audī.”",
+      "Quīnctius, reī novae causam nesciēns, Rāciliam uxōrem togam ē casā prōferre iussit.",
+      "Togātum eum lēgātī dictātōrem salūtāvērunt et perīculum exercitūs exposuērunt.",
+      "Quīnctius statim Rōmam vēnit. Novō exercitū parātō, ad hostēs profectus est. Aequīs victīs, cōnsulem mīlitēsque Rōmānōs līberāvit.",
+      "Sextō decimō diē dictātūrā sē abdicāvit, quamquam sex mēnsēs summum imperium habēre poterat.",
+      "Ad agrum suum rediit."
+    ],
+    "lineGloss": [
+      [
+        1,
+        "exercitus: army; Aequi: Aequi, a central Italian people; in angustiīs: in a confined place; clausus erat: had been shut in; dictātōrem dīcī iussērunt: ordered that he be appointed dictator."
+      ],
+      [
+        2,
+        "spēs ūnica imperiī Rōmānī: the sole hope of Roman power; colēbat: cultivated."
+      ],
+      [
+        3,
+        "lēgātī senātūs: envoys of the Senate; operī agrestī intentum: intent upon agricultural work."
+      ],
+      [
+        4,
+        "togam indue: put on your toga; Lūcī Quīnctī: Lucius Quinctius, direct address; mandāta senātūs: the Senate's instructions."
+      ],
+      [
+        5,
+        "reī novae causam nesciēns: not knowing the reason for the unusual event; Rāciliam: Racilia; prōferre: bring out."
+      ],
+      [
+        6,
+        "togātum: dressed in a toga; exposuērunt: explained; exercitūs: of the army."
+      ],
+      [
+        7,
+        "novō exercitū parātō: a new army having been prepared; profectus est: set out; Aequīs victīs: after the Aequi were defeated."
+      ],
+      [
+        8,
+        "sextō decimō diē: on the sixteenth day; dictātūrā sē abdicāvit: resigned the dictatorship; sex mēnsēs: for six months; summum imperium: supreme power."
+      ],
+      [
+        9,
+        "rediit: returned."
+      ]
+    ],
+    "q": [
+      [
+        "read",
+        "Why is a dictator needed? (line 1)",
+        "The Roman army is trapped",
+        "Rome lacks farmers",
+        "The Senate wants to abolish the Republic",
+        "The Aequi request peace",
+        "The crisis is the trapped army. Latin: in angustiīs clausus erat"
+      ],
+      [
+        "read",
+        "What is Cincinnatus doing? (line 2)",
+        "Cultivating a small field",
+        "Commanding an army",
+        "Speaking in the Forum",
+        "Buying a toga",
+        "Livy's description juxtaposes Roman power with humble farm work. Latin: agrum parvum trāns Tiberim colēbat"
+      ],
+      [
+        "read",
+        "Who comes to the field? (line 3)",
+        "The Senate's envoys",
+        "The defeated Aequi",
+        "His soldiers",
+        "Roman merchants",
+        "The envoys arrive to deliver official news. Latin: Lēgātī senātūs ad agrum vēnērunt"
+      ],
+      [
+        "read",
+        "What do the envoys tell him to put on? (line 4)",
+        "His toga",
+        "His armor",
+        "His sandals",
+        "His crown",
+        "The toga marks a formal civic occasion. Latin: Togam indue"
+      ],
+      [
+        "read",
+        "Who brings the toga from the house? (line 5)",
+        "Racilia, his wife",
+        "A Roman consul",
+        "A messenger",
+        "A captured soldier",
+        "Racilia is identified in apposition. Latin: Rāciliam uxōrem"
+      ],
+      [
+        "grammar",
+        "What is the case of Rāciliam after iussit? (line 5)",
+        "Accusative",
+        "Nominative",
+        "Dative",
+        "Ablative",
+        "The person ordered is accusative with the infinitive. Latin: Rāciliam"
+      ],
+      [
+        "read",
+        "How do the envoys greet Cincinnatus? (line 6)",
+        "As dictator",
+        "As king",
+        "As farmer only",
+        "As consul",
+        "The greeting formally identifies his new office. Latin: dictātōrem salūtāvērunt"
+      ],
+      [
+        "read",
+        "Whom does Cincinnatus rescue? (line 7)",
+        "The consul and the Roman soldiers",
+        "The envoys",
+        "The inhabitants of Gabii",
+        "The Etruscan king",
+        "The mission has succeeded. Latin: cōnsulem mīlitēsque Rōmānōs līberāvit"
+      ],
+      [
+        "read",
+        "When does he relinquish the dictatorship? (line 8)",
+        "On the sixteenth day",
+        "After six months",
+        "After a year",
+        "Before leaving his farm",
+        "He resigns long before the ordinary limit. Latin: Sextō decimō diē dictātūrā sē abdicāvit"
+      ],
+      [
+        "read",
+        "Where does he return? (line 9)",
+        "His field",
+        "The Senate",
+        "The Aequi's camp",
+        "A royal palace",
+        "The final sentence emphasizes his return to private life. Latin: Ad agrum suum rediit"
+      ]
+    ],
+    "status": "contextual phrase notes and replacement questions drafted; token gloss map and curriculum/scholarly review still required"
+  },
+  "rs-manlius": {
+    "id": "rs-manlius",
+    "L": 29,
+    "title": "Titus Manlius Torquatus",
+    "lines": [
+      "Gallus ingentī corpore in ponte super Aniēnem stābat et Rōmānōs ad singulāre certāmen provocābat.",
+      "“Veniat,” inquit, “fortissimus Rōmānōrum!”",
+      "Diū nēmō prōcessit. Tandem Titus Mānlius, iuvenis nōbilis, ad dictātōrem vēnit.",
+      "“Iniussū tuō,” inquit, “numquam contrā hostem pugnābō. Sed, sī tū probās, huic Gallō occurram.”",
+      "Dictātor iuvenī potestātem pugnandī dedit.",
+      "Gallus corpore multō maior erat; Mānlius autem animō nōn minor. Rōmānus hostem interfēcit. Torquem ex collō hostis dētrāxit et suō collō imposuit.",
+      "Ex hōc factō Torquātus appellātus est.",
+      "Multīs annīs post, Mānlius Torquātus cōnsul bellum contrā Latīnōs gerēbat. Cōnsul omnibus mīlitibus interdīxit nē quis extrā ōrdinem cum hoste pugnāret.",
+      "Fīlius autem cōnsulis, ab hoste ad certāmen provocātus, immemor mandātōrum patris, cum eō pugnāvit.",
+      "Hoste victō, iuvenis spolia ad patrem portāvit.",
+      "“Ut omnēs,” inquit, “mē vērē tuum fīlium esse sciant, haec spolia tibi afferō.”",
+      "Cōnsul, fīliō vīsō, exercitum convocāvit.",
+      "“Tū,” inquit, “neque imperium cōnsulis neque maiestātem patris veritus es. Virtūtem tuam laudō, sed disciplīnam mīlitārem servāre dēbeō.”",
+      "Tum līctōrī imperāvit: “Ī, līctor, dēligā ad pālum.”",
+      "Ita fīlius iussū patris necātus est. Inde apud Rōmānōs Mānliāna imperia in prōverbium vēnērunt."
+    ],
+    "lineGloss": [
+      [
+        1,
+        "ingentī corpore: of enormous size; Aniēnem: the Anio River; singulāre certāmen: single combat; provocābat: challenged."
+      ],
+      [
+        2,
+        "veniat: let him come (jussive subjunctive); fortissimus Rōmānōrum: bravest of the Romans."
+      ],
+      [
+        3,
+        "nēmō prōcessit: no one came forward; iuvenis nōbilis: young nobleman; dictātōrem: dictator."
+      ],
+      [
+        4,
+        "iniussū tuō: without your orders; occurram: I shall confront."
+      ],
+      [
+        5,
+        "potestātem pugnandī: permission to fight."
+      ],
+      [
+        6,
+        "corpore multō maior … animō nōn minor: much greater in body … not less in spirit; torquem: neck-ring; dētrāxit: removed; imposuit: placed on."
+      ],
+      [
+        7,
+        "Torquātus: a cognomen derived from torques."
+      ],
+      [
+        8,
+        "interdīxit nē quis … pugnāret: forbade anyone to fight; extrā ōrdinem: outside the ranks."
+      ],
+      [
+        9,
+        "immemor mandātōrum patris: unmindful of his father's orders; provocātus: challenged."
+      ],
+      [
+        10,
+        "hoste victō: after the enemy was defeated; spolia: spoils."
+      ],
+      [
+        11,
+        "ut … sciant: so that … may know; mē … esse: that I am; afferō: bring."
+      ],
+      [
+        12,
+        "fīliō vīsō: after seeing his son; convocāvit: summoned."
+      ],
+      [
+        13,
+        "maiestātem patris: father's authority or dignity; veritus es: you respected/feared; disciplīnam mīlitārem: military discipline."
+      ],
+      [
+        14,
+        "līctor: lictor; ī: go!; dēligā ad pālum: bind to the stake."
+      ],
+      [
+        15,
+        "iussū patris: by father's order; Mānliāna imperia: Manlian commands; in prōverbium vēnērunt: became proverbial."
+      ]
+    ],
+    "q": [
+      [
+        "read",
+        "What does the Gaul challenge the Romans to do? (line 1)",
+        "Send a champion for single combat",
+        "Surrender their camp",
+        "Give him a necklace",
+        "Choose a new consul",
+        "The challenge is to individual combat. Latin: ad singulāre certāmen provocābat"
+      ],
+      [
+        "read",
+        "What does Manlius promise his commander? (line 4)",
+        "Never to fight without his orders",
+        "Always to avoid danger",
+        "To fight without permission",
+        "To return to Rome",
+        "His first concern is obedience. Latin: Iniussū tuō"
+      ],
+      [
+        "read",
+        "What does the dictator grant? (line 5)",
+        "Permission to fight",
+        "A golden necklace",
+        "The consulship",
+        "A farm",
+        "The genitive gerund describes the authorized action. Latin: potestātem pugnandī dedit"
+      ],
+      [
+        "read",
+        "What is the contrast between the two fighters? (line 6)",
+        "The Gaul is larger in body; Manlius is no less courageous",
+        "Manlius is physically larger",
+        "Both are afraid",
+        "The Gaul is a Roman citizen",
+        "The balanced clauses contrast physical size with spirit. Latin: Gallus corpore multō maior erat; Mānlius autem animō nōn minor"
+      ],
+      [
+        "read",
+        "What name does Manlius earn? (line 7)",
+        "Torquatus",
+        "Scaevola",
+        "Cocles",
+        "Africanus",
+        "The cognomen comes from the neck-ring. Latin: Torquātus appellātus est"
+      ],
+      [
+        "read",
+        "What does Manlius later forbid? (line 8)",
+        "Combat outside the ranks",
+        "Returning to camp",
+        "Speaking to the consul",
+        "Wearing a neck-ring",
+        "The prohibition protects military discipline. Latin: extrā ōrdinem cum hoste pugnāret"
+      ],
+      [
+        "read",
+        "How does the son behave? (line 9)",
+        "He fights despite his father's orders",
+        "He refuses a challenge",
+        "He asks his father's permission first",
+        "He becomes dictator",
+        "The son's failure contrasts with the father's earlier conduct. Latin: immemor mandātōrum patris"
+      ],
+      [
+        "read",
+        "What does the son bring to his father? (line 10)",
+        "Spoils",
+        "A letter",
+        "A plow",
+        "A shield from heaven",
+        "He expects the spoils to demonstrate his achievement. Latin: iuvenis spolia ad patrem portāvit"
+      ],
+      [
+        "read",
+        "What does the father say he must preserve? (line 13)",
+        "Military discipline",
+        "The son's possessions",
+        "The peace treaty",
+        "His family's wealth",
+        "He places discipline above individual achievement. Latin: disciplīnam mīlitārem servāre dēbeō"
+      ],
+      [
+        "read",
+        "What expression becomes proverbial? (line 15)",
+        "Mānliāna imperia",
+        "Vae victīs",
+        "Carthāgō dēlenda est",
+        "Ō urbem vēnālem",
+        "The proverb recalls the severity of Manlius's orders. Latin: Mānliāna imperia"
+      ]
+    ],
+    "status": "contextual phrase notes and replacement questions drafted; token gloss map and curriculum/scholarly review still required"
+  },
+  "rs32": {
+    "id": "rs32",
+    "L": 32,
+    "title": "The Sacred Chickens",
+    "lines": [
+      "Pūblius Claudius Pulcher, cōnsul Rōmānus, ad Drepana nāvēs Poenōrum petēbat.",
+      "Ante proelium auspicium capiēbat: pullī sacrī cibum nōn ēdēbant.",
+      "Augurēs “Cavē, cōnsul!” inquiunt. “Dī proelium nōn probant.”",
+      "Pulcher, vir superbissimus, rīsit et pullōs in mare iacī iussit.",
+      "“Sī edere nōlunt,” inquit, “bibant!”",
+      "Classis Rōmāna maior erat quam classis Poenōrum, sed Poenī Rōmānōs vīcērunt.",
+      "Plūrimae nāvēs Rōmānae captae sunt aut dēlētae sunt.",
+      "Pulcher, nōn pullī, damnātus est."
+    ],
+    "lineGloss": [
+      [
+        1,
+        "Drepana: Drepana (Drepanum), western Sicily; Poenōrum: of the Carthaginians."
+      ],
+      [
+        2,
+        "auspicium capere: take the auspices; pullī sacrī: sacred chickens."
+      ],
+      [
+        3,
+        "augurēs: interpreters of omens; inquiunt: say."
+      ],
+      [
+        4,
+        "pullōs in mare iacī iussit: ordered the chickens to be thrown into the sea."
+      ],
+      [
+        5,
+        "sī edere nōlunt: if they are unwilling to eat (nōlō, nōlle); bibant: let them drink (jussive subjunctive); inquit: said."
+      ],
+      [
+        6,
+        "classis: fleet."
+      ],
+      [
+        7,
+        "captae sunt: were captured; dēlētae sunt: were destroyed."
+      ],
+      [
+        8,
+        "damnātus est: was condemned. Note the sound-play Pulcher / pullī."
+      ]
+    ],
+    "q": [
+      [
+        "read",
+        "Who is the Roman consul? (line 1)",
+        "Publius Claudius Pulcher",
+        "Scipio Africanus",
+        "Hannibal",
+        "Cato the Elder",
+        "The name identifies the consul. Latin: Pūblius Claudius Pulcher"
+      ],
+      [
+        "read",
+        "What unfavorable sign occurs? (line 2)",
+        "The sacred chickens do not eat",
+        "The soldiers refuse to march",
+        "A fleet disappears",
+        "The consul is ill",
+        "The omen concerns the birds' feeding. Latin: pullī sacrī cibum nōn ēdēbant"
+      ],
+      [
+        "read",
+        "What do the interpreters warn? (line 3)",
+        "The gods do not approve the battle",
+        "The Carthaginians have surrendered",
+        "The chickens are hungry",
+        "The battle is already over",
+        "They interpret the sign negatively. Latin: Dī proelium nōn probant"
+      ],
+      [
+        "read",
+        "What does Pulcher order? (line 4)",
+        "The chickens to be thrown into the sea",
+        "The fleet to retreat",
+        "The augurs to feed the birds",
+        "The soldiers to build a temple",
+        "He treats the unfavorable omen with contempt. Latin: pullōs in mare iacī iussit"
+      ],
+      [
+        "read",
+        "What is Pulcher's reply? (line 5)",
+        "If they are unwilling to eat, let them drink",
+        "If they eat, let us fight",
+        "If they drink, let us leave",
+        "Let the soldiers eat",
+        "The gloss explains nōlunt and bibant. Latin: Sī edere nōlunt"
+      ],
+      [
+        "read",
+        "Who wins the engagement? (line 6)",
+        "The Carthaginians",
+        "The Romans",
+        "Neither side",
+        "The Greeks",
+        "The Carthaginians defeat the Romans. Latin: Poenī Rōmānōs vīcērunt"
+      ],
+      [
+        "grammar",
+        "What voice is captae sunt? (line 7)",
+        "Perfect passive",
+        "Present active",
+        "Imperfect passive",
+        "Future active",
+        "The perfect passive consists of a participle and a form of sum. Latin: captae sunt"
+      ],
+      [
+        "read",
+        "Who is condemned afterward? (line 8)",
+        "Pulcher, not the chickens",
+        "The chickens, not Pulcher",
+        "The Carthaginians",
+        "Jupiter",
+        "The ending makes a pointed verbal contrast. Latin: Pulcher, nōn pullī, damnātus est"
+      ]
+    ],
+    "status": "contextual phrase notes and replacement questions drafted; token gloss map and curriculum/scholarly review still required"
+  }
+}

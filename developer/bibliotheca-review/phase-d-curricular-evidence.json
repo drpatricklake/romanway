@@ -1,0 +1,405 @@
+{
+  "status": "partial prior-encounter evidence; formal grammar contents checked; full current corrected textbook docs timed out",
+  "evidence": [
+    {
+      "L": 5,
+      "ref": "Latin-Volume-I-Corrected.docx, lines 2300–2399, Venus and Anchises",
+      "entries": [
+        [
+          "amor",
+          "amōris",
+          "love"
+        ],
+        [
+          "vir",
+          "vir",
+          "man"
+        ],
+        [
+          "māter",
+          "māter",
+          "mother"
+        ],
+        [
+          "prīnceps",
+          "prīnceps",
+          "prince"
+        ],
+        [
+          "stupeō",
+          "stupet",
+          "be amazed"
+        ],
+        [
+          "templum",
+          "templī",
+          "temple"
+        ],
+        [
+          "ego",
+          "mē",
+          "me"
+        ],
+        [
+          "similis",
+          "similis",
+          "similar"
+        ],
+        [
+          "deus",
+          "deō",
+          "god"
+        ],
+        [
+          "virgō",
+          "virgō",
+          "maiden"
+        ],
+        [
+          "tū",
+          "tē",
+          "you"
+        ],
+        [
+          "certē",
+          "Certē",
+          "certainly"
+        ],
+        [
+          "rīdeō",
+          "rīdet",
+          "smile; laugh"
+        ],
+        [
+          "tuus",
+          "tua",
+          "your"
+        ],
+        [
+          "fīlius",
+          "fīlium",
+          "son"
+        ],
+        [
+          "magnus",
+          "magnae",
+          "great"
+        ],
+        [
+          "Aenēās",
+          "Aenēān",
+          "Aeneas"
+        ],
+        [
+          "Graecus",
+          "Graecī",
+          "Greek"
+        ],
+        [
+          "Trōia",
+          "Troiam",
+          "Troy"
+        ],
+        [
+          "multus",
+          "Multās",
+          "many"
+        ],
+        [
+          "ōlim",
+          "Ōlim",
+          "once upon a time"
+        ]
+      ]
+    },
+    {
+      "L": 9,
+      "ref": "Latin-Volume-I-Corrected.docx, lines 4040–4199, Journey of Aeneas",
+      "entries": [
+        [
+          "Aenēās",
+          "Aenēās",
+          "explicit name declension table"
+        ],
+        [
+          "Dīdō",
+          "Dīdō",
+          "explicit name declension table"
+        ],
+        [
+          "Trōiānus",
+          "Troiānōs",
+          "Trojans"
+        ],
+        [
+          "Trōia",
+          "Troiae",
+          "of Troy"
+        ],
+        [
+          "ārdeō",
+          "ārdet",
+          "burn"
+        ],
+        [
+          "cūr",
+          "cūr",
+          "why"
+        ],
+        [
+          "tantus",
+          "tantus",
+          "so great"
+        ],
+        [
+          "ipse",
+          "ipsī",
+          "themselves"
+        ],
+        [
+          "sīc",
+          "sīc",
+          "thus"
+        ],
+        [
+          "is",
+          "eōs",
+          "them"
+        ],
+        [
+          "fātum",
+          "fātō",
+          "fate, destiny"
+        ],
+        [
+          "tūtus",
+          "tūtum",
+          "safe"
+        ],
+        [
+          "discēdō",
+          "discēde",
+          "depart"
+        ],
+        [
+          "numquam",
+          "numquam",
+          "never"
+        ],
+        [
+          "ibi",
+          "Ibi",
+          "there"
+        ],
+        [
+          "deinde",
+          "Deinde",
+          "next"
+        ],
+        [
+          "tandem",
+          "Tandem",
+          "at last"
+        ],
+        [
+          "inimīcus",
+          "inimīca",
+          "unfriendly"
+        ],
+        [
+          "tempestās",
+          "tempestātem",
+          "storm"
+        ],
+        [
+          "reliquus",
+          "Reliquī",
+          "those remaining"
+        ],
+        [
+          "procul",
+          "procul",
+          "far off"
+        ],
+        [
+          "dēfessus",
+          "Dēfessī",
+          "exhausted"
+        ],
+        [
+          "inquam",
+          "inquit",
+          "says"
+        ],
+        [
+          "animus",
+          "animōs",
+          "courage, spirit"
+        ],
+        [
+          "Apollō",
+          "Apollōnis",
+          "Apollo"
+        ],
+        [
+          "Iūnō",
+          "Iūnō",
+          "Juno"
+        ]
+      ]
+    },
+    {
+      "L": 13,
+      "ref": "Latin-Volume-I-Corrected.docx, lines 6240–6314, Romulus and Remus",
+      "entries": [
+        [
+          "amor",
+          "amōre",
+          "love"
+        ],
+        [
+          "itaque",
+          "itaque",
+          "and so"
+        ],
+        [
+          "duo",
+          "duōs",
+          "two"
+        ],
+        [
+          "flūmen",
+          "flūmine",
+          "river"
+        ],
+        [
+          "Tiberis",
+          "Tiberī",
+          "Tiber"
+        ],
+        [
+          "vir",
+          "virī",
+          "man"
+        ],
+        [
+          "vīvō",
+          "vīvēbant",
+          "live"
+        ],
+        [
+          "lupa",
+          "lupa",
+          "she-wolf"
+        ],
+        [
+          "audiō",
+          "audīvit",
+          "hear"
+        ],
+        [
+          "tandem",
+          "Tandem",
+          "at last"
+        ],
+        [
+          "pāstor",
+          "pāstor",
+          "shepherd"
+        ],
+        [
+          "rēx",
+          "rēx",
+          "king"
+        ],
+        [
+          "sīc",
+          "sīc",
+          "thus"
+        ],
+        [
+          "ēducō",
+          "ēducātī sunt",
+          "bring up, rear"
+        ],
+        [
+          "fūr",
+          "fūrēs",
+          "thieves"
+        ],
+        [
+          "suus",
+          "suum",
+          "their own"
+        ],
+        [
+          "inveniō",
+          "invēnit",
+          "find"
+        ],
+        [
+          "diēs",
+          "Posterō diē",
+          "on the next day"
+        ]
+      ]
+    }
+  ],
+  "grammar": {
+    "source": [
+      "Latin-Volume-I-Corrected.docx, contents lines 160–299",
+      "Latin Volume II Corrected.pdf, contents printed vii–xi"
+    ],
+    "policy": "Formal lesson thresholds, not evidence of mastery. Gate/same-lesson eligibility and permitted spiral previews remain separate. Only explicit contextual tags produce flags, not automatic certification of unflagged forms.",
+    "lessons": {
+      "1": "1st/2nd present active; est",
+      "2": "imperfect and future active",
+      "3": "first declension; basic cases",
+      "4": "sum, possum, present active infinitive",
+      "5": "imperative, vocative, place",
+      "6": "second declension, apposition, accompaniment",
+      "7": "1st/2nd declension adjectives; substantival adjectives",
+      "8": "1st/2nd present-system passive; agency/means",
+      "9": "personal pronouns, possession",
+      "11": "perfect active; time",
+      "12": "perfect passive; manner",
+      "13": "is, hic, ille",
+      "14": "idem, ipse, iste; temporal clauses",
+      "15": "third declension masc/fem; subjective/objective genitive",
+      "16": "third declension neuter; cause",
+      "18": "third conjugation active",
+      "19": "third conjugation passive, separation",
+      "20": "third declension adjectives; dative with adjectives",
+      "21": "relative pronoun",
+      "22": "interrogative pronoun/adjective",
+      "23": "fourth conjugation; compounds",
+      "25": "third -iō conjugation",
+      "26": "participles",
+      "27": "irregular -ius adjectives; description/measurement",
+      "28": "fourth/fifth declensions",
+      "29": "ablative absolute",
+      "31": "comparison of adjectives",
+      "32": "irregular comparison",
+      "33": "adverbs and comparison; degree of difference",
+      "34": "numerals",
+      "35": "partitive genitive; extent",
+      "37": "reflexives",
+      "38": "infinitives; impersonals",
+      "39": "indirect statement/reflexive",
+      "40": "eō; expressions of place",
+      "41": "indefinite pronouns; respect",
+      "43": "present/imperfect subjunctive; indirect questions; deliberative",
+      "44": "purpose/result",
+      "45": "perfect/pluperfect subjunctive; proviso/dum",
+      "46": "volō/nōlō/mālō; prohibitions; hortatory; double questions",
+      "48": "indirect command; ferō; double dative",
+      "49": "deponents; semi-deponents; fīō",
+      "50": "cum clauses",
+      "51": "special/compound datives; fear",
+      "53": "simple/future conditions; charge",
+      "54": "contrary to fact; wishes; potential",
+      "55": "gerund/gerundive; dative of agent",
+      "56": "subordinate clauses in indirect statement; supine; quīn; characteristic"
+    }
+  }
+}

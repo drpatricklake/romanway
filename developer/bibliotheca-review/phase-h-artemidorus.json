@@ -1,0 +1,357 @@
+{
+  "id": "gt47",
+  "title": "Gate: The Unread Warning, as Artemidorus Tells It",
+  "L": 47,
+  "version": "artemidorus-v1",
+  "sourceLabel": "Plutarch, Caesar 65. Compare Shakespeare, Julius Caesar II.3 and III.1. Fictional first-person reconstruction.",
+  "lines": [
+    "Artemidōrus sum. Cnidī nātus sum, sed Rōmae philosophiam doceō.",
+    "Nōnnūllōs ex amīcīs Brūtī bene nōveram.",
+    "Ab iīs cognōvī quid coniūrātī facere in animō habērent.",
+    "“Quid faciam?” mēcum cōgitābam. “Quōmodo Caesarem moneam?”",
+    "Omnia quae sciēbam in libellō scrīpsī.",
+    "Īdibus Mārtiīs Caesarem in viā exspectāvī.",
+    "Tanta erat multitūdō ut vix eum vidēre possem.",
+    "Multī libellōs Caesarī dabant. Ille statim eōs servīs suīs dabat.",
+    "“Nōlī,” inquam, “Caesar, hunc libellum servīs dare!”",
+    "“Lege tū ipse, et lege statim! Rēs enim ad tē pertinet.”",
+    "Libellum meum accēpit. Tandem spērāre coepī.",
+    "Saepe legere temptāvit. Sed alius post alium eum appellābat.",
+    "Caesar in cūriam intrāvit. Ego forīs mānsī.",
+    "Libellum meum in manū adhūc tenēbat.",
+    "Sed num eum lēgerat?"
+  ],
+  "translations": [
+    "I am Artemidorus. I was born at Cnidus, but I teach philosophy in Rome.",
+    "I knew some of Brutus’s friends well.",
+    "From them I learned what the conspirators intended to do.",
+    "“What shall I do?” I thought. “How am I to warn Caesar?”",
+    "I wrote everything I knew on a small scroll.",
+    "On the Ides of March I waited for Caesar in the street.",
+    "The crowd was so large that I could scarcely see him.",
+    "Many people were giving Caesar petitions. He immediately handed them to his attendants.",
+    "“Caesar,” I said, “do not give this scroll to your attendants!”",
+    "“Read it yourself, and read it at once! The matter concerns you.”",
+    "He took my scroll. At last I began to hope.",
+    "He tried repeatedly to read it. But one person after another kept addressing him.",
+    "Caesar entered the Senate house. I stayed outside.",
+    "He still held my scroll in his hand.",
+    "But had he read it?"
+  ],
+  "annotations": [
+    {
+      "line": 1,
+      "start": 3,
+      "end": 5,
+      "surface": "Cnidī nātus sum",
+      "gloss": "I was born at Cnidus"
+    },
+    {
+      "line": 2,
+      "start": 6,
+      "end": 6,
+      "surface": "nōveram",
+      "gloss": "I knew"
+    },
+    {
+      "line": 3,
+      "start": 5,
+      "end": 5,
+      "surface": "coniūrātī",
+      "gloss": "conspirators"
+    },
+    {
+      "line": 3,
+      "start": 7,
+      "end": 9,
+      "surface": "in animō habērent",
+      "gloss": "intended"
+    },
+    {
+      "line": 4,
+      "start": 3,
+      "end": 4,
+      "surface": "mēcum cōgitābam",
+      "gloss": "I thought to myself"
+    },
+    {
+      "line": 5,
+      "start": 5,
+      "end": 5,
+      "surface": "libellō",
+      "gloss": "small scroll"
+    },
+    {
+      "line": 6,
+      "start": 1,
+      "end": 2,
+      "surface": "Īdibus Mārtiīs",
+      "gloss": "on March 15"
+    },
+    {
+      "line": 7,
+      "start": 5,
+      "end": 5,
+      "surface": "vix",
+      "gloss": "scarcely"
+    },
+    {
+      "line": 8,
+      "start": 2,
+      "end": 2,
+      "surface": "libellōs",
+      "gloss": "written petitions"
+    },
+    {
+      "line": 9,
+      "start": 2,
+      "end": 2,
+      "surface": "inquam",
+      "gloss": "I said"
+    },
+    {
+      "line": 10,
+      "start": 9,
+      "end": 11,
+      "surface": "ad tē pertinet",
+      "gloss": "concerns you"
+    },
+    {
+      "line": 11,
+      "start": 6,
+      "end": 6,
+      "surface": "coepī",
+      "gloss": "I began"
+    },
+    {
+      "line": 12,
+      "start": 5,
+      "end": 7,
+      "surface": "alius post alium",
+      "gloss": "one after another"
+    },
+    {
+      "line": 13,
+      "start": 6,
+      "end": 6,
+      "surface": "forīs",
+      "gloss": "outside"
+    },
+    {
+      "line": 14,
+      "start": 5,
+      "end": 5,
+      "surface": "adhūc",
+      "gloss": "still"
+    },
+    {
+      "line": 15,
+      "start": 4,
+      "end": 4,
+      "surface": "lēgerat",
+      "gloss": "had read"
+    }
+  ],
+  "questions": [
+    {
+      "candidateId": "gt47:artemidorus-v1:0",
+      "category": "read",
+      "prompt": "Where does Artemidorus teach? (line 1)",
+      "options": [
+        "Athens",
+        "Alexandria",
+        "Rome",
+        "Cnidus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rōmae locates his teaching. Cnidus is his birthplace.",
+      "evidence": [
+        {
+          "line": 1,
+          "latin": "Artemidōrus sum. Cnidī nātus sum, sed Rōmae philosophiam doceō."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "gt47:artemidorus-v1:1",
+      "category": "read",
+      "prompt": "How does the narrator describe his connection to Brutus? (line 2)",
+      "options": [
+        "He knew some of Brutus’s friends.",
+        "He was Brutus’s brother.",
+        "He served as Brutus’s secretary.",
+        "He taught Brutus as a child."
+      ],
+      "correctIndex": 0,
+      "explanation": "Nōnnūllōs ex amīcīs means some of the friends.",
+      "evidence": [
+        {
+          "line": 2,
+          "latin": "Nōnnūllōs ex amīcīs Brūtī bene nōveram."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "gt47:artemidorus-v1:2",
+      "category": "grammar",
+      "prompt": "What did Artemidorus learn? (line 3)",
+      "options": [
+        "Where Caesar had hidden a letter",
+        "Which petition Caesar had read",
+        "Why Brutus left Italy",
+        "What the conspirators intended"
+      ],
+      "correctIndex": 3,
+      "explanation": "Quid introduces an indirect question after cognōvī.",
+      "evidence": [
+        {
+          "line": 3,
+          "latin": "Ab iīs cognōvī quid coniūrātī facere in animō habērent."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "gt47:artemidorus-v1:3",
+      "category": "grammar",
+      "prompt": "What is Artemidorus doing as he asks Quid faciam? (line 4)",
+      "options": [
+        "Asking Caesar what he did",
+        "Considering his next action",
+        "Reporting a past action",
+        "Giving an order"
+      ],
+      "correctIndex": 1,
+      "explanation": "The first-person deliberative subjunctive expresses uncertainty about what to do.",
+      "evidence": [
+        {
+          "line": 4,
+          "latin": "“Quid faciam?” mēcum cōgitābam. “Quōmodo Caesarem moneam?”"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "gt47:artemidorus-v1:4",
+      "category": "grammar",
+      "prompt": "What does quae refer back to? (line 5)",
+      "options": [
+        "libellō",
+        "Omnia",
+        "Caesarem",
+        "Brūtī"
+      ],
+      "correctIndex": 1,
+      "explanation": "The relative pronoun introduces a clause describing everything he knew.",
+      "evidence": [
+        {
+          "line": 5,
+          "latin": "Omnia quae sciēbam in libellō scrīpsī."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "gt47:artemidorus-v1:5",
+      "category": "grammar",
+      "prompt": "What is the effect of the crowd’s size? (line 7)",
+      "options": [
+        "He can barely hear Brutus.",
+        "He loses the scroll.",
+        "He leaves the street.",
+        "He can barely see Caesar."
+      ],
+      "correctIndex": 3,
+      "explanation": "Tanta sets up a result clause with ut and possem.",
+      "evidence": [
+        {
+          "line": 7,
+          "latin": "Tanta erat multitūdō ut vix eum vidēre possem."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "gt47:artemidorus-v1:6",
+      "category": "grammar",
+      "prompt": "What does eōs stand for? (line 8)",
+      "options": [
+        "The petitions",
+        "The attendants",
+        "The conspirators",
+        "Brutus’s friends"
+      ],
+      "correctIndex": 0,
+      "explanation": "Libellōs is the masculine plural antecedent and the objects change hands.",
+      "evidence": [
+        {
+          "line": 8,
+          "latin": "Multī libellōs Caesarī dabant. Ille statim eōs servīs suīs dabat."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "gt47:artemidorus-v1:7",
+      "category": "grammar",
+      "prompt": "What does Artemidorus urge Caesar to avoid? (line 9)",
+      "options": [
+        "Speaking to Brutus",
+        "Reading the petition himself",
+        "Passing this scroll to his attendants",
+        "Walking into the street"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nōlī with dare expresses a prohibition.",
+      "evidence": [
+        {
+          "line": 9,
+          "latin": "“Nōlī,” inquam, “Caesar, hunc libellum servīs dare!”"
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "gt47:artemidorus-v1:8",
+      "category": "read",
+      "prompt": "What repeatedly interrupts Caesar? (line 12)",
+      "options": [
+        "An argument between attendants",
+        "A sudden illness",
+        "A warning from a priest",
+        "People addressing him in succession"
+      ],
+      "correctIndex": 3,
+      "explanation": "Alius post alium describes a succession of speakers.",
+      "evidence": [
+        {
+          "line": 12,
+          "latin": "Saepe legere temptāvit. Sed alius post alium eum appellābat."
+        }
+      ],
+      "status": "draft"
+    },
+    {
+      "candidateId": "gt47:artemidorus-v1:9",
+      "category": "read",
+      "prompt": "What can the narrator still establish as Caesar enters? (line 14)",
+      "options": [
+        "Caesar has sent for guards.",
+        "Caesar retains the scroll.",
+        "Caesar has understood the warning.",
+        "Caesar has given the scroll away."
+      ],
+      "correctIndex": 1,
+      "explanation": "Tenēbat establishes possession. The narrator leaves the question of reading open.",
+      "evidence": [
+        {
+          "line": 14,
+          "latin": "Libellum meum in manū adhūc tenēbat."
+        }
+      ],
+      "status": "draft"
+    }
+  ]
+}

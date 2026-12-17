@@ -1,0 +1,1075 @@
+{
+  "status": "Editorial overlay; not loaded by application. Original working-corpus and token-audit remain immutable baseline. Apply this overlay in later canonical assembly; refresh token rows and glosses for changed surfaces.",
+  "baselineWordCount": 5186,
+  "contextualReviewedBaseline": 525,
+  "earlierApproved": {
+    "rs7": {
+      "authorApprovedKeep": "fēmina Hectoris",
+      "removeGloss": [
+        "fēmina"
+      ],
+      "priorEncounterProof": "Lesson III formal vocabulary fēmina = woman, wife; V reading lines 14–19 Venus says erō tua fēmina; amō tē, rīdet, Graecī, fīlius etc. explicitly glossed. No lexical gloss for fēmina. Keep name/case help only as required.",
+      "glossReview": "Remove fēmina from gloss and reword line 2 note; no automatic gloss based solely on later formal lesson for tē, rīdeō, Graecus or magnus; determine need by contextual morphology. Specifically V's annotated Graecī, tē, rīdet and magnae constitute documented prior encounters. Keep grammatical support for forms such as vocatives or unintroduced declensions as necessary.",
+      "effectiveLines": [
+        "Graecī Trōiam dēlēre parant. Hector, fīlius Priamī, ad portās urbis properat.",
+        "Ibi Andromacha, fēmina Hectoris, cum fīliō stat. Lacrimat et marītum vocat:",
+        "“Ō Hector, cūr ad bellum properās? Tū mihi es pater et māter et frāter et marītus. Manē hīc, cāre marīte!”",
+        "“Cāra Andromacha,” Hector respondet, “amō tē, sed patriam servāre dēbeō.”",
+        "Tum Hector fīlium portāre parat. Puer autem galeam patris timet et clāmat.",
+        "Rīdent pater māterque. Hector galeam in terrā pōnit et fīlium ōsculātur.",
+        "“Ō Iuppiter,” inquit, “da fīliō meō magnam glōriam!”",
+        "Hector ad bellum properat; Andromacha lacrimat."
+      ]
+    },
+    "rs8": {
+      "approvedChanges": [
+        {
+          "line": 7,
+          "from": "Iram",
+          "to": "Īram"
+        },
+        {
+          "line": 3,
+          "from": "fīliī",
+          "to": "fīlī"
+        }
+      ],
+      "source": "Adapted from Homer, Iliad 24.477–595",
+      "assessment": "Retain 10 keys; Q4 evidence quote both gestures. Textbook V citation fīlius, fīlī establishes contracted convention; genitive fīlī retained with meī to distinguish it from vocative.",
+      "effectiveLines": [
+        "Noctū Priamus, senex rēx Trōiae, ad castra Graecōrum properat. Multa dōna portat.",
+        "Ibi genua Achillis complectitur et manūs saevās Achillis ōsculātur.",
+        "“Ō Achillēs,” inquit, “memor estō patris tuī! Da mihi corpus fīlī meī!”",
+        "Priamus Hectoris memor lacrimat; Achillēs autem patris suī memor lacrimat.",
+        "Tum Achillēs Priamum verbīs plācat:",
+        "“Duo vāsa in domō Iovis sunt: in alterō bona, in alterō mala. Aliīs Iuppiter bona malaque dat; aliīs mala tantum. Multa mala hominēs habent.”",
+        "Īram tandem dēpōnit Achillēs et corpus Hectoris Priamō reddit."
+      ]
+    },
+    "rs6": {
+      "approvedChanges": [
+        {
+          "line": 7,
+          "from": "ruunt",
+          "to": "properant"
+        },
+        {
+          "line": 8,
+          "from": "Māgnā",
+          "to": "Magnā",
+          "reason": "Matches textbook magnus convention; V reading gloss magnae and IX magnam attest unmarked first a."
+        }
+      ],
+      "approvedGloss": {
+        "Aeolus": "Aeolus, keeper of the winds"
+      },
+      "removeGloss": [
+        "ruunt"
+      ],
+      "assessment": "No key change; replace any stale evidence referencing ruunt; do not add gloss for properant.",
+      "effectiveLines": [
+        "Ulixēs, post multa perīcula, per aquās cum nautīs nāvigat. Ad īnsulam Aeolī properant. Aeolus, ventōrum dominus, Graecōs benignē salūtat.",
+        "Saccum Ulixī dat; in saccō ventī cēlantur.",
+        "“Saccum servā, Ulixēs! Zephyrus tē ad patriam portābit.”",
+        "Novem diēs nāvigant Graecī; decimō diē ōrās patriae vident.",
+        "Ulixēs multōs diēs labōrat; tandem dormit. Nautae saccum spectant:",
+        "“Ulixēs aurum argentumque habet; nōbīs autem pecūnia nōn est!”",
+        "Saccus ā nautīs aperītur; statim ē saccō properant ventī.",
+        "Magnā tempestāte Graecī ad īnsulam Aeolī reportantur.",
+        "Patria iam prope erat; nunc nōn prope est."
+      ],
+      "glossReview": "Remove stale quantity and ruunt in line 7/8 notes; do not gloss properant or magnā. Keep tempestāte for VIII; its annotated textbook occurrence is IX, after VIII unlock."
+    }
+  },
+  "records": {
+    "rs9": {
+      "id": "rs9",
+      "L": 9,
+      "title": "Dido and Iarbas",
+      "sub": "Adapted from Vergil, Aeneid 4.196–294",
+      "lines": [
+        "Dīdō, rēgīna Carthāginis, Aenēān amat; Aenēās in rēgīnae tectō manet.",
+        "Iarbās, rēx Gaetūlōrum, Dīdōnem amat, sed Dīdō eum nōn amat.",
+        "Iarbās Iovī, patrī suō, multās hostiās dat.",
+        "“Iuppiter,” inquit, “ego tibi multa dōna dō; cūr rēgīna nōn mē, sed Aenēān Trōiānum amat?",
+        "Tibi fulmina sunt: cūr nihil facis?”",
+        "Iuppiter verba Iarbae audit et Mercurium ad Aenēān mittit.",
+        "“Ō Aenēā,” inquit Mercurius, “tibi est Ītalia, nōn Carthāgō! Nāvigā statim!”",
+        "Aenēās verbīs deōrum movētur et sociōs suōs vocat; Dīdō sōla manet."
+      ],
+      "status": "Contextual review complete for baseline words; draft glosses and assessment updates, not release-ready",
+      "originalAssessmentCount": 12,
+      "q": [
+        [
+          "read",
+          "Whom does Dido love (line 1)?",
+          "Aeneas",
+          "Iarbas",
+          "Mercury",
+          "Hector",
+          "Dīdō … Aenēān amat."
+        ],
+        [
+          "grammar",
+          "<u>In rēgīnae tectō</u> (line 1) means",
+          "in the queen’s house",
+          "to the queen’s house",
+          "from the queen’s house",
+          "for the queen",
+          "Rēgīnae is the genitive; in + the ablative: place where."
+        ],
+        [
+          "read",
+          "What does Iarbas want (line 2)?",
+          "Dido’s love",
+          "Aeneas’ ships",
+          "Carthage’s gold",
+          "Jupiter’s temple",
+          "Iarbās Dīdōnem amat."
+        ],
+        [
+          "read",
+          "To whom does Iarbas pray (line 3)?",
+          "Jupiter, his father",
+          "Mercury",
+          "Venus",
+          "Juno",
+          "Iovī, patrī suō."
+        ],
+        [
+          "read",
+          "In context, <u>Iovī</u> (line 3) means",
+          "to Jupiter",
+          "Jupiter’s",
+          "from Jupiter",
+          "Jupiter (as subject)",
+          "Iovī is the recipient of dat; the dative of Iuppiter is glossed."
+        ],
+        [
+          "grammar",
+          "<u>Tibi multa dōna dō</u> (line 4) means",
+          "I give gifts to you",
+          "you give me gifts",
+          "I have your gifts",
+          "your gifts are mine",
+          "Tibi is the dative of tū."
+        ],
+        [
+          "grammar",
+          "<u>Tibi fulmina sunt</u> (line 5) means",
+          "you have thunderbolts",
+          "thunderbolts are against you",
+          "you throw thunderbolts at me",
+          "your thunderbolts are lost",
+          "The dative of possessor with sum: “to you there are,” that is, “you have.”"
+        ],
+        [
+          "read",
+          "Iarbas’ complaint in lines 4–5 is that",
+          "Jupiter does nothing while Dido loves a Trojan",
+          "Jupiter has forgotten his gifts",
+          "Dido has no temple",
+          "Aeneas is a king",
+          "Cūr nihil facis? ... nōn mē, sed Aenēān Trōiānum amat."
+        ],
+        [
+          "read",
+          "Whom does Jupiter send (line 6)?",
+          "Mercury",
+          "Venus",
+          "Apollo",
+          "Iarbas",
+          "Mercurium … mittit."
+        ],
+        [
+          "grammar",
+          "<u>Nāvigā</u> (line 7) is",
+          "an imperative: “Sail!”",
+          "a future: “he will sail”",
+          "a noun: “sailing”",
+          "an infinitive: “to sail”",
+          "The singular imperative of nāvigō."
+        ],
+        [
+          "read",
+          "What does Mercury say belongs to Aeneas (line 7)?",
+          "Italy, not Carthage",
+          "Carthage",
+          "Troy",
+          "Africa",
+          "Tibi est Ītalia."
+        ],
+        [
+          "read",
+          "At the end, who stays alone (line 8)?",
+          "Dido",
+          "Aeneas",
+          "Iarbas",
+          "Mercury",
+          "Dīdō sōla manet."
+        ]
+      ],
+      "gloss": {
+        "Iarbās": [
+          "Iarbās, -ae m.",
+          "nom. sing.",
+          "Iarbas, king of the Gaetuli",
+          ""
+        ],
+        "Iarbae": [
+          "Iarbās, -ae m.",
+          "gen. sing.",
+          "of Iarbas",
+          ""
+        ],
+        "Gaetūlōrum": [
+          "Gaetūlī, -ōrum m. pl.",
+          "gen. pl.",
+          "of the Gaetuli, a North African people",
+          ""
+        ],
+        "rēx": [
+          "rēx, rēgis m.",
+          "nom. sing.",
+          "king",
+          ""
+        ],
+        "eum": [
+          "is, ea, id",
+          "acc. masc. sing.",
+          "him (Iarbas)",
+          ""
+        ],
+        "Iovī": [
+          "Iuppiter, Iovis m.",
+          "dat. sing.",
+          "to Jupiter",
+          ""
+        ],
+        "patrī": [
+          "pater, patris m.",
+          "dat. sing.",
+          "to (his) father",
+          ""
+        ],
+        "suō": [
+          "suus, -a, -um",
+          "dat. masc. sing.",
+          "his own",
+          ""
+        ],
+        "cūr": [
+          "cūr (adv.)",
+          "",
+          "why",
+          ""
+        ],
+        "fulmina": [
+          "fulmen, -inis n.",
+          "nom. pl.",
+          "thunderbolts",
+          ""
+        ],
+        "facis": [
+          "faciō, facere",
+          "pres. act. indic. 2nd sing.",
+          "you do",
+          ""
+        ],
+        "verba": [
+          "verbum, -ī n.",
+          "acc. pl.",
+          "words",
+          ""
+        ],
+        "audit": [
+          "audiō, audīre",
+          "pres. act. indic. 3rd sing.",
+          "hears",
+          ""
+        ],
+        "Mercurium": [
+          "Mercurius, -ī m.",
+          "acc. sing.",
+          "Mercury",
+          ""
+        ],
+        "mittit": [
+          "mittō, mittere",
+          "pres. act. indic. 3rd sing.",
+          "sends",
+          ""
+        ],
+        "Mercurius": [
+          "Mercurius, -ī m.",
+          "nom. sing.",
+          "Mercury",
+          ""
+        ],
+        "statim": [
+          "statim (adv.)",
+          "",
+          "at once",
+          ""
+        ],
+        "verbīs": [
+          "verbum, -ī n.",
+          "abl. pl.",
+          "by the words",
+          ""
+        ],
+        "deōrum": [
+          "deus, -ī m.",
+          "gen. pl.",
+          "of the gods",
+          ""
+        ],
+        "suōs": [
+          "suus, -a, -um",
+          "acc. masc. pl.",
+          "his own",
+          ""
+        ],
+        "sōla": [
+          "sōlus, -a, -um",
+          "nom. fem. sing.",
+          "alone",
+          ""
+        ]
+      },
+      "lineGloss": [
+        [
+          2,
+          "Gaetūlōrum: of the Gaetuli, a North African people; eum: him (Iarbas)."
+        ],
+        [
+          3,
+          "Iovī, patrī suō: to Jupiter, his own father."
+        ],
+        [
+          4,
+          "cūr: why."
+        ],
+        [
+          5,
+          "fulmina: thunderbolts; facis: you do."
+        ],
+        [
+          6,
+          "verba Iarbae: the words of Iarbas; audit: hears; mittit: sends."
+        ],
+        [
+          7,
+          "statim: at once."
+        ],
+        [
+          8,
+          "verbīs deōrum: by the words of the gods; suōs: his own; sōla: alone."
+        ]
+      ],
+      "pruningEvidence": [
+        "Lesson V annotated Aenēān, Graecī, Trōiam, tē, fīlius, rīdet, magnae, multās (Volume I Corrected.docx lines 2330–2357). Lesson IX declension table explicitly teaches Aenēās/Aenēae/Aenēān/Aenēā and Dīdō/Dīdōnis/Dīdōnī/Dīdōnem/Dīdōne (4046–4075). Do not repeat name-form glosses solely because the morphology generator failed.",
+        "IX core reading lines 4140–4192 uses and glosses ibi, tandem, tempestātem, inquit; uses sociī, deus, Dīdō, Trōiānīs and Aenēān. Distinguish prior use from explicit gloss. Same-lesson core reading assumed completed before supplementary unlock; verify in runtime."
+      ]
+    },
+    "rs10": {
+      "id": "rs10",
+      "L": 10,
+      "title": "Nisus and Euryalus",
+      "sub": "Adapted from Vergil, Aeneid 9.176–449",
+      "lines": [
+        "Nīsus et Euryalus, duo amīcī Trōiānī, in castrīs sunt; Aenēās ipse abest.",
+        "Rutulī, hostēs, castra oppugnant.",
+        "“Ō Euryale,” inquit Nīsus, “ego Aenēān exspectāre nōn possum. Ad eum per hostēs ambulō! Vīs mēcum venīre?”",
+        "Euryalus laetus respondet: “Tēcum veniō, amīce! Nōn timeō; tē amō.”",
+        "Noctū per castra hostium ambulant; Rutulī dormiunt.",
+        "Nīsus et Euryalus multōs hostēs necant, sed Euryalus galeam capit.",
+        "Lūna galeam illūstrat; hostēs Euryalum vident!",
+        "Euryalus ab hostibus capitur et necātur.",
+        "Nīsus gladiō hostēs necat; tum ipse super amīcum cadit et necātur."
+      ],
+      "status": "Contextual review complete for baseline words; draft glosses and assessment updates, not release-ready",
+      "originalAssessmentCount": 12,
+      "q": [
+        [
+          "read",
+          "Who are Nisus and Euryalus (line 1)?",
+          "two Trojan friends",
+          "two Greek kings",
+          "two Roman consuls",
+          "two brothers of Dido",
+          "Duo amīcī Trōiānī."
+        ],
+        [
+          "read",
+          "Where is Aeneas (line 1)?",
+          "away from the camp",
+          "in the camp",
+          "in Troy",
+          "in Carthage",
+          "Aenēās ipse abest."
+        ],
+        [
+          "grammar",
+          "<u>Euryale</u> (line 3) is",
+          "a vocative: the name used in address",
+          "a nominative subject",
+          "an accusative object",
+          "a genitive",
+          "Second-declension -us nouns have -e in the vocative."
+        ],
+        [
+          "grammar",
+          "<u>Mēcum</u> (line 3) means",
+          "with me",
+          "against me",
+          "from me",
+          "of me",
+          "Cum is attached to mē: accompaniment."
+        ],
+        [
+          "read",
+          "What does Nisus propose (line 3)?",
+          "to go through the enemy to Aeneas",
+          "to surrender",
+          "to wait in the camp",
+          "to attack at dawn",
+          "Ad eum per hostēs ambulō!"
+        ],
+        [
+          "read",
+          "How does Euryalus respond (line 4)?",
+          "gladly, because he loves his friend",
+          "with fear",
+          "with anger",
+          "with silence",
+          "Euryalus laetus respondet ... Nōn timeō; tē amō."
+        ],
+        [
+          "grammar",
+          "<u>Tēcum</u> (line 4) means",
+          "with you",
+          "without you",
+          "of you",
+          "against you",
+          "Tē + cum: accompaniment."
+        ],
+        [
+          "read",
+          "What are the Rutulians doing at night (line 5)?",
+          "sleeping",
+          "fighting",
+          "singing",
+          "sailing",
+          "Rutulī dormiunt."
+        ],
+        [
+          "read",
+          "What does Euryalus take (line 6)?",
+          "A helmet",
+          "A sword",
+          "A ship",
+          "A letter",
+          "Euryalus galeam capit."
+        ],
+        [
+          "grammar",
+          "<u>Ab hostibus</u> (line 8) is",
+          "an ablative of personal agent: “by the enemy”",
+          "an ablative of means",
+          "an accusative of place",
+          "a dative",
+          "Ab + the ablative with a passive verb."
+        ],
+        [
+          "read",
+          "How does the moon betray Euryalus (line 7)?",
+          "It shines on the helmet.",
+          "It hides him.",
+          "It rises late.",
+          "It frightens the enemy.",
+          "Lūna galeam illūstrat; hostēs Euryalum vident!"
+        ],
+        [
+          "read",
+          "How does the story end (line 9)?",
+          "Nisus dies over the body of his friend.",
+          "Nisus escapes.",
+          "Aeneas saves them.",
+          "Both reach Aeneas.",
+          "Nīsus ... super amīcum cadit et necātur."
+        ]
+      ],
+      "gloss": {
+        "Nīsus": [
+          "Nīsus, -ī m.",
+          "nom. sing.",
+          "Nisus",
+          ""
+        ],
+        "Euryalus": [
+          "Euryalus, -ī m.",
+          "nom. sing.",
+          "Euryalus",
+          ""
+        ],
+        "duo": [
+          "duo, duae, duo",
+          "nom. masc. pl.",
+          "two",
+          ""
+        ],
+        "ipse": [
+          "ipse, ipsa, ipsum",
+          "nom. masc. sing.",
+          "himself",
+          ""
+        ],
+        "abest": [
+          "absum, abesse",
+          "pres. indic. 3rd sing.",
+          "is away",
+          ""
+        ],
+        "Rutulī": [
+          "Rutulī, -ōrum m. pl.",
+          "nom. pl.",
+          "the Rutulians",
+          ""
+        ],
+        "hostēs": [
+          "hostis, -is m./f.",
+          "nom./acc. pl. depending on line",
+          "enemies",
+          ""
+        ],
+        "oppugnant": [
+          "oppugnō (1)",
+          "pres. act. indic. 3rd pl.",
+          "attack",
+          ""
+        ],
+        "Euryale": [
+          "Euryalus, -ī m.",
+          "voc. sing.",
+          "Euryalus!",
+          ""
+        ],
+        "eum": [
+          "is, ea, id",
+          "acc. masc. sing.",
+          "him (Aeneas)",
+          ""
+        ],
+        "Vīs": [
+          "volō, velle",
+          "pres. indic. 2nd sing.",
+          "do you wish?",
+          ""
+        ],
+        "venīre": [
+          "veniō, venīre",
+          "pres. act. infin.",
+          "to come",
+          ""
+        ],
+        "veniō": [
+          "veniō, venīre",
+          "pres. act. indic. 1st sing.",
+          "I come",
+          ""
+        ],
+        "timeō": [
+          "timeō, timēre",
+          "pres. act. indic. 1st sing.",
+          "I fear",
+          ""
+        ],
+        "Noctū": [
+          "noctū (adv.)",
+          "",
+          "at night",
+          ""
+        ],
+        "hostium": [
+          "hostis, -is m./f.",
+          "gen. pl.",
+          "of the enemies",
+          ""
+        ],
+        "dormiunt": [
+          "dormiō, dormīre",
+          "pres. act. indic. 3rd pl.",
+          "sleep",
+          ""
+        ],
+        "necant": [
+          "necō (1)",
+          "pres. act. indic. 3rd pl.",
+          "kill",
+          ""
+        ],
+        "capit": [
+          "capiō, capere",
+          "pres. act. indic. 3rd sing.",
+          "takes",
+          ""
+        ],
+        "illūstrat": [
+          "illūstrō (1)",
+          "pres. act. indic. 3rd sing.",
+          "lights up",
+          ""
+        ],
+        "Euryalum": [
+          "Euryalus, -ī m.",
+          "acc. sing.",
+          "Euryalus (object)",
+          ""
+        ],
+        "hostibus": [
+          "hostis, -is m./f.",
+          "abl. pl.",
+          "enemies",
+          ""
+        ],
+        "capitur": [
+          "capiō, capere",
+          "pres. pass. indic. 3rd sing.",
+          "is captured",
+          ""
+        ],
+        "necātur": [
+          "necō (1)",
+          "pres. pass. indic. 3rd sing.",
+          "is killed",
+          ""
+        ],
+        "necat": [
+          "necō (1)",
+          "pres. act. indic. 3rd sing.",
+          "kills",
+          ""
+        ],
+        "tum": [
+          "tum (adv.)",
+          "",
+          "then",
+          ""
+        ],
+        "super": [
+          "super (+ acc.)",
+          "",
+          "over, upon",
+          ""
+        ],
+        "cadit": [
+          "cadō, cadere",
+          "pres. act. indic. 3rd sing.",
+          "falls",
+          ""
+        ]
+      },
+      "lineGloss": [
+        [
+          1,
+          "duo: two; ipse: himself; abest: is away."
+        ],
+        [
+          2,
+          "Rutulī: Rutulians; hostēs: enemies; oppugnant: attack."
+        ],
+        [
+          3,
+          "eum: him (Aeneas); vīs: do you wish?; venīre: to come."
+        ],
+        [
+          4,
+          "veniō: I come; timeō: I fear."
+        ],
+        [
+          5,
+          "noctū: at night; hostium: of the enemies; dormiunt: sleep."
+        ],
+        [
+          6,
+          "necant: kill; capit: takes."
+        ],
+        [
+          7,
+          "illūstrat: lights up."
+        ],
+        [
+          8,
+          "ab hostibus: by the enemies; capitur: is captured; necātur: is killed."
+        ],
+        [
+          9,
+          "super amīcum cadit: falls over his friend; necātur: is killed."
+        ]
+      ],
+      "pruningEvidence": [
+        "Lesson IX covers mēcum/tēcum; no new gloss merely to repeat familiar pronouns. Inquit, Aenēān and Trōiānīs occur in IX. Galea already glossed in optional rs7; not formally assigned, retain optional dictionary fallback if rs7 skipped, avoid obligatory margin gloss when known. Do not assume supplementary readings completed sequentially."
+      ]
+    },
+    "gt10": {
+      "id": "gt10",
+      "L": 10,
+      "title": "Gate: Turnus and the War in Latium",
+      "sub": "The war that Aeneas did not want. Told in the present tense, with the grammar of Lessons I to IX.",
+      "lines": [
+        "Aenēās cum nautīs Trōiānīs ad lītus Latiī nāvigat.",
+        "Terram novam vident et laetī sunt.",
+        "Rēx Latīnus nautās in rēgiā magnā vocat.",
+        "Lāvīnia, fīlia rēgis, in rēgiā stat; pulchra est, et multī virī eam amant.",
+        "“Mihi est fīlia,” inquit rēx, “et tibi, Aenēā, fīliam dabō.”",
+        "Sed Iūnō, rēgīna deōrum, Trōiānōs nōn amat.",
+        "Iūnō Allectōn, fūriam, vocat, et fūria ad Turnum properat.",
+        "Turnus, rēx Rutulōrum, Lāvīniam amat.",
+        "Fūria Turnum incitat: “Trōiānī terram nostram habent, et Lāvīnia Aenēae dabitur!”",
+        "Turnus īrā movētur et arma parat.",
+        "Mīlitēs ā Turnō vocantur, et bellum parātur.",
+        "Latīnī et Rutulī terram servant.",
+        "Aenēās in lītore stat et deōs vocat: “Cūr terram mihi datis?",
+        "Bellum nōn amō!”"
+      ],
+      "status": "Contextual review complete for baseline words; draft glosses and assessment updates, not release-ready",
+      "originalAssessmentCount": 10,
+      "q": [
+        [
+          "read",
+          "Where does Aeneas sail (line 1)?",
+          "to the shore of Latium",
+          "to Carthage",
+          "back to Troy",
+          "to Greece",
+          "Ad lītus Latiī nāvigat."
+        ],
+        [
+          "read",
+          "What does King Latinus do (line 3)?",
+          "He calls for the sailors in his large palace.",
+          "He sends them away.",
+          "He attacks them.",
+          "He ignores them.",
+          "Nautās in rēgiā magnā vocat."
+        ],
+        [
+          "grammar",
+          "<u>Mihi est fīlia</u> (line 5) means",
+          "I have a daughter",
+          "I am a daughter",
+          "my daughter is mine",
+          "I give a daughter",
+          "The dative of possessor: “to me there is a daughter.”"
+        ],
+        [
+          "grammar",
+          "<u>Fīliam dabō</u> (line 5) means",
+          "I will give a daughter",
+          "I give a daughter",
+          "I gave a daughter",
+          "a daughter is given",
+          "Future: -bō."
+        ],
+        [
+          "read",
+          "What is Juno’s attitude toward the Trojans (line 6)?",
+          "She does not love them.",
+          "She loves them.",
+          "She does not know them.",
+          "She is afraid of them.",
+          "Trōiānōs nōn amat."
+        ],
+        [
+          "grammar",
+          "<u>Lāvīnia Aenēae dabitur</u> (line 9) means",
+          "Lavinia will be given to Aeneas",
+          "Lavinia gives to Aeneas",
+          "Lavinia was given to Aeneas",
+          "Aeneas will give Lavinia",
+          "Future passive."
+        ],
+        [
+          "grammar",
+          "<u>Turnus īrā movētur</u> (line 10) means",
+          "Turnus is moved by anger",
+          "Turnus moves with anger",
+          "Turnus will be moved",
+          "Turnus has moved anger",
+          "Passive, with an ablative of cause."
+        ],
+        [
+          "read",
+          "Why does Turnus take up arms (lines 9 to 11)?",
+          "The Trojans hold their land, and Lavinia is to be given to Aeneas.",
+          "Aeneas has insulted his mother.",
+          "Latinus has died.",
+          "Juno has lost her temple.",
+          "Trōiānī terram nostram habent, et Lāvīnia Aenēae dabitur!"
+        ],
+        [
+          "hist",
+          "In the Aeneid, Turnus is king of the",
+          "Rutulians",
+          "Etruscans",
+          "Carthaginians",
+          "Greeks",
+          "Turnus, rēx Rutulōrum (line 8)."
+        ],
+        [
+          "deriv",
+          "The English word “regal” comes from Latin rēx, meaning",
+          "king",
+          "rock",
+          "river",
+          "road",
+          "Rēx, rēgis m.: “king.”"
+        ]
+      ],
+      "source": "Adapted from Vergil, Aeneid 7.37–106, 148–285, 286–474, 572–640 (compressed narrative; final speech composed)",
+      "gloss": {
+        "lītus": [
+          "lītus, lītoris n.",
+          "acc. sing.",
+          "shore",
+          ""
+        ],
+        "Latiī": [
+          "Latium, -ī n.",
+          "gen. sing.",
+          "of Latium",
+          ""
+        ],
+        "rēx": [
+          "rēx, rēgis m.",
+          "nom. sing.",
+          "king",
+          ""
+        ],
+        "Latīnus": [
+          "Latīnus, -ī m.",
+          "nom. sing.",
+          "Latinus",
+          ""
+        ],
+        "rēgiā": [
+          "rēgia, -ae f.",
+          "abl. sing.",
+          "palace",
+          ""
+        ],
+        "Lāvīnia": [
+          "Lāvīnia, -ae f.",
+          "nom. sing.",
+          "Lavinia",
+          ""
+        ],
+        "rēgis": [
+          "rēx, rēgis m.",
+          "gen. sing.",
+          "of the king",
+          ""
+        ],
+        "virī": [
+          "vir, virī m.",
+          "nom. pl.",
+          "men",
+          ""
+        ],
+        "eam": [
+          "is, ea, id",
+          "acc. fem. sing.",
+          "her (Lavinia)",
+          ""
+        ],
+        "Allectōn": [
+          "Allectō (Greek name)",
+          "acc. sing.",
+          "Allecto, a Fury",
+          ""
+        ],
+        "fūriam": [
+          "fūria, -ae f.",
+          "acc. sing.",
+          "Fury, spirit of rage",
+          ""
+        ],
+        "fūria": [
+          "fūria, -ae f.",
+          "nom. sing.",
+          "Fury, spirit of rage",
+          ""
+        ],
+        "Turnum": [
+          "Turnus, -ī m.",
+          "acc. sing.",
+          "Turnus",
+          ""
+        ],
+        "Turnus": [
+          "Turnus, -ī m.",
+          "nom. sing.",
+          "Turnus",
+          ""
+        ],
+        "Rutulōrum": [
+          "Rutulī, -ōrum m. pl.",
+          "gen. pl.",
+          "of the Rutulians",
+          ""
+        ],
+        "Lāvīniam": [
+          "Lāvīnia, -ae f.",
+          "acc. sing.",
+          "Lavinia",
+          ""
+        ],
+        "īrā": [
+          "īra, -ae f.",
+          "abl. sing.",
+          "by anger",
+          ""
+        ],
+        "arma": [
+          "arma, -ōrum n. pl.",
+          "acc. pl.",
+          "arms",
+          ""
+        ],
+        "Mīlitēs": [
+          "mīles, mīlitis m.",
+          "nom. pl.",
+          "soldiers",
+          ""
+        ],
+        "Turnō": [
+          "Turnus, -ī m.",
+          "abl. sing.",
+          "Turnus",
+          ""
+        ],
+        "Latīnī": [
+          "Latīnus, -a, -um",
+          "nom. masc. pl.",
+          "Latins",
+          ""
+        ],
+        "Rutulī": [
+          "Rutulī, -ōrum m. pl.",
+          "nom. pl.",
+          "Rutulians",
+          ""
+        ],
+        "lītore": [
+          "lītus, lītoris n.",
+          "abl. sing.",
+          "shore",
+          ""
+        ],
+        "deōs": [
+          "deus, -ī m.",
+          "acc. pl.",
+          "gods",
+          ""
+        ],
+        "cūr": [
+          "cūr (adv.)",
+          "",
+          "why",
+          ""
+        ]
+      },
+      "lineGloss": [
+        [
+          1,
+          "lītus Latiī: shore of Latium."
+        ],
+        [
+          3,
+          "rēgiā: palace."
+        ],
+        [
+          4,
+          "rēgis: of the king; virī: men; eam: her."
+        ],
+        [
+          7,
+          "Allectōn: Allecto (accusative), a Fury; fūriam: Fury."
+        ],
+        [
+          8,
+          "Rutulōrum: of the Rutulians."
+        ],
+        [
+          10,
+          "īrā: by anger; arma: arms."
+        ],
+        [
+          11,
+          "mīlitēs: soldiers."
+        ],
+        [
+          13,
+          "lītore: shore; cūr: why."
+        ]
+      ],
+      "pendingAuthorDecision": {
+        "line3": {
+          "before": "Rēx Latīnus nautās in rēgiā magnā vocat.",
+          "after": "Rēx Latīnus Trōiānōs in rēgiā magnā salūtat."
+        },
+        "line5": {
+          "before": "“Mihi est fīlia,” inquit rēx, “et tibi, Aenēā, fīliam dabō.”",
+          "after": "“Mihi est fīlia,” inquit rēx, “et Aenēae fīliam dabō.”"
+        },
+        "q2IfApproved": [
+          "read",
+          "What does King Latinus do (line 3)?",
+          "He welcomes the Trojans in his large palace.",
+          "He sends them away.",
+          "He attacks them.",
+          "He ignores them.",
+          "Trōiānōs in rēgiā magnā salūtat."
+        ],
+        "note": "Latinus receives the Trojan embassy in Aeneid 7.148–285, not Aeneas in person. Keep exact approved introduction, other-side stone, Aeneas reflection, rewards and unlock unaffected."
+      },
+      "pruningEvidence": [
+        "IX core reading uses Iūnō, Troiānīs and deus and explicitly teaches Aenēās/Aenēae/Aenēān/Aenēā; no automatic name-form gloss for these. Inquit explicitly glossed IX; rēx, vir, rēgis and unfamiliar plural arma remain provisional pending exact prior checks."
+      ]
+    }
+  },
+  "sourceChecks": [
+    "Vergil Aeneid IV 219–278 Dickinson: https://dcc.dickinson.edu/vergil-aeneid/essay/iv-219-278 ; citation extended through Aeneas's response/preparations at 294.",
+    "Vergil Aeneid IX 176–223 https://dcc.dickinson.edu/el/vergil-aeneid/vergil-aeneid-ix-176-223 and 420–445 https://dcc.dickinson.edu/vergil-aeneid/vergil-aeneid-ix-420-445 ; episode ends 449.",
+    "Vergil Aeneid VII https://www.poetryintranslation.com/PITBR/Latin/VergilAeneidVII.php ; Latinus addresses embassy, Allecto rouses Turnus, war prepared. Last speech authored for adapted gate."
+  ],
+  "textbookEvidence": {
+    "source": "Latin-Volume-I-Corrected.docx (Library; not live Style Review doc, whose full-text request timed out)",
+    "refs": [
+      {
+        "lines": "1331–1333",
+        "evidence": "fēmina, fēminae f. woman, wife"
+      },
+      {
+        "lines": "2330–2357",
+        "evidence": "V fīlius, fīlī; tē; rīdet; magnae; Aenēān; Graecī; Troiam; multās"
+      },
+      {
+        "lines": "4046–4075",
+        "evidence": "IX explicit declensions of Aeneas, Anchises and Dido"
+      },
+      {
+        "lines": "4140–4192",
+        "evidence": "IX core narrative: ibi, tandem, tempestātem, inquit, sociī; distinguish explicit annotation and occurrence."
+      }
+    ]
+  },
+  "assessmentProvenance": "Recovered original 34 questions (12 rs9, 12 rs10, 10 gt10) from archived RomanWay-Forum-Source.html lines 10521, 10522, 10924. Retain valid original items, amend stale wording/evidence; compare latest canonical before integration. No grading/runtime test. Gate Q2 alternative depends on author approval.",
+  "limitations": [
+    "No final exhaustive prior textbook index; live Volume I corrected Style Review Google Doc request timed out, Library corrected DOCX accessed. Compare to live versions before release.",
+    "Gloss maps are provisional; validate keys, morphology, macrons and prior encounters and avoid redundant glosses. Do not suppress optional vocabulary help based on earlier optional readings.",
+    "Exact full approved Gate I introduction not recovered in this call; preserve approval and do not reconstruct. Need exact previously approved prose for complete introduction assembly.",
+    "Original raw inventory retained; overlay needs deterministic application, and morphology audit rows for revised text need refresh. No build, merge or deployment."
+  ]
+}

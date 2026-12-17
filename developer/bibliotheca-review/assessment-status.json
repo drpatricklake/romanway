@@ -1,0 +1,380 @@
+[
+  {
+    "id": "rs7",
+    "lesson": 6,
+    "title": "Hector and Andromache",
+    "status": "contextual assessment draft; final token map pending",
+    "questionCount": 11
+  },
+  {
+    "id": "rs8",
+    "lesson": 7,
+    "title": "Achilles and the Two Jars",
+    "status": "contextual assessment draft; final token map pending",
+    "questionCount": 10
+  },
+  {
+    "id": "rs6",
+    "lesson": 8,
+    "title": "Ulysses and the Bag of Winds",
+    "status": "contextual assessment draft; final token map pending",
+    "questionCount": 11
+  },
+  {
+    "id": "rs9",
+    "lesson": 9,
+    "title": "Dido and Iarbas",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs10",
+    "lesson": 10,
+    "title": "Nisus and Euryalus",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt10",
+    "lesson": 10,
+    "title": "Gate: Turnus and the War in Latium",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs13",
+    "lesson": 13,
+    "title": "The Shepherd Faustulus",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs15",
+    "lesson": 15,
+    "title": "Numa and the Nymph Egeria",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs16",
+    "lesson": 16,
+    "title": "Numa and the Shield from Heaven",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs17",
+    "lesson": 17,
+    "title": "The Sibyl’s Books",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt17",
+    "lesson": 17,
+    "title": "Gate: Alba Longa and the Horatii",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs21",
+    "lesson": 21,
+    "title": "The Poppy Heads at Gabii",
+    "status": "contextual assessment draft; final token map pending",
+    "questionCount": 10
+  },
+  {
+    "id": "rs22",
+    "lesson": 22,
+    "title": "Brutus at Delphi",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt24",
+    "lesson": 24,
+    "title": "Gate: The Etruscans, and a Farmer in the Siege",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs25",
+    "lesson": 25,
+    "title": "Cloelia and the Etruscan King",
+    "status": "contextual assessment draft; final token map pending",
+    "questionCount": 10
+  },
+  {
+    "id": "rs26",
+    "lesson": 26,
+    "title": "Cincinnatus and the Plow",
+    "status": "contextual assessment draft; final token map pending",
+    "questionCount": 10
+  },
+  {
+    "id": "rs29",
+    "lesson": 27,
+    "title": "The Gauls and the Geese of Juno",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs28",
+    "lesson": 28,
+    "title": "Marcus Curtius",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs-manlius",
+    "lesson": 29,
+    "title": "Titus Manlius Torquatus",
+    "status": "contextual assessment draft; final token map pending",
+    "questionCount": 10
+  },
+  {
+    "id": "rs30",
+    "lesson": 30,
+    "title": "A Pyrrhic Victory",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt30",
+    "lesson": 30,
+    "title": "Gate: Pyrrhus and the Elephants",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs31",
+    "lesson": 31,
+    "title": "The Death of Darius",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs32",
+    "lesson": 32,
+    "title": "The Sacred Chickens",
+    "status": "contextual assessment draft; final token map pending",
+    "questionCount": 8
+  },
+  {
+    "id": "rs33",
+    "lesson": 33,
+    "title": "Elephants on the Rhône",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs34",
+    "lesson": 34,
+    "title": "The Rings of Cannae",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs35",
+    "lesson": 35,
+    "title": "Cato and the Fig",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs36",
+    "lesson": 36,
+    "title": "Hannibal and Scipio at Ephesus",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt36",
+    "lesson": 36,
+    "title": "Gate: Carthage Falls, as a Mother Tells It",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs37",
+    "lesson": 37,
+    "title": "The Women and the Oppian Law",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs38",
+    "lesson": 38,
+    "title": "Verres and the Goddess of Segesta",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs39",
+    "lesson": 39,
+    "title": "Tiberius Gracchus and the Wild Beasts",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs40",
+    "lesson": 40,
+    "title": "Jugurtha Leaves Rome",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs41",
+    "lesson": 41,
+    "title": "Spartacus and the Kitchen Knives",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs42",
+    "lesson": 42,
+    "title": "Caesar and the Statue of Alexander",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt42",
+    "lesson": 42,
+    "title": "Gate: Caesar and the Pirates, as a Slave Tells It",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs43",
+    "lesson": 43,
+    "title": "Cicero Goes into Exile",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs44",
+    "lesson": 44,
+    "title": "Caesar Faces a Mutiny",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs45",
+    "lesson": 45,
+    "title": "Vercingetorix Surrenders",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt45",
+    "lesson": 45,
+    "title": "Gate: Alesia and the Woman of the Mandubii",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs46",
+    "lesson": 46,
+    "title": "Cato Chooses Death",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs47",
+    "lesson": 47,
+    "title": "The Ides of March",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt47",
+    "lesson": 47,
+    "title": "Gate: The Ides of March, as Calpurnia Tells It",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs48",
+    "lesson": 48,
+    "title": "The Death of Cicero",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs49",
+    "lesson": 49,
+    "title": "The Death of Cleopatra",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs50",
+    "lesson": 50,
+    "title": "The Dinner of Nasidienus",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs51",
+    "lesson": 51,
+    "title": "Silius Italicus and the Tomb of Vergil",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs52",
+    "lesson": 52,
+    "title": "Mushrooms and Gods",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt52",
+    "lesson": 52,
+    "title": "Gate: The Great Fire, as a Vigil Tells It",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "rs53",
+    "lesson": 53,
+    "title": "A Letter to Calpurnia",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "ld54",
+    "lesson": 54,
+    "title": "Masada",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "ld55",
+    "lesson": 55,
+    "title": "The Young Reader at Misenum",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "ld56",
+    "lesson": 56,
+    "title": "The Rain Among the Quadi",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "ld57",
+    "lesson": 57,
+    "title": "The Dream before the Milvian Bridge",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  },
+  {
+    "id": "gt57",
+    "lesson": 57,
+    "title": "Gate: The Crisis, as an Old Man Tells It",
+    "status": "original or affected assessment requires review",
+    "questionCount": null
+  }
+]

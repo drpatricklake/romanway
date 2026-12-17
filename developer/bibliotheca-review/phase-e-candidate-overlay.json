@@ -1,0 +1,214 @@
+{
+  "status": "Owner-approved Phase E editorial overlay; not yet activated or reconciled to final token map",
+  "sourceCorpusBlob": "f9d954998c1d6a42d467184c4bf12c5fc17b6d55",
+  "policy": "Approved line and source-label patches anchored to immutable Phase C text. Owner approves all recommendations except rs25 line 7, where familiar vocabulary replaces scholarly precision; agreement correction explicitly recorded. Assemble separate effective Phase E corpus; reconcile changed-line token maps and curricular evidence before F gloss finalization. Editorial design standard: accessible extension/review and reading-method Latin; accurate idiom and broad historical fidelity, not critical editions. Retain ordinary adaptations rather than pursue inconsequential source variants. No runtime, ID, intro, progress or reward changes.",
+  "linePatches": [
+    {
+      "id": "rs7",
+      "L": 6,
+      "line": 4,
+      "before": "“Cāra Andromacha,” Hector respondet, “amō tē, sed patriam servāre dēbeō.”",
+      "after": "“Cāra Andromacha,” Hector rēspondet, “amō tē, sed patriam servāre dēbeō.”",
+      "status": "owner-approved Phase E",
+      "reason": "L&S rēspondeō",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs8",
+      "L": 7,
+      "line": 3,
+      "before": "“Ō Achillēs,” inquit, “memor estō patris tuī! Da mihi corpus fīlī meī!”",
+      "after": "“Ō Achillē,” inquit, “memor estō patris tuī! Da mihi corpus fīlī meī!”",
+      "status": "owner-approved Phase E",
+      "reason": "attested vocative recommendation; retain proper-name variant note",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs9",
+      "L": 9,
+      "line": 1,
+      "before": "Dīdō, rēgīna Carthāginis, Aenēān amat; Aenēās in rēgīnae tectō manet.",
+      "after": "Dīdō, rēgīna Carthāginis, Aenēān amat; Aenēās in rēgīnae tēctō manet.",
+      "status": "owner-approved Phase E",
+      "reason": "L&S and DCC tēctum; textbook convention flagged for reconciliation",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs10",
+      "L": 10,
+      "line": 4,
+      "before": "Euryalus laetus respondet: “Tēcum veniō, amīce! Nōn timeō; tē amō.”",
+      "after": "Euryalus laetus rēspondet: “Tēcum veniō, amīce! Nōn timeō; tē amō.”",
+      "status": "owner-approved Phase E",
+      "reason": "L&S rēspondeō",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "gt10",
+      "L": 10,
+      "line": 7,
+      "before": "Iūnō Allectōn, fūriam, vocat, et fūria ad Turnum properat.",
+      "after": "Iūnō Allectō, furiam, vocat, et furia ad Turnum properat.",
+      "status": "owner-approved Phase E",
+      "reason": "attested accusative recommendation and L&S short u; Allecto internal quantity remains edition-dependent",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "gt10",
+      "L": 10,
+      "line": 9,
+      "before": "Fūria Turnum incitat: “Trōiānī terram nostram habent, et Lāvīnia Aenēae dabitur!”",
+      "after": "Furia Turnum incitat: “Trōiānī terram nostram habent, et Lāvīnia Aenēae dabitur!”",
+      "status": "owner-approved Phase E",
+      "reason": "L&S short u",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs21",
+      "L": 21,
+      "line": 8,
+      "before": "Sextus tacita patris mandāta intellēxit. Prīmōrēs cīvitātis aliōs necāvit, aliōs in exsilium ēgit. Ita Gabī sine proeliō in potestātem Tarquiniī vēnērunt.",
+      "after": "Sextus tacita patris mandāta intellēxit. Prīmōrēs cīvitātis aliōs necāvit, aliōs in exsilium ēgit. Ita Gabiī sine proeliō in potestātem Tarquiniī vēnērunt.",
+      "status": "owner-approved Phase E",
+      "reason": "restore nominative plural town spelling; confirm textbook/edition",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs25",
+      "L": 25,
+      "line": 7,
+      "before": "Cloelia puerōs aetāte minimōs lēgit et sēcum Rōmam redūxit.",
+      "after": "Cloelia parvōs puerōs lēgit et sēcum Rōmam redūxit.",
+      "status": "owner-approved Phase E",
+      "reason": "Owner directs familiar vocabulary for extension/review/reading-method instruction; requested parvās puerōs normalized to masculine accusative plural parvōs puerōs for agreement. Supersedes impūbēs proposal. Translate 'Cloelia chose the little boys and led them back to Rome with her.' Do not test prepubescence or superlative.",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs28",
+      "L": 28,
+      "line": 3,
+      "before": "Cīvēs terram in hiātum iaciēbant; hiātus tamen nōn claudēbātur.",
+      "after": "Anteā cīvēs terram in hiātum iēcerant; hiātus tamen nōn clausus erat.",
+      "status": "owner-approved Phase E",
+      "reason": "make unsuccessful filling anterior to oracle consultation, preserve line numbers",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs29",
+      "L": 27,
+      "line": 2,
+      "before": "Rōmānī in Capitōliō erant; dux eōrum erat Mānlius.",
+      "after": "Rōmānī in Capitōliō erant; inter eōs erat Mānlius.",
+      "status": "owner-approved Phase E",
+      "reason": "avoid claim of sole command",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs37",
+      "L": 37,
+      "line": 6,
+      "before": "Catō īrātus: “Fēminae in pūblicum currunt et virōs suōs in Forō appellant!”",
+      "after": "Catō īrātus dīxit: “Fēminae in pūblicum currunt et virōs suōs in Forō appellant!”",
+      "status": "owner-approved Phase E",
+      "reason": "complete speech frame",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs38",
+      "L": 38,
+      "line": 3,
+      "before": "“Mihi placet hanc statuam habēre,” inquit Verrēs. “Dā mihi eam!”",
+      "after": "“Mihi placet hanc statuam habēre,” inquit Verrēs. “Da mihi eam!”",
+      "status": "owner-approved Phase E",
+      "reason": "irregular short-a imperative of dō",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs44",
+      "L": 44,
+      "line": 5,
+      "before": "Sī cēterī manēbunt, tamen cum decimā legiōne sōlā ībō; ea legiō mea cohors praetōria erit.”",
+      "after": "Sī cēterī nōn ībunt, tamen cum decimā legiōne sōlā ībō; ea legiō mea cohors praetōria erit.”",
+      "status": "owner-approved Phase E",
+      "reason": "BG 1.40.15: if others will not follow",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "rs46",
+      "L": 46,
+      "line": 3,
+      "before": "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hic manēre quam fugere.”",
+      "after": "Vōs ad nāvēs īte; ego Caesaris veniam nōn petam. Mālō hīc manēre quam fugere.”",
+      "status": "owner-approved Phase E",
+      "reason": "adverb of place",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    },
+    {
+      "id": "ld54",
+      "L": 54,
+      "line": 1,
+      "before": "Postquam Hierosolyma capta est, Iūdaeī quī in arce Masadā manēbant Rōmānīs resistēbant.",
+      "after": "Postquam Hierosolyma capta sunt, Iūdaeī quī in arce Masadā manēbant Rōmānīs resistēbant.",
+      "status": "owner-approved Phase E",
+      "reason": "standard classical neuter plural; feminine singular also attested",
+      "downstream": "revalidate contextual token positions, gloss, translation and assessment"
+    }
+  ],
+  "sourceLabelPatches": [
+    {
+      "id": "gt45",
+      "before": "Fictional narrator; adapted from Caesar, De Bello Gallico 7.78",
+      "after": "Fictional narrator; adapted from Caesar, De Bello Gallico 7.78, 7.89",
+      "status": "owner-approved Phase E",
+      "reason": "capture allocation source 7.89"
+    },
+    {
+      "id": "gt10",
+      "before": "Adapted from Vergil, Aeneid 7.37–106, 148–285, 286–474, 572–640 (compressed narrative; final speech composed)",
+      "after": "Adapted from Vergil, Aeneid 7.25–106, 148–285, 286–474, 572–640 (compressed narrative; final speech composed)",
+      "status": "owner-approved Phase E",
+      "reason": "arrival before 7.37"
+    }
+  ],
+  "parseOnly": [
+    {
+      "id": "rs8",
+      "line": 3,
+      "position": 5,
+      "surface": "estō",
+      "before": "estō:future.imp.2s",
+      "after": "sum:future imperative 2sg",
+      "status": "owner-approved Phase E"
+    },
+    {
+      "id": "rs8",
+      "line": 4,
+      "position": 3,
+      "surface": "memor",
+      "after": "memor:nom sg m secondary predicative adjective with genitive complement",
+      "status": "owner-approved Phase E"
+    },
+    {
+      "id": "rs8",
+      "line": 4,
+      "position": 9,
+      "surface": "memor",
+      "after": "memor:nom sg m secondary predicative adjective with genitive complement",
+      "status": "owner-approved Phase E"
+    },
+    {
+      "id": "rs10",
+      "line": 4,
+      "position": 2,
+      "surface": "laetus",
+      "after": "laetus:nom sg m depictive secondary predicate",
+      "status": "owner-approved Phase E"
+    }
+  ],
+  "open": [
+    "Mechanically reconcile approved line patches and parse-only changes to effective token positions; review only affected context/evidence",
+    "Phase D residual lexical evidence: use conservative gloss when prior encounter/sense not established; check construction before suppressing support or grading",
+    "Material lexical quantities or uncertain source attributions to resolve as encountered during F; minor edition/nomenclature variants may be documented without blocking F",
+    "No final assessment/gloss or runtime integration claims; F and G acceptance still required"
+  ]
+}
