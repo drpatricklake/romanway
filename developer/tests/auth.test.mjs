@@ -91,6 +91,8 @@ function harness(filename) {
   context.window = context;
   context.self = context;
   vm.createContext(context);
+  // Load the same migration and assignment service as the generated page.
+  vm.runInContext(readFileSync(new URL('../../pilot-core.js',import.meta.url),'utf8'),context,{filename:'pilot-core.js'});
   const getOptional = names => names.map(name => `${name}:typeof ${name}==='undefined'?null:${name}`).join(',');
   const hook = `
 window.probe = {get state(){return S},get view(){return V},actions:ACT,render:render,lessonTabs:lessonTabs,
