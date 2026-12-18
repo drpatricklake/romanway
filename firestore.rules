@@ -139,10 +139,15 @@ service cloud.firestore {
       match /assignments/{assignmentId} {
         allow read: if participant();
         allow create, update: if classTeacher(classId)
-          && request.resource.data.keys().hasOnly(['id','title','kind','targetId','source','lesson','due','audience','author','updatedAt'])
+          && request.resource.data.keys().hasOnly(['id','title','kind','targetId','source','lesson','due','audience','author','updatedAt','readingRevision','readingTask'])
           && request.resource.data.id == assignmentId
           && request.resource.data.title is string && request.resource.data.title.size() > 0 && request.resource.data.title.size() <= 200
           && request.resource.data.kind in ['worksheet','project','reading','circus','exercise']
+          && ((!('readingRevision' in request.resource.data) && !('readingTask' in request.resource.data))
+            || (request.resource.data.kind == 'reading'
+              && request.resource.data.readingRevision is string
+              && request.resource.data.readingRevision.matches('[a-f0-9]{16}')
+              && request.resource.data.readingTask in ['mc','tr','both']))
           && request.resource.data.targetId is string && request.resource.data.targetId.size() <= 100
           && request.resource.data.source is string && request.resource.data.lesson is int && request.resource.data.lesson >= 0 && request.resource.data.lesson <= 57
           && request.resource.data.due is string && request.resource.data.due.size() <= 10

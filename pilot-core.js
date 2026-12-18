@@ -29,6 +29,52 @@
     for(const s of Object.values(by)) s.accuracy=accuracy(s.correct,s.total);
     return by;
   }
+  function hasQuizWork(quiz) {
+    return Boolean(quiz?.done || Object.keys(quiz?.ans || {}).length);
+  }
+  function reconcileReading(state,id,earlier,current,items) {
+    if (earlier.revision===current || state.biblio?.revision?.[id]===current) return;
+    const quiz=state.nle?.[id];
+    const originalQuiz=quiz?.revision===current ? undefined : quiz;
+    const translation=state.reads?.tr?.[id];
+    const submitted=state.biblio?.tr?.[id];
+    const read=state.biblio?.read?.[id];
+    // Mark the transition even if this learner had no previous work. Otherwise
+    // the first draft they write on the replacement can be archived as legacy.
+    const biblio=state.biblio ||= {};
+    if (!hasQuizWork(originalQuiz) && !translation && !submitted && !read) {
+      (biblio.revision ||= {})[id]=current;
+      return;
+    }
+    const history=biblio.history ||= {};
+    const verified=originalQuiz?.revision===earlier.revision;
+    // A translation can exist without a quiz. Its release is known while the
+    // original paper is installed, or from an explicit version at submission.
+    const translationRevision=biblio.translationRevision?.[id];
+    const work={
+      paperHint:earlier.revision,
+      revision:verified ? earlier.revision : null,
+      translationRevision:translationRevision || (verified ? earlier.revision : null),
+      quiz:originalQuiz,translation,submitted,read
+    };
+    if (verified && quiz.done) {
+      work.score=items.filter((item,index)=>quiz.ans?.[index]===item.a).length;
+      work.total=items.length;
+      work.gatePassed=/^gt\d+$/.test(id) && work.total===10 && work.score>=7;
+    }
+    if (translationRevision===current) {
+      delete work.translation;
+      delete work.submitted;
+    } else {
+      if (state.reads?.tr) delete state.reads.tr[id];
+      if (biblio.tr) delete biblio.tr[id];
+      if (biblio.translationRevision) delete biblio.translationRevision[id];
+    }
+    (history[id] ||= []).push(work);
+    if (state.nle && originalQuiz) delete state.nle[id];
+    if (biblio.read) delete biblio.read[id];
+    (biblio.revision ||= {})[id]=current;
+  }
   function assignmentStatus(state,assignment,registry={}) {
     const id=assignment.targetId;
     if(assignment.kind==='worksheet'||assignment.kind==='project'&&assignment.source==='worksheet') {
@@ -38,8 +84,31 @@
       const p=state[id];return p?.done||p?.final?'completed':p?'started':'not-started';
     }
     if(assignment.kind==='reading') {
-      const mc=!!state.nle?.[id]?.done,tr=!!state.biblio?.tr?.[id],task=registry.readingTask||'mc';
-      return (task==='tr'?tr:task==='both'?mc&&tr:mc)?'completed':state.nle?.[id]||tr?'started':'not-started';
+      const task=assignment.readingTask||registry.readingTask||'mc';
+      const current=registry.readingRevision?.(id);
+      const requested=assignment.readingRevision||
+        (assignment.id ? registry.originalReadingRevision?.(id) : current);
+      const history=state.biblio?.history?.[id] || [];
+      const historical=requested && current && current!==requested;
+      let quiz=state.nle?.[id], submitted=state.biblio?.tr?.[id], draft=state.reads?.tr?.[id];
+      const original=registry.originalReadingRevision?.(id);
+      const revisedCurrent=current && original && original!==current && !historical;
+      if (historical || (requested && quiz?.revision && quiz.revision!==requested) ||
+          (revisedCurrent && state.biblio?.revision?.[id]!==current)) {
+        const quizWork=history.find(work=>work.revision===requested);
+        const translationWork=history.find(work=>work.translationRevision===requested);
+        quiz=quizWork?.quiz || (quiz?.revision===requested ? quiz : undefined);
+        const sameTranslation=state.biblio?.translationRevision?.[id]===requested ||
+          (!state.biblio?.revision?.[id] && quiz?.revision===requested && !quizWork);
+        submitted=translationWork?.submitted || (sameTranslation && submitted);
+        draft=translationWork?.translation || (sameTranslation && draft);
+      }
+      const mc=Boolean(quiz?.done), tr=Boolean(submitted);
+      if (task==='tr' ? tr : task==='both' ? mc && tr : mc) return 'completed';
+      if (hasQuizWork(quiz) || tr || String(draft||'').trim()) return 'started';
+      const uncertain=historical && history.some(work=>
+        (!work.revision && hasQuizWork(work.quiz)) || (!work.translationRevision && (work.submitted || work.translation)));
+      return uncertain ? 'review needed' : 'not-started';
     }
     if(assignment.kind==='circus') return state.circus?.runs?.[id]?'completed':(state.attempts||[]).some(a=>a.ref===id)?'started':'not-started';
     return (state.attempts||[]).some(a=>a.ref===id&&a.kind!=='practice')?'completed':(state.attempts||[]).some(a=>a.ref===id)?'started':'not-started';
@@ -121,5 +190,5 @@
     return Object.entries(groups).map(([f,g])=>({faction:f,points:g.points,races:g.races,students:g.students.size})).sort((a,b)=>b.points-a.points);
   }
   function csvField(value){let s=String(value??'');if(/^[\s]*[=+\-@]/.test(s))s="'"+s;return /[",\r\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;}
-  root.RomanWayPilot={virtues,stepNames,defaults,settings,stepScores,assignmentStatus,summarize,capture,captureXP,tally,faction,questionPack,points,score,standings,csvField};
+  root.RomanWayPilot={virtues,stepNames,defaults,settings,stepScores,reconcileReading,assignmentStatus,summarize,capture,captureXP,tally,faction,questionPack,points,score,standings,csvField};
 })(typeof window==='undefined'?globalThis:window);
