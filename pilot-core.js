@@ -39,9 +39,13 @@
     const translation=state.reads?.tr?.[id];
     const submitted=state.biblio?.tr?.[id];
     const read=state.biblio?.read?.[id];
-    if (!hasQuizWork(originalQuiz) && !translation && !submitted && !read) return;
-
+    // Mark the transition even if this learner had no previous work. Otherwise
+    // the first draft they write on the replacement can be archived as legacy.
     const biblio=state.biblio ||= {};
+    if (!hasQuizWork(originalQuiz) && !translation && !submitted && !read) {
+      (biblio.revision ||= {})[id]=current;
+      return;
+    }
     const history=biblio.history ||= {};
     const verified=originalQuiz?.revision===earlier.revision;
     // A translation can exist without a quiz. Its release is known while the
@@ -103,7 +107,7 @@
       if (task==='tr' ? tr : task==='both' ? mc && tr : mc) return 'completed';
       if (hasQuizWork(quiz) || tr || String(draft||'').trim()) return 'started';
       const uncertain=historical && history.some(work=>
-        (!work.revision && hasQuizWork(work.quiz)) || (!work.translationRevision && work.submitted));
+        (!work.revision && hasQuizWork(work.quiz)) || (!work.translationRevision && (work.submitted || work.translation)));
       return uncertain ? 'review needed' : 'not-started';
     }
     if(assignment.kind==='circus') return state.circus?.runs?.[id]?'completed':(state.attempts||[]).some(a=>a.ref===id)?'started':'not-started';
