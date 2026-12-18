@@ -34,6 +34,17 @@ try{
  await assertFails(getDocs(collection(pending,'classes/pilot/classmates')));
  const aid=await T.assignment({id:'ws_w1',title:'Worksheet I',kind:'worksheet',source:'worksheet',targetId:'w1',lesson:1,due:'2026-11-21',audience:[]});
  assert.equal((await getDoc(ref(alice,'assignments/'+aid))).data().title,'Worksheet I');
+ const reading={id:'reading_rs47_aabbccdd00112233_both',title:'Earlier reading',kind:'reading',
+  source:'biblioteca',targetId:'rs47',lesson:47,due:'',audience:[],
+  readingRevision:'aabbccdd00112233',readingTask:'both'};
+ const readingId=await T.assignment(reading);
+ const savedReading=(await getDoc(ref(alice,'assignments/'+readingId))).data();
+ assert.equal(savedReading.readingRevision,reading.readingRevision);
+ assert.equal(savedReading.readingTask,reading.readingTask);
+ await assertFails(T.assignment({...reading,readingRevision:'invalid'}));
+ await assertFails(T.assignment({...reading,readingTask:'invalid'}));
+ await assertFails(A.assignment(reading));
+
  await assertFails(A.assignment({id:'cheat',title:'Cheat',kind:'worksheet',source:'worksheet',targetId:'w1',lesson:1,due:'',audience:[]}));
  const room=await T.createRoom({title:'Class round',event:'mixed',questions:pack});
  await assertFails(A.createRoom({title:'Unauthorized round',event:'mixed',questions:pack}));
