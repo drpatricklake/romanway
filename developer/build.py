@@ -124,3 +124,6 @@ runpy.run_path(str(root / 'apply-history-audit.py'), run_name='__main__')
 
 # Register the approved market entries after edition-specific transforms.
 runpy.run_path(str(root / "tabernae/apply.py"), run_name="__main__")
+
+# Preserve Bibliothēca work and keep optional readings out of core lesson progress.
+runpy.run_path(str(root / 'apply-bibliotheca-safeguards.py'), run_name='__main__')
