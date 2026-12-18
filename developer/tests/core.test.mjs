@@ -15,6 +15,14 @@ const tally=P.tally(state.pilot.events);assert.equal(tally['biblioteca:finish'].
 const summary=P.summarize(state,{rungs:[{id:'ld1'}],readingTask:'both',assignments:[{id:'w',kind:'worksheet',targetId:'w1'}]});
 assert.equal(summary.biblioteca.completed,1,'NLE checks must not count as library scrolls');assert.equal(summary.assignments.w,'submitted');
 assert.equal(P.assignmentStatus({nle:{ld1:{done:true}}},{kind:'reading',targetId:'ld1'},{readingTask:'both'}),'started');
+// Starting on a replacement without a previous attempt must keep the new draft.
+const freshReader={reads:{tr:{}},nle:{}};
+const priorPaper={revision:'previous'};
+P.reconcileReading(freshReader,'rs47',priorPaper,'replacement',[]);
+freshReader.reads.tr.rs47='Porcia';
+P.reconcileReading(freshReader,'rs47',priorPaper,'replacement',[]);
+assert.equal(freshReader.reads.tr.rs47,'Porcia');
+assert.equal(freshReader.biblio.history,undefined);
 assert.equal(P.faction('a','farmer','red'),'red');assert.equal(P.faction('a','farmer','auto'),'green');
 assert.equal(P.csvField('=1+1'),"'=1+1");
 const pack=Array.from({length:8},(_,i)=>({id:'q'+i,answer:0}));
