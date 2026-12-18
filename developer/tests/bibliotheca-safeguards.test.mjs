@@ -3,7 +3,8 @@ import {readFileSync} from 'node:fs';
 import {chromium} from 'playwright';
 
 const read = name => readFileSync(new URL('../../'+name,import.meta.url),'utf8');
-const source=read('index.html');
+// Load the original registration first to seed a pre-upgrade save.
+const source=read('index.html').replace(/\/\* START SCROLLS \*\/[\s\S]*?\/\* END SCROLLS \*\//,'');
 const forum=source.includes('function beginLocalPractice()');
 const mock=read('developer/tests/browser.test.mjs').split('const mock=`')[1].split('`;')[0];
 const html=source

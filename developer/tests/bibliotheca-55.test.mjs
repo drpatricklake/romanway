@@ -1,0 +1,307 @@
+// Exercise the generated application. Only login and class settings are simulated.
+import {readFileSync as read} from 'node:fs';
+import {chromium} from 'playwright';
+import assert from 'node:assert/strict';
+const file=f=>read(new URL('../../'+f,import.meta.url),'utf8');
+const data=JSON.parse(file('developer/bibliotheca/phase-i-editorial.json')).readings;
+const forum=file('index.html').includes('function beginLocalPractice()');
+const mock=file('developer/tests/browser.test.mjs').split('const mock=`')[1].split('`;')[0];
+const browser=await chromium.launch({headless:true,executablePath:process.env.ROMANWAY_CHROMIUM_PATH,args:['--no-sandbox']});
+const errors=[],external=[];
+const page=await browser.newPage({viewport:{width:390,height:844},hasTouch:true,serviceWorkers:'block'});
+page.setDefaultTimeout(30000);
+page.on('pageerror',e=>{errors.push(e.message);console.error(e.message.slice(0,200))});
+function hook(){
+
+ window.qa={history:BibliothecaHistory,render,ACT,rdState,lessonProgress,nleState,nleScore,nleItems,readingById,screen:()=>screenBiblioteca(),
+  get state(){return S},get view(){return V},get ladder(){return LADDER},get sets(){return NLESETS},
+  body:n=>LREG[n].body('gate'),tabs:n=>LREG[n].tabs(),persist,
+
+ };
+}
+let html=file('index.html')
+ .replace(' function rungs(){return LADDER.map',' window.qaBib={unlocked,isDone,lessonComplete,task,settle,bs}; function rungs(){return LADDER.map')
+ .replace('\nrender();\n})();\n</script>',()=> '\n('+hook.toString()+')();\nrender();\n})();\n</script>');
+const origin='http://127.0.0.1:18977';
+await page.route('**/*',async route=>{
+ const url=new URL(route.request().url()),name=url.pathname.slice(1);
+ if(url.hostname==="fonts.googleapis.com")return route.abort();
+ if(url.origin!==origin||forum&&/firebase|^api\//.test(name)){external.push(name);return route.abort()}
+ if(!name)return route.fulfill({contentType:'text/html',body:html});
+ if(name==='firebase-auth.js')return route.fulfill({contentType:'text/javascript',body:mock});
+ if(['app-config.js','pilot-core.js','word-forms.js','app-bootstrap.js','local-progress.js'].includes(name))return route.fulfill({contentType:'text/javascript',body:file(name)});
+ return route.fulfill({status:404,body:''});
+});
+async function login(){
+ await page.goto(origin,{waitUntil:'domcontentloaded'});
+ if(forum)await page.locator('[data-act="local-start"]').click();
+ else await page.getByRole('button',{name:'Continue with Google'}).click();
+ await page.waitForFunction(()=>window.qa?.state.user);
+}
+try{
+ await login();
+
+ assert.deepEqual(await page.evaluate(()=>qa.ladder.map(r=>[r.id,r.L,r.title,r.lines])),data.map(r=>[r.id,r.L,r.title,r.lines]));
+ const summary=await page.evaluate(({forum})=>{
+  const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+  const el=document.createElement('div'),score=[0,0,0,0],stats={cases:0,gateBoundary:0,quizSlots:0,masked:0,restored:0,score};
+  const b=window.__biblioteca;
+  b.settings={...b.settings,mode:'all',paid:2};b.loaded=true;
+  const state=qa.state;state.forumMode='off';
+  function mode(t){if(forum)qaBib.bs().forumTask=t;else b.settings.task=t}
+  const testModes=forum?['read','tr','mc','both']:['tr','mc','both'];
+  const select=s=>Array.from(el.querySelectorAll(s));
+  for(const r of qa.ladder){
+   const id=r.id,items=qa.nleItems(qa.sets[id]);
+   const rd=qa.readingById(id),st=qa.nleState(id);
+   check(rd.lines===r.lines&&rd.title===r.title&&items.length===r.questions.length,id+' metadata');
+   st.done=false;st.ans={};
+   const keys={};
+   items.forEach((x,i)=>{
+    const q=r.questions.find(q=>q.candidateId===r.questionOrder[i]);
+    check(x.o[x.a]===q.options[q.correctIndex]&&x.q===q.prompt&&x.e===q.explanation,id+' key '+i);
+    keys[i]=x.a;score[x.a]++;stats.quizSlots++;
+   });
+   const hidden=new Set(r.questions.flatMap(q=>q.withhold.map(v=>v.join('-'))));
+   const all=r.annotations.map(a=>[a.line,a.start,a.end].join('-'));
+   state.ladderOpen=id;
+   for(const t of testModes){
+    mode(t);el.innerHTML=qa.screen();
+    const mc=['both','mc'].includes(t),tr=['both','tr'].includes(t);
+    const label=id+' '+t;
+    check(select('.ltxt').map(x=>x.textContent).join('\n')===r.lines.join('\n'),label+' Latin');
+    check(select('.scroll-source')[0].textContent===r.source,label+' source');
+    check(select('[data-trans]').length===Number(tr),label+' translation');
+    check(select('[data-act="nle-pick"]').length===(mc?items.length*4:0),label+' options');
+    check(select('[data-act="bb-mark-read"]').length===Number(t==='read'),label+' read');
+    check(select('[data-span]').map(x=>x.dataset.span).join()===all.filter(k=>!mc||!hidden.has(k)).join(),label+' mask');
+    stats.cases++;
+   }
+   stats.masked+=hidden.size;
+   mode('mc');st.done=true;st.ans=keys;
+   check(qa.nleScore(id).ok===items.length,id+' perfect');
+   el.innerHTML=qa.screen();
+   check(select('.nleopt.ok').length===items.length,id+' feedback');
+   check(select('[data-span]').length===all.length,id+' restored');
+   stats.restored+=all.length;
+   st.ans=Object.fromEntries(items.map((x,i)=>[i,(x.a+1)%4]));
+   check(qa.nleScore(id).ok===0,id+' wrong');
+   if(r.gate){
+    qa.via=true;
+    check(qa.tabs(r.L).some(x=>x[0]==='gate'),id+' tab');
+    for(let k of [6,7]){
+     st.ans=Object.fromEntries(items.map((x,i)=>[i,i<k?x.a:(x.a+1)%4]));
+     check(Boolean(window.__gateCleared(r.L))===(k===7),id+' threshold '+k);
+     el.innerHTML=qa.body(r.L);
+     check(select('.ltxt').map(x=>x.textContent).join('\n')===r.lines.join('\n')&&select('.nleq').length===10&&el.textContent.includes(r.title),id+' Gate body');
+     stats.gateBoundary++;
+    }
+    st.done=false;st.ans={};el.innerHTML=qa.body(r.L);
+    check(select('[data-span]').length===all.length-hidden.size,id+' Gate suppression');
+    qa.via=false;
+   }
+   st.done=false;st.ans={};
+  }
+  state.ladderOpen=null;
+  return stats
+ },{forum});
+ console.log('matrix',JSON.stringify(summary));
+ const access=await page.evaluate(forum=>{
+  const s=qa.state,b=window.__biblioteca;
+  const report={unavailable:[],dependsOnOptional:[],unlocked:0,assigned:0};
+  b.settings={task:'mc',mode:'sequence',paid:2};if(forum)s.biblio.forumTask='mc';
+  s.biblio.seen={};
+  for(const r of qa.ladder){
+   const info=window.__rinfo(r.L);if(!info.live||!info.total)report.unavailable.push(r.id);
+  }
+  const totals=qa.ladder.map(r=>qa.lessonProgress(r.L).done);
+  for(const r of qa.ladder)qa.nleState(r.id).done=true;
+  qa.ladder.forEach((r,i)=>{if(qa.lessonProgress(r.L).done!==totals[i])report.dependsOnOptional.push(r.id)});
+  for(const r of qa.ladder)qa.nleState(r.id).done=false;
+  const actual=window.__rinfo;
+  // Supply a deterministic core completion boundary for each lesson independently.
+  for(const r of qa.ladder){
+   for(const done of [0,1]){
+    window.__rinfo=n=>({live:true,done:Number(n===r.L&&done),total:1});
+    if(qaBib.unlocked(r)!==Boolean(done))throw Error('unlock '+r.id+' '+done);
+   }
+   report.unlocked++;
+   if(!forum){
+    window.__rinfo=()=>({live:true,done:0,total:1});
+    for(const task of ['mc','tr','both']){
+     RomanWayAuthApp.databaseHooks.classInfo({threshold:80,biblioteca:{task,mode:'sequence',paid:2}});
+     __pilot.assignments=[{id:'one',kind:'reading',source:'biblioteca',targetId:r.id,readingRevision:qa.nleState(r.id).revision,readingTask:task,lesson:r.L,title:r.title,audience:['student']}];
+     if(!qaBib.unlocked(r)||qaBib.task()!==task||__biblioteca.canEdit)throw Error('teacher assignment '+r.id);
+     report.assigned++;
+    }
+    __pilot.assignments=[];
+   }
+  }
+  window.__rinfo=actual;
+  return report;
+ },forum);
+ console.log('access',JSON.stringify(access));
+ assert.deepEqual(access.unavailable,[]);
+ assert.equal(access.unlocked,55);assert.equal(access.assigned,forum?0:165);
+ assert.deepEqual(access.dependsOnOptional,[]);
+ assert.equal(summary.quizSlots,622);assert.equal(summary.restored,1192);assert.equal(summary.gateBoundary,20);
+ assert.equal(summary.cases,forum?220:165);
+
+ await page.evaluate(({forum})=>{
+  const s=qa.state;
+  s.forumMode='coins';s.biblio={init:true,paid:{},days:{},seen:{},forumTask:'mc'};
+  qa.rdState().help=true;
+  if(!forum)RomanWayAuthApp.databaseHooks.classInfo({threshold:80,biblioteca:{mode:'all',task:'mc',paid:2}});
+  window.__biblioteca.settings={mode:'all',task:'mc',paid:2};
+  window.__biblioteca.loaded=true;
+  qa.ACT['open-biblioteca']({dataset:{}});
+ },{forum});
+ const act=(name,attr='')=>page.locator('[data-act="'+name+'"]'+attr).first();
+ const open=async id=>{await act('bb-read','[data-id="'+id+'"]').click();await page.locator('#rd-'+id).waitFor()};
+ const rows=await page.locator('[data-act="bb-read"]').evaluateAll(els=>els.map(el=>el.dataset.id));
+ assert.deepEqual(rows,data.map(r=>r.id));
+ const initial=await page.evaluate(()=>__fc.coins());
+ const r=data[5],key='[data-span="'+r.questions[2].withhold[0].join('-')+'"]';
+ await open(r.id);
+ assert.equal(await page.locator(key).count(),0);
+ await act('help-toggle').click();
+ assert.equal(await page.locator('.rcard [data-span]').count(),0);
+ await act('help-toggle').click();
+ const help=page.locator('.rcard [data-span]').first();
+ await help.focus();await page.keyboard.press('Enter');
+ assert.ok(await page.locator('output.scroll-help').textContent());
+ const before=await page.evaluate(()=>[document.documentElement.scrollWidth,innerWidth]);
+ console.log('mobile widths',before);
+ assert(before[0]<=before[1]);
+ for(const width of [320,390]){
+  await page.setViewportSize({width,height:844});
+  const layout=await page.evaluate(()=>{
+   const overflow=[];
+   for(const row of qa.ladder){
+    qa.state.ladderOpen=row.id;
+    const frame=document.createElement('section');frame.innerHTML=qa.screen();
+    document.body.appendChild(frame);
+    if(frame.scrollWidth>innerWidth+1)overflow.push([row.id,frame.scrollWidth]);
+    frame.remove();
+   }
+   qa.state.ladderOpen='gt10';return overflow;
+  });
+  assert.deepEqual(layout,[]);
+  console.log('overflow',width,layout.length,JSON.stringify(layout.slice(0,4)));
+ }
+ await act('nle-pick').tap();
+ assert.equal(await page.locator(key).count(),0);
+ await act('nle-check').click();
+ await page.locator(key).tap();
+ assert.equal(await page.locator('output.scroll-help').textContent(),'I have a daughter');
+ await page.locator(key).tap();
+ const lookup=await page.locator(key).getAttribute('data-span');
+ assert.equal(await page.evaluate(span=>qa.rdState().looked['bib-a7d1c0e1-gt10:'+span],lookup),2);
+ assert.equal(await page.evaluate(()=>__fc.coins()),initial+3);
+ await act('nle-redo').click();
+ assert.equal(await page.locator('.scroll-reader').innerHTML().then(html=>html.includes('I have a daughter')),false);
+ assert.equal(await page.locator(key).count(),0);
+ await act('nle-check').click();
+ assert.equal(await page.evaluate(()=>__fc.coins()),initial+3);
+ await act('ld-back').click();
+ await page.setViewportSize({width:1366,height:900});
+ if(forum){
+  await act('bb-forum-task','[data-k="read"]').click();
+  await open('rs7');await act('bb-mark-read').click();
+  assert.equal(await page.evaluate(()=>__fc.coins()),initial+3);
+  await act('bb-forum-task','[data-k="both"]').click();
+ }else{
+  assert.equal(await act('bb-forum-task').count(),0);
+  await page.evaluate(()=>RomanWayAuthApp.databaseHooks.classInfo({threshold:80,biblioteca:{mode:'all',task:'both',paid:2}}));
+  await open('rs7');
+ }
+ const field=page.locator('textarea[data-rd="rs7"]');
+ await field.fill('too short');await act('bb-trdone').click();
+ assert.equal(await page.evaluate(()=>!!qa.state.biblio.tr?.rs7),false);
+ await field.fill('My synthetic translation for testing only. '.repeat(20));await act('bb-trdone').click();
+ assert.equal(await page.evaluate(()=>!!qa.state.biblio.tr?.rs7),true);
+ assert.equal(await page.evaluate(()=>qaBib.isDone('rs7')),false);
+ await act('nle-check').click();
+ assert.equal(await page.evaluate(()=>qaBib.isDone('rs7')),true);
+ assert.equal(await page.evaluate(()=>__fc.coins()),initial+6);
+ await act('ld-back').click();
+ await page.evaluate(()=>{qa.nleState('rs26').done=true;qa.state.biblio.tr.rs26=123;qaBib.settle();qa.persist()});
+ console.log('daily cap',await page.evaluate(()=>[__fc.coins(),qa.state.biblio.days,qa.state.biblio.paid]));
+ assert.equal(await page.evaluate(()=>__fc.coins()),initial+6);
+ console.log('interactive help, selection, submission, retry, task modes and rewards passed');
+
+ if(!forum){
+  await page.evaluate(()=>{
+   RomanWayAuthApp.databaseHooks.classInfo({threshold:80,biblioteca:{task:'both',mode:'sequence',paid:2}});
+   __pilot.assignments=[{id:'new',kind:'reading',source:'biblioteca',targetId:'rs-regulus',readingRevision:qa.nleState('rs-regulus').revision,readingTask:'both',lesson:32,title:'Regulus',audience:['student']}];
+   qa.ACT['pilot-open-assignment']({dataset:{id:'new'}});
+  });
+  await page.locator('#rd-rs-regulus').waitFor();
+  assert.equal(await page.locator('.nleq').count(),10);
+  assert.equal(await page.locator('textarea[data-rd="rs-regulus"]').count(),1);
+  assert.equal(await page.locator('[data-act="bb-task"]').count(),0);
+ }
+ const saved=await page.evaluate(forum=>{
+  qa.state.av={...qa.state.av,name:'Test Livia'};qa.state.notes.bibMarker='unrelated';
+  qa.state.forum.owned.sandals=true;
+  qa.state.forum.worn.sandals=true;
+  qa.persist();
+  return forum?null:RomanWayAuthApp.snapshot();
+ },forum);
+ await login();
+ const resumed=await page.evaluate(({forum,saved})=>{
+  if(!forum)RomanWayAuthApp.databaseHooks.apply(saved);
+  const s=qa.state;
+  return [!!qa.nleState('rs7').done,!!s.biblio.tr.rs7,qa.rdState().tr.rs7?.length,s.biblio.paid.rs7,s.forum.owned.sandals,s.av.name,s.notes.bibMarker,forum?s.biblio.forumTask:null,!!s.forum.worn.sandals];
+ },{forum,saved});
+ console.log('resume',resumed);
+ assert.deepEqual(resumed,[true,true,'My synthetic translation for testing only. '.repeat(20).length,2,true,'Test Livia','unrelated',forum?'both':null,true]);
+
+ // Restore actual pre-release papers into the activated app and reload.
+ const legacy=await page.evaluate(forum=>{
+  const s=qa.state;
+  // The preceding cap exercise completed a new reading that has no archived
+  // counterpart. Isolate the legacy wallet check from that pending reward.
+  qa.nleState('rs26').done=false;
+  delete s.biblio.tr.rs26;
+  const snapshot=JSON.stringify([s.forum.coins,s.forum.gp,s.biblio.paid,s.attempts]);
+  s.biblio.history={};
+  s.biblio.revision={};
+  s.biblio.translationRevision={};
+  let records=0;
+  for(const row of qa.ladder){
+   const original=qa.history.originalPaper(row.id);
+   if(!original)continue;
+   records++;
+   const answers=Object.fromEntries(qa.nleItems(original.set).map((q,index)=>[index,q.a]));
+   s.nle[row.id]={revision:original.revision,done:true,ans:answers};
+   s.reads.tr[row.id]='Earlier draft '+row.id;
+   s.biblio.tr[row.id]=12345;
+  }
+  for(const row of qa.ladder){
+   const old=qa.history.originalPaper(row.id);
+   if(!old)continue;
+   const current=qa.nleState(row.id);
+   const work=s.biblio.history[row.id]?.[0];
+   if(current.done||work?.score!==qa.nleItems(old.set).length||work?.submitted!==12345||
+      work.translation!=='Earlier draft '+row.id||s.reads.tr[row.id]||s.biblio.tr[row.id])throw Error(row.id+' migration');
+   if(row.gate&&!__gateCleared(row.L))throw Error(row.id+' prior pass');
+  }
+  if(snapshot!==JSON.stringify([s.forum.coins,s.forum.gp,s.biblio.paid,s.attempts]))throw Error('Account changed');
+  qa.persist();
+  return {records,cloud:forum?null:RomanWayAuthApp.snapshot(),coins:s.forum.coins};
+ },forum);
+ assert.equal(legacy.records,52);
+ await login();
+ const after=await page.evaluate(({forum,legacy})=>{
+  if(!forum)RomanWayAuthApp.databaseHooks.apply(legacy.cloud);
+  const s=qa.state;
+  qaBib.settle();
+  return [Object.keys(s.biblio.history).length,qa.ladder.filter(row=>row.gate&&__gateCleared(row.L)).length,
+   s.biblio.history.rs47.length,s.biblio.history.rs47[0].translation,qa.nleState('rs47').done,s.forum.coins];
+ },{forum,legacy});
+ assert.deepEqual(after,[52,10,1,'Earlier draft rs47',false,legacy.coins]);
+ assert.deepEqual(errors,[]);
+ assert.deepEqual(external,[]);
+ console.log('PASS',forum?'Forum':'Classroom','55 readings');
+}finally{await browser.close()}
