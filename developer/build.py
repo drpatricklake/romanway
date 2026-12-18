@@ -116,3 +116,4 @@ runpy.run_path(str(root / "tabernae/apply.py"), run_name="__main__")
 
 # Preserve Bibliothēca work and keep optional readings out of core lesson progress.
 runpy.run_path(str(root / 'apply-bibliotheca-safeguards.py'), run_name='__main__')
+runpy.run_path(str(root / "bibliotheca/apply.py"), run_name="__main__")

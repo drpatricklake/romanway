@@ -3,7 +3,8 @@ import {readFileSync} from 'node:fs';
 import {chromium} from 'playwright';
 
 const read = name => readFileSync(new URL('../../'+name,import.meta.url),'utf8');
-const source=read('index.html');
+// Load the original registration first to seed a pre-upgrade save.
+const source=read('index.html').replace(/\/\* START SCROLLS \*\/[\s\S]*?\/\* END SCROLLS \*\//,'');
 // Supply the Phase I editorial JSON path to exercise the actual replacement questions.
 const replacementRows=process.argv[2] ? JSON.parse(readFileSync(process.argv[2],'utf8')).readings : [];
 const forum=source.includes('function beginLocalPractice()');

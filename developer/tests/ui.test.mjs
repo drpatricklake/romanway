@@ -41,7 +41,7 @@ const scroll = p.context.__bibRungs()[0];
 const worksheet = p.model.worksheets.find(w => w.id === 'w115');
 const savedField = worksheet.items.flatMap(item => item.f || []).find(field => field.k === 'text');
 const pupilAssignments = [
-  {id:'reading', kind:'reading', source:'biblioteca', targetId:scroll.id, title:scroll.title, lesson:scroll.L, audience:['student']},
+  {id:'reading', kind:'reading', source:'biblioteca', targetId:scroll.id, readingRevision:p.model.nleState(scroll.id).revision, title:scroll.title, lesson:scroll.L, audience:['student']},
   {id:'essay', kind:'project', source:'worksheet', targetId:worksheet.id, title:worksheet.title, lesson:11, audience:[]},
   {id:'crossword', kind:'project', source:'project', targetId:'cw47', title:'Caesar Dicit', lesson:47, audience:[]},
   {id:'worksheet', kind:'worksheet', source:'worksheet', targetId:'w112', title:'Assigned worksheet', lesson:11, audience:[]},
@@ -49,6 +49,7 @@ const pupilAssignments = [
 callbacks.assignments(pupilAssignments);
 p.model.state.reads = {tr:{[scroll.id]:'My existing translation'}};
 for (const mode of ['mc','tr','both']) {
+  pupilAssignments[0].readingTask = mode;
   p.context.__pilot.settings.biblioteca.task = mode;
   action(p,'pilot-open-assignment',{id:'reading'});
   assert.equal(p.model.view.screen,'biblioteca');
