@@ -6136,15 +6136,19 @@ var NLE_CATS={grammar:'Grammar and comprehension',vocab:'Vocabulary',deriv:'Deri
 var bibliothecaQuizRevision;
 function nleState(id){S.nle=S.nle||{};return S.nle[id]||(S.nle[id]={ans:{},done:false})}
 function nleItems(set){if(set.rotate&&!set._r){var n=0;set.parts.forEach(function(p){p.items.forEach(function(it){var PM=[[1,3,0,2],[2,0,3,1],[3,1,2,0],[0,2,1,3]],tg=PM[(n>>2)%4][n%4],k=(it.a-tg+4)%4;n++;it.o=it.o.slice(k).concat(it.o.slice(0,k));it.a=(it.a-k+4)%4})});set._r=true}var a=[];set.parts.forEach(function(p){p.items.forEach(function(it){a.push(it)})});return a}
-function nleScore(id){var set=NLESETS[id],st=nleState(id),cats={},ok=0,tot=0;nleItems(set).forEach(function(it,i){var c=cats[it.c]||(cats[it.c]=[0,0]);c[1]++;tot++;if(st.ans[i]===it.a){c[0]++;ok++}});return {ok:ok,tot:tot,cats:cats}}
+function nleScore(id){return scoreQuizPaper(NLESETS[id],nleState(id))}
+function scoreQuizPaper(set,st){var cats={},ok=0,tot=0;nleItems(set).forEach(function(it,i){var c=cats[it.c]||(cats[it.c]=[0,0]);c[1]++;tot++;if(st.ans[i]===it.a){c[0]++;ok++}});return {ok:ok,tot:tot,cats:cats}}
 function nlePassage(p){
   var gl={};(p.gloss||[]).forEach(function(g){gl[g[0]]=g[1]});
   var rows=p.lines.map(function(l,i){return '<tr><td class="note" style="width:2em;vertical-align:top">'+(i+1)+'</td><td class="lat" style="vertical-align:top">'+esc(l)+'</td><td class="note" style="vertical-align:top;font-size:.85em">'+(gl[i+1]||'')+'</td></tr>'}).join('');
   return '<div class="panel"><p style="margin:0"><b>'+esc(p.title)+'</b></p>'+(p.sub?'<p class="note" style="margin:.1em 0 .5em"><i>'+esc(p.sub)+'</i></p>':'')+'<div class="tablewrap"><table class="para"><tbody>'+rows+'</tbody></table></div></div>';
 }
 function nleView(id,np){
-  var set=NLESETS[id];nleItems(set);
-  var st=nleState(id),n=0,L='ABCD';
+  return renderQuizPaper(id,np,NLESETS[id],nleState(id),'nle');
+}
+function renderQuizPaper(id,np,set,st,action){
+  nleItems(set);
+  var n=0,L='ABCD';
   var h='<div class="sec"><h2 style="margin-bottom:.2em">'+esc(set.title)+'</h2><p class="note" style="max-width:70ch">'+set.intro+'</p></div>';
   set.parts.forEach(function(part){
     h+='<div class="sec"><h3>'+esc(part.h)+'</h3>'+(part.intro?'<p class="note">'+part.intro+'</p>':'');
@@ -6152,12 +6156,12 @@ function nleView(id,np){
     part.items.forEach(function(it){var i=n++;
       h+='<div class="nleq" style="margin:.9em 0"><p id="nq-'+id+'-'+i+'" style="margin:0 0 .3em"><b>'+(i+1)+'.</b> '+it.q+'</p><div role="radiogroup" aria-labelledby="nq-'+id+'-'+i+'" style="display:flex;flex-direction:column;gap:4px;align-items:flex-start">';
       it.o.forEach(function(o,k){var cls='btn ghost nleopt'+(st.ans[i]===k?' on':'')+(st.done&&k===it.a?' ok':'')+(st.done&&st.ans[i]===k&&k!==it.a?' no':'');
-        h+='<button class="'+cls+'" role="radio" aria-checked="'+(st.ans[i]===k)+'" data-act="nle-pick" data-s="'+id+'" data-i="'+i+'" data-v="'+k+'"'+(st.done?' disabled':'')+'>'+L[k]+') '+o+'</button>'});
+        h+='<button class="'+cls+'" role="radio" aria-checked="'+(st.ans[i]===k)+'" data-act="'+action+'-pick" data-s="'+id+'" data-i="'+i+'" data-v="'+k+'"'+(st.done?' disabled':'')+'>'+L[k]+') '+o+'</button>'});
       h+='</div>'+(st.done?'<p class="note" style="margin:.3em 0 0">'+(st.ans[i]===it.a?'<b>Correct.</b> ':'<b>The answer is '+L[it.a]+'.</b> ')+(it.e||'')+' <span class="chip">'+esc(NLE_CATS[it.c]||it.c)+'</span></p>':'')+'</div>'});
     h+='</div>'});
   var tot=n,answered=Object.keys(st.ans).length;
-  if(!st.done)h+='<div class="sec"><p class="note">'+answered+' of '+tot+' answered. You can check your answers at any time; unanswered questions count as missed.</p><p><button class="btn" data-act="nle-check" data-s="'+id+'">Check my answers</button></p></div>';
-  else{var sc=nleScore(id);h+='<div class="sec"><div class="callout ok" role="status"><b>You answered '+sc.ok+' of '+sc.tot+' correctly ('+Math.round(100*sc.ok/sc.tot)+'%).</b>'+(st.secs?'<br><span class="note">Time used: '+Math.floor(st.secs/60)+' min '+(st.secs%60)+' s. The real exam allows 45 minutes for 40 questions, about 67 seconds per question.</span>':'')+'</div><table class="para" style="margin-top:.6em"><thead><tr><th>NLE category</th><th>Correct</th></tr></thead><tbody>'+Object.keys(sc.cats).map(function(c){var v=sc.cats[c];return '<tr><td>'+esc(NLE_CATS[c]||c)+'</td><td>'+v[0]+' of '+v[1]+'</td></tr>'}).join('')+'</tbody></table><p style="margin-top:.8em"><button class="btn ghost" data-act="nle-redo" data-s="'+id+'">Try again</button></p></div>'}
+  if(!st.done)h+='<div class="sec"><p class="note">'+answered+' of '+tot+' answered. You can check your answers at any time; unanswered questions count as missed.</p><p><button class="btn" data-act="'+action+'-check" data-s="'+id+'">Check my answers</button></p></div>';
+  else{var sc=scoreQuizPaper(set,st);h+='<div class="sec"><div class="callout ok" role="status"><b>You answered '+sc.ok+' of '+sc.tot+' correctly ('+Math.round(100*sc.ok/sc.tot)+'%).</b>'+(st.secs?'<br><span class="note">Time used: '+Math.floor(st.secs/60)+' min '+(st.secs%60)+' s. The real exam allows 45 minutes for 40 questions, about 67 seconds per question.</span>':'')+'</div><table class="para" style="margin-top:.6em"><thead><tr><th>NLE category</th><th>Correct</th></tr></thead><tbody>'+Object.keys(sc.cats).map(function(c){var v=sc.cats[c];return '<tr><td>'+esc(NLE_CATS[c]||c)+'</td><td>'+v[0]+' of '+v[1]+'</td></tr>'}).join('')+'</tbody></table>'+(action==='nle'?'<p style="margin-top:.8em"><button class="btn ghost" data-act="nle-redo" data-s="'+id+'">Try again</button></p>':'')+'</div>'}
   return h;
 }
 (function(){var _la=labActs;labActs=function(A){_la(A);
@@ -13046,9 +13050,9 @@ var screenArena;
 (function(){
  var BI={loaded:false,busy:false,settings:null,canEdit:false,err:null,msg:''},PAY=3;
  function capPaid(){var n=BI.settings?parseInt(BI.settings.paid,10):NaN;return (n>=0&&n<=50)?n:5}
- function task(){
+ function task(id){
   var assignment=V.bibliothecaAssignment;
-  if(assignment?.readingTask&&assignment.targetId===S.ladderOpen)return assignment.readingTask;
+  if(assignment?.readingTask&&assignment.targetId===(id||S.ladderOpen))return assignment.readingTask;
   var t=BI.settings&&BI.settings.task;return (t==='tr'||t==='both')?t:'mc'}
  function trOK(id){BibliothecaHistory?.reconcile(id);var b=bs();return !!(b.tr&&b.tr[id])}
  window.__biblioteca=BI;window.__bibRungs=function(){return LADDER.slice()};
@@ -13060,7 +13064,7 @@ var screenArena;
  function mode(){var m=BI.settings&&BI.settings.mode;return (m==='all'||m==='through')?m:'sequence'}
  function through(){return Math.max(0,Math.min(57,parseInt(BI.settings&&BI.settings.through,10)||0))}
  function lessonComplete(n){try{var i=window.__rinfo(n);return !!(i&&i.live&&i.total&&i.done>=i.total)}catch(e){return false}}
- function isDone(id){var mc=false;try{mc=!!nleState(id).done}catch(e){}var t=task();return t==='both'?(mc&&trOK(id)):(t==='tr'?trOK(id):mc)}
+ function isDone(id){var mc=false;try{mc=!!nleState(id).done}catch(e){}var t=task(id);return t==='both'?(mc&&trOK(id)):(t==='tr'?trOK(id):mc)}
  function unlocked(r){if(window.__pilotReadingAssigned&&window.__pilotReadingAssigned(r.id))return true;if(isDone(r.id))return true;var m=mode();if(m==='all')return true;if(m==='through'&&r.L<=through())return true;return lessonComplete(r.L)}
  function rungs(){return LADDER.map(function(r,i){return {r:r,i:i}}).sort(function(a,b){return (a.r.L-b.r.L)||(a.i-b.i)}).map(function(x){return x.r})}
  function fresh(){return rungs().filter(function(r){return unlocked(r)&&!isDone(r.id)&&!bs().seen[r.id]})}
@@ -13093,7 +13097,7 @@ var screenArena;
  /* the screen */
  screenBiblioteca=function(){
   var past=V.bibliothecaPastAssignment;
-  if(past)return '<main class="wrap"><button class="btn ghost" data-act="open-biblioteca">Bibliothēca</button><h1>'+esc(past.title)+'</h1><p>Earlier assignment · '+esc(RomanWayPilot.assignmentStatus(S,past,readingAssignmentRegistry()))+'</p>'+BibliothecaHistory.history(past.targetId)+'</main>';
+  if(past)return EarlierReading.screen();
   wrapAll();settle();var b=bs(),open=S.ladderOpen,all=rungs(),h='<main class="wrap"><div class="crumb"><button class="link" data-act="home">All lessons</button></div><h1 style="font-size:2.1rem;margin-bottom:.1em">Biblioteca</h1>';
   if(open){var r=LADDER.filter(function(x){return x.id===open})[0];
    var rv=(window.__ART||{}).scroll_reveal;if(r&&unlocked(r))return h+'<div class="sec"><button class="btn ghost" data-act="ld-back">Back to the Biblioteca</button></div>'+(rv?'<div class="bbreveal" aria-hidden="true"><img src="'+rv.u+'" alt="" data-cue="scroll-open"></div>':'')+'<div class="sec prose"><h2>'+esc(r.title)+'</h2><p class="note">Read the story first. Tap a word for help, or switch the help off to read on your own. '+(task()==='tr'?'Then write your translation.':(task()==='both'?'Then write your translation and answer the questions.':'Then answer the questions.'))+'</p></div>'+readingCard(readingById(open),{translation:task()!=='mc'})+trPanel(r)+(task()!=='tr'?nleView(open,true):'')+'</main>';
@@ -16351,7 +16355,8 @@ function alias(){return String(S.av&&S.av.name||'Charioteer '+String(AUTH.uid||'
 function pilotFaction(uid,calling,override){return PC.faction(uid||AUTH.uid,calling||(S.av&&S.av.calling),override||window.__tabernae.faction()||(CLOUD.member&&CLOUD.member.faction),CP.settings.circus.assign,CP.classmates)}
 var factionNames={blue:'Blues',green:'Greens',red:'Reds',white:'Whites'};
 window.__pilotFaction=function(){if(!PC)return null;var id=pilotFaction();return {id:id,n:factionNames[id],c:{blue:'#1f4b8c',green:'#2f7a3a',red:'#a8412f',white:'#e9e3d0'}[id],t:id==='white'?'#3a3220':'#fff'}};
-window.__pilotReadingAssigned=function(id){return pilotAssignments().some(function(a){return a.kind==='reading'&&a.targetId===id})};
+window.__pilotReadingAssigned=function(id){return pilotAssignments().some(function(a){return a.kind==='reading'&&a.targetId===id&&
+    (a.readingRevision||BibliothecaHistory.originalRevision(id))===BibliothecaHistory.revision(id)})};
 function readingAssignmentRegistry(extra){
  return Object.assign({readingTask:CP.settings.biblioteca.task,
   readingRevision:id=>BibliothecaHistory?.revision(id),
@@ -17834,7 +17839,7 @@ glosses=[
 var BibliothecaHistory = (function () {
  const store = window.RomanWayPilot;
  const released = new Map(LADDER.map(row => [row.id, {
-  title: row.title, set: NLESETS[row.id], revision: bibliothecaQuizRevision(NLESETS[row.id])
+  title: row.title, lines: row.lines.slice(), set: NLESETS[row.id], revision: bibliothecaQuizRevision(NLESETS[row.id])
  }]));
 
  function revision(id) {
@@ -17889,6 +17894,7 @@ var BibliothecaHistory = (function () {
   }).join('');
  }
  return {revision, reconcile, previousPass, holdGateReward, history,
+  originalPaper: id => released.get(id),
   originalRevision: id => released.get(id)?.revision};
 })();
 
@@ -17897,6 +17903,120 @@ nleState = function(id) {
  BibliothecaHistory.reconcile(id);
  return bibliographyQuizState(id);
 };
+
+// Earlier papers use their own answer and translation records. Look up the
+// assigned revision again on each action, including after roster changes.
+var EarlierReading = (function () {
+ function context() {
+  const selected = V.bibliothecaPastAssignment;
+  if (!selected || V.screen !== 'biblioteca' || !S.user) return;
+  const assignment = pilotAssignments().find(item => item.kind === 'reading' &&
+   item.id === selected.id && item.targetId === selected.targetId &&
+   item.readingRevision === selected.readingRevision && item.readingTask === selected.readingTask);
+  if (!assignment) return;
+  const id = assignment.targetId;
+  const paper = BibliothecaHistory.originalPaper(id);
+  if (!paper || (assignment.readingRevision || paper.revision) !== paper.revision ||
+      BibliothecaHistory.revision(id) === paper.revision) return;
+
+  BibliothecaHistory.reconcile(id);
+  const records = S.biblio?.history?.[id] || [];
+  const work = records.find(record => record.revision === paper.revision);
+  const uncertain = records.some(record => !record.revision &&
+    (record.quiz?.done || Object.keys(record.quiz?.ans || {}).length || record.translation || record.submitted));
+  const task = assignment.readingTask || CP.settings.biblioteca.task;
+  const words = paper.lines.join(' ').trim().split(/\s+/).length;
+  return {assignment, id, paper, work, uncertain, task, minimum:Math.max(8, Math.round(words * 0.4))};
+ }
+
+ function editable(ctx) {
+  if (ctx.work) return ctx.work;
+  const biblio = S.biblio ||= {};
+  const history = biblio.history ||= {};
+  const work = {revision:ctx.paper.revision, translationRevision:ctx.paper.revision};
+  (history[ctx.id] ||= []).push(work);
+  return work;
+ }
+
+ function screen() {
+  const ctx = context();
+  const back = '<main class="wrap"><button class="btn ghost" data-act="open-biblioteca">Bibliothēca</button>';
+  if (!ctx) return back+'<p>This assignment is unavailable. Check with your teacher.</p></main>';
+  const {assignment, id, paper, work, uncertain, task, minimum} = ctx;
+  const status = RomanWayPilot.assignmentStatus(S, assignment, readingAssignmentRegistry());
+  let html = back+'<h1>'+esc(paper.title)+'</h1><p>Earlier assignment · '+esc(status)+'</p>';
+  if (uncertain) return html+'<p>Ask your teacher to confirm the version of your earlier work.</p>'+
+    BibliothecaHistory.history(id)+'</main>';
+  html += '<section class="panel lat">'+paper.lines.map(line=>'<p>'+esc(line)+'</p>').join('')+'</section>';
+  if (task !== 'mc') {
+   const translation = esc(work?.translation || '');
+   html += '<section class="panel"><h2>Your translation</h2>';
+   if (work?.submitted) {
+    html += '<p class="note">Submitted</p><p class="bb-history-text">'+translation+'</p>';
+   } else {
+    html += '<label for="earlier-translation">Write at least '+minimum+' words.</label>'+
+     '<textarea id="earlier-translation" rows="6" style="width:100%">'+translation+'</textarea>'+
+     '<p role="status" id="earlier-feedback"></p>'+
+     '<button class="btn" data-act="earlier-submit">Mark my translation finished</button>';
+   }
+   html += '</section>';
+  }
+  if (task !== 'tr') {
+   html += renderQuizPaper(id, true, paper.set, work?.quiz || {ans:{},done:false}, 'earlier');
+  }
+  return html+'</main>';
+ }
+
+ document.addEventListener('input', event => {
+  if (event.target.id !== 'earlier-translation') return;
+  const ctx = context();
+  if (!ctx || ctx.uncertain || ctx.task === 'mc' || ctx.work?.submitted) return;
+  editable(ctx).translation = event.target.value;
+  persist();
+ });
+
+ ACT['earlier-submit'] = function () {
+  const ctx = context();
+  if (!ctx || ctx.uncertain || ctx.task === 'mc' || ctx.work?.submitted) return;
+  const text = ctx.work?.translation?.trim();
+  if (!text || text.split(/\s+/).length < ctx.minimum) {
+   document.getElementById('earlier-feedback').textContent = 'Please write at least '+ctx.minimum+' words.';
+   return;
+  }
+  ctx.work.submitted = Date.now();
+  persist();
+  render(true);
+ };
+
+ ACT['earlier-pick'] = function (button) {
+  const ctx = context();
+  if (!ctx || ctx.uncertain || ctx.task === 'tr' || ctx.work?.quiz?.done || button.dataset.s !== ctx.id) return;
+  const index = Number(button.dataset.i), choice = Number(button.dataset.v);
+  if (!Number.isInteger(index) || !Number.isInteger(choice) ||
+      nleItems(ctx.paper.set)[index]?.o[choice] === undefined) return;
+  const quiz = editable(ctx).quiz ||= {ans:{},done:false,revision:ctx.paper.revision};
+  quiz.ans[index] = choice;
+  persist();
+  render();
+ };
+
+ ACT['earlier-check'] = function (button) {
+  const ctx = context();
+  if (!ctx || ctx.uncertain || ctx.task === 'tr' || ctx.work?.quiz?.done || button.dataset.s !== ctx.id) return;
+  const work = editable(ctx);
+  const quiz = work.quiz ||= {ans:{},done:false,revision:ctx.paper.revision};
+  const score = scoreQuizPaper(ctx.paper.set, quiz);
+  quiz.done = true;
+  work.score = score.ok;
+  work.total = score.tot;
+  work.gatePassed = /^gt\d+$/.test(ctx.id) && score.tot === 10 && score.ok >= 7;
+  S.attempts.push({t:Date.now(),kind:'nle',ref:'nle:'+ctx.id,correct:score.ok,total:score.tot,
+   cats:score.cats,nleRevision:ctx.paper.revision,questionIds:nleItems(ctx.paper.set).map(q=>q.id)});
+  persist();
+  render();
+ };
+ return {screen};
+})();
 
 render();
 })();

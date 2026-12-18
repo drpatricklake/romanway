@@ -4,6 +4,8 @@ import {chromium} from 'playwright';
 
 const read = name => readFileSync(new URL('../../'+name,import.meta.url),'utf8');
 const source=read('index.html');
+// Supply the Phase I editorial JSON path to exercise the actual replacement questions.
+const replacementRows=process.argv[2] ? JSON.parse(readFileSync(process.argv[2],'utf8')).readings : [];
 const forum=source.includes('function beginLocalPractice()');
 const mock=read('developer/tests/browser.test.mjs').split('const mock=`')[1].split('`;')[0];
 const html=source
@@ -13,10 +15,43 @@ const html=source
    get state(){return S},
    rows:LADDER, sets:NLESETS, itemList:nleItems, quiz:nleState, progress:lessonProgress,
    revised(id){
+     const row=window.testRows.find(r=>r.id===id);
+     if (row) {
+       const q=row.questionOrder.map(key=>{
+         const item=row.questions.find(entry=>entry.candidateId===key);
+         return [item.category,item.prompt,item.options[item.correctIndex],
+           ...item.options.filter((option,index)=>index!==item.correctIndex),item.explanation];
+       });
+       const old=LADDER.findIndex(r=>r.id===id);
+       LADDER.splice(old,1);
+       READINGS.splice(READINGS.findIndex(r=>r.id===id),1);
+       ladderAdd({...row,gloss:{},lineGloss:[],q});
+       return;
+     }
      const replacement=JSON.parse(JSON.stringify(NLESETS[id]));
      if(!replacement.parts[0].items[0])throw Error(id);
      replacement.parts[0].items[0].q+=' Revised';
      NLESETS[id]=replacement;
+   },
+   open(id,task='both') {
+     CP.assignments=[{id:'test-'+id,targetId:id,kind:'reading',title:'Original paper',audience:[],
+       readingRevision:BibliothecaHistory.originalRevision(id),readingTask:task}];
+     ACT['pilot-open-assignment']({dataset:{id:'test-'+id}});
+   },
+   teacherStatus() {
+     const saved=[CLOUD.student,CLOUD.selected];
+     try {
+       CLOUD.student=RomanWayAuthApp.snapshot();
+       CLOUD.selected='student';
+       const root=document.createElement('div');
+       root.innerHTML=studentExtra();
+       return [...root.querySelectorAll('tr')].find(row=>row.textContent.includes('Original paper')).lastElementChild.textContent;
+     } finally {
+       [CLOUD.student,CLOUD.selected]=saved;
+     }
+   },
+   status(id) {
+     return RomanWayPilot.summarize(S,readingAssignmentRegistry({assignments:CP.assignments})).assignments['test-'+id];
    },
    summaryHistory:id=>BibliothecaHistory.history(id)
  };
@@ -32,6 +67,7 @@ try {
  const page=await browser.newPage({viewport:{width:320,height:800}});
  const errors=[];
  page.on('pageerror',error=>errors.push(error.message));
+ await page.addInitScript(rows=>{ window.testRows=rows; },replacementRows);
  await page.route('**/*',route=>{
   const url=new URL(route.request().url());
   if(url.hostname!=='127.0.0.1')return route.abort();
@@ -92,6 +128,74 @@ try {
  },forum);
  assert.equal(result.papers,52);
  assert.equal(result.gates,10);
+ if (!forum) {
+  const open = async id => page.evaluate(id=>testReading.open(id),id);
+  await open('rs47');
+  const translation=page.locator('#earlier-translation');
+  assert.equal(await translation.inputValue(),'Translation of original rs47');
+  if (replacementRows.length) {
+   assert.match(await page.locator('main h1').innerText(),/Ides/);
+   assert.equal(await page.evaluate(()=>testReading.rows.find(r=>r.id==='rs47').title),'Porcia’s Wound');
+  }
+  assert.equal(await page.locator('[data-act="earlier-pick"][aria-checked="true"]').count(),1);
+  assert.equal(await page.locator('.nleq').first().textContent().then(text=>text.includes(' Revised')),false);
+  await page.locator('[data-act="earlier-pick"][data-i="1"]').first().click();
+  await translation.fill('Too short');
+  await page.locator('[data-act="earlier-submit"]').click();
+  assert.match(await page.locator('#earlier-feedback').textContent(),/at least/);
+  const draft='My earlier translation. '.repeat(55);
+  await translation.fill(draft);
+  const saved=await page.evaluate(()=>RomanWayAuthApp.snapshot());
+  await page.reload();
+  await page.getByRole('button',{name:'Continue with Google'}).click();
+  await page.evaluate(saved=>{
+   testReading.revised('rs47');
+   testReading.revised('gt10');
+   RomanWayAuthApp.databaseHooks.apply(saved);
+  },saved);
+  await open('rs47');
+  assert.equal(await translation.inputValue(),draft);
+  assert.equal(await page.locator('[data-act="earlier-pick"][aria-checked="true"]').count(),2);
+  await page.locator('[data-act="earlier-submit"]').click();
+  assert.equal(await page.locator('[data-act="earlier-submit"]').count(),0);
+  assert.equal(await page.evaluate(()=>testReading.status('rs47')), 'started');
+  await page.locator('[data-act="earlier-check"]').click();
+  assert.equal(await page.evaluate(()=>testReading.status('rs47')), 'completed');
+  assert.equal(await page.evaluate(()=>testReading.teacherStatus()),'completed');
+  await open('rs47');
+  assert.equal(await page.locator('[data-act="earlier-check"],[data-act="nle-redo"]').count(),0);
+  assert.deepEqual(await page.evaluate(()=>{
+   const s=testReading.state;
+   return [s.nle.rs47.done,!!s.biblio.tr.rs47,!!s.reads.tr.rs47,
+    s.attempts.filter(a=>a.ref==='nle:rs47').length,window.__pilotReadingAssigned('rs47')];
+  }),[false,false,false,1,false]);
+  await page.evaluate(()=>{
+   const t=testReading;
+   for (const id of ['rs7','rs8']) {
+    delete t.state.biblio.history[id];
+    delete t.state.biblio.revision[id];
+    delete t.state.nle[id];
+    t.revised(id);
+   }
+   t.open('rs7','tr');
+  });
+  assert.equal(await page.locator('.nleq').count(),0);
+  await translation.fill(draft);
+  await page.locator('[data-act="earlier-submit"]').click();
+  assert.equal(await page.evaluate(()=>testReading.teacherStatus()),'completed');
+  await page.evaluate(()=>testReading.open('rs8','mc'));
+  assert.equal(await translation.count(),0);
+  await page.locator('[data-act="earlier-pick"]').first().click();
+  await page.evaluate(()=>{__pilot.assignments=[];});
+  await page.locator('[data-act="earlier-check"]').click();
+  assert.equal(await page.evaluate(()=>testReading.state.biblio.history.rs8[0].quiz.done),false);
+  await page.evaluate(()=>testReading.open('rs8','mc'));
+  await page.locator('[data-act="earlier-check"]').click();
+  assert.equal(await page.evaluate(()=>testReading.teacherStatus()),'completed');
+  await open('gt10');
+  assert.equal(await page.locator('[data-act="earlier-check"],#earlier-translation').count(),0);
+  assert.match(await page.locator('main').innerText(),/confirm the version/);
+ }
  assert.deepEqual(errors,[]);
  console.log('PASS',result);
 }finally {

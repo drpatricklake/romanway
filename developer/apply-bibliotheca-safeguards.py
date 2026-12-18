@@ -76,15 +76,36 @@ function pilotAssignments(){""")
  return ACT['bb-read']({dataset:{id:a.targetId,assignment:a}})
 }""")
 if "function readingAssignmentRegistry(" in source:
-    once("function task(){var t=BI.settings", """function task(){
+    once("function task(){var t=BI.settings", """function task(id){
   var assignment=V.bibliothecaAssignment;
-  if(assignment?.readingTask&&assignment.targetId===S.ladderOpen)return assignment.readingTask;
+  if(assignment?.readingTask&&assignment.targetId===(id||S.ladderOpen))return assignment.readingTask;
   var t=BI.settings""")
     once("A['open-biblioteca']=function(){V.screen=", "A['open-biblioteca']=function(){V.bibliothecaAssignment=null;V.bibliothecaPastAssignment=null;V.screen=")
     once("BI.trmsg='';var b=bs();b.seen[t.dataset.id]=true;", """V.bibliothecaAssignment=t.dataset.assignment||null;
    BI.trmsg='';var b=bs();b.seen[t.dataset.id]=true;""")
     once("screenBiblioteca=function(){wrapAll();settle();", """screenBiblioteca=function(){
   var past=V.bibliothecaPastAssignment;
-  if(past)return '<main class="wrap"><button class="btn ghost" data-act="open-biblioteca">Bibliothēca</button><h1>'+esc(past.title)+'</h1><p>Earlier assignment · '+esc(RomanWayPilot.assignmentStatus(S,past,readingAssignmentRegistry()))+'</p>'+BibliothecaHistory.history(past.targetId)+'</main>';
+  if(past)return EarlierReading.screen();
   wrapAll();settle();""")
+    once("catch(e){}var t=task();return t==='both'", "catch(e){}var t=task(id);return t==='both'")
+    once("return a.kind==='reading'&&a.targetId===id})", """return a.kind==='reading'&&a.targetId===id&&
+    (a.readingRevision||BibliothecaHistory.originalRevision(id))===BibliothecaHistory.revision(id)})""")
+    # Share the current quiz presentation and scoring, with separate action handlers.
+    once("function nleScore(id){var set=NLESETS[id],st=nleState(id),cats={}",
+         """function nleScore(id){return scoreQuizPaper(NLESETS[id],nleState(id))}
+function scoreQuizPaper(set,st){var cats={}""")
+    once("""function nleView(id,np){
+  var set=NLESETS[id];nleItems(set);
+  var st=nleState(id),n=0,L='ABCD';""", """function nleView(id,np){
+  return renderQuizPaper(id,np,NLESETS[id],nleState(id),'nle');
+}
+function renderQuizPaper(id,np,set,st,action){
+  nleItems(set);
+  var n=0,L='ABCD';""")
+    once("else{var sc=nleScore(id);h+=", "else{var sc=scoreQuizPaper(set,st);h+=")
+    for command in ('pick', 'check'):
+        once(f'data-act="nle-{command}" data-s=', f'''data-act="'+action+'-{command}" data-s=''')
+    once("""+'</tbody></table><p style="margin-top:.8em"><button class="btn ghost" data-act="nle-redo" data-s="'+id+'">Try again</button></p></div>'""",
+         """+'</tbody></table>'+(action==='nle'?'<p style="margin-top:.8em"><button class="btn ghost" data-act="nle-redo" data-s="'+id+'">Try again</button></p>':'')+'</div>'""")
+    once(end, '\n' + (root / 'bibliotheca-assignments.js').read_text(encoding='utf-8') + end)
 page.write_text(source, encoding='utf-8')

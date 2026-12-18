@@ -2,7 +2,7 @@
 var BibliothecaHistory = (function () {
  const store = window.RomanWayPilot;
  const released = new Map(LADDER.map(row => [row.id, {
-  title: row.title, set: NLESETS[row.id], revision: bibliothecaQuizRevision(NLESETS[row.id])
+  title: row.title, lines: row.lines.slice(), set: NLESETS[row.id], revision: bibliothecaQuizRevision(NLESETS[row.id])
  }]));
 
  function revision(id) {
@@ -57,6 +57,7 @@ var BibliothecaHistory = (function () {
   }).join('');
  }
  return {revision, reconcile, previousPass, holdGateReward, history,
+  originalPaper: id => released.get(id),
   originalRevision: id => released.get(id)?.revision};
 })();
 
