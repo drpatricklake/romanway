@@ -11,9 +11,10 @@ var BibliothecaHistory = (function () {
  }
 
  function reconcile(id) {
+  if (!released.has(id)) return;
   const earlier = released.get(id);
   const current = revision(id);
-  if (!earlier || !current || earlier.revision === current) return;
+  if (!current || earlier.revision === current || S.biblio?.revision?.[id] === current) return;
   store.reconcileReading(S, id, earlier, current, nleItems(earlier.set));
  }
 
