@@ -75,6 +75,9 @@ try{
     check(select('[data-act="nle-pick"]').length===(mc?items.length*4:0),label+' options');
     check(select('[data-act="bb-mark-read"]').length===Number(t==='read'),label+' read');
     check(select('[data-span]').map(x=>x.dataset.span).join()===all.filter(k=>!mc||!hidden.has(k)).join(),label+' mask');
+    const maskedWords=mc ? r.annotations.reduce((n,a)=>n+(hidden.has([a.line,a.start,a.end].join('-'))?a.end-a.start+1:0),0) : 0;
+    const wordCount=text=>(text.match(/\p{L}+/gu)||[]).length;
+    check(select('.ltxt button').reduce((n,b)=>n+wordCount(b.textContent),0)===wordCount(r.lines.join(' '))-maskedWords,label+' dictionary coverage');
     stats.cases++;
    }
    stats.masked+=hidden.size;
@@ -166,7 +169,20 @@ try{
  assert.equal(await page.locator(key).count(),0);
  await act('help-toggle').click();
  assert.equal(await page.locator('.rcard [data-span]').count(),0);
+ assert.equal(await page.locator('.scroll-word,.scroll-tools').count(),0);
  await act('help-toggle').click();
+ const word=act('scroll-word');
+ await word.tap();
+ assert.ok((await page.locator('output.scroll-help').textContent()).includes(await word.textContent()));
+ await page.locator('output.scroll-help button').click();
+ await word.evaluate(el=>el.scrollIntoView({block:'center'}));
+ const position=await page.evaluate(()=>scrollY);
+ const search=page.locator('.scroll-tools button');
+ assert.ok(await search.evaluate(el=>{const box=el.getBoundingClientRect();return box.top>=0 && box.bottom<=innerHeight}));
+ await search.tap();
+ await page.locator('#vxp-q').fill('sum');
+ await page.locator('#vxp-x').click();
+ assert.equal(await page.evaluate(()=>scrollY),position);
  const help=page.locator('.rcard [data-span]').first();
  await help.focus();await page.keyboard.press('Enter');
  assert.ok(await page.locator('output.scroll-help').textContent());
@@ -193,7 +209,7 @@ try{
  assert.equal(await page.locator(key).count(),0);
  await act('nle-check').click();
  await page.locator(key).tap();
- assert.equal(await page.locator('output.scroll-help').textContent(),'I have a daughter');
+ assert.equal(await page.locator('output.scroll-help').evaluate(o=>o.firstChild.textContent),'I have a daughter');
  await page.locator(key).tap();
  const lookup=await page.locator(key).getAttribute('data-span');
  assert.equal(await page.evaluate(span=>qa.rdState().looked['bib-a7d1c0e1-gt10:'+span],lookup),2);
