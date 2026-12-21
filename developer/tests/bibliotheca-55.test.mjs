@@ -13,7 +13,7 @@ page.setDefaultTimeout(30000);
 page.on('pageerror',e=>{errors.push(e.message);console.error(e.message.slice(0,200))});
 function hook(){
 
- window.qa={history:BibliothecaHistory,render,ACT,rdState,lessonProgress,nleState,nleScore,nleItems,readingById,screen:()=>screenBiblioteca(),
+ window.qa={scrollEntry,history:BibliothecaHistory,render,ACT,rdState,lessonProgress,nleState,nleScore,nleItems,readingById,screen:()=>screenBiblioteca(),
   get state(){return S},get view(){return V},get ladder(){return LADDER},get sets(){return NLESETS},
   body:n=>LREG[n].body('gate'),tabs:n=>LREG[n].tabs(),persist,
 
@@ -42,6 +42,20 @@ try{
  await login();
 
  assert.deepEqual(await page.evaluate(()=>qa.ladder.map(r=>[r.id,r.L,r.title,r.lines])),data.map(r=>[r.id,r.L,r.title,r.lines]));
+ const coverage=await page.evaluate(()=>{
+  const missing=[];
+  let count=0;
+  for(const row of qa.ladder) for(const line of row.lines) for(const word of line.match(/\p{L}+/gu)){
+   count++;
+   const entry=qa.scrollEntry(row.id,word)?.g;
+   if(!entry?.[0] || !entry[2])missing.push([row.id,word]);
+  }
+  return {count,missing};
+ });
+ assert.deepEqual(coverage,{count:5299,missing:[]});
+ assert.deepEqual(await page.evaluate(()=>qa.scrollEntry('rs7','Priamī').g),['Priamus','gen. sg.','Priamus']);
+ assert.deepEqual(await page.evaluate(()=>qa.scrollEntry('rs30','Pyrrhus').g),['Pyrrhus','nom. sg.','Pyrrhus']);
+ console.log('Dictionary coverage',coverage.count);
  const summary=await page.evaluate(({forum})=>{
   const check=(ok,msg)=>{if(!ok)throw Error(msg)};
   const el=document.createElement('div'),score=[0,0,0,0],stats={cases:0,gateBoundary:0,quizSlots:0,masked:0,restored:0,score};

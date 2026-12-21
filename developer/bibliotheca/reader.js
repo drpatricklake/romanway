@@ -120,6 +120,14 @@ ACT['scroll-word'] = function(button) {
  showScrollEntry(button,output,false);
 };
 
+// Restrict supplemental forms to the reader. Keep lesson entries authoritative.
+const scrollDictionary = /* SCROLL DICTIONARY */ null;
+function scrollEntry(id,word) {
+ const existing=entryFor(id,word);
+ if (existing) return existing;
+ return Object.hasOwn(scrollDictionary,word) ? {src:'lex',g:scrollDictionary[word]} : null;
+}
+
 function showScrollEntry(button,output,contextual) {
  const id=button.closest('.scroll-reader').id.slice(3);
  const panel=document.createElement(contextual?'details':'div');
@@ -129,7 +137,7 @@ function showScrollEntry(button,output,contextual) {
   panel.append(summary);
  }
  for (const word of button.textContent.match(/\p{L}+/gu)||[]) {
-  const entry=entryFor(id,word);
+  const entry=scrollEntry(id,word);
   const line=document.createElement('div');
   line.textContent=word+' — '+(entry ? entry.g.filter(Boolean).join(' · ') : 'No dictionary entry yet. Try searching for the headword.');
   panel.append(line);
