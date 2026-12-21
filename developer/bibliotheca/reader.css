@@ -1,0 +1,8 @@
+.scroll-reader .gw{white-space:normal;max-width:100%;overflow-wrap:anywhere}
+.scroll-reader .ltxt,.scroll-reader .scroll-source{overflow-wrap:anywhere;min-width:0}
+.scroll-reader summary{font-weight:700;cursor:pointer}
+.scroll-reader .scroll-help:not(:empty){display:block;padding:.6rem .85rem;margin:.35rem 0 .6rem;border-left:3px solid var(--brass,#997022);background:#fff8e4;color:#342516;font:1rem/1.5 system-ui}
+.scroll-reader .scroll-word{border-color:transparent}
+.scroll-reader .scroll-tools{position:sticky;bottom:env(safe-area-inset-bottom,0px);z-index:5;width:fit-content;margin-left:auto;padding:.25rem 0}
+.scroll-reader .scroll-help{overflow-wrap:anywhere;scroll-margin-block:6rem 4rem}
+.scroll-reader .gw{scroll-margin-block:6rem 4rem}

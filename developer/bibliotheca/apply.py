@@ -1,0 +1,55 @@
+"""Install the reviewed ladder after the original papers have been captured."""
+import hashlib
+import json
+from pathlib import Path
+
+root = Path(__file__).resolve().parent
+page = root.parents[1] / 'index.html'
+source = page.read_text()
+corpus = (root / 'phase-i-editorial.json').read_bytes()
+assert hashlib.sha256(corpus).hexdigest() == 'a7d1c0e116c19dfed794b5785472dbf3a24e5288286c461443f96941e8eed534'
+rows = json.loads(corpus)['readings']
+manifest = json.loads((root / 'phase-h-integration-manifest.json').read_text())['readings']
+register = {r['id']: r for r in json.loads((root / 'introduction-register.json').read_text())['records']}
+drafts = (root / 'proposed-introductions-16-54.md').read_text().split('\n### ')[1:]
+assert len(rows) == len(register) == len(manifest) == 55
+for row, spec in zip(rows, manifest):
+    key = row['id']
+    assert all(row[k] == spec[k] for k in ('id', 'gate', 'L')), key
+    assert len(row['questions']) == spec['questionCount']
+    assert sorted(row['questionOrder']) == sorted(q['candidateId'] for q in row['questions'])
+    record = register[key]
+    paragraphs = record.get('paragraphs')
+    if not paragraphs:
+        draft, = [d for d in drafts if '(' + key + ' ·' in d.splitlines()[0]]
+        paragraphs = [p.strip() for p in draft.strip().split('\n\n')[1:] if p.strip() and p.strip() != '---']
+    assert paragraphs, key
+    row['intro'] = paragraphs
+    row['introStatus'] = record['status']
+    row['source'] = spec['sourceLabel']
+
+def once(old, new):
+    global source
+    assert source.count(old) == 1, old
+    source = source.replace(old, new)
+
+once(' GATES.forEach(function(g){byN', ' bibliographyGates=GATES;\n GATES.forEach(function(g){byN')
+once('readingCard(readingById(g.id))+nleView(g.id,true)', 'readingCard(readingById(g.id),{quiz:true,translation:false})+nleView(g.id,true)')
+if 'function beginLocalPractice()' in source:
+    once('readingCard(readingById(open),{translation:needsTranslation(t)})',
+         'readingCard(readingById(open),{quiz:needsQuestions(t),translation:needsTranslation(t)})')
+else:
+    once("readingCard(readingById(open),{translation:task()!=='mc'})",
+         "readingCard(readingById(open),{quiz:task()!=='tr',translation:task()!=='mc'})")
+    once('a.readingRevision||BibliothecaHistory.originalRevision(a.targetId)',
+         'a.readingRevision||BibliothecaHistory.originalRevision(a.targetId)||BibliothecaHistory.revision(a.targetId)')
+    once('a.readingRevision||BibliothecaHistory.originalRevision(id)',
+         'a.readingRevision||BibliothecaHistory.originalRevision(id)||BibliothecaHistory.revision(id)')
+once('function readingCard(rd, options){', '''function readingCard(rd, options){
+  if(rd.scroll)return scrollCard(rd.scroll, options || {});''')
+end = '\nrender();\n})();\n</script>'
+data = json.dumps(rows, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+reader = (root / 'reader.js').read_text()
+once(end, '\nvar bibliographyGates;\n'+reader+'\n/* START SCROLLS */\ninstallScrolls('+data+');\n/* END SCROLLS */'+end)
+once('</head>', '<style>'+ (root / 'reader.css').read_text()+'</style>\n</head>')
+page.write_text(source)

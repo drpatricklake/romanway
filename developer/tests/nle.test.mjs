@@ -28,7 +28,9 @@ for(const id of fixedIds){
  qs.forEach((q,i)=>{assert.ok(q.id,id+': missing stable ID');st.ans[i]=q.a});
  assert.equal(m.nleScore(id).ok,qs.length,id+': correct displayed choices rejected');fixed+=qs.length;
 }
-assert.equal(choices,6524);assert.equal(fixed,722);
+assert.equal(choices,6524);assert.equal(fixed,740);
+assert.equal(m.LADDER.length,55);
+assert.equal(m.LADDER.reduce((sum,row)=>sum+m.nleItems(m.NLESETS[row.id]).length,0),622);
 const rid='__nle_rotate';
 m.NLESETS[rid]={title:'Rotation regression',intro:'',rotate:true,parts:[{h:'',items:[{c:'vocab',q:'puella <u>portat</u>.',o:['carries','carried','will carry','was carrying'],a:0,e:'Present tense.'}]}]};
 S.nle[rid]={ans:{},done:false};
@@ -55,10 +57,11 @@ for(const id of ['r226','r228']){
 m.nleWarmSet(11);
 for(const q of m.nleItems(m.NLESETS.nle11))if(['grammar','vocab'].includes(q.c))assert.match(q.q,/<u>/,'XI missing target');
 for(const c of cat.passages){
- const part=m.NLESETS[c.set].parts.find(p=>p.passage);
+ const original=m.BibliothecaHistory.originalPaper(c.set);
+ const part=(original?.set||m.NLESETS[c.set]).parts.find(p=>p.passage);
  const actual=c.field==='lines'?part.passage.lines[c.index]:part.passage[c.field];
  assert.equal(actual,c.after,c.set+': passage edit');
- const rd=m.readingById(c.set);
+ const rd=original||m.readingById(c.set);
  if(rd&&c.field==='lines')assert.equal(rd.lines[c.index],c.after,c.set+': reader mismatch');
 }
 for(const kind of ['mix','cat','exam']){
@@ -74,7 +77,7 @@ const refreshed=m.nleState('nle11');
 assert.equal(refreshed.done,false);assert.equal(Object.keys(refreshed.ans).length,0);
 assert.equal(S.nleReviewArchive.length,archiveBefore+1);
 assert.equal(S.attempts[0].correct,2,'Historical score rewritten');
-S.nle.rs32={ans:{0:0},done:true};
+S.nle.rs32={ans:{0:0},done:true,revision:m.nleState('rs32').revision};
 assert.equal(m.nleState('rs32').done,true,'Unchanged reading completion lost');
 S.nle.nle11={ans:{0:0},done:true,revision:'obsolete'};
 assert.equal(m.nleState('nle11').done,false,'Stale revision not reopened');

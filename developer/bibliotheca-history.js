@@ -2,7 +2,7 @@
 var BibliothecaHistory = (function () {
  const store = window.RomanWayPilot;
  const released = new Map(LADDER.map(row => [row.id, {
-  title: row.title, set: NLESETS[row.id], revision: bibliothecaQuizRevision(NLESETS[row.id])
+  title: row.title, lines: row.lines.slice(), set: NLESETS[row.id], revision: bibliothecaQuizRevision(NLESETS[row.id])
  }]));
 
  function revision(id) {
@@ -11,9 +11,10 @@ var BibliothecaHistory = (function () {
  }
 
  function reconcile(id) {
+  if (!released.has(id)) return;
   const earlier = released.get(id);
   const current = revision(id);
-  if (!earlier || !current || earlier.revision === current) return;
+  if (!current || earlier.revision === current || S.biblio?.revision?.[id] === current) return;
   store.reconcileReading(S, id, earlier, current, nleItems(earlier.set));
  }
 
@@ -57,6 +58,7 @@ var BibliothecaHistory = (function () {
   }).join('');
  }
  return {revision, reconcile, previousPass, holdGateReward, history,
+  originalPaper: id => released.get(id),
   originalRevision: id => released.get(id)?.revision};
 })();
 
