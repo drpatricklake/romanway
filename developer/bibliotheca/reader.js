@@ -63,15 +63,27 @@ function scrollCard(row, options) {
  const lines = row.lines.map((line,index)=>{
   const tokens = [...line.matchAll(/\p{L}+/gu)];
   // Only wrap gaps between reviewed spans. Never re-enable a masked phrase.
-  const gap=text=>state.help ? text.replace(/&(?:amp|lt|gt|quot|#39);|\p{L}+/gu,word=>word.startsWith("&") ? word :
-   '<button type="button" class="gw scroll-word" data-act="scroll-word">'+word+'</button>') : text;
+  // The same one-based word offsets drive both gloss masks and dictionary help.
+  function gap(start,stop) {
+   if (!state.help) return esc(line.slice(start,stop));
+   let result='',cursor=start;
+   for (let i=0;i<tokens.length;i++) {
+    const token=tokens[i];
+    if (token.index>=stop) break;
+    if (token.index<start) continue;
+    result+=esc(line.slice(cursor,token.index))+
+     '<button type="button" class="gw scroll-word" data-act="scroll-word" data-token="'+(i+1)+'">'+esc(token[0])+'</button>';
+    cursor=token.index+token[0].length;
+   }
+   return result+esc(line.slice(cursor,stop));
+  }
   let end=0, html='';
   if (state.help) for (const annotation of row.annotations) {
    if (annotation.line!==index+1) continue;
    const key=[annotation.line,annotation.start,annotation.end].join('-');
    const start=tokens[annotation.start-1].index;
    const last=tokens[annotation.end-1], stop=last.index+last[0].length;
-   html+=gap(esc(line.slice(end,start)));
+   html+=gap(end,start);
    if (hidden.has(key)) {
     html+=esc(line.slice(start,stop));
     end=stop;
@@ -81,7 +93,7 @@ function scrollCard(row, options) {
    html+='<button type="button" class="gw '+style+'" data-act="scroll-gloss" data-span="'+key+'">'+esc(line.slice(start,stop))+'</button>';
    end=stop;
   }
-  return '<div class="ln"><span class="lnum">'+(index+1)+'</span><span class="ltxt">'+html+gap(esc(line.slice(end)))+'</span></div>';
+  return '<div class="ln" data-line="'+(index+1)+'"><span class="lnum">'+(index+1)+'</span><span class="ltxt">'+html+gap(end,line.length)+'</span></div>';
  }).join('');
  const label = row.introStatus==='author-approved assembled' ? 'Introduction' : 'Introduction · draft';
  const intro = row.intro.map(p=>'<p>'+scrollIntro(p)+'</p>').join('');
@@ -120,9 +132,12 @@ ACT['scroll-word'] = function(button) {
  showScrollEntry(button,output,false);
 };
 
-// Restrict supplemental forms to the reader. Keep lesson entries authoritative.
+// Only a matching occurrence in this reader takes precedence over the lesson dictionary.
 const scrollDictionary = /* SCROLL DICTIONARY */ null;
-function scrollEntry(id,word) {
+const scrollContext = /* SCROLL CONTEXT */ null;
+function scrollEntry(id,word,line,token) {
+ const match=scrollContext[id+'.'+line+'.'+token];
+ if (match && match[0]===word) return {src:'context',g:match.slice(1)};
  const existing=entryFor(id,word);
  if (existing) return existing;
  return Object.hasOwn(scrollDictionary,word) ? {src:'lex',g:scrollDictionary[word]} : null;
@@ -136,8 +151,10 @@ function showScrollEntry(button,output,contextual) {
   summary.textContent='Dictionary';
   panel.append(summary);
  }
+ const lineNumber=button.closest('.ln').dataset.line;
+ let token=Number(button.dataset.token || button.dataset.span.split('-')[1]);
  for (const word of button.textContent.match(/\p{L}+/gu)||[]) {
-  const entry=scrollEntry(id,word);
+  const entry=scrollEntry(id,word,lineNumber,token++);
   const line=document.createElement('div');
   line.textContent=word+' — '+(entry ? entry.g.filter(Boolean).join(' · ') : 'No dictionary entry yet. Try searching for the headword.');
   panel.append(line);
