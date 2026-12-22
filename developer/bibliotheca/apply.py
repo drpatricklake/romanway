@@ -50,6 +50,11 @@ once('function readingCard(rd, options){', '''function readingCard(rd, options){
 end = '\nrender();\n})();\n</script>'
 data = json.dumps(rows, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
 reader = (root / 'reader.js').read_text()
+for name in ('dictionary', 'context'):
+    marker = '/* SCROLL ' + name.upper() + ' */ null'
+    assert reader.count(marker) == 1
+    payload = json.loads((root / (name + '.json')).read_text())
+    reader = reader.replace(marker, json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c'))
 once(end, '\nvar bibliographyGates;\n'+reader+'\n/* START SCROLLS */\ninstallScrolls('+data+');\n/* END SCROLLS */'+end)
 once('</head>', '<style>'+ (root / 'reader.css').read_text()+'</style>\n</head>')
 page.write_text(source)

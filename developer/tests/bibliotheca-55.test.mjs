@@ -13,7 +13,7 @@ page.setDefaultTimeout(30000);
 page.on('pageerror',e=>{errors.push(e.message);console.error(e.message.slice(0,200))});
 function hook(){
 
- window.qa={history:BibliothecaHistory,render,ACT,rdState,lessonProgress,nleState,nleScore,nleItems,readingById,screen:()=>screenBiblioteca(),
+ window.qa={scrollEntry,history:BibliothecaHistory,render,ACT,rdState,lessonProgress,nleState,nleScore,nleItems,readingById,screen:()=>screenBiblioteca(),
   get state(){return S},get view(){return V},get ladder(){return LADDER},get sets(){return NLESETS},
   body:n=>LREG[n].body('gate'),tabs:n=>LREG[n].tabs(),persist,
 
@@ -42,6 +42,32 @@ try{
  await login();
 
  assert.deepEqual(await page.evaluate(()=>qa.ladder.map(r=>[r.id,r.L,r.title,r.lines])),data.map(r=>[r.id,r.L,r.title,r.lines]));
+ const context=JSON.parse(file('developer/bibliotheca/context.json'));
+ const coverage=await page.evaluate(expected=>{
+  const missing=[];
+  let count=0;
+  for(const row of qa.ladder) for(const [n,line] of row.lines.entries()) for(const [i,word] of line.match(/\p{L}+/gu).entries()){
+   count++;
+   const entry=qa.scrollEntry(row.id,word,n+1,i+1)?.g;
+   const key=[row.id,n+1,i+1].join('.');
+   if(expected[key]){
+    if(JSON.stringify([word,...entry])!==JSON.stringify(expected[key]))throw Error(key);
+    delete expected[key];
+   }
+   if(!entry?.[0] || !entry[2] || entry[0].includes(' / '))missing.push([row.id,word]);
+  }
+  if(Object.keys(expected).length)throw Error('Unused contextual entries');
+  return {count,missing};
+ },context);
+ assert.deepEqual(coverage,{count:5299,missing:[]});
+ assert.deepEqual(await page.evaluate(()=>qa.scrollEntry('rs7','Priamī').g),['Priamus','gen. sg.','Priamus']);
+ assert.deepEqual(await page.evaluate(()=>qa.scrollEntry('rs30','Pyrrhus').g),['Pyrrhus','nom. sg.','Pyrrhus']);
+ assert.deepEqual(await page.evaluate(()=>[
+  qa.scrollEntry('rs43','eam',4,9).g[0], qa.scrollEntry('rs38','eam',2,17).g[0],
+  qa.scrollEntry('gt36','Poena',1,2).g[2], qa.scrollEntry('rs37','lēge',7,4).g[0],
+  qa.scrollEntry('gt47','lege',10,5).g[0]
+ ]),['eō','is, ea, id','Carthaginian woman','lēx','legō']);
+ console.log('Dictionary coverage',coverage.count);
  const summary=await page.evaluate(({forum})=>{
   const check=(ok,msg)=>{if(!ok)throw Error(msg)};
   const el=document.createElement('div'),score=[0,0,0,0],stats={cases:0,gateBoundary:0,quizSlots:0,masked:0,restored:0,score};
@@ -78,6 +104,15 @@ try{
     const maskedWords=mc ? r.annotations.reduce((n,a)=>n+(hidden.has([a.line,a.start,a.end].join('-'))?a.end-a.start+1:0),0) : 0;
     const wordCount=text=>(text.match(/\p{L}+/gu)||[]).length;
     check(select('.ltxt button').reduce((n,b)=>n+wordCount(b.textContent),0)===wordCount(r.lines.join(' '))-maskedWords,label+' dictionary coverage');
+    // Check that inline words and multiword glosses carry the actual token positions.
+    for(const line of select('.scroll-reader .ln')){
+     const words=r.lines[Number(line.dataset.line)-1].match(/\p{L}+/gu);
+     for(const button of line.querySelectorAll('.ltxt button')){
+      const start=Number(button.dataset.token || button.dataset.span.split('-')[1]);
+      const text=button.textContent.match(/\p{L}+/gu);
+      check(text.every((word,j)=>words[start-1+j]===word),label+' lookup position');
+     }
+    }
     stats.cases++;
    }
    stats.masked+=hidden.size;
