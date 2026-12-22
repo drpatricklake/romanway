@@ -1,0 +1,287 @@
+{
+  "rs10": [
+    {
+      "candidateId": "rs10:candidate:6",
+      "reviewNumber": 7,
+      "category": "grammar",
+      "prompt": "Necō means “kill.” How does the role of Nisus change from necat to necātur in line 9?",
+      "options": [
+        "He first kills and then is killed.",
+        "He first is killed and then kills.",
+        "He does the killing both times.",
+        "He is the victim both times."
+      ],
+      "correctIndex": 0,
+      "explanation": "The active ending -t makes Nisus the one who acts. The passive ending -tur makes him the one who suffers the action.",
+      "withhold": [
+        [
+          8,
+          6,
+          6
+        ],
+        [
+          9,
+          4,
+          4
+        ],
+        [
+          9,
+          11,
+          11
+        ]
+      ],
+      "lines": [
+        8,
+        9
+      ]
+    },
+    {
+      "candidateId": "rs10:candidate:9",
+      "reviewNumber": 10,
+      "category": "grammar",
+      "prompt": "Hostēs means “enemies.” What does ab hostibus tell us about the capture of Euryalus in line 8?",
+      "options": [
+        "Where he was captured",
+        "Why he was captured",
+        "Who captured him",
+        "What weapon was used"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ab with the ablative names the people who perform the action of the passive verb. The enemies capture Euryalus.",
+      "withhold": [
+        [
+          8,
+          2,
+          3
+        ]
+      ],
+      "lines": [
+        8
+      ]
+    }
+  ],
+  "gt10": [
+    {
+      "candidateId": "gt10:candidate:6",
+      "reviewNumber": 7,
+      "category": "grammar",
+      "prompt": "Compare arma parat (line 10) with bellum parātur (line 11). Which statement describes the two verbs?",
+      "options": [
+        "Both verbs are active.",
+        "Both verbs are passive.",
+        "Parat is passive and parātur is active.",
+        "Parat is active and parātur is passive."
+      ],
+      "correctIndex": 3,
+      "explanation": "Turnus prepares the weapons. In the next sentence, bellum is the subject of parātur. The ending changes from active -t to passive -tur. Both verbs are present tense.",
+      "withhold": [
+        [
+          10,
+          6,
+          6
+        ],
+        [
+          11,
+          7,
+          7
+        ]
+      ],
+      "lines": [
+        10,
+        11
+      ]
+    }
+  ],
+  "gt17": [
+    {
+      "candidateId": "gt17:candidate:2",
+      "reviewNumber": 3,
+      "category": "grammar",
+      "prompt": "Pugna incēpit means “the fight began.” What does postquam tell us in line 5?",
+      "options": [
+        "The deaths came before the fight began.",
+        "The deaths came after the fight began.",
+        "The deaths caused the fight to begin.",
+        "The deaths prevented the fight from beginning."
+      ],
+      "correctIndex": 1,
+      "explanation": "Postquam means “after.” The fighting had already begun when the sons died.",
+      "withhold": [
+        [
+          5,
+          1,
+          1
+        ]
+      ],
+      "lines": [
+        5
+      ]
+    },
+    {
+      "candidateId": "gt17:candidate:3",
+      "reviewNumber": 4,
+      "category": "grammar",
+      "prompt": "Which tense and voice does necātī sunt have in line 5?",
+      "options": [
+        "Present active",
+        "Present passive",
+        "Perfect active",
+        "Perfect passive"
+      ],
+      "correctIndex": 3,
+      "explanation": "The perfect passive participle necātī combines with sunt to form the perfect passive, “were killed.”",
+      "withhold": [
+        [
+          5,
+          8,
+          9
+        ],
+        [
+          13,
+          7,
+          8
+        ]
+      ],
+      "lines": [
+        5
+      ]
+    },
+    {
+      "candidateId": "gt17:candidate:6",
+      "reviewNumber": 7,
+      "category": "read",
+      "prompt": "Why was the son angry? (line 11)",
+      "options": [
+        "His sister was weeping for an enemy.",
+        "His sister had taken the spoils.",
+        "His sister had not come out to greet him.",
+        "His sister blamed him for his brothers’ deaths."
+      ],
+      "correctIndex": 0,
+      "explanation": "Quod gives the reason. She was weeping for an enemy, the man she was to marry (line 4).",
+      "withhold": [
+        [
+          11,
+          6,
+          7
+        ]
+      ],
+      "lines": [
+        11
+      ]
+    }
+  ],
+  "rs31": [
+    {
+      "candidateId": "rs31:candidate:6",
+      "reviewNumber": 7,
+      "category": "grammar",
+      "prompt": "In Darius’s speech, whom do tibi in line 6 and eī in line 7 refer to, respectively?",
+      "options": [
+        "Alexander and Polystratus",
+        "Polystratus and Alexander",
+        "Darius and Alexander",
+        "Polystratus and Darius"
+      ],
+      "correctIndex": 1,
+      "explanation": "Darius speaks to Polystratus, the soldier who gave him water. He then asks the soldier to convey his thanks to Alexander. Tibi points to the listener and eī to Alexander.",
+      "withhold": [],
+      "lines": [
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "rs32": [
+    {
+      "candidateId": "rs32:candidate:4",
+      "reviewNumber": 5,
+      "category": "read",
+      "prompt": "“If they refuse to eat, let them drink!” How does Pulcher make light of the warning? (lines 2–5)",
+      "options": [
+        "He jokes that the augurs have fed the sacred birds too late in the day.",
+        "He argues that a bird’s refusal to eat is really a favorable sign.",
+        "He offers the sea as a drink to birds that will not eat.",
+        "He promises to take the omens again once the birds have had a drink."
+      ],
+      "correctIndex": 2,
+      "explanation": "Pulcher has the birds thrown into the sea (line 4) and mocks the omen: if they will not eat, let them drink there.",
+      "withhold": [],
+      "lines": [
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ],
+  "rs35": [
+    {
+      "candidateId": "rs35:candidate:11",
+      "reviewNumber": 12,
+      "category": "read",
+      "prompt": "Carthāgō dēlenda est means “Carthage must be destroyed.” Why does Cato show the senators a fresh fig before pressing that argument? (lines 5–8)",
+      "options": [
+        "Its freshness makes the short journey from Carthage easy to imagine.",
+        "Its freshness shows that Carthage now grows better fruit than Italy does.",
+        "Its price shows how much Rome depends on trade with Carthage.",
+        "Its condition shows how difficult the crossing from Carthage is."
+      ],
+      "correctIndex": 0,
+      "explanation": "Cato says the fig was picked at Carthage only three days earlier. The senators can see its freshness for themselves. The fruit makes the nearness of a rival city tangible.",
+      "withhold": [],
+      "lines": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "gt42": [
+    {
+      "candidateId": "gt42:candidate:2",
+      "reviewNumber": 3,
+      "category": "grammar",
+      "prompt": "In dīxit sē plūris esse (line 5), plūris esse means “to be worth more.” To whom does sē, the subject of esse, refer?",
+      "options": [
+        "The narrator",
+        "The pirates",
+        "Caesar",
+        "The slaves"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sē is the accusative subject of esse. In this indirect statement it refers back to Caesar, the speaker and subject of dīxit.",
+      "withhold": [
+        [
+          5,
+          5,
+          7
+        ]
+      ],
+      "lines": [
+        5
+      ]
+    },
+    {
+      "candidateId": "gt42:candidate:6",
+      "reviewNumber": 7,
+      "category": "read",
+      "prompt": "What contrast emerges when the narrator’s task in line 6 is read alongside his words in line 14?",
+      "options": [
+        "The pirates ask his advice, but Caesar refuses to hear it.",
+        "He helps to raise the ransom and sees everything, yet no one asks him about it.",
+        "He decides the ransom, yet Caesar collects it himself.",
+        "He witnesses the capture, but leaves before Caesar is freed."
+      ],
+      "correctIndex": 1,
+      "explanation": "Line 6 gives him a duty. Line 14 shows that no one consulted him, though he saw it all.",
+      "withhold": [],
+      "lines": [
+        6,
+        14
+      ]
+    }
+  ]
+}

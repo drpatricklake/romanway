@@ -1,3 +1,13 @@
+function scrollQuestions(row) {
+ const questions = new Map(row.questions.map(q=>[q.candidateId,q]));
+ // ladderQuiz expects the key first and rotates the displayed options once.
+ return row.questionOrder.map(id=>{
+  const item = questions.get(id);
+  return [item.category,item.prompt,item.options[item.correctIndex],
+   ...item.options.filter((option,i)=>i!==item.correctIndex),item.explanation];
+ });
+}
+
 // The released papers remain available through BibliothecaHistory.
 function installScrolls(rows) {
  // Build legacy card entries while their original texts and glosses are available.
@@ -9,13 +19,7 @@ function installScrolls(rows) {
   if (prior.has(READINGS[i].id)) READINGS.splice(i,1);
  }
  for (const row of rows) {
-  const questions = new Map(row.questions.map(q=>[q.candidateId,q]));
-  // ladderAdd expects the key first and rotates the displayed options once.
-  const q = row.questionOrder.map(id=>{
-   const item = questions.get(id);
-   return [item.category,item.prompt,item.options[item.correctIndex],
-    ...item.options.filter((option,i)=>i!==item.correctIndex),item.explanation];
-  });
+  const q = scrollQuestions(row);
   const record = {...row,sub:row.source,gloss:{},lineGloss:[],q};
   if (row.gate) {
    const gate = gates.get(row.id);
@@ -30,6 +34,20 @@ function installScrolls(rows) {
     g:[item.surface,'Line '+item.line,item.gloss,item.note||'']};
   }
   Object.assign(readingById(row.id),{scroll:row,lesson:ROMAN[row.L-1],context:row.source});
+ }
+}
+
+// Keep the last published paper available for attempts and pinned assignments.
+function reviseScrollAssessments(edits) {
+ for (const [id, additions] of Object.entries(edits)) {
+  const row = LADDER.find(reading=>reading.id===id);
+  BibliothecaHistory.remember(row);
+  const replacements = new Map(additions.map(item=>[item.candidateId,item]));
+  row.questions = row.questions.map(item=>({...item,...replacements.get(item.candidateId)}));
+  readingById(id).scroll.questions = row.questions;
+  row.q = scrollQuestions(row);
+  NLESETS[id] = ladderQuiz(row);
+  nleItems(NLESETS[id]);
  }
 }
 
@@ -71,8 +89,10 @@ function scrollCard(row, options) {
     const token=tokens[i];
     if (token.index>=stop) break;
     if (token.index<start) continue;
-    result+=esc(line.slice(cursor,token.index))+
-     '<button type="button" class="gw scroll-word" data-act="scroll-word" data-token="'+(i+1)+'">'+esc(token[0])+'</button>';
+    result+=esc(line.slice(cursor,token.index));
+    const word=esc(token[0]);
+    result+=hidden.has([index+1,i+1,i+1].join('-')) ? word :
+     '<button type="button" class="gw scroll-word" data-act="scroll-word" data-token="'+(i+1)+'">'+word+'</button>';
     cursor=token.index+token[0].length;
    }
    return result+esc(line.slice(cursor,stop));

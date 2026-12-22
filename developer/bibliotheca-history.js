@@ -5,15 +5,28 @@ var BibliothecaHistory = (function () {
   title: row.title, lines: row.lines.slice(), set: NLESETS[row.id], revision: bibliothecaQuizRevision(NLESETS[row.id])
  }]));
 
+ const previous = new Map();
+ function remember(row) {
+  previous.set(row.id,{title:row.title,lines:row.lines.slice(),set:NLESETS[row.id],revision:revision(row.id)});
+ }
+ function paper(id, version) {
+  const recent=previous.get(id), original=released.get(id);
+  if (recent && version===recent.revision) return recent;
+  if (!version || version===original?.revision) return original;
+ }
+
  function revision(id) {
   const set = NLESETS[id];
   return set && bibliothecaQuizRevision(set);
  }
 
  function reconcile(id) {
-  if (!released.has(id)) return;
-  const earlier = released.get(id);
   const current = revision(id);
+  const quizVersion=S.nle?.[id]?.revision;
+  const version=quizVersion && quizVersion!==current ? quizVersion :
+   S.biblio?.translationRevision?.[id] || S.biblio?.revision?.[id];
+  const earlier=paper(id,version) || released.get(id);
+  if (!earlier) return;
   if (!current || earlier.revision === current || S.biblio?.revision?.[id] === current) return;
   store.reconcileReading(S, id, earlier, current, nleItems(earlier.set));
  }
@@ -39,25 +52,25 @@ var BibliothecaHistory = (function () {
   reconcile(id);
   const records = earlierWork(id);
   if (!records.length) return '';
-  const paper = released.get(id);
   return records.map(work => {
-   const identified = work.revision === paper?.revision;
+   const prior=paper(id,work.revision || work.translationRevision || work.paperHint);
+   const identified = Boolean(prior && work.revision === prior.revision);
    const score = identified && work.score != null
     ? '<p>Recorded score: '+work.score+' / '+work.total+'</p>' : '';
-   const passage = identified || (work.translation && work.paperHint === paper?.revision)
-    ? '<p>'+paper.set.parts.flatMap(part => part.passage?.lines || []).map(esc).join('<br>')+'</p>' : '';
+   const passage = identified || (prior && work.translation && work.paperHint === prior.revision)
+    ? '<p>'+prior.set.parts.flatMap(part => part.passage?.lines || []).map(esc).join('<br>')+'</p>' : '';
    const answers = identified && work.quiz
-    ? '<ol>'+nleItems(paper.set).map((question, index) => {
+    ? '<ol>'+nleItems(prior.set).map((question, index) => {
       const choice = question.o[work.quiz.ans?.[index]];
       return '<li>'+question.q+(choice === undefined ? '' : ' <strong>'+esc(choice)+'</strong>')+'</li>';
      }).join('')+'</ol>' : '';
    const translation = work.translation
     ? '<p class="note">'+(work.submitted ? 'Submitted translation' : 'Translation draft')+'</p><p class="bb-history-text">'+esc(work.translation)+'</p>' : '';
-   return '<details class="panel"><summary>Earlier work'+(identified ? ' · '+esc(paper.title) : '')+
+   return '<details class="panel"><summary>Earlier work'+(identified ? ' · '+esc(prior.title) : '')+
     '</summary>'+(identified ? '' : '<p>The assessment version needs review.</p>')+score+passage+translation+answers+'</details>';
   }).join('');
  }
- return {revision, reconcile, previousPass, holdGateReward, history,
+ return {revision, reconcile, remember, paper, previousPaper: id=>previous.get(id), previousPass, holdGateReward, history,
   originalPaper: id => released.get(id),
   originalRevision: id => released.get(id)?.revision};
 })();
