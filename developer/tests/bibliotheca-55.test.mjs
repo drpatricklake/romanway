@@ -5,9 +5,24 @@ import assert from 'node:assert/strict';
 const file=f=>read(new URL('../../'+f,import.meta.url),'utf8');
 const data=JSON.parse(file('developer/bibliotheca/phase-i-editorial.json')).readings;
 const edits=JSON.parse(file('developer/bibliotheca/assessment-revisions.json'));
+const review=JSON.parse(file('developer/bibliotheca/question-review.json'));
+assert.equal(Object.values(review.revisions).flat().length,16);
 for(const row of data){
- const changes=new Map((edits[row.id]||[]).map(edit=>[edit.candidateId,edit]));
- row.questions=row.questions.map(question=>({...question,...changes.get(question.candidateId)}));
+ for(const changes of [edits,review.revisions]){
+  for(const q of changes[row.id]||[]){
+   const i=row.questions.findIndex(old=>old.candidateId===q.candidateId);
+   assert.equal(i+1,q.reviewNumber);
+   row.questions[i]=q;
+  }
+ }
+ // Independently reconstruct the three approved moves in displayed order.
+ const move={gt24:[10,9],rs44:[5,9],rs51:[5,12]}[row.id];
+ if(move){
+  const [from,to]=move;
+  const [question]=row.questionOrder.splice(from-1,1);
+  row.questionOrder.splice(to-1,0,question);
+ }
+ assert.ok(row.questions.every(q=>q.lines.length && !q.background),row.id+' passage evidence');
 }
 const forum=file('index.html').includes('function beginLocalPractice()');
 const mock=file('developer/tests/browser.test.mjs').split('const mock=`')[1].split('`;')[0];
@@ -86,15 +101,18 @@ try{
    const id=r.id,items=qa.nleItems(qa.sets[id]);
    const rd=qa.readingById(id),st=qa.nleState(id);
    check(rd.lines===r.lines&&rd.title===r.title&&items.length===r.questions.length,id+' metadata');
+   const approved=dataForTest.find(reading=>reading.id===id);
+   check(r.questionOrder.join()===approved.questionOrder.join()&&rd.scroll.questionOrder.join()===approved.questionOrder.join(),id+' display order');
    for(const q of r.questions){
-    const expected=dataForTest.find(reading=>reading.id===id).questions.find(item=>item.candidateId===q.candidateId);
+    const expected=approved.questions.find(item=>item.candidateId===q.candidateId);
     check(JSON.stringify(q)===JSON.stringify(expected),id+' approved question');
    }
    st.done=false;st.ans={};
    const keys={};
    items.forEach((x,i)=>{
     const q=r.questions.find(q=>q.candidateId===r.questionOrder[i]);
-    check(x.o[x.a]===q.options[q.correctIndex]&&x.q===q.prompt&&x.e===q.explanation,id+' key '+i);
+    check(x.c===q.category&&x.o[x.a]===q.options[q.correctIndex]&&x.q===q.prompt&&x.e===q.explanation,id+' key '+i);
+    check(JSON.stringify([...x.o].sort())===JSON.stringify([...q.options].sort()),id+' choices '+i);
     keys[i]=x.a;score[x.a]++;stats.quizSlots++;
    });
    const hidden=new Set(r.questions.flatMap(q=>q.withhold.map(v=>v.join('-'))));
@@ -104,6 +122,17 @@ try{
     mode(t);el.innerHTML=qa.screen();
     const mc=['both','mc'].includes(t),tr=['both','tr'].includes(t);
     const label=id+' '+t;
+    if(id==='rs33'){
+     const inline=n=>select('[data-line="2"] [data-token="'+n+'"]').length;
+     check(inline(2)===Number(!mc)&&inline(7)===Number(!mc)&&inline(8)===1,label+' Rhône word masks');
+     check(select('[data-span="3-2-2"]').length===1,label+' rafting help');
+    }
+    if(id==='gt45')check(select('[data-span="11-4-4"]')[0]?.textContent==='pallēre',label+' restored lexical gloss');
+    if(id==='rs44')check(select('[data-span="6-13-19"]').length===Number(!mc),label+' full purpose clause');
+    if(id==='rs49'){
+     check(select('[data-span="3-2-7"]').length===Number(!mc),label+' ablative absolute');
+     check(!el.textContent.includes('when the false report of Cleopatra’s death had been heard'),label+' premature translation');
+    }
     check(select('.ltxt').map(x=>x.textContent).join('\n')===r.lines.join('\n'),label+' Latin');
     check(select('.scroll-source')[0].textContent===r.source,label+' source');
     check(select('[data-trans]').length===Number(tr),label+' translation');
@@ -133,6 +162,8 @@ try{
    el.innerHTML=qa.screen();
    check(select('.nleopt.ok').length===items.length,id+' feedback');
    check(select('[data-span]').length===all.length,id+' restored');
+   if(id==='rs33')check(select('[data-line="2"] [data-token="2"],[data-line="2"] [data-token="7"]').map(x=>x.textContent).join()==='lātum,vīs','Rhône help after Check');
+   if(id==='rs49')check(el.textContent.includes('when the false report of Cleopatra’s death had been heard'),'translation after Check');
    stats.restored+=all.length;
    st.ans=Object.fromEntries(items.map((x,i)=>[i,(x.a+1)%4]));
    check(qa.nleScore(id).ok===0,id+' wrong');
@@ -339,7 +370,7 @@ try{
    delete s.biblio.history?.[id];
    const oldItems=qa.nleItems(prev.set);
    const answers=Object.fromEntries(oldItems.map((q,index)=>[index,q.a]));
-   const partial=id==='rs31', translationOnly=id==='rs35';
+   const partial=id==='rs31'||id==='rs44', translationOnly=id==='rs35';
    if(partial)for(const i of Object.keys(answers).slice(1))delete answers[i];
    if(translationOnly)delete s.nle[id];
    else s.nle[id]={revision:prev.revision,done:!partial,ans:answers};
@@ -363,7 +394,7 @@ try{
    if(s.biblio.history[id].length!==1)throw Error(id+' repeated migration');
   }
   return snapshot===JSON.stringify([s.forum.coins,s.forum.gp,s.biblio.paid,s.attempts]);
- },Object.keys(edits));
+ },Object.keys({...edits,...review.revisions}));
  assert.ok(recent,'previous assessment migration and rewards');
  if(!forum){
   const pinned=await page.evaluate(()=>{
@@ -379,6 +410,33 @@ try{
   });
   assert.ok(pinned,'pinned Classroom assignment displays the earlier paper and submission');
  }
+
+ // Alba Longa changed in both rounds. Use the actual released revision IDs
+ // to catch both a missing archive and any inadvertent change to an old key.
+ await page.evaluate(forum=>{
+  const id='gt17',s=qa.state;
+  const recent=qa.history.paper(id,'66d3513d9744ab33');
+  const first=qa.history.paper(id,'ac64202ac91c7f58');
+  if(!first||!recent||qa.history.paper(id,'unknown'))throw Error('Alba Longa archive lookup');
+  const items=qa.nleItems(first.set);
+  s.biblio.revision[id]=first.revision;
+  s.nle[id]={revision:first.revision,done:true,ans:Object.fromEntries(items.map((q,i)=>[i,i<7?q.a:(q.a+1)%4]))};
+  qa.nleState(id);
+  const work=s.biblio.history[id];
+  if(work.length!==2||work[0].score!==10||work[1].score!==7||!work[1].gatePassed)throw Error('Alba Longa earlier scores');
+  if(!forum){
+   for(const paper of [recent,first]){
+    const assignment={id:'alba',kind:'reading',targetId:id,lesson:17,readingRevision:paper.revision,readingTask:'mc',audience:['student']};
+    __pilot.assignments=[assignment];
+    qa.ACT['pilot-open-assignment']({dataset:{id:assignment.id}});
+    const view=qa.screen();
+    if(!view.includes('Earlier assignment · completed')||!view.includes(qa.nleItems(paper.set)[2].q)||
+       view.includes(qa.nleItems(qa.sets[id])[9].q))throw Error('Alba Longa pinned assignment '+paper.revision);
+    qa.ACT['open-biblioteca']({dataset:{}});
+   }
+   __pilot.assignments=[];
+  }
+ },forum);
 
  const legacy=await page.evaluate(forum=>{
   const s=qa.state;
