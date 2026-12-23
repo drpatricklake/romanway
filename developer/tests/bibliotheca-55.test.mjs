@@ -4,6 +4,11 @@ import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
 const file=f=>read(new URL('../../'+f,import.meta.url),'utf8');
 const data=JSON.parse(file('developer/bibliotheca/phase-i-editorial.json')).readings;
+const edits=JSON.parse(file('developer/bibliotheca/assessment-revisions.json'));
+for(const row of data){
+ const changes=new Map((edits[row.id]||[]).map(edit=>[edit.candidateId,edit]));
+ row.questions=row.questions.map(question=>({...question,...changes.get(question.candidateId)}));
+}
 const forum=file('index.html').includes('function beginLocalPractice()');
 const mock=file('developer/tests/browser.test.mjs').split('const mock=`')[1].split('`;')[0];
 const browser=await chromium.launch({headless:true,executablePath:process.env.ROMANWAY_CHROMIUM_PATH,args:['--no-sandbox']});
@@ -68,7 +73,7 @@ try{
   qa.scrollEntry('gt47','lege',10,5).g[0]
  ]),['eō','is, ea, id','Carthaginian woman','lēx','legō']);
  console.log('Dictionary coverage',coverage.count);
- const summary=await page.evaluate(({forum})=>{
+ const summary=await page.evaluate(({forum,dataForTest})=>{
   const check=(ok,msg)=>{if(!ok)throw Error(msg)};
   const el=document.createElement('div'),score=[0,0,0,0],stats={cases:0,gateBoundary:0,quizSlots:0,masked:0,restored:0,score};
   const b=window.__biblioteca;
@@ -81,6 +86,10 @@ try{
    const id=r.id,items=qa.nleItems(qa.sets[id]);
    const rd=qa.readingById(id),st=qa.nleState(id);
    check(rd.lines===r.lines&&rd.title===r.title&&items.length===r.questions.length,id+' metadata');
+   for(const q of r.questions){
+    const expected=dataForTest.find(reading=>reading.id===id).questions.find(item=>item.candidateId===q.candidateId);
+    check(JSON.stringify(q)===JSON.stringify(expected),id+' approved question');
+   }
    st.done=false;st.ans={};
    const keys={};
    items.forEach((x,i)=>{
@@ -101,7 +110,10 @@ try{
     check(select('[data-act="nle-pick"]').length===(mc?items.length*4:0),label+' options');
     check(select('[data-act="bb-mark-read"]').length===Number(t==='read'),label+' read');
     check(select('[data-span]').map(x=>x.dataset.span).join()===all.filter(k=>!mc||!hidden.has(k)).join(),label+' mask');
-    const maskedWords=mc ? r.annotations.reduce((n,a)=>n+(hidden.has([a.line,a.start,a.end].join('-'))?a.end-a.start+1:0),0) : 0;
+    const maskedWords=mc ? [...hidden].reduce((count,span)=>{
+     const [,start,end]=span.split('-').map(Number);
+     return count+end-start+1;
+    },0) : 0;
     const wordCount=text=>(text.match(/\p{L}+/gu)||[]).length;
     check(select('.ltxt button').reduce((n,b)=>n+wordCount(b.textContent),0)===wordCount(r.lines.join(' '))-maskedWords,label+' dictionary coverage');
     // Check that inline words and multiword glosses carry the actual token positions.
@@ -135,14 +147,14 @@ try{
      stats.gateBoundary++;
     }
     st.done=false;st.ans={};el.innerHTML=qa.body(r.L);
-    check(select('[data-span]').length===all.length-hidden.size,id+' Gate suppression');
+    check(select('[data-span]').length===all.filter(key=>!hidden.has(key)).length,id+' Gate suppression');
     qa.via=false;
    }
    st.done=false;st.ans={};
   }
   state.ladderOpen=null;
   return stats
- },{forum});
+ },{forum,dataForTest:data});
  console.log('matrix',JSON.stringify(summary));
  const access=await page.evaluate(forum=>{
   const s=qa.state,b=window.__biblioteca;
@@ -242,7 +254,12 @@ try{
  }
  await act('nle-pick').tap();
  assert.equal(await page.locator(key).count(),0);
+ const turnusVerbs=page.locator('.scroll-reader [data-line="10"] button[data-token="6"], .scroll-reader [data-line="11"] button[data-token="7"]');
+ assert.equal(await turnusVerbs.count(),0,'unanswered Gate hides both dictionary buttons');
  await act('nle-check').click();
+ assert.deepEqual(await turnusVerbs.allTextContents(),['parat','parātur']);
+ await turnusVerbs.last().click();
+ assert.match(await page.locator('.scroll-help').textContent(),/parāre|parō/);
  await page.locator(key).tap();
  assert.equal(await page.locator('output.scroll-help').evaluate(o=>o.firstChild.textContent),'I have a daughter');
  await page.locator(key).tap();
@@ -252,6 +269,7 @@ try{
  await act('nle-redo').click();
  assert.equal(await page.locator('.scroll-reader').innerHTML().then(html=>html.includes('I have a daughter')),false);
  assert.equal(await page.locator(key).count(),0);
+ assert.equal(await turnusVerbs.count(),0,'unanswered Gate hides both dictionary buttons');
  await act('nle-check').click();
  assert.equal(await page.evaluate(()=>__fc.coins()),initial+3);
  await act('ld-back').click();
@@ -309,6 +327,59 @@ try{
  assert.deepEqual(resumed,[true,true,'My synthetic translation for testing only. '.repeat(20).length,2,true,'Test Livia','unrelated',forum?'both':null,true]);
 
  // Restore actual pre-release papers into the activated app and reload.
+ const recent=await page.evaluate(ids=>{
+  const s=qa.state;
+  const snapshot=JSON.stringify([s.forum.coins,s.forum.gp,s.biblio.paid,s.attempts]);
+  for(const id of ids){
+   const row=qa.readingById(id).scroll;
+   const newer=qa.history.revision(id);
+   const prev=qa.history.previousPaper(id);
+   if(!prev||prev.revision===newer)throw Error(id+' paper version');
+   s.biblio.revision[id]=prev.revision;
+   delete s.biblio.history?.[id];
+   const oldItems=qa.nleItems(prev.set);
+   const answers=Object.fromEntries(oldItems.map((q,index)=>[index,q.a]));
+   const partial=id==='rs31', translationOnly=id==='rs35';
+   if(partial)for(const i of Object.keys(answers).slice(1))delete answers[i];
+   if(translationOnly)delete s.nle[id];
+   else s.nle[id]={revision:prev.revision,done:!partial,ans:answers};
+   s.reads.tr[id]='Prior 55-reading edition '+id;
+   s.biblio.tr[id]=24680;
+   const versions=s.biblio.translationRevision||={};
+   if(id==='rs31')delete versions[id];
+   else versions[id]=prev.revision;
+   const st=qa.nleState(id);
+   const work=s.biblio.history[id][0];
+   if(st.done||Object.keys(st.ans).length||work?.translationRevision!==prev.revision||work.submitted!==24680||
+      work.translation!=='Prior 55-reading edition '+id)throw Error(id+' prior submission');
+   if(!translationOnly&&(work.revision!==prev.revision||JSON.stringify(work.quiz.ans)!==JSON.stringify(answers)||
+      (partial ? work.score!=null : work.score!==oldItems.length)))throw Error(id+' prior paper score');
+   if(row.gate&&!__gateCleared(row.L))throw Error(id+' prior gate pass');
+   if(qa.history.paper(id,prev.revision)!==prev)throw Error(id+' pin resolution');
+   const task=partial?'mc':translationOnly?'tr':'both';
+   const status=RomanWayPilot.assignmentStatus(s,{kind:'reading',targetId:id,readingRevision:prev.revision,readingTask:task},{readingRevision:qa.history.revision});
+   if(status!==(partial?'started':'completed'))throw Error(id+' prior assignment status '+status);
+   qa.nleState(id);
+   if(s.biblio.history[id].length!==1)throw Error(id+' repeated migration');
+  }
+  return snapshot===JSON.stringify([s.forum.coins,s.forum.gp,s.biblio.paid,s.attempts]);
+ },Object.keys(edits));
+ assert.ok(recent,'previous assessment migration and rewards');
+ if(!forum){
+  const pinned=await page.evaluate(()=>{
+   const id='gt10', paper=qa.history.previousPaper(id);
+   const assignment={id:'prior-gate',kind:'reading',targetId:id,lesson:10,readingRevision:paper.revision,readingTask:'both',audience:['student']};
+   __pilot.assignments=[assignment];
+   qa.ACT['pilot-open-assignment']({dataset:{id:assignment.id}});
+   const view=qa.screen();
+   qa.ACT['open-biblioteca']({dataset:{}});
+   __pilot.assignments=[];
+   return view.includes('Earlier assignment · completed')&&view.includes('Prior 55-reading edition gt10')&&
+    view.includes(qa.nleItems(paper.set)[8].q)&&!view.includes(qa.nleItems(qa.sets[id])[8].q);
+  });
+  assert.ok(pinned,'pinned Classroom assignment displays the earlier paper and submission');
+ }
+
  const legacy=await page.evaluate(forum=>{
   const s=qa.state;
   // The preceding cap exercise completed a new reading that has no archived

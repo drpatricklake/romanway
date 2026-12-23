@@ -54,7 +54,7 @@
     const work={
       paperHint:earlier.revision,
       revision:verified ? earlier.revision : null,
-      translationRevision:translationRevision || (verified ? earlier.revision : null),
+      translationRevision:translationRevision || (verified || biblio.revision?.[id]===earlier.revision ? earlier.revision : null),
       quiz:originalQuiz,translation,submitted,read
     };
     if (verified && quiz.done) {
