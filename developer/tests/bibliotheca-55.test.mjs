@@ -6,7 +6,7 @@ const file=f=>read(new URL('../../'+f,import.meta.url),'utf8');
 const data=JSON.parse(file('developer/bibliotheca/phase-i-editorial.json')).readings;
 const edits=JSON.parse(file('developer/bibliotheca/assessment-revisions.json'));
 const review=JSON.parse(file('developer/bibliotheca/question-review.json'));
-assert.equal(Object.values(review.revisions).flat().length,16);
+assert.equal(Object.values(review.revisions).flat().length,19);
 for(const row of data){
  for(const changes of [edits,review.revisions]){
   for(const q of changes[row.id]||[]){
@@ -122,6 +122,7 @@ try{
     mode(t);el.innerHTML=qa.screen();
     const mc=['both','mc'].includes(t),tr=['both','tr'].includes(t);
     const label=id+' '+t;
+    if(id==='gt45')check(el.textContent.includes('Caesar records their appeal to the Romans in a single sentence')&&!el.textContent.includes('his own refusal to admit them'),label+' introduction');
     if(id==='rs33'){
      const inline=n=>select('[data-line="2"] [data-token="'+n+'"]').length;
      check(inline(2)===Number(!mc)&&inline(7)===Number(!mc)&&inline(8)===1,label+' Rhône word masks');

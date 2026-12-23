@@ -22,6 +22,42 @@
     ],
     "gt45": [
       {
+        "candidateId": "gt45:candidate:0",
+        "reviewNumber": 1,
+        "category": "read",
+        "prompt": "Where and with whom did the narrator live? (line 1)",
+        "options": [
+          "In the town, with her young son",
+          "In the countryside, with her young son",
+          "In the town, with her parents",
+          "In the countryside, with her parents"
+        ],
+        "correctIndex": 0,
+        "explanation": "In oppidō habitābam tells where she lived. Cum parvō fīliō tells with whom.",
+        "withhold": [],
+        "lines": [
+          1
+        ]
+      },
+      {
+        "candidateId": "gt45:candidate:3",
+        "reviewNumber": 4,
+        "category": "read",
+        "prompt": "What are the civilians prepared to give up if the Romans take them in? (line 5)",
+        "options": [
+          "Their weapons",
+          "Their livestock",
+          "Their freedom",
+          "Their money"
+        ],
+        "correctIndex": 2,
+        "explanation": "Accipite nōs ut servōs means “Take us in as slaves.” The civilians are prepared to surrender their freedom.",
+        "withhold": [],
+        "lines": [
+          5
+        ]
+      },
+      {
         "candidateId": "gt45:candidate:4",
         "reviewNumber": 5,
         "category": "read",
@@ -165,6 +201,24 @@
       }
     ],
     "gt24": [
+      {
+        "candidateId": "gt24:candidate:0",
+        "reviewNumber": 1,
+        "category": "read",
+        "prompt": "What does the narrator tell us about the Janiculum? (line 1)",
+        "options": [
+          "He is fleeing toward it.",
+          "He lives near it.",
+          "He drives his cattle across it.",
+          "He sees the enemy on it."
+        ],
+        "correctIndex": 1,
+        "explanation": "Habitō means “I live.” The phrase prope Iāniculum tells us where the narrator lives, near the Janiculum.",
+        "withhold": [],
+        "lines": [
+          1
+        ]
+      },
       {
         "candidateId": "gt24:candidate:8",
         "reviewNumber": 9,
