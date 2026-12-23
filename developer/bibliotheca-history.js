@@ -7,12 +7,15 @@ var BibliothecaHistory = (function () {
 
  const previous = new Map();
  function remember(row) {
-  previous.set(row.id,{title:row.title,lines:row.lines.slice(),set:NLESETS[row.id],revision:revision(row.id)});
+  // A reading can be revised in more than one release. Keep each paper
+  // with its own item order so old answer indices stay meaningful.
+  if (!previous.has(row.id)) previous.set(row.id,[]);
+  previous.get(row.id).unshift({title:row.title,lines:row.lines.slice(),set:NLESETS[row.id],revision:revision(row.id)});
  }
  function paper(id, version) {
-  const recent=previous.get(id), original=released.get(id);
-  if (recent && version===recent.revision) return recent;
+  const original=released.get(id);
   if (!version || version===original?.revision) return original;
+  return previous.get(id)?.find(entry=>entry.revision===version);
  }
 
  function revision(id) {
@@ -70,7 +73,7 @@ var BibliothecaHistory = (function () {
     '</summary>'+(identified ? '' : '<p>The assessment version needs review.</p>')+score+passage+translation+answers+'</details>';
   }).join('');
  }
- return {revision, reconcile, remember, paper, previousPaper: id=>previous.get(id), previousPass, holdGateReward, history,
+ return {revision, reconcile, remember, paper, previousPaper: id=>previous.get(id)?.[0], previousPass, holdGateReward, history,
   originalPaper: id => released.get(id),
   originalRevision: id => released.get(id)?.revision};
 })();

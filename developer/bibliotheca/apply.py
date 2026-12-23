@@ -61,7 +61,28 @@ quiz_end = source.index('\n  nleItems', quiz_start)
 quiz_expr = source[quiz_start:quiz_end].removeprefix('  NLESETS[r.id]=')
 once(source[quiz_start:quiz_end], '  NLESETS[r.id]=ladderQuiz(r);')
 once('function bankAdd(rows){', 'function ladderQuiz(r){\n  return ' + quiz_expr + '\n}\nfunction bankAdd(rows){')
-revision_data = json.dumps(updates, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
-once(end, '\nvar bibliographyGates;\n'+reader+'\n/* START SCROLLS */\ninstallScrolls('+data+');\nreviseScrollAssessments('+revision_data+');\n/* END SCROLLS */'+end)
+review = json.loads((root / 'question-review.json').read_text())
+orders = review['questionOrder']
+by_id = {row['id']: row for row in rows}
+assert orders.keys() <= review['revisions'].keys()
+for key, order in orders.items():
+    assert sorted(order) == sorted(by_id[key]['questionOrder']), key
+for key, changes in review['revisions'].items():
+    row = by_id[key]
+    originals = {q['candidateId']: q for q in row['questions']}
+    assert len({q['candidateId'] for q in changes}) == len(changes), key
+    for q in changes:
+        assert q['reviewNumber'] == originals[q['candidateId']]['reviewNumber'], key
+        assert q['lines'] and all(1 <= n <= len(row['lines']) for n in q['lines']), key
+        assert len(q['options']) == len(set(q['options'])) == 4 and 0 <= q['correctIndex'] < 4, key
+
+def payload_json(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+
+# Install each published edition in sequence for historical assignments.
+once(end, '\nvar bibliographyGates;\n'+reader+'\n/* START SCROLLS */\ninstallScrolls('+data+');\n'
+     'reviseScrollAssessments('+payload_json(updates)+');\n'
+     'reviseScrollAssessments('+payload_json(review['revisions'])+','+payload_json(orders)+');\n'
+     '/* END SCROLLS */'+end)
 once('</head>', '<style>'+ (root / 'reader.css').read_text()+'</style>\n</head>')
 page.write_text(source)

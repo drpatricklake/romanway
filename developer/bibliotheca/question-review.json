@@ -1,0 +1,400 @@
+{
+  "revisions": {
+    "ld54": [
+      {
+        "candidateId": "ld54:candidate:7",
+        "reviewNumber": 8,
+        "category": "read",
+        "prompt": "What do the Roman soldiers find when they first enter the fortress? (line 7)",
+        "options": [
+          "Silence, and no one alive in sight.",
+          "Defenders waiting at the gate to surrender.",
+          "Voices calling from a hiding place.",
+          "The inner wall still burning."
+        ],
+        "correctIndex": 0,
+        "explanation": "Silentium erat describes the silence. Nēmō vīvus appārēbat means that no living person was to be seen.",
+        "withhold": [],
+        "lines": [
+          7
+        ]
+      }
+    ],
+    "gt45": [
+      {
+        "candidateId": "gt45:candidate:4",
+        "reviewNumber": 5,
+        "category": "read",
+        "prompt": "How do the Romans respond to the request for food? (lines 5–6, 8)",
+        "options": [
+          "They admit the civilians but give them no food.",
+          "They keep the civilians outside the camp, where no one gives them food.",
+          "They give the civilians food outside the camp.",
+          "They admit the civilians and feed them inside the camp."
+        ],
+        "correctIndex": 1,
+        "explanation": "Nōs in castra nōn admittēbāmur says the civilians were kept out. Nēmō nōbīs cibum dedit adds that nobody gave them food.",
+        "withhold": [],
+        "lines": [
+          5,
+          6,
+          8
+        ]
+      },
+      {
+        "candidateId": "gt45:candidate:9",
+        "reviewNumber": 10,
+        "category": "grammar",
+        "prompt": "Who is the subject of pallēre in line 11?",
+        "options": [
+          "The woman who narrates the passage",
+          "Her son",
+          "One of the guards",
+          "Caesar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vidēbam means “I saw.” Fīlium meum is the accusative subject of pallēre: she saw her son growing pale.",
+        "withhold": [],
+        "lines": [
+          11
+        ]
+      }
+    ],
+    "gt52": [
+      {
+        "candidateId": "gt52:candidate:5",
+        "reviewNumber": 6,
+        "category": "read",
+        "prompt": "What two events does the narrator report in line 9?",
+        "options": [
+          "The first fire reaches the Forum, then the watchmen put it out.",
+          "The first fire ends before the sixth day, then burns for six more days.",
+          "The first fire ends on the sixth day, and fire breaks out again soon afterward.",
+          "Fire breaks out on the sixth day and spreads without interruption."
+        ],
+        "correctIndex": 2,
+        "explanation": "Sextō diē dates the end of the first fire. Mox tamen and iterum show that fire soon broke out again.",
+        "withhold": [],
+        "lines": [
+          9
+        ]
+      }
+    ],
+    "rs8": [
+      {
+        "candidateId": "rs8:candidate:4",
+        "reviewNumber": 5,
+        "category": "read",
+        "prompt": "Whom does Priam ask Achilles to think about? (line 3)",
+        "options": [
+          "Priam’s own father",
+          "Achilles’ father",
+          "Achilles’ son",
+          "Priam’s son Hector"
+        ],
+        "correctIndex": 1,
+        "explanation": "In dē patre tuō, tuō addresses Achilles. The next line names Peleus as the father Achilles thinks about.",
+        "withhold": [],
+        "lines": [
+          3
+        ]
+      }
+    ],
+    "rs34": [
+      {
+        "candidateId": "rs34:candidate:6",
+        "reviewNumber": 7,
+        "category": "read",
+        "prompt": "Why does Mago pour out the rings? (lines 2, 5–6)",
+        "options": [
+          "To give visible proof of the victory he has just reported.",
+          "To pay for the soldiers whom Hannibal still needs.",
+          "To divide the captured gold among the senators.",
+          "To show that the Roman equestrians have asked for peace."
+        ],
+        "correctIndex": 0,
+        "explanation": "Mago has just told the senate about the victory (line 2). The rings had belonged to Roman equestrians, so the pile lets the senators see the Roman losses for themselves. It does not prove an exact number, as line 7 makes clear.",
+        "withhold": [],
+        "lines": [
+          2,
+          5,
+          6
+        ]
+      }
+    ],
+    "rs37": [
+      {
+        "candidateId": "rs37:candidate:1",
+        "reviewNumber": 2,
+        "category": "read",
+        "prompt": "Which restrictions does the Latin passage name in line 1?",
+        "options": [
+          "The amount of gold a woman may own and the wearing of multicolored clothing.",
+          "The amount of gold a woman may own and the use of carriages.",
+          "The wearing of multicolored clothing and the use of carriages.",
+          "The amount of silver a woman may own and the wearing of multicolored clothing."
+        ],
+        "correctIndex": 0,
+        "explanation": "Semunciam aurī gives the limit on gold. Vestem versicolōrem names multicolored clothing. The introduction can give the broader historical account, including carriages.",
+        "withhold": [],
+        "lines": [
+          1
+        ]
+      }
+    ],
+    "gt17": [
+      {
+        "candidateId": "gt17:candidate:8",
+        "reviewNumber": 9,
+        "category": "read",
+        "prompt": "Why can the father say Rome has won and still ask why he feels no joy? (lines 8, 13–14)",
+        "options": [
+          "Rome celebrates, while the father grieves for the family he has lost.",
+          "Rome celebrates, but the father expects the Albans to return to battle.",
+          "The father celebrates, while Rome mourns a defeat.",
+          "The father doubts the outcome because none of the brothers returned."
+        ],
+        "correctIndex": 0,
+        "explanation": "Magnum erat gaudium Rōmae describes Rome’s joy. The father lists his losses before asking cūr ego nōn laetus sum?",
+        "withhold": [],
+        "lines": [
+          8,
+          13,
+          14
+        ]
+      }
+    ],
+    "gt24": [
+      {
+        "candidateId": "gt24:candidate:8",
+        "reviewNumber": 9,
+        "category": "read",
+        "prompt": "Why does the farmer still fear death after Horatius has defended the bridge? (lines 9–11)",
+        "options": [
+          "The siege continues, food is scarce, and his son is ill.",
+          "The siege ends, but his cattle have been taken and he cannot leave.",
+          "The siege continues, but his main concern is being ordered into battle.",
+          "His son is ill, and the family is preparing to return to the countryside."
+        ],
+        "correctIndex": 0,
+        "explanation": "Porsenna keeps up the siege, and famēs urbem premit. The farmer’s son is already ill, and the farmer himself fears death sine cibō.",
+        "withhold": [],
+        "lines": [
+          9,
+          10,
+          11
+        ]
+      }
+    ],
+    "gt30": [
+      {
+        "candidateId": "gt30:candidate:8",
+        "reviewNumber": 9,
+        "category": "read",
+        "prompt": "How do the Romans respond to their defeats? (lines 9–12)",
+        "options": [
+          "They make peace in exchange for more soldiers.",
+          "They wait for Pyrrhus to leave before replacing their losses.",
+          "They drive Pyrrhus out in the next battle.",
+          "They send fresh troops and refuse to make peace."
+        ],
+        "correctIndex": 3,
+        "explanation": "Pyrrhus wins in lines 9–10. Nōs tamen marks the Roman response in line 11. The Romans send fresh troops and continue the war.",
+        "withhold": [],
+        "lines": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "candidateId": "gt30:candidate:9",
+        "reviewNumber": 10,
+        "category": "read",
+        "prompt": "What consequence of the elephants’ appearance does the cavalryman still feel when he goes home? (lines 7, 14)",
+        "options": [
+          "His horse returns injured, so he leads it home.",
+          "He has lost his horse, so he goes home on foot.",
+          "He gives his horse to a wounded man and walks beside him.",
+          "He is separated from the other cavalrymen but rides home alone."
+        ],
+        "correctIndex": 1,
+        "explanation": "His horse runs into the river in line 7. Equum āmīseram and pedibus ambulāvī tell what that loss meant for him personally.",
+        "withhold": [],
+        "lines": [
+          7,
+          14
+        ]
+      }
+    ],
+    "rs33": [
+      {
+        "candidateId": "rs33:candidate:1",
+        "reviewNumber": 2,
+        "category": "read",
+        "prompt": "How does the passage describe the Rhône? (line 2)",
+        "options": [
+          "It is wide and its current is strong.",
+          "It is wide and its current is weak.",
+          "It is narrow and its current is strong.",
+          "It is narrow and its current is weak."
+        ],
+        "correctIndex": 0,
+        "explanation": "Lātum describes the width of the river. Magna erat vīs flūminis describes the strength of the current.",
+        "withhold": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            7,
+            7
+          ]
+        ],
+        "lines": [
+          2
+        ]
+      }
+    ],
+    "rs44": [
+      {
+        "candidateId": "rs44:candidate:7",
+        "reviewNumber": 8,
+        "category": "read",
+        "prompt": "How do the other legions respond to Caesar’s speech? (line 6)",
+        "options": [
+          "Their tribunes report that they are ready for war.",
+          "They thank Caesar for choosing them as his bodyguard.",
+          "Their tribunes ask for permission to go home.",
+          "Their tribunes ask Caesar to make peace with the Germans."
+        ],
+        "correctIndex": 0,
+        "explanation": "Reliquae legiōnēs are the other legions. They send tribunes to say sē ad bellum parātās esse. It is the Tenth Legion that thanks Caesar.",
+        "withhold": [],
+        "lines": [
+          6
+        ]
+      }
+    ],
+    "rs45": [
+      {
+        "candidateId": "rs45:candidate:7",
+        "reviewNumber": 8,
+        "category": "grammar",
+        "prompt": "Which form is custōdīrī in line 5?",
+        "options": [
+          "Present active infinitive",
+          "Perfect active infinitive",
+          "Present passive infinitive",
+          "Perfect passive infinitive"
+        ],
+        "correctIndex": 2,
+        "explanation": "The active infinitive custōdīre becomes passive when final -e changes to -ī: custōdīrī, “to be guarded.” Eum is the person to be guarded.",
+        "withhold": [
+          [
+            5,
+            3,
+            3
+          ]
+        ],
+        "lines": [
+          5
+        ]
+      }
+    ],
+    "rs49": [
+      {
+        "candidateId": "rs49:candidate:3",
+        "reviewNumber": 4,
+        "category": "grammar",
+        "prompt": "What construction is falsō nūntiō dē Cleopātrae morte audītō? (line 3)",
+        "options": [
+          "An indirect statement",
+          "An ablative absolute",
+          "An indirect command",
+          "A purpose clause"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nūntiō and audītō are an ablative noun and agreeing perfect passive participle. Together they give the circumstances of Antony’s action. The phrase means “when the false report of Cleopatra’s death had been heard.”",
+        "withhold": [
+          [
+            3,
+            2,
+            7
+          ]
+        ],
+        "lines": [
+          3
+        ]
+      }
+    ],
+    "rs51": [
+      {
+        "candidateId": "rs51:candidate:11",
+        "reviewNumber": 12,
+        "category": "read",
+        "prompt": "How does the ending change the focus of Pliny’s account? (lines 3–5, 7)",
+        "options": [
+          "It moves from Silius’s devotion to Vergil to a reflection prompted by Silius’s own death.",
+          "It moves from Silius’s career as consul to a comparison of the two poets’ writing styles.",
+          "It moves from visits to the tomb to an argument over where Vergil was buried.",
+          "It moves from Silius collecting books to Pliny judging whose collection was greater."
+        ],
+        "correctIndex": 0,
+        "explanation": "Lines 3–5 describe how Silius honors Vergil. In line 7, Silius’s own death leads Pliny to think dē brevitāte vītae hūmānae.",
+        "withhold": [],
+        "lines": [
+          3,
+          4,
+          5,
+          7
+        ]
+      }
+    ]
+  },
+  "questionOrder": {
+    "gt24": [
+      "gt24:candidate:0",
+      "gt24:candidate:1",
+      "gt24:candidate:2",
+      "gt24:candidate:9",
+      "gt24:candidate:3",
+      "gt24:candidate:4",
+      "gt24:candidate:5",
+      "gt24:candidate:6",
+      "gt24:candidate:8",
+      "gt24:candidate:7"
+    ],
+    "rs44": [
+      "rs44:candidate:0",
+      "rs44:candidate:1",
+      "rs44:candidate:2",
+      "rs44:candidate:3",
+      "rs44:candidate:4",
+      "rs44:candidate:5",
+      "rs44:candidate:6",
+      "rs44:candidate:8",
+      "rs44:candidate:7",
+      "rs44:candidate:9",
+      "rs44:candidate:10",
+      "rs44:candidate:11"
+    ],
+    "rs51": [
+      "rs51:candidate:0",
+      "rs51:candidate:1",
+      "rs51:candidate:2",
+      "rs51:candidate:10",
+      "rs51:candidate:5",
+      "rs51:candidate:3",
+      "rs51:candidate:4",
+      "rs51:candidate:6",
+      "rs51:candidate:7",
+      "rs51:candidate:8",
+      "rs51:candidate:9",
+      "rs51:candidate:11"
+    ]
+  }
+}
