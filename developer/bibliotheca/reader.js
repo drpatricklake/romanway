@@ -38,13 +38,15 @@ function installScrolls(rows) {
 }
 
 // Keep the last published paper available for attempts and pinned assignments.
-function reviseScrollAssessments(edits) {
+function reviseScrollAssessments(edits, orders={}) {
  for (const [id, additions] of Object.entries(edits)) {
   const row = LADDER.find(reading=>reading.id===id);
   BibliothecaHistory.remember(row);
   const replacements = new Map(additions.map(item=>[item.candidateId,item]));
-  row.questions = row.questions.map(item=>({...item,...replacements.get(item.candidateId)}));
-  readingById(id).scroll.questions = row.questions;
+  // Replace whole questions so retired flags (e.g. background) disappear.
+  row.questions = row.questions.map(item=>replacements.get(item.candidateId) || item);
+  row.questionOrder = orders[id] || row.questionOrder;
+  Object.assign(readingById(id).scroll,{questions:row.questions,questionOrder:row.questionOrder});
   row.q = scrollQuestions(row);
   NLESETS[id] = ladderQuiz(row);
   nleItems(NLESETS[id]);
