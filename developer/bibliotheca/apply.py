@@ -19,11 +19,18 @@ for row, spec in zip(rows, manifest):
     assert len(row['questions']) == spec['questionCount']
     assert sorted(row['questionOrder']) == sorted(q['candidateId'] for q in row['questions'])
     record = register[key]
+    assert (record['ordinal'], record['title']) == (row['step'], row['title']), key
     paragraphs = record.get('paragraphs')
     if not paragraphs:
         draft, = [d for d in drafts if '(' + key + ' ·' in d.splitlines()[0]]
-        paragraphs = [p.strip() for p in draft.strip().split('\n\n')[1:] if p.strip() and p.strip() != '---']
+        # The closing rule separates the last draft from the editorial footer.
+        body = draft.partition('\n---\n')[0].strip()
+        header, _, prose = body.partition('\n\n')
+        assert '\n*Source:' in header, key
+        paragraphs = [p.strip() for p in prose.split('\n\n') if p.strip()]
     assert paragraphs, key
+    for paragraph in paragraphs:
+        assert not paragraph.startswith(('*Source:', '**End of revision copy', '**Editorial note')), key
     row['intro'] = paragraphs
     row['introStatus'] = record['status']
     row['source'] = spec['sourceLabel']
