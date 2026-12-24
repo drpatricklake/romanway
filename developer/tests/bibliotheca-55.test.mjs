@@ -123,6 +123,13 @@ try{
     const mc=['both','mc'].includes(t),tr=['both','tr'].includes(t);
     const label=id+' '+t;
     if(id==='gt45')check(el.textContent.includes('Caesar records their appeal to the Romans in a single sentence')&&!el.textContent.includes('his own refusal to admit them'),label+' introduction');
+    const intro=el.querySelector('.scroll-reader details');
+    check(intro&&!/End of revision copy|Editorial note|\*Source:/.test(intro.textContent),label+' editorial material');
+    if(id==='gt10'){
+     check(select('.scroll-reader details strong').map(x=>x.textContent).join(' ')==='MA PU VE Ma Pu Ve',label+' signature');
+     check(intro.querySelector('i')?.textContent==='Aeneid'&&!intro.textContent.includes('*'),label+' emphasis');
+     check(intro.querySelector('a')?.href.startsWith('https://www.academia.edu/73398934/'),label+' article');
+    }
     if(id==='rs33'){
      const inline=n=>select('[data-line="2"] [data-token="'+n+'"]').length;
      check(inline(2)===Number(!mc)&&inline(7)===Number(!mc)&&inline(8)===1,label+' Rhône word masks');
