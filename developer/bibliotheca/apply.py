@@ -83,6 +83,9 @@ for key, changes in review['revisions'].items():
         assert q['lines'] and all(1 <= n <= len(row['lines']) for n in q['lines']), key
         assert len(q['options']) == len(set(q['options'])) == 4 and 0 <= q['correctIndex'] < 4, key
 
+gates = json.loads((root / 'gate-opening-revisions.json').read_text())
+assert sorted(gates['revisions']) == ['gt17','gt30','gt36','gt42','gt52','gt57']
+
 def payload_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
 
@@ -90,6 +93,8 @@ def payload_json(value):
 once(end, '\nvar bibliographyGates;\n'+reader+'\n/* START SCROLLS */\ninstallScrolls('+data+');\n'
      'reviseScrollAssessments('+payload_json(updates)+');\n'
      'reviseScrollAssessments('+payload_json(review['revisions'])+','+payload_json(orders)+');\n'
+     'reviseScrollAssessments('+payload_json(gates['revisions'])+','+payload_json(gates['questionOrder'])+');\n'
+     'reviseScrollPassages('+payload_json(gates['passages'])+','+payload_json(gates['context'])+');\n'
      '/* END SCROLLS */'+end)
 once('</head>', '<style>'+ (root / 'reader.css').read_text()+'</style>\n</head>')
 page.write_text(source)
