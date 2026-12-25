@@ -53,6 +53,22 @@ function reviseScrollAssessments(edits, orders={}) {
  }
 }
 
+// Keep the earlier paper, then publish the corrected Latin and its new answer key.
+function reviseScrollPassages(passages,context) {
+ for(const [id,change] of Object.entries(passages)) {
+  const row=LADDER.find(reading=>reading.id===id);
+  if(row.lines[change.line-1]!==change.from) throw Error('Passage changed '+id);
+  BibliothecaHistory.remember(row);
+  row.lines=row.lines.slice();row.lines[change.line-1]=change.to;
+  readingById(id).lines=row.lines;
+  readingById(id).scroll.lines=row.lines;
+  row.q=scrollQuestions(row);
+  NLESETS[id]=ladderQuiz(row);
+  nleItems(NLESETS[id]);
+ }
+ Object.assign(scrollContext,context);
+}
+
 // Pin card identity to the reviewed corpus and occurrence, including repeated forms.
 function scrollKey(row, item) {
  return 'bib-a7d1c0e1-'+row.id+':'+[item.line,item.start,item.end].join('-');
