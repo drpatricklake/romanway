@@ -71,8 +71,12 @@ function scrollLookups(row, state, hidden) {
 }
 
 function scrollIntro(text) {
- return esc(text).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,
-  '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>').replace(/\*([^*]+)\*/g,'<i>$1</i>');
+ // Match links and emphasis in one pass so markup cannot alter a link URL.
+ return esc(text).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*/g,
+  (_,label,url,bold,italic)=>{
+   if (url) return '<a href="'+url+'" target="_blank" rel="noopener noreferrer">'+label+'</a>';
+   return bold ? '<strong>'+bold+'</strong>' : '<i>'+italic+'</i>';
+  });
 }
 
 function scrollCard(row, options) {
