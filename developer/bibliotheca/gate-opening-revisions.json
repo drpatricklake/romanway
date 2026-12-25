@@ -1,0 +1,206 @@
+{
+  "revisions": {
+    "gt17": [
+      {
+        "candidateId": "gt17:candidate:0",
+        "reviewNumber": 1,
+        "category": "read",
+        "prompt": "Which description of the two leaders agrees with line 2?",
+        "options": [
+          "Tullus is the Alban leader, and Mettius is the king.",
+          "Tullus and Mettius are both kings.",
+          "Tullus is the king, and Mettius is the Alban leader.",
+          "Tullus and Mettius both lead the Albans."
+        ],
+        "correctIndex": 2,
+        "explanation": "Rēx goes with Tullus. The words dux Albānus identify Mettius Fufetius as the Alban leader.",
+        "withhold": [],
+        "lines": [
+          2
+        ]
+      }
+    ],
+    "gt30": [
+      {
+        "candidateId": "gt30:candidate:0",
+        "reviewNumber": 1,
+        "category": "read",
+        "prompt": "What does the narrator say the Romans did by the river Siris? (line 3)",
+        "options": [
+          "They made camp there to oppose Pyrrhus.",
+          "They crossed the river to escape Pyrrhus.",
+          "They sent messengers to make peace with Pyrrhus.",
+          "They joined forces with Pyrrhus by the river."
+        ],
+        "correctIndex": 0,
+        "explanation": "Castra posuimus means “we pitched camp.” The words contrā eum show that the Romans were taking up a position against Pyrrhus.",
+        "withhold": [],
+        "lines": [
+          3
+        ]
+      }
+    ],
+    "gt36": [
+      {
+        "candidateId": "gt36:candidate:0",
+        "reviewNumber": 1,
+        "category": "read",
+        "prompt": "How does the narrator describe Carthage as she remembers it? (line 1)",
+        "options": [
+          "Small but wealthy",
+          "Large but poor",
+          "Small and poor",
+          "Large and wealthy"
+        ],
+        "correctIndex": 3,
+        "explanation": "Urbs nostra means “our city.” Both magna and dīves describe it, and erat places those qualities in the past.",
+        "withhold": [
+          [
+            1,
+            11,
+            11
+          ],
+          [
+            1,
+            13,
+            13
+          ]
+        ],
+        "lines": [
+          1
+        ]
+      }
+    ],
+    "gt42": [
+      {
+        "candidateId": "gt42:candidate:0",
+        "reviewNumber": 1,
+        "category": "read",
+        "prompt": "Where was Caesar going, and what did he hope to do there? (line 2)",
+        "options": [
+          "To Miletus to study public speaking",
+          "To Rhodes to study public speaking",
+          "To Rhodes to prepare a fleet",
+          "To Miletus to prepare a fleet"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ad īnsulam Rhodum gives the destination. Ibi points back to Rhodes, where Caesar wanted to learn artem ōrātōriam, the art of public speaking.",
+        "withhold": [
+          [
+            2,
+            7,
+            8
+          ]
+        ],
+        "lines": [
+          2
+        ]
+      }
+    ],
+    "gt52": [
+      {
+        "candidateId": "gt52:candidate:0",
+        "reviewNumber": 1,
+        "category": "read",
+        "prompt": "Which buildings near the Circus Maximus caught fire first? (line 2)",
+        "options": [
+          "The shops",
+          "The houses",
+          "The temples",
+          "The stables"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ignis in tabernīs ortus est means “fire broke out in the shops.”",
+        "withhold": [
+          [
+            2,
+            4,
+            5
+          ]
+        ],
+        "lines": [
+          2
+        ]
+      }
+    ],
+    "gt57": [
+      {
+        "candidateId": "gt57:candidate:0",
+        "reviewNumber": 1,
+        "category": "read",
+        "prompt": "What did the narrator once believe about peace? (line 10)",
+        "options": [
+          "That it was everlasting",
+          "That it was already lost",
+          "That it could be won only by war",
+          "That it had ended with his grandfather"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ōlim and putābam look back to what he used to think. Pācem aeternam esse is an indirect statement: “that peace was everlasting.” Now he watches workers build a wall.",
+        "withhold": [
+          [
+            10,
+            5,
+            5
+          ]
+        ],
+        "lines": [
+          10
+        ]
+      }
+    ]
+  },
+  "questionOrder": {
+    "gt30": [
+      "gt30:candidate:1",
+      "gt30:candidate:2",
+      "gt30:candidate:0",
+      "gt30:candidate:3",
+      "gt30:candidate:4",
+      "gt30:candidate:5",
+      "gt30:candidate:6",
+      "gt30:candidate:7",
+      "gt30:candidate:8",
+      "gt30:candidate:9"
+    ],
+    "gt52": [
+      "gt52:candidate:1",
+      "gt52:candidate:2",
+      "gt52:candidate:0",
+      "gt52:candidate:3",
+      "gt52:candidate:4",
+      "gt52:candidate:5",
+      "gt52:candidate:6",
+      "gt52:candidate:7",
+      "gt52:candidate:8",
+      "gt52:candidate:9"
+    ],
+    "gt57": [
+      "gt57:candidate:1",
+      "gt57:candidate:2",
+      "gt57:candidate:3",
+      "gt57:candidate:4",
+      "gt57:candidate:5",
+      "gt57:candidate:6",
+      "gt57:candidate:8",
+      "gt57:candidate:0",
+      "gt57:candidate:7",
+      "gt57:candidate:9"
+    ]
+  },
+  "passages": {
+    "gt36": {
+      "line": 1,
+      "from": "Māter Poena sum, in urbe Carthāgine habitō. Urbs nostra erat magna et dīves.",
+      "to": "Māter Poena sum, in urbe Carthāgine habitābam. Urbs nostra erat magna et dīves."
+    }
+  },
+  "context": {
+    "gt36.1.7": [
+      "habitābam",
+      "habitō",
+      "1st sg. imperfect active",
+      "I used to live"
+    ]
+  }
+}
