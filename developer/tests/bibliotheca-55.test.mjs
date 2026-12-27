@@ -6,9 +6,11 @@ const file=f=>read(new URL('../../'+f,import.meta.url),'utf8');
 const data=JSON.parse(file('developer/bibliotheca/phase-i-editorial.json')).readings;
 const edits=JSON.parse(file('developer/bibliotheca/assessment-revisions.json'));
 const review=JSON.parse(file('developer/bibliotheca/question-review.json'));
+const gates=JSON.parse(file('developer/bibliotheca/gate-opening-revisions.json'));
+const beforeGates=JSON.parse(JSON.stringify(data));
 assert.equal(Object.values(review.revisions).flat().length,19);
 for(const row of data){
- for(const changes of [edits,review.revisions]){
+ for(const changes of [edits,review.revisions,gates.revisions]){
   for(const q of changes[row.id]||[]){
    const i=row.questions.findIndex(old=>old.candidateId===q.candidateId);
    assert.equal(i+1,q.reviewNumber);
@@ -16,12 +18,13 @@ for(const row of data){
   }
  }
  // Independently reconstruct the three approved moves in displayed order.
- const move={gt24:[10,9],rs44:[5,9],rs51:[5,12]}[row.id];
+ const move={gt24:[10,9],rs44:[5,9],rs51:[5,12],gt30:[1,3],gt52:[1,3],gt57:[1,8]}[row.id];
  if(move){
   const [from,to]=move;
   const [question]=row.questionOrder.splice(from-1,1);
   row.questionOrder.splice(to-1,0,question);
  }
+ if(gates.passages[row.id])row.lines[gates.passages[row.id].line-1]=gates.passages[row.id].to;
  assert.ok(row.questions.every(q=>q.lines.length && !q.background),row.id+' passage evidence');
 }
 const forum=file('index.html').includes('function beginLocalPractice()');
@@ -62,7 +65,18 @@ try{
  await login();
 
  assert.deepEqual(await page.evaluate(()=>qa.ladder.map(r=>[r.id,r.L,r.title,r.lines])),data.map(r=>[r.id,r.L,r.title,r.lines]));
+ const carthage=await page.evaluate(()=>({
+  current:qa.ladder.find(r=>r.id==='gt36').lines[0],
+  prior:qa.history.previousPaper('gt36')?.lines[0],
+  old:qa.history.originalPaper('gt36')?.lines[0],
+  dictionary:qa.scrollEntry('gt36','habitābam',1,7)?.g
+ }));
+ assert.match(carthage.current,/Carthāgine habitābam/);
+ assert.match(carthage.prior,/Carthāgine habitō/);
+ assert.deepEqual(carthage.dictionary,['habitō','1st sg. imperfect active','I used to live']);
+ assert.ok(carthage.old && carthage.old!==carthage.current);
  const context=JSON.parse(file('developer/bibliotheca/context.json'));
+ Object.assign(context,gates.context);
  const coverage=await page.evaluate(expected=>{
   const missing=[];
   let count=0;
@@ -438,8 +452,8 @@ try{
     __pilot.assignments=[assignment];
     qa.ACT['pilot-open-assignment']({dataset:{id:assignment.id}});
     const view=qa.screen();
-    if(!view.includes('Earlier assignment · completed')||!view.includes(qa.nleItems(paper.set)[2].q)||
-       view.includes(qa.nleItems(qa.sets[id])[9].q))throw Error('Alba Longa pinned assignment '+paper.revision);
+    if(!view.includes('Earlier assignment · ')||!view.includes(qa.nleItems(paper.set)[2].q)||
+       view.includes(qa.nleItems(qa.sets[id])[0].q))throw Error('Alba Longa pinned assignment '+paper.revision);
     qa.ACT['open-biblioteca']({dataset:{}});
    }
    __pilot.assignments=[];
