@@ -75,6 +75,13 @@ try{
  assert.match(carthage.prior,/Carthāgine habitō/);
  assert.deepEqual(carthage.dictionary,['habitō','1st sg. imperfect active','I used to live']);
  assert.ok(carthage.old && carthage.old!==carthage.current);
+ const authorRegister=JSON.parse(file('developer/bibliotheca/introduction-register.json')).records;
+ const authorText=Object.fromEntries(authorRegister.filter(r=>r.paragraphs).map(r=>[r.id,[r.paragraphs,r.status]]));
+ const renderedText=await page.evaluate(ids=>Object.fromEntries(ids.map(id=>{
+  const row=qa.ladder.find(item=>item.id===id);
+  return [id,[row.intro,row.introStatus]];
+ })),Object.keys(authorText));
+ assert.deepEqual(renderedText,authorText);
  const context=JSON.parse(file('developer/bibliotheca/context.json'));
  Object.assign(context,gates.context);
  const coverage=await page.evaluate(expected=>{

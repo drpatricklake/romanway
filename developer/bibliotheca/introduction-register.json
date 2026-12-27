@@ -9,7 +9,8 @@
     "Author supplied revisions for steps 16–19. Preserve prose and paragraph breaks. These revisions supersede the corresponding working drafts.",
     "Author revisions for gt30, rs30, rs31, rs32 and rs33 matched by ID. The Regulus reading is approved. The author supplied the revised introduction for step 23.",
     "Author revisions for rs34, rs35, rs36 and gt36 matched by ID at steps 26, 29, 28 and 30 respectively.",
-    "Steps 31–33 and 35–37 supplied by author. Corrected gladiators’s to gladiators’, ot pay to to pay and put executed to executed. Steps 42–43 are replacement drafts."
+    "Steps 31–33 and 35–37 supplied by author. Corrected gladiators’s to gladiators’, ot pay to to pay and put executed to executed. Steps 42–43 are replacement drafts.",
+    "Owner supplied revised prose for rs44, rs45, gt45, rs46, rs48 and rs49, and resupplied the current Porcia and Artemidorus prose. Match by stable reading ID. Updated the Vercingetorix typo “that authors” to “than authors”. In gt45 retain the previously approved sentence that does not disclose Caesar’s refusal. Submitted heading ordinals for rs44, rs45, gt45, rs46, rs48 and rs49 are one behind the current 55-reading order."
   ],
   "records": [
     {
@@ -396,31 +397,48 @@
       "id": "rs44",
       "ordinal": 38,
       "title": "Panic at Vesontio",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "paragraphs": [
+        "At Vesontio, the modern city of Besançon, Caesar’s soldiers heard accounts of the Germans so alarming that, according to the Gauls who brought them, it would be a feat of bravery merely to look them in the eyes. Caesar's description of the panic that followed is particularly interesting because of its candid nature. He locates its beginnings not among ordinary soldiers but among men of some standing who had joined his expedition with relatively little military experience. In the speech that follows, Caesar addresses two questions at once: his men's estimate of their own courage and their estimate of his abilities as a commander. His narrative deserves to be read with the recognition that its author is the commander whose actions it describes. The *Commentāriī* are an account of Caesar's campaigns, but they are also a remarkably effective portrait of their author."
+      ],
+      "source": "Caesar, De Bello Gallico 1.39–41"
     },
     {
       "id": "rs45",
       "ordinal": 39,
       "title": "Vercingetorix Surrenders",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "paragraphs": [
+        "The surrender of Vercingetorix at Alesia has become one of the most familiar moments of the conquest of Gaul, not least because nineteenth-century French painters, in search of a national hero, returned to it again and again. The ancient sources, however, do not agree on what elements should be included in the scene’s depiction. Caesar's own first-hand narrative dispatches the event in four words: Vercingetorīx dēditur, arma prōiciuntur, “Vercingetorix is handed over; the arms are thrown down” — far less elaborately than authors writing long after the event. Plutarch, writing a century and a half later, supplies the more theatrical scene that artists have preferred and is the version you are about to read below. The disparity among the accounts is worth remembering: what we find most memorable about an event in ancient history is often precisely that the detail about which the historian has least reason to be certain."
+      ],
+      "source": "Caesar, De Bello Gallico 7.89; Plutarch, Caesar 27; compare Cassius Dio 40.41"
     },
     {
       "id": "gt45",
       "ordinal": 40,
       "title": "Gate: Alesia and the Woman of the Mandubii",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "paragraphs": [
+        "Much of Caesar's account of the siege of Alesia celebrates the ingenuity and industry of his soldiers, who enclosed the town within one ring of fortifications and themselves within a second, facing outward against the Gallic armies marching in its relief. For the inhabitants of the Gallic town, however, those fortifications presented an altogether different kind of problem. Faced with a scarcity of provisions, the besieged Gauls resolved to expel those who could not fight. Caesar records their appeal to the Romans in a single sentence and its answer in another; he does not tell us what became of them. The fictional narrator of the following account is a woman from among the Mandubii, the people whose town of Alesia had become the center of a contest between armies. For her, the most important question concerning the siege is not necessarily the question that is of greatest interest to the author of the *Commentāriī*."
+      ],
+      "source": "Caesar, De Bello Gallico 7.78 and context; fictional civilian narrator"
     },
     {
       "id": "rs46",
       "ordinal": 41,
       "title": "Cato Chooses Death",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "paragraphs": [
+        "Marcus Porcius Cato, known as Cato the Younger or, from the place of his death, Cato Uticensis, was the great-grandson of the Cato whose Carthaginian fig you encountered earlier on your road. Like his ancestor, he became a byword for an austere and uncompromising conception of Roman virtue. Following Caesar's victory at Thapsus in 46 B.C., Cato found himself at Utica confronted with a prospect he considered worse than defeat: receiving his life as a gift from the man whose power he had spent his political career opposing.",
+        "In Plutarch's account, a dialogue from the philosopher provides solace to Cato in his final hours. The episode also invites reflection on the political significance of Caesar's celebrated *clēmentia*: the act of pardoning a defeated opponent was at once an act of generosity and a demonstration of the victor's power to decide who should live. The ancients admired Cato's resolve, which need not entail approval of his death as a model to be imitated."
+      ],
+      "source": "Plutarch, Cato Minor 66–72"
     },
     {
       "id": "rs47",
       "ordinal": 42,
       "title": "Porcia’s Wound",
-      "status": "draft awaiting author revision",
+      "status": "author revision awaiting confirmation",
       "source": "Plutarch, Brutus 13. Compare Shakespeare, Julius Caesar II.1",
       "paragraphs": [
         "In the preceding reading you encountered Marcus Porcius Cato in the last hours of his life at Utica. What might it have meant to a Roman woman to be known throughout her life as the daughter of such a man? In his biography of Marcus Junius Brutus, Plutarch allows Cato’s daughter Porcia to answer that question for herself.",
@@ -431,7 +449,7 @@
       "id": "gt47",
       "ordinal": 43,
       "title": "Gate: The Unread Warning, as Artemidorus Tells It",
-      "status": "draft awaiting author revision",
+      "status": "author revision awaiting confirmation",
       "source": "Plutarch, Caesar 65. Compare Shakespeare, Julius Caesar II.3 and III.1. Fictional first-person reconstruction",
       "paragraphs": [
         "A Roman who wished to bring a matter to the attention of a powerful man might find his best opportunity on the street. He could join the crowd accompanying the man to his destination and, if he succeeded in getting close enough, put a written petition into his hand. What became of the petition once it reached that hand was another matter altogether.",
@@ -442,13 +460,22 @@
       "id": "rs48",
       "ordinal": 44,
       "title": "The Death of Cicero",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "paragraphs": [
+        "In the struggle that followed the assassination of Julius Caesar, Cicero employed his considerable powers of oratory against Marcus Antonius in the fourteen speeches known as the *Philippics*. The title recalls the speeches of the Athenian orator Demosthenes against Philip of Macedon as a threat to Greek independence. Cicero wished the Romans to understand the contest: he cast himself as the voice of a free state raised against a would-be tyrant. It proved more apt than he could have wished, for Demosthenes also died a fugitive from the power he had opposed. When Antony, Octavian, and Lepidus formed the Second Triumvirate in 43 B.C., Cicero’s name appeared among the names of men proscribed by the new rulers; Octavian, whose cause Cicero had championed, did not save him. The ancient authors who describe Cicero's death differ in their particulars, even as to which of his pursuers struck the blow. They agree, however, in associating his fate with the public exercise of his voice; Antony most certainly aimed his revenge at the instruments of Cicero’s eloquence. Read the account that follows with your earlier encounters with Cicero, the consul and the exile, in mind."
+      ],
+      "source": "Plutarch, Cicero 47–48; Livy as preserved in Seneca the Elder, Suasoriae 6"
     },
     {
       "id": "rs49",
       "ordinal": 45,
       "title": "The Death of Cleopatra",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "paragraphs": [
+        "Octavian’s victory at Actium in 31 B.C., and his subsequent conquest of Egypt the following year, brought to an end the last great kingdom founded by the successors of Alexander. Its last effective ruler, Cleopatra VII, belonged to the Ptolemies, a Macedonian dynasty that had governed Egypt for nearly three centuries; she was, according to Plutarch, the first of her line to take the trouble to learn the Egyptian language. Her death has so captured the imagination of painters and poets that it is easy to mistake the familiarity of an image for the certainty of an event.",
+        "Plutarch, whose Life of Antony supplies the principal material for the account that follows, is more candid: he admits that no one knew the precise manner of her death. His description of Octavian's response is revealing, too, of what a captive queen was worth to a victorious Roman general, alive or dead. With Egypt a Roman province, Octavian had taken another long step toward becoming Augustus."
+      ],
+      "source": "Plutarch, Antony 76–86"
     },
     {
       "id": "rs50",
