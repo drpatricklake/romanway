@@ -12,7 +12,9 @@
     "Steps 31–33 and 35–37 supplied by author. Corrected gladiators’s to gladiators’, ot pay to to pay and put executed to executed. Steps 42–43 are replacement drafts.",
     "Owner supplied revised prose for rs44, rs45, gt45, rs46, rs48 and rs49, and resupplied the current Porcia and Artemidorus prose. Match by stable reading ID. Updated the Vercingetorix typo “that authors” to “than authors”. In gt45 retain the previously approved sentence that does not disclose Caesar’s refusal. Submitted heading ordinals for rs44, rs45, gt45, rs46, rs48 and rs49 are one behind the current 55-reading order.",
     "Owner supplied revised prose for rs50, rs51, rs52 and gt52. Match by stable reading ID. The owner’s rs51 heading says step 46 and Lesson LI, but the 55-reading ladder places it at step 51 and Lesson LV. Corrected clear typing errors, the Fundanius sentence, the missing closing quotation mark, and Cassius Dio 60.35 to 61.35 after checking the source.",
-    "Owner supplied revisions for rs53, ld54, ld55, ld56, ld57 and gt57. Match by stable ID, as submitted ordinals and rs53 lesson number differ from the current 55-reading ladder. Corrected evident typing and grammatical errors and changed Masada “built by Herod” to the more precise “fortified by Herod”. rs38 remains a working draft, not an author revision."
+    "Owner supplied revisions for rs53, ld54, ld55, ld56, ld57 and gt57. Match by stable ID, as submitted ordinals and rs53 lesson number differ from the current 55-reading ladder. Corrected evident typing and grammatical errors and changed Masada “built by Herod” to the more precise “fortified by Herod”. rs38 remains a working draft, not an author revision.",
+    "Owner supplied rs38 prose. Corrected the unidiomatic “enabled ... the opportunity”, doubled em dash, and “a religious and historical significance”. Cicero, In Verrem 2.4.72–73 does not date the Carthaginian removal of the statue to a First Punic War siege, so the assembled prose says “in an earlier conflict”. Flag this substantive correction for owner review.",
+    "For rs53, Pliny, Epistulae 6.4 says occupationes (engagements/business); the author’s “political responsibilities” was narrowed to “responsibilities” because the letter does not identify the obligations as political. Flag for author review."
   ],
   "records": [
     {
@@ -363,7 +365,12 @@
       "id": "rs38",
       "ordinal": 34,
       "title": "Verres and the Goddess of Segesta",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Cicero, In Verrem 2.4.72–83",
+      "paragraphs": [
+        "The expansion of Roman power throughout the Mediterranean gave Rome’s wealthier citizens the opportunity to acquire status-laden works of art created by foreign masters. A Roman provincial governor enjoyed especially ample opportunity in this regard — though his subjects often had rather different opinions about what counted as a legitimate acquisition.",
+        "In his prosecution of Gaius Verres, the former governor of Sicily, Cicero devoted an entire speech to the defendant's systematic looting of artworks. Among the objects he removed was a bronze cult statue of Diana at Segesta that possessed both religious and historical significance; carried off by the Carthaginians in an earlier conflict, it had been triumphantly returned by Scipio Aemilianus after Rome’s victory in the Third Punic War. Cicero's account presses the reader to weigh an object’s monetary or aesthetic price against the meaning it holds for the community to which it originally belongs."
+      ]
     },
     {
       "id": "rs42",
@@ -550,7 +557,7 @@
       "status": "author revision awaiting confirmation",
       "source": "Pliny, Epistulae 6.4; compare 4.19 and 7.5",
       "paragraphs": [
-        "The letters of Pliny the Younger give us access to a side of Roman life that public monuments and histories of the Empire rarely reveal. His correspondence with his wife Calpurnia — not, of course, the Calpurnia who had been the wife of Julius Caesar — provides some of the most engaging examples. Calpurnia was many years younger than her husband, and Pliny writes of her with an admirable tenderness. When she was away from Rome to recover from an illness, the political responsibilities that prevented Pliny from accompanying her weighed heavily upon his mind. A modern reader can readily sympathize with his longing for news, though in the Roman world news traveled no faster than the courier who carried it. The passage that follows is an adaptation of Letter 6.4, whose closing compresses a husband’s anxiety into a paradox worth reading twice."
+        "The letters of Pliny the Younger give us access to a side of Roman life that public monuments and histories of the Empire rarely reveal. His correspondence with his wife Calpurnia — not, of course, the Calpurnia who had been the wife of Julius Caesar — provides some of the most engaging examples. Calpurnia was many years younger than her husband, and Pliny writes of her with an admirable tenderness. When she was away from Rome to recover from an illness, the responsibilities that prevented Pliny from accompanying her weighed heavily upon his mind. A modern reader can readily sympathize with his longing for news, though in the Roman world news traveled no faster than the courier who carried it. The passage that follows is an adaptation of Letter 6.4, whose closing compresses a husband’s anxiety into a paradox worth reading twice."
       ]
     },
     {
