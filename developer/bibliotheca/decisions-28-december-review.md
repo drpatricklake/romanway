@@ -2,6 +2,8 @@
 
 The owner-supplied [decision overlay](decisions-28-december.json) contains 55 question replacements, 30 displayed-order lists, 27 introduction edits, and two source-label edits. The nine new Gate replacement questions were read individually against the final Latin, their glosses, and the surrounding quiz before integration:
 
+The owner subsequently confirmed that all 55 assembled introductions are approved. Both the introduction register and integration manifest now record that approval for every reading.
+
 | Gate | Candidate | Review |
 | --- | --- | --- |
 | Juno and Allecto | `gt10:candidate:7` | Line 7 supports the action and sequence; the proper-name gloss does not supply the answer. |

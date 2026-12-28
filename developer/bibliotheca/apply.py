@@ -21,6 +21,7 @@ for row, spec in zip(rows, manifest):
     assert sorted(row['questionOrder']) == sorted(q['candidateId'] for q in row['questions'])
     record = register[key]
     assert (record['ordinal'], record['title']) == (row['step'], row['title']), key
+    assert record['status'] == spec['introStatus'], key
     paragraphs = record.get('paragraphs')
     if not paragraphs:
         draft, = [d for d in drafts if '(' + key + ' ·' in d.splitlines()[0]]
