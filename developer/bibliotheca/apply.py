@@ -6,6 +6,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 page = root.parents[1] / 'index.html'
 source = page.read_text()
+installed = '/* START SCROLLS */' in source
 corpus = (root / 'phase-i-editorial.json').read_bytes()
 assert hashlib.sha256(corpus).hexdigest() == 'a7d1c0e116c19dfed794b5785472dbf3a24e5288286c461443f96941e8eed534'
 rows = json.loads(corpus)['readings']
@@ -40,19 +41,20 @@ def once(old, new):
     assert source.count(old) == 1, old
     source = source.replace(old, new)
 
-once(' GATES.forEach(function(g){byN', ' bibliographyGates=GATES;\n GATES.forEach(function(g){byN')
-once('readingCard(readingById(g.id))+nleView(g.id,true)', 'readingCard(readingById(g.id),{quiz:true,translation:false})+nleView(g.id,true)')
-if 'function beginLocalPractice()' in source:
-    once('readingCard(readingById(open),{translation:needsTranslation(t)})',
-         'readingCard(readingById(open),{quiz:needsQuestions(t),translation:needsTranslation(t)})')
-else:
-    once("readingCard(readingById(open),{translation:task()!=='mc'})",
-         "readingCard(readingById(open),{quiz:task()!=='tr',translation:task()!=='mc'})")
-    once('a.readingRevision||BibliothecaHistory.originalRevision(a.targetId)',
-         'a.readingRevision||BibliothecaHistory.originalRevision(a.targetId)||BibliothecaHistory.revision(a.targetId)')
-    once('a.readingRevision||BibliothecaHistory.originalRevision(id)',
-         'a.readingRevision||BibliothecaHistory.originalRevision(id)||BibliothecaHistory.revision(id)')
-once('function readingCard(rd, options){', '''function readingCard(rd, options){
+if not installed:
+    once(' GATES.forEach(function(g){byN', ' bibliographyGates=GATES;\n GATES.forEach(function(g){byN')
+    once('readingCard(readingById(g.id))+nleView(g.id,true)', 'readingCard(readingById(g.id),{quiz:true,translation:false})+nleView(g.id,true)')
+    if 'function beginLocalPractice()' in source:
+        once('readingCard(readingById(open),{translation:needsTranslation(t)})',
+             'readingCard(readingById(open),{quiz:needsQuestions(t),translation:needsTranslation(t)})')
+    else:
+        once("readingCard(readingById(open),{translation:task()!=='mc'})",
+             "readingCard(readingById(open),{quiz:task()!=='tr',translation:task()!=='mc'})")
+        once('a.readingRevision||BibliothecaHistory.originalRevision(a.targetId)',
+             'a.readingRevision||BibliothecaHistory.originalRevision(a.targetId)||BibliothecaHistory.revision(a.targetId)')
+        once('a.readingRevision||BibliothecaHistory.originalRevision(id)',
+             'a.readingRevision||BibliothecaHistory.originalRevision(id)||BibliothecaHistory.revision(id)')
+    once('function readingCard(rd, options){', '''function readingCard(rd, options){
   if(rd.scroll)return scrollCard(rd.scroll, options || {});''')
 end = '\nrender();\n})();\n</script>'
 data = json.dumps(rows, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
@@ -63,11 +65,12 @@ for name in ('dictionary', 'context'):
     payload = json.loads((root / (name + '.json')).read_text())
     reader = reader.replace(marker, json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c'))
 updates = json.loads((root / 'assessment-revisions.json').read_text())
-quiz_start = source.index('  NLESETS[r.id]={title:')
-quiz_end = source.index('\n  nleItems', quiz_start)
-quiz_expr = source[quiz_start:quiz_end].removeprefix('  NLESETS[r.id]=')
-once(source[quiz_start:quiz_end], '  NLESETS[r.id]=ladderQuiz(r);')
-once('function bankAdd(rows){', 'function ladderQuiz(r){\n  return ' + quiz_expr + '\n}\nfunction bankAdd(rows){')
+if not installed:
+    quiz_start = source.index('  NLESETS[r.id]={title:')
+    quiz_end = source.index('\n  nleItems', quiz_start)
+    quiz_expr = source[quiz_start:quiz_end].removeprefix('  NLESETS[r.id]=')
+    once(source[quiz_start:quiz_end], '  NLESETS[r.id]=ladderQuiz(r);')
+    once('function bankAdd(rows){', 'function ladderQuiz(r){\n  return ' + quiz_expr + '\n}\nfunction bankAdd(rows){')
 review = json.loads((root / 'question-review.json').read_text())
 orders = review['questionOrder']
 by_id = {row['id']: row for row in rows}
@@ -85,16 +88,31 @@ for key, changes in review['revisions'].items():
 
 gates = json.loads((root / 'gate-opening-revisions.json').read_text())
 assert sorted(gates['revisions']) == ['gt17','gt30','gt36','gt42','gt52','gt57']
+decisions = json.loads((root / 'decisions-28-december.json').read_text())
+assert len(decisions['introductionEdits']) == 27
+assert sum(map(len, decisions['revisions'].values())) == 55
+assert len(decisions['questionOrder']) == 30
+for key, order in decisions['questionOrder'].items():
+    assert sorted(order) == sorted(by_id[key]['questionOrder']), key
+    for question in decisions['revisions'].get(key, []):
+        assert question['reviewNumber'] == order.index(question['candidateId']) + 1, key
 
 def payload_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
 
 # Install each published edition in sequence for historical assignments.
-once(end, '\nvar bibliographyGates;\n'+reader+'\n/* START SCROLLS */\ninstallScrolls('+data+');\n'
+installation = ('\nvar bibliographyGates;\n'+reader+'\n/* START SCROLLS */\ninstallScrolls('+data+');\n'
      'reviseScrollAssessments('+payload_json(updates)+');\n'
      'reviseScrollAssessments('+payload_json(review['revisions'])+','+payload_json(orders)+');\n'
      'reviseScrollAssessments('+payload_json(gates['revisions'])+','+payload_json(gates['questionOrder'])+');\n'
      'reviseScrollPassages('+payload_json(gates['passages'])+','+payload_json(gates['context'])+');\n'
-     '/* END SCROLLS */'+end)
-once('</head>', '<style>'+ (root / 'reader.css').read_text()+'</style>\n</head>')
+     'reviseScrollAssessments('+payload_json(decisions['revisions'])+','+payload_json(decisions['questionOrder'])+');\n'
+     '/* END SCROLLS */')
+if installed:
+    start = source.index('\nvar bibliographyGates;\n')
+    stop = source.index('/* END SCROLLS */', start) + len('/* END SCROLLS */')
+    source = source[:start] + installation + source[stop:]
+else:
+    once(end, installation+end)
+    once('</head>', '<style>'+ (root / 'reader.css').read_text()+'</style>\n</head>')
 page.write_text(source)

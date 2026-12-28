@@ -1,0 +1,1738 @@
+{
+ "revisions": {
+  "gt10": [
+   {
+    "candidateId": "gt10:candidate:7",
+    "category": "read",
+    "prompt": "What does Juno do in line 7, and what happens next?",
+    "options": [
+     "She calls Allecto, who hurries to Turnus.",
+     "She calls Turnus, who hurries to Allecto.",
+     "She calls Allecto, who hurries to Latinus.",
+     "She calls Lavinia, who hurries to Turnus."
+    ],
+    "correctIndex": 0,
+    "explanation": "Allēctō is the object of vocat. Ad Turnum tells where the Fury hurries.",
+    "withhold": [],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 6
+   }
+  ],
+  "gt17": [
+   {
+    "candidateId": "gt17:candidate:1",
+    "category": "read",
+    "prompt": "What does the surviving son bring back to the city? (line 9)",
+    "options": [
+     "Spoils taken from the Curiatii",
+     "The bodies of his two brothers",
+     "A sword given to him by the king",
+     "A garment made for his sister"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cum spoliīs frātrum Cūriātiōrum means “with the spoils of the Curiatii brothers.”",
+    "withhold": [],
+    "lines": [
+     9
+    ],
+    "reviewNumber": 6
+   }
+  ],
+  "gt24": [
+   {
+    "candidateId": "gt24:candidate:3",
+    "category": "read",
+    "prompt": "What does the farmer bring with him? (line 4)",
+    "options": [
+     "His wife, his children, and his cattle",
+     "His wife and children, but not his cattle",
+     "His children and his cattle, but not his wife",
+     "His cattle, but not his wife or children"
+    ],
+    "correctIndex": 0,
+    "explanation": "Cum uxōre et līberīs means “with my wife and children.” He also drives his cattle ahead of him: bovēs … ante mē agō.",
+    "withhold": [],
+    "lines": [
+     4
+    ],
+    "reviewNumber": 5
+   },
+   {
+    "candidateId": "gt24:candidate:4",
+    "category": "grammar",
+    "prompt": "To whom does eum refer in line 13?",
+    "options": [
+     "Mucius",
+     "Porsenna",
+     "Horatius",
+     "The farmer’s son"
+    ],
+    "correctIndex": 0,
+    "explanation": "Eum refers to Mucius, who has just announced that he will walk to the enemy’s camp.",
+    "withhold": [],
+    "lines": [
+     13
+    ],
+    "reviewNumber": 10
+   }
+  ],
+  "gt30": [
+   {
+    "candidateId": "gt30:candidate:4",
+    "category": "read",
+    "prompt": "How does the battle go at first? (line 5)",
+    "options": [
+     "It lasts a long time, and neither side flees.",
+     "It lasts a long time, and then the Romans flee.",
+     "It ends quickly when the enemy flees.",
+     "It ends quickly, and both sides flee."
+    ],
+    "correctIndex": 0,
+    "explanation": "Diū means “for a long time.” Neque … neque means “neither … nor.”",
+    "withhold": [],
+    "lines": [
+     5
+    ],
+    "reviewNumber": 4
+   },
+   {
+    "candidateId": "gt30:candidate:0",
+    "reviewNumber": 2,
+    "category": "read",
+    "prompt": "What does the narrator say the Romans did by the river Siris? (line 3)",
+    "options": [
+     "They made camp there to oppose Pyrrhus.",
+     "They crossed the river to escape Pyrrhus.",
+     "They sent messengers to make peace with Pyrrhus.",
+     "They joined forces with Pyrrhus by the river."
+    ],
+    "correctIndex": 0,
+    "explanation": "Castra posuimus means “we pitched camp.” The words contrā eum show that the Romans were taking up a position against Pyrrhus.",
+    "withhold": [
+     [
+      3,
+      8,
+      9
+     ]
+    ],
+    "lines": [
+     3
+    ]
+   }
+  ],
+  "gt36": [
+   {
+    "candidateId": "gt36:candidate:6",
+    "category": "read",
+    "prompt": "How long did the fighting in the streets last? (line 4)",
+    "options": [
+     "Six days and nights",
+     "Three days and nights",
+     "Six years",
+     "Three years"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sex diēs et noctēs is an accusative of duration. The three years in line 2 are the length of the siege.",
+    "withhold": [],
+    "lines": [
+     4
+    ],
+    "reviewNumber": 4
+   },
+   {
+    "candidateId": "gt36:candidate:8",
+    "category": "read",
+    "prompt": "What question can the narrator not answer? (line 13)",
+    "options": [
+     "Why Rome destroyed Carthage",
+     "Why the gods abandoned Carthage",
+     "How Carthage was first founded",
+     "When Carthage will be rebuilt"
+    ],
+    "correctIndex": 0,
+    "explanation": "She asks Cūr Rōma Carthāginem dēlēvit? and answers Nōn sciō, “I do not know.”",
+    "withhold": [],
+    "lines": [
+     13
+    ],
+    "reviewNumber": 10
+   }
+  ],
+  "gt45": [
+   {
+    "candidateId": "gt45:candidate:1",
+    "category": "read",
+    "prompt": "What does Caesar do with many of the captives? (line 14)",
+    "options": [
+     "He gives them to his soldiers.",
+     "He sends them to Rome.",
+     "He sets them free.",
+     "He returns them to their homes."
+    ],
+    "correctIndex": 0,
+    "explanation": "Mīlitibus is dative, the indirect object of dedit: “Caesar gave many captives to his soldiers.”",
+    "withhold": [],
+    "lines": [
+     14
+    ],
+    "reviewNumber": 9
+   }
+  ],
+  "gt47": [
+   {
+    "candidateId": "gt47:artemidorus-v1:1",
+    "category": "read",
+    "prompt": "What change does Artemidorus describe in himself? (line 11)",
+    "options": [
+     "He begins to hope.",
+     "He begins to despair.",
+     "He begins to feel ashamed.",
+     "He begins to grow angry."
+    ],
+    "correctIndex": 0,
+    "explanation": "Tandem spērāre coepī means “at last I began to hope.”",
+    "withhold": [],
+    "lines": [
+     11
+    ],
+    "reviewNumber": 8
+   }
+  ],
+  "rs8": [
+   {
+    "candidateId": "rs8:candidate:3",
+    "category": "read",
+    "prompt": "What general truth does Achilles state at the end of his speech? (line 6)",
+    "options": [
+     "People have many troubles.",
+     "People have many friends.",
+     "Few people have troubles.",
+     "The gods have many troubles."
+    ],
+    "correctIndex": 0,
+    "explanation": "Multa mala is the object of habent, and hominēs is its subject.",
+    "withhold": [],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 9
+   },
+   {
+    "candidateId": "rs8:candidate:5",
+    "category": "read",
+    "prompt": "When and how does Priam go to the Greek camp? (line 1)",
+    "options": [
+     "At night, in a hurry",
+     "At night, slowly",
+     "By day, in a hurry",
+     "By day, slowly"
+    ],
+    "correctIndex": 0,
+    "explanation": "Noctū means “at night.” Properat means “he hurries.”",
+    "withhold": [],
+    "lines": [
+     1
+    ],
+    "reviewNumber": 3
+   }
+  ],
+  "rs13": [
+   {
+    "candidateId": "rs13:candidate:8",
+    "category": "read",
+    "prompt": "How does the passage describe the boys as they grew up? (line 8)",
+    "options": [
+     "Strong",
+     "Weak",
+     "Sad",
+     "Proud"
+    ],
+    "correctIndex": 0,
+    "explanation": "Validī erant means “they were strong.”",
+    "withhold": [],
+    "lines": [
+     8
+    ],
+    "reviewNumber": 12
+   },
+   {
+    "candidateId": "rs13:candidate:10",
+    "category": "read",
+    "prompt": "How does Faustulus react to the wolf? (line 4)",
+    "options": [
+     "He watches in amazement.",
+     "He runs away in fear.",
+     "He throws a stone at her.",
+     "He calls the king for help."
+    ],
+    "correctIndex": 0,
+    "explanation": "Spectābat means “he was watching.” Stupēbat means “he was astonished.”",
+    "withhold": [],
+    "lines": [
+     4
+    ],
+    "reviewNumber": 7
+   },
+   {
+    "candidateId": "rs13:candidate:11",
+    "category": "read",
+    "prompt": "How does Acca Larentia look after the boys? (line 6)",
+    "options": [
+     "With great care",
+     "With great fear",
+     "With little interest",
+     "With little food"
+    ],
+    "correctIndex": 0,
+    "explanation": "Magnā cum dīligentiā is an ablative of manner: “with great care.”",
+    "withhold": [],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 10
+   }
+  ],
+  "rs15": [
+   {
+    "candidateId": "rs15:candidate:7",
+    "category": "read",
+    "prompt": "How do the citizens feel about the gods? (line 7)",
+    "options": [
+     "They both fear and love them.",
+     "They fear them but do not love them.",
+     "They love them but do not fear them.",
+     "They neither fear nor love them."
+    ],
+    "correctIndex": 0,
+    "explanation": "Timēbant et amābant joins the two verbs. The introduction mentions only the fear.",
+    "withhold": [],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 10
+   }
+  ],
+  "rs16": [
+   {
+    "candidateId": "rs16:candidate:5",
+    "category": "grammar",
+    "prompt": "What tense is servābit in line 4?",
+    "options": [
+     "Future",
+     "Present",
+     "Imperfect",
+     "Perfect"
+    ],
+    "correctIndex": 0,
+    "explanation": "The -bi- in servābit marks the future of a first-conjugation verb: “it will save Rome.”",
+    "withhold": [],
+    "lines": [
+     4
+    ],
+    "reviewNumber": 7
+   },
+   {
+    "candidateId": "rs16:candidate:11",
+    "category": "read",
+    "prompt": "What could no one do after Mamurius had finished his work? (line 7)",
+    "options": [
+     "Tell the true shield from the others",
+     "Lift the true shield from the ground",
+     "Enter the temple of Jupiter",
+     "Learn the songs of the priests"
+    ],
+    "correctIndex": 0,
+    "explanation": "Scūtum vērum ā cēterīs distinguere means “to distinguish the genuine shield from the others.”",
+    "withhold": [],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 12
+   }
+  ],
+  "rs17": [
+   {
+    "candidateId": "rs17:candidate:10",
+    "category": "read",
+    "prompt": "Where were the books kept? (line 9)",
+    "options": [
+     "On the Capitol",
+     "In the king’s palace",
+     "In the Roman Forum",
+     "In the old woman’s house"
+    ],
+    "correctIndex": 0,
+    "explanation": "In Capitōliō servābantur means “they were kept on the Capitol.”",
+    "withhold": [],
+    "lines": [
+     9
+    ],
+    "reviewNumber": 12
+   }
+  ],
+  "rs21": [
+   {
+    "candidateId": "rs21:candidate:3",
+    "category": "read",
+    "prompt": "What does Sextus say he is looking for in Gabii? (line 3)",
+    "options": [
+     "Safety",
+     "Soldiers",
+     "Money",
+     "A teacher"
+    ],
+    "correctIndex": 0,
+    "explanation": "Salūtem petō means “I am seeking safety.”",
+    "withhold": [],
+    "lines": [
+     3
+    ],
+    "reviewNumber": 4
+   },
+   {
+    "candidateId": "rs21:candidate:4",
+    "category": "read",
+    "prompt": "Where does Tarquin go after the messenger arrives? (line 6)",
+    "options": [
+     "Into the garden",
+     "Into the temple",
+     "Into the Forum",
+     "Into the camp"
+    ],
+    "correctIndex": 0,
+    "explanation": "In hortum trānsiit means “he went across into the garden.” In with the accusative shows motion.",
+    "withhold": [
+     [
+      6,
+      5,
+      7
+     ]
+    ],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 5
+   }
+  ],
+  "rs22": [
+   {
+    "candidateId": "rs22:candidate:3",
+    "category": "read",
+    "prompt": "How does Brutus hide what he is doing? (line 7)",
+    "options": [
+     "He falls as if by accident.",
+     "He waits until everyone is asleep.",
+     "He sends the princes away.",
+     "He covers his face with his toga."
+    ],
+    "correctIndex": 0,
+    "explanation": "Quasi imprūdēns cecidit means “he fell as if by accident.”",
+    "withhold": [],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 10
+   }
+  ],
+  "rs25": [
+   {
+    "candidateId": "rs25:candidate:3",
+    "category": "read",
+    "prompt": "What danger does Cloelia face as she swims across the Tiber? (line 3)",
+    "options": [
+     "The enemy’s weapons",
+     "A sudden storm",
+     "A broken bridge",
+     "A second river"
+    ],
+    "correctIndex": 0,
+    "explanation": "Inter tēla hostium means “amid the weapons of the enemy.”",
+    "withhold": [],
+    "lines": [
+     3
+    ],
+    "reviewNumber": 5
+   }
+  ],
+  "rs29": [
+   {
+    "candidateId": "rs29:candidate:5",
+    "category": "read",
+    "prompt": "What does Brennus throw onto the scale? (line 7)",
+    "options": [
+     "His sword",
+     "His helmet",
+     "His shield",
+     "His gold"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gladium in lancem iēcit means “he threw his sword onto the scale pan.”",
+    "withhold": [],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 10
+   }
+  ],
+  "rs28": [
+   {
+    "candidateId": "rs28:candidate:4",
+    "category": "grammar",
+    "prompt": "What answer does Curtius expect when he begins his question with Nōnne? (line 5)",
+    "options": [
+     "Yes",
+     "No",
+     "A person’s name",
+     "A place"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nōnne introduces a question that expects the answer “yes”: “Surely it is arms and courage?”",
+    "withhold": [],
+    "lines": [
+     5
+    ],
+    "reviewNumber": 6
+   },
+   {
+    "candidateId": "rs28:candidate:5",
+    "category": "grammar",
+    "prompt": "What tense is iēcerant in line 3?",
+    "options": [
+     "Pluperfect",
+     "Perfect",
+     "Imperfect",
+     "Future"
+    ],
+    "correctIndex": 0,
+    "explanation": "The perfect stem iēc- with -erant gives the pluperfect: “they had thrown.” Anteā, “previously,” fits this tense.",
+    "withhold": [
+     [
+      3,
+      3,
+      6
+     ]
+    ],
+    "lines": [
+     3
+    ],
+    "reviewNumber": 5
+   },
+   {
+    "candidateId": "rs28:candidate:11",
+    "category": "read",
+    "prompt": "What does ad hunc diem tell us about the place’s name? (line 8)",
+    "options": [
+     "It is still in use.",
+     "It was used for one day.",
+     "It was changed that same day.",
+     "It will be used in the future."
+    ],
+    "correctIndex": 0,
+    "explanation": "Ad hunc diem means “to this day.”",
+    "withhold": [
+     [
+      8,
+      5,
+      7
+     ]
+    ],
+    "lines": [
+     8
+    ],
+    "reviewNumber": 12
+   }
+  ],
+  "rs-manlius": [
+   {
+    "candidateId": "rs-manlius:candidate:4",
+    "category": "read",
+    "prompt": "What does Manlius do with the Gaul’s neck-ring? (line 6)",
+    "options": [
+     "He puts it on his own neck.",
+     "He gives it to the dictator.",
+     "He throws it into the river.",
+     "He sends it back to the Gauls."
+    ],
+    "correctIndex": 0,
+    "explanation": "Suō collō imposuit means “he put it on his own neck.”",
+    "withhold": [
+     [
+      6,
+      17,
+      19
+     ]
+    ],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 5
+   }
+  ],
+  "rs-regulus": [
+   {
+    "candidateId": "rs-regulus:v1:2",
+    "category": "read",
+    "prompt": "How does Regulus describe the captives? (line 6)",
+    "options": [
+     "As young men and excellent commanders",
+     "As young men without experience",
+     "As old men and excellent commanders",
+     "As old men without strength"
+    ],
+    "correctIndex": 0,
+    "explanation": "Iuvenēs sunt et ducēs optimī describes the captives. Regulus calls himself the old man: iam senex sum.",
+    "withhold": [],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 5
+   }
+  ],
+  "rs34": [
+   {
+    "candidateId": "rs34:candidate:6",
+    "category": "read",
+    "prompt": "What does Hanno want to know? (line 8)",
+    "options": [
+     "Why Hannibal still needs money and soldiers after so great a victory",
+     "Why Hannibal has not returned to Carthage after so great a victory",
+     "Why Mago brought back rings and not captured soldiers",
+     "Why the Romans had sent so many commanders into battle"
+    ],
+    "correctIndex": 0,
+    "explanation": "Hanno asks cūr adhūc pecūniam et mīlitēs petit, “why does he still ask for money and soldiers?”",
+    "withhold": [],
+    "lines": [
+     8
+    ],
+    "reviewNumber": 10
+   }
+  ],
+  "rs37": [
+   {
+    "candidateId": "rs37:candidate:10",
+    "category": "read",
+    "prompt": "What does Cato object to? (line 6)",
+    "options": [
+     "Women rushing out and addressing other women’s husbands",
+     "Women refusing to speak to their own husbands",
+     "Tribunes hiding from the women in their houses",
+     "Husbands sending their wives to the Forum"
+    ],
+    "correctIndex": 0,
+    "explanation": "Virōs aliēnōs appellant means “they address other women’s husbands.”",
+    "withhold": [],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 11
+   }
+  ],
+  "rs35": [
+   {
+    "candidateId": "rs35:candidate:4",
+    "category": "read",
+    "prompt": "Where does Cato carry the fig? (line 2)",
+    "options": [
+     "In his toga",
+     "In a basket",
+     "In a jar",
+     "In a slave’s hands"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fīcum recentem in togā habēbat means “he had a fresh fig in his toga.”",
+    "withhold": [],
+    "lines": [
+     2
+    ],
+    "reviewNumber": 3
+   },
+   {
+    "candidateId": "rs35:candidate:5",
+    "category": "read",
+    "prompt": "What does line 8 say about Cato’s words?",
+    "options": [
+     "The Romans remember them.",
+     "The Romans regret them.",
+     "The senators reject them.",
+     "The senators laugh at them."
+    ],
+    "correctIndex": 0,
+    "explanation": "Memoriā tenent, literally “they hold in memory,” means “they remember.”",
+    "withhold": [
+     [
+      8,
+      4,
+      5
+     ]
+    ],
+    "lines": [
+     8
+    ],
+    "reviewNumber": 11
+   },
+   {
+    "candidateId": "rs35:candidate:6",
+    "category": "grammar",
+    "prompt": "What does tantum mean in iter trium diērum tantum? (line 6)",
+    "options": [
+     "only",
+     "so great",
+     "as much",
+     "again"
+    ],
+    "correctIndex": 0,
+    "explanation": "Here tantum is an adverb: “a journey of only three days.”",
+    "withhold": [
+     [
+      6,
+      8,
+      11
+     ]
+    ],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 8
+   }
+  ],
+  "rs38": [
+   {
+    "candidateId": "rs38:candidate:2",
+    "category": "grammar",
+    "prompt": "What does ipse add in Scīpiō ipse? (line 4)",
+    "options": [
+     "Emphasis: it was Scipio himself.",
+     "Doubt: it was perhaps Scipio.",
+     "Comparison: it was a man like Scipio.",
+     "Possession: it was Scipio’s own statue."
+    ],
+    "correctIndex": 0,
+    "explanation": "Ipse is an intensive pronoun. The Segestans stress who gave the statue back.",
+    "withhold": [],
+    "lines": [
+     4
+    ],
+    "reviewNumber": 8
+   },
+   {
+    "candidateId": "rs38:candidate:11",
+    "category": "grammar",
+    "prompt": "Why is iussīs dative in line 6?",
+    "options": [
+     "Pārēre takes the dative.",
+     "It shows the time of the action.",
+     "It agrees with Segestānī.",
+     "It is the indirect object of timēbant."
+    ],
+    "correctIndex": 0,
+    "explanation": "Pāreō, “obey,” takes a dative: iussīs Verris pārēre, “to obey Verres’ orders.”",
+    "withhold": [
+     [
+      6,
+      5,
+      7
+     ]
+    ],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 11
+   }
+  ],
+  "rs40": [
+   {
+    "candidateId": "rs40:candidate:2",
+    "category": "read",
+    "prompt": "What happened to the war with Rome? (line 6)",
+    "options": [
+     "It was renewed.",
+     "It was ended.",
+     "It was forgotten.",
+     "It was forbidden."
+    ],
+    "correctIndex": 0,
+    "explanation": "Bellum … renovātum est means “the war was renewed.”",
+    "withhold": [
+     [
+      6,
+      10,
+      11
+     ]
+    ],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 9
+   }
+  ],
+  "rs48": [
+   {
+    "candidateId": "rs48:candidate:8",
+    "category": "read",
+    "prompt": "Why was the Rostra significant in Cicero’s life? (line 7)",
+    "options": [
+     "He had given his most famous speeches there.",
+     "He had been elected consul there.",
+     "He had first met Antony there.",
+     "He had written the Philippics there."
+    ],
+    "correctIndex": 0,
+    "explanation": "Ubi ille ōrātiōnēs clārissimās habuerat means “where he had given his most famous speeches.”",
+    "withhold": [],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 10
+   }
+  ],
+  "rs49": [
+   {
+    "candidateId": "rs49:candidate:8",
+    "category": "read",
+    "prompt": "What does Octavian order? (line 7)",
+    "options": [
+     "That Cleopatra be buried with Antony",
+     "That Cleopatra be buried in Rome",
+     "That Antony be buried alone",
+     "That Antony’s tomb be destroyed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Eam cum Antōniō sepelīrī iussit means “he ordered her to be buried with Antony.”",
+    "withhold": [],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 11
+   }
+  ],
+  "rs50": [
+   {
+    "candidateId": "rs50:candidate:4",
+    "category": "read",
+    "prompt": "From where do the hangings fall? (line 4)",
+    "options": [
+     "From the ceiling",
+     "From the table",
+     "From the window",
+     "From the door"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dē tēctō means “down from the ceiling.”",
+    "withhold": [],
+    "lines": [
+     4
+    ],
+    "reviewNumber": 6
+   },
+   {
+    "candidateId": "rs50:candidate:11",
+    "category": "read",
+    "prompt": "Why was Fundanius able to describe the dinner? (line 7)",
+    "options": [
+     "He had been one of the guests.",
+     "He had been one of the cooks.",
+     "He had heard about it from Maecenas.",
+     "He had read about it in a poem."
+    ],
+    "correctIndex": 0,
+    "explanation": "Quī inter hospitēs erat means “who was among the guests.”",
+    "withhold": [],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 12
+   }
+  ],
+  "rs52": [
+   {
+    "candidateId": "rs52:candidate:4",
+    "category": "read",
+    "prompt": "What does line 8 conclude about emperors?",
+    "options": [
+     "Even dead emperors were mocked.",
+     "Only living emperors were mocked.",
+     "Emperors mocked other people.",
+     "No one dared to mock an emperor."
+    ],
+    "correctIndex": 0,
+    "explanation": "Etiam means “even,” and imperātōrēs mortuī is the subject of dērīdēbantur.",
+    "withhold": [],
+    "lines": [
+     8
+    ],
+    "reviewNumber": 11
+   },
+   {
+    "candidateId": "rs52:candidate:8",
+    "category": "grammar",
+    "prompt": "What case is Senecae in Senecae tribuitur? (line 6)",
+    "options": [
+     "Dative",
+     "Genitive",
+     "Nominative",
+     "Ablative"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tribuitur, “is attributed,” takes a dative: “is attributed to Seneca.”",
+    "withhold": [
+     [
+      6,
+      1,
+      2
+     ]
+    ],
+    "lines": [
+     6
+    ],
+    "reviewNumber": 8
+   },
+   {
+    "candidateId": "rs52:candidate:9",
+    "category": "read",
+    "prompt": "Where does Claudius finally go in the story? (line 7)",
+    "options": [
+     "To the underworld",
+     "To the Senate",
+     "To the island of Capri",
+     "To the house of Agrippina"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dēnique ad īnferōs dēscendit means “finally he goes down to the underworld.”",
+    "withhold": [
+     [
+      7,
+      14,
+      15
+     ]
+    ],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 9
+   }
+  ],
+  "ld55": [
+   {
+    "candidateId": "ld55:candidate:3",
+    "category": "read",
+    "prompt": "What does the uncle’s friend do to Pliny and his mother? (line 4)",
+    "options": [
+     "He scolds them.",
+     "He ignores them.",
+     "He comforts them.",
+     "He reads to them."
+    ],
+    "correctIndex": 0,
+    "explanation": "Reprehendit means “he rebuked” or “scolded.”",
+    "withhold": [
+     [
+      4,
+      11,
+      11
+     ]
+    ],
+    "lines": [
+     4
+    ],
+    "reviewNumber": 6
+   }
+  ],
+  "rs51": [
+   {
+    "candidateId": "rs51:candidate:5",
+    "category": "grammar",
+    "prompt": "How is religiōsius used in line 4?",
+    "options": [
+     "As a comparative adverb with celebrābat",
+     "As a comparative adjective with diem",
+     "As a superlative adverb with celebrābat",
+     "As a noun, the object of celebrābat"
+    ],
+    "correctIndex": 0,
+    "explanation": "Religiōsius quam means “more devoutly than.” It describes how Silius celebrated.",
+    "withhold": [
+     [
+      4,
+      4,
+      7
+     ]
+    ],
+    "lines": [
+     4
+    ],
+    "reviewNumber": 6
+   },
+   {
+    "candidateId": "rs51:candidate:7",
+    "category": "read",
+    "prompt": "How often did Silius visit the tomb? (line 3)",
+    "options": [
+     "Often",
+     "Once a year",
+     "Only once",
+     "Never"
+    ],
+    "correctIndex": 0,
+    "explanation": "Saepe ībat means “he often went.”",
+    "withhold": [],
+    "lines": [
+     3
+    ],
+    "reviewNumber": 4
+   },
+   {
+    "candidateId": "rs51:candidate:9",
+    "category": "grammar",
+    "prompt": "Why is brevitāte ablative in line 7?",
+    "options": [
+     "It follows the preposition dē.",
+     "It shows the time of the action.",
+     "It is the agent of cōgitābat.",
+     "It is part of an ablative absolute."
+    ],
+    "correctIndex": 0,
+    "explanation": "Dē takes the ablative: dē brevitāte vītae hūmānae, “about the shortness of human life.”",
+    "withhold": [
+     [
+      7,
+      8,
+      10
+     ]
+    ],
+    "lines": [
+     7
+    ],
+    "reviewNumber": 11
+   }
+  ],
+  "rs53": [
+   {
+    "candidateId": "rs53:candidate:2",
+    "category": "grammar",
+    "prompt": "What kind of verb form is questus sum? (line 2)",
+    "options": [
+     "Deponent, with an active meaning",
+     "Passive, with a passive meaning",
+     "Future, with an active meaning",
+     "Imperative, giving a command"
+    ],
+    "correctIndex": 0,
+    "explanation": "Queror is deponent: questus sum looks passive but means “I have complained.”",
+    "withhold": [
+     [
+      2,
+      6,
+      7
+     ]
+    ],
+    "lines": [
+     2
+    ],
+    "reviewNumber": 3
+   }
+  ],
+  "ld56": [
+   {
+    "candidateId": "ld56:candidate:10",
+    "category": "grammar",
+    "prompt": "Why is Mārcum ipsum accusative? (line 9)",
+    "options": [
+     "It is the subject of an infinitive in indirect statement.",
+     "It is the direct object of dīcēbant.",
+     "It is the object of the preposition ad, understood.",
+     "It is in apposition to imbrem."
+    ],
+    "correctIndex": 0,
+    "explanation": "Dīcēbant introduces the indirect statement, and impetrāvisse is its infinitive: “others said that Marcus himself had obtained the rain by his prayers.”",
+    "withhold": [
+     [
+      9,
+      9,
+      10
+     ]
+    ],
+    "lines": [
+     9
+    ],
+    "reviewNumber": 12
+   },
+   {
+    "candidateId": "ld56:candidate:11",
+    "category": "read",
+    "prompt": "When did the enemy attack? (line 8)",
+    "options": [
+     "While the Romans were drinking",
+     "Before the rain began",
+     "While the Romans were asleep",
+     "After the Romans had crossed the river"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dum Rōmānī bibēbant means “while the Romans were drinking.”",
+    "withhold": [],
+    "lines": [
+     8
+    ],
+    "reviewNumber": 10
+   }
+  ],
+  "ld57": [
+   {
+    "candidateId": "ld57:candidate:1",
+    "category": "read",
+    "prompt": "How does Lactantius describe the sign? (line 5)",
+    "options": [
+     "As a mark turned on its side, with its top bent round",
+     "As a cross of light in the midday sky",
+     "As a ring of stars above the bridge",
+     "As a spear with its point turned down"
+    ],
+    "correctIndex": 0,
+    "explanation": "Trānsversam means “turned on its side,” and summō capite circumflexō means “with its top bent round.” The cross of light comes from Eusebius, not Lactantius.",
+    "withhold": [
+     [
+      5,
+      2,
+      7
+     ]
+    ],
+    "lines": [
+     5
+    ],
+    "reviewNumber": 5
+   },
+   {
+    "candidateId": "ld57:candidate:3",
+    "category": "read",
+    "prompt": "What claim does the final line make? (line 10)",
+    "options": [
+     "That the Roman Empire had come to a new age",
+     "That the Roman Empire had come to an end",
+     "That the Roman Empire had a new capital",
+     "That the Roman Empire had returned to its old gods"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ad novam aetātem vēnit means “came to a new age.”",
+    "withhold": [],
+    "lines": [
+     10
+    ],
+    "reviewNumber": 12
+   },
+   {
+    "candidateId": "ld57:candidate:6",
+    "category": "read",
+    "prompt": "How does the passage describe Maxentius? (line 1)",
+    "options": [
+     "As the other emperor",
+     "As a rebellious general",
+     "As a foreign king",
+     "As an officer in Constantine’s army"
+    ],
+    "correctIndex": 0,
+    "explanation": "Alterō imperātōre stands in apposition to Maxentiō: “with Maxentius, the other emperor.”",
+    "withhold": [],
+    "lines": [
+     1
+    ],
+    "reviewNumber": 2
+   },
+   {
+    "candidateId": "ld57:candidate:11",
+    "category": "read",
+    "prompt": "To whom did Constantine and Licinius grant freedom of religion? (line 9)",
+    "options": [
+     "To everyone",
+     "To Christians only",
+     "To the people of Rome only",
+     "To the soldiers who had fought at the bridge"
+    ],
+    "correctIndex": 0,
+    "explanation": "Omnibus is dative plural: “to all.” The grant was not limited to Christians.",
+    "withhold": [],
+    "lines": [
+     9
+    ],
+    "reviewNumber": 11
+   }
+  ]
+ },
+ "questionOrder": {
+  "rs8": [
+   "rs8:candidate:0",
+   "rs8:candidate:1",
+   "rs8:candidate:5",
+   "rs8:candidate:4",
+   "rs8:candidate:6",
+   "rs8:candidate:2",
+   "rs8:candidate:7",
+   "rs8:candidate:8",
+   "rs8:candidate:3",
+   "rs8:candidate:9"
+  ],
+  "gt10": [
+   "gt10:candidate:0",
+   "gt10:candidate:1",
+   "gt10:candidate:2",
+   "gt10:candidate:3",
+   "gt10:candidate:4",
+   "gt10:candidate:7",
+   "gt10:candidate:8",
+   "gt10:candidate:5",
+   "gt10:candidate:6",
+   "gt10:candidate:9"
+  ],
+  "rs13": [
+   "rs13:candidate:0",
+   "rs13:candidate:1",
+   "rs13:candidate:2",
+   "rs13:candidate:3",
+   "rs13:candidate:4",
+   "rs13:candidate:5",
+   "rs13:candidate:10",
+   "rs13:candidate:6",
+   "rs13:candidate:7",
+   "rs13:candidate:11",
+   "rs13:candidate:9",
+   "rs13:candidate:8"
+  ],
+  "rs15": [
+   "rs15:candidate:0",
+   "rs15:candidate:2",
+   "rs15:candidate:1",
+   "rs15:candidate:3",
+   "rs15:candidate:4",
+   "rs15:candidate:5",
+   "rs15:candidate:6",
+   "rs15:candidate:8",
+   "rs15:candidate:9",
+   "rs15:candidate:7",
+   "rs15:candidate:10",
+   "rs15:candidate:11"
+  ],
+  "rs16": [
+   "rs16:candidate:0",
+   "rs16:candidate:1",
+   "rs16:candidate:2",
+   "rs16:candidate:3",
+   "rs16:candidate:4",
+   "rs16:candidate:6",
+   "rs16:candidate:5",
+   "rs16:candidate:10",
+   "rs16:candidate:7",
+   "rs16:candidate:8",
+   "rs16:candidate:9",
+   "rs16:candidate:11"
+  ],
+  "gt17": [
+   "gt17:candidate:0",
+   "gt17:candidate:2",
+   "gt17:candidate:3",
+   "gt17:candidate:4",
+   "gt17:candidate:5",
+   "gt17:candidate:1",
+   "gt17:candidate:7",
+   "gt17:candidate:6",
+   "gt17:candidate:9",
+   "gt17:candidate:8"
+  ],
+  "rs22": [
+   "rs22:candidate:0",
+   "rs22:candidate:2",
+   "rs22:candidate:7",
+   "rs22:candidate:1",
+   "rs22:candidate:4",
+   "rs22:candidate:5",
+   "rs22:candidate:6",
+   "rs22:candidate:8",
+   "rs22:candidate:9",
+   "rs22:candidate:3",
+   "rs22:candidate:10",
+   "rs22:candidate:11"
+  ],
+  "gt24": [
+   "gt24:candidate:0",
+   "gt24:candidate:1",
+   "gt24:candidate:2",
+   "gt24:candidate:9",
+   "gt24:candidate:3",
+   "gt24:candidate:5",
+   "gt24:candidate:6",
+   "gt24:candidate:8",
+   "gt24:candidate:7",
+   "gt24:candidate:4"
+  ],
+  "rs29": [
+   "rs29:candidate:0",
+   "rs29:candidate:1",
+   "rs29:candidate:2",
+   "rs29:candidate:3",
+   "rs29:candidate:4",
+   "rs29:candidate:6",
+   "rs29:candidate:7",
+   "rs29:candidate:8",
+   "rs29:candidate:9",
+   "rs29:candidate:5",
+   "rs29:candidate:10",
+   "rs29:candidate:11"
+  ],
+  "rs28": [
+   "rs28:candidate:0",
+   "rs28:candidate:1",
+   "rs28:candidate:2",
+   "rs28:candidate:3",
+   "rs28:candidate:5",
+   "rs28:candidate:4",
+   "rs28:candidate:6",
+   "rs28:candidate:7",
+   "rs28:candidate:8",
+   "rs28:candidate:9",
+   "rs28:candidate:10",
+   "rs28:candidate:11"
+  ],
+  "gt30": [
+   "gt30:candidate:1",
+   "gt30:candidate:0",
+   "gt30:candidate:2",
+   "gt30:candidate:4",
+   "gt30:candidate:3",
+   "gt30:candidate:5",
+   "gt30:candidate:6",
+   "gt30:candidate:7",
+   "gt30:candidate:8",
+   "gt30:candidate:9"
+  ],
+  "rs-regulus": [
+   "rs-regulus:v1:0",
+   "rs-regulus:v1:1",
+   "rs-regulus:v1:3",
+   "rs-regulus:v1:4",
+   "rs-regulus:v1:2",
+   "rs-regulus:v1:5",
+   "rs-regulus:v1:6",
+   "rs-regulus:v1:7",
+   "rs-regulus:v1:8",
+   "rs-regulus:v1:9"
+  ],
+  "rs34": [
+   "rs34:candidate:0",
+   "rs34:candidate:1",
+   "rs34:candidate:2",
+   "rs34:candidate:3",
+   "rs34:candidate:4",
+   "rs34:candidate:5",
+   "rs34:candidate:7",
+   "rs34:candidate:8",
+   "rs34:candidate:9",
+   "rs34:candidate:6",
+   "rs34:candidate:10",
+   "rs34:candidate:11"
+  ],
+  "rs37": [
+   "rs37:candidate:0",
+   "rs37:candidate:1",
+   "rs37:candidate:11",
+   "rs37:candidate:2",
+   "rs37:xxxv:v1:3",
+   "rs37:xxxv:v1:4",
+   "rs37:candidate:5",
+   "rs37:candidate:6",
+   "rs37:candidate:7",
+   "rs37:candidate:8",
+   "rs37:candidate:10",
+   "rs37:xxxv:v1:9"
+  ],
+  "rs35": [
+   "rs35:candidate:0",
+   "rs35:candidate:1",
+   "rs35:candidate:4",
+   "rs35:candidate:2",
+   "rs35:candidate:3",
+   "rs35:candidate:7",
+   "rs35:candidate:8",
+   "rs35:candidate:6",
+   "rs35:candidate:9",
+   "rs35:candidate:10",
+   "rs35:candidate:5",
+   "rs35:candidate:11"
+  ],
+  "gt36": [
+   "gt36:candidate:0",
+   "gt36:candidate:1",
+   "gt36:candidate:2",
+   "gt36:candidate:6",
+   "gt36:candidate:3",
+   "gt36:candidate:4",
+   "gt36:candidate:5",
+   "gt36:candidate:7",
+   "gt36:candidate:9",
+   "gt36:candidate:8"
+  ],
+  "rs40": [
+   "rs40:candidate:0",
+   "rs40:candidate:1",
+   "rs40:candidate:3",
+   "rs40:candidate:4",
+   "rs40:candidate:5",
+   "rs40:candidate:6",
+   "rs40:candidate:7",
+   "rs40:candidate:8",
+   "rs40:candidate:2",
+   "rs40:candidate:9",
+   "rs40:candidate:10",
+   "rs40:candidate:11"
+  ],
+  "rs38": [
+   "rs38:candidate:0",
+   "rs38:candidate:9",
+   "rs38:candidate:1",
+   "rs38:candidate:4",
+   "rs38:candidate:3",
+   "rs38:candidate:5",
+   "rs38:candidate:6",
+   "rs38:candidate:2",
+   "rs38:candidate:7",
+   "rs38:candidate:8",
+   "rs38:candidate:11",
+   "rs38:candidate:10"
+  ],
+  "gt45": [
+   "gt45:candidate:0",
+   "gt45:candidate:2",
+   "gt45:candidate:3",
+   "gt45:candidate:4",
+   "gt45:candidate:5",
+   "gt45:candidate:9",
+   "gt45:candidate:6",
+   "gt45:candidate:8",
+   "gt45:candidate:1",
+   "gt45:candidate:7"
+  ],
+  "gt47": [
+   "gt47:artemidorus-v1:0",
+   "gt47:artemidorus-v1:2",
+   "gt47:artemidorus-v1:3",
+   "gt47:artemidorus-v1:4",
+   "gt47:artemidorus-v1:5",
+   "gt47:artemidorus-v1:6",
+   "gt47:artemidorus-v1:7",
+   "gt47:artemidorus-v1:1",
+   "gt47:artemidorus-v1:8",
+   "gt47:artemidorus-v1:9"
+  ],
+  "rs48": [
+   "rs48:candidate:0",
+   "rs48:candidate:1",
+   "rs48:candidate:2",
+   "rs48:candidate:3",
+   "rs48:candidate:4",
+   "rs48:candidate:5",
+   "rs48:candidate:6",
+   "rs48:candidate:7",
+   "rs48:candidate:9",
+   "rs48:candidate:8",
+   "rs48:candidate:10",
+   "rs48:candidate:11"
+  ],
+  "rs49": [
+   "rs49:candidate:0",
+   "rs49:candidate:1",
+   "rs49:candidate:2",
+   "rs49:candidate:3",
+   "rs49:candidate:4",
+   "rs49:candidate:5",
+   "rs49:candidate:6",
+   "rs49:candidate:7",
+   "rs49:candidate:9",
+   "rs49:candidate:10",
+   "rs49:candidate:8",
+   "rs49:candidate:11"
+  ],
+  "rs50": [
+   "rs50:candidate:0",
+   "rs50:candidate:1",
+   "rs50:candidate:2",
+   "rs50:candidate:3",
+   "rs50:candidate:5",
+   "rs50:candidate:4",
+   "rs50:candidate:6",
+   "rs50:candidate:7",
+   "rs50:candidate:8",
+   "rs50:candidate:9",
+   "rs50:candidate:10",
+   "rs50:candidate:11"
+  ],
+  "rs52": [
+   "rs52:candidate:0",
+   "rs52:candidate:1",
+   "rs52:candidate:2",
+   "rs52:candidate:3",
+   "rs52:candidate:5",
+   "rs52:candidate:6",
+   "rs52:candidate:7",
+   "rs52:candidate:8",
+   "rs52:candidate:9",
+   "rs52:candidate:10",
+   "rs52:candidate:4",
+   "rs52:candidate:11"
+  ],
+  "gt52": [
+   "gt52:candidate:1",
+   "gt52:candidate:0",
+   "gt52:candidate:2",
+   "gt52:candidate:3",
+   "gt52:candidate:4",
+   "gt52:candidate:5",
+   "gt52:candidate:6",
+   "gt52:candidate:7",
+   "gt52:candidate:8",
+   "gt52:candidate:9"
+  ],
+  "ld55": [
+   "ld55:candidate:0",
+   "ld55:candidate:1",
+   "ld55:candidate:2",
+   "ld55:candidate:4",
+   "ld55:candidate:5",
+   "ld55:candidate:3",
+   "ld55:candidate:6",
+   "ld55:candidate:7",
+   "ld55:candidate:8",
+   "ld55:candidate:9",
+   "ld55:candidate:10",
+   "ld55:candidate:11"
+  ],
+  "rs51": [
+   "rs51:candidate:0",
+   "rs51:candidate:1",
+   "rs51:candidate:2",
+   "rs51:candidate:7",
+   "rs51:candidate:10",
+   "rs51:candidate:5",
+   "rs51:candidate:3",
+   "rs51:candidate:4",
+   "rs51:candidate:6",
+   "rs51:candidate:8",
+   "rs51:candidate:9",
+   "rs51:candidate:11"
+  ],
+  "ld56": [
+   "ld56:candidate:0",
+   "ld56:candidate:1",
+   "ld56:candidate:2",
+   "ld56:candidate:3",
+   "ld56:candidate:4",
+   "ld56:candidate:5",
+   "ld56:candidate:7",
+   "ld56:candidate:6",
+   "ld56:candidate:8",
+   "ld56:candidate:11",
+   "ld56:candidate:9",
+   "ld56:candidate:10"
+  ],
+  "ld57": [
+   "ld57:candidate:0",
+   "ld57:candidate:6",
+   "ld57:candidate:2",
+   "ld57:candidate:4",
+   "ld57:candidate:1",
+   "ld57:candidate:5",
+   "ld57:candidate:7",
+   "ld57:candidate:8",
+   "ld57:candidate:9",
+   "ld57:candidate:10",
+   "ld57:candidate:11",
+   "ld57:candidate:3"
+  ],
+  "gt57": [
+   "gt57:candidate:1",
+   "gt57:candidate:2",
+   "gt57:candidate:3",
+   "gt57:candidate:4",
+   "gt57:candidate:5",
+   "gt57:candidate:6",
+   "gt57:candidate:0",
+   "gt57:candidate:8",
+   "gt57:candidate:7",
+   "gt57:candidate:9"
+  ]
+ },
+ "introductionEdits": [
+  {
+   "id": "rs7",
+   "paragraph": 0,
+   "from": "temporarily removes the greatest Trojan warrior from the battlefield, Hector, and presents",
+   "to": "temporarily removes Hector, the greatest Trojan warrior, from the battlefield and presents"
+  },
+  {
+   "id": "rs8",
+   "paragraph": 0,
+   "from": "a Greek word that the Roman poet Vergil accurately rendered as *memorem iram*, “mindful anger,” in Latin",
+   "to": "a Greek word for wrath that the Roman poet Vergil echoes at the opening of the *Aeneid* in *memorem … īram*, “mindful anger”"
+  },
+  {
+   "id": "rs28",
+   "paragraph": 0,
+   "from": "if they sacrificed \"what",
+   "to": "if they cast \"what"
+  },
+  {
+   "id": "gt30",
+   "paragraph": 0,
+   "from": "fighting it, was an ancient “shock and awe” tactic.",
+   "to": "facing it, made for an ancient version of “shock and awe.”"
+  },
+  {
+   "id": "rs30",
+   "paragraph": 0,
+   "from": "Among the many ancient expressions that have survived today is the phrase",
+   "to": "Among the many expressions we owe to the ancient world is the phrase"
+  },
+  {
+   "id": "rs30",
+   "paragraph": 0,
+   "from": "a kind of cavalry with which",
+   "to": "a weapon with which"
+  },
+  {
+   "id": "rs34",
+   "paragraph": 1,
+   "from": "The speech that follows is therefore",
+   "to": "The account that follows is therefore"
+  },
+  {
+   "id": "rs34",
+   "paragraph": 1,
+   "from": "marshalled",
+   "to": "marshaled"
+  },
+  {
+   "id": "rs37",
+   "paragraph": 0,
+   "from": "their use of carriages within Rome",
+   "to": "their use of carriages in Rome and other towns"
+  },
+  {
+   "id": "rs36",
+   "paragraph": 0,
+   "from": "who defeated him at Zama",
+   "to": "who had defeated him at Zama"
+  },
+  {
+   "id": "rs41",
+   "paragraph": 0,
+   "from": "their own freedoms",
+   "to": "their own freedom"
+  },
+  {
+   "id": "rs41",
+   "paragraph": 1,
+   "from": "exceptionally difficult for the Roman Republic.",
+   "to": "exceptionally difficult for the Roman Republic to suppress."
+  },
+  {
+   "id": "rs42",
+   "paragraph": 0,
+   "from": "a fair measure by which to measure",
+   "to": "a fair standard by which to measure"
+  },
+  {
+   "id": "gt42",
+   "paragraph": 0,
+   "from": "reads somewhat different from",
+   "to": "reads somewhat differently from"
+  },
+  {
+   "id": "rs43",
+   "paragraph": 0,
+   "from": "conspiracy; however, it later gave him political enemies the pretext",
+   "to": "conspiracy, but it later gave his political enemies the pretext"
+  },
+  {
+   "id": "rs43",
+   "paragraph": 0,
+   "from": "without direct reference to any verbatim passage from a single letter",
+   "to": "without quoting any single letter verbatim"
+  },
+  {
+   "id": "rs45",
+   "paragraph": 0,
+   "from": "that artists have preferred and is the version you are about to read below",
+   "to": "that artists have preferred, and his is the version you are about to read"
+  },
+  {
+   "id": "rs45",
+   "paragraph": 0,
+   "from": "often precisely that the detail about",
+   "to": "often precisely the detail about"
+  },
+  {
+   "id": "gt45",
+   "paragraph": 0,
+   "from": "marching in its relief",
+   "to": "marching to its relief"
+  },
+  {
+   "id": "rs46",
+   "paragraph": 1,
+   "from": "a dialogue from the philosopher provides",
+   "to": "a philosophical dialogue provides"
+  },
+  {
+   "id": "rs48",
+   "paragraph": 0,
+   "from": "against Philip of Macedon as a threat to Greek independence",
+   "to": "against Philip of Macedon, whom he considered a threat to Greek independence"
+  },
+  {
+   "id": "rs48",
+   "paragraph": 0,
+   "from": "to understand the contest: he cast",
+   "to": "to understand their own contest in the same terms: he cast"
+  },
+  {
+   "id": "rs48",
+   "paragraph": 0,
+   "from": "appeared among the names of men proscribed",
+   "to": "appeared among those proscribed"
+  },
+  {
+   "id": "rs50",
+   "paragraph": 0,
+   "from": "patron and friend of Augustus",
+   "to": "patron and a friend of Augustus"
+  },
+  {
+   "id": "ld54",
+   "paragraph": 0,
+   "from": "to occupy the fortress of Masada fortified by Herod the Great, high above",
+   "to": "to occupy Masada, a fortress built up by Herod the Great high above"
+  },
+  {
+   "id": "ld54",
+   "paragraph": 1,
+   "from": "the Roman camp and siege works",
+   "to": "the Roman camps and siege works"
+  },
+  {
+   "id": "rs51",
+   "paragraph": 0,
+   "from": "saying he writes",
+   "to": "saying that he wrote"
+  }
+ ],
+ "sourceLabelEdits": [
+  {
+   "id": "rs52",
+   "from": "Cassius Dio 61.35",
+   "to": "Cassius Dio 60.35"
+  },
+  {
+   "id": "rs32",
+   "from": "(epitome tradition; edition verification pending)",
+   "to": "(epitome tradition)"
+  }
+ ]
+}
