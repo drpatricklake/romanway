@@ -86,6 +86,9 @@ try{
  assert.deepEqual(carthage.dictionary,['habitō','1st sg. imperfect active','I used to live']);
  assert.ok(carthage.old && carthage.old!==carthage.current);
  const authorRegister=JSON.parse(file('developer/bibliotheca/introduction-register.json')).records;
+ const manifest=JSON.parse(file('developer/bibliotheca/phase-h-integration-manifest.json')).readings;
+ assert.ok(authorRegister.every((record,i)=>record.id===manifest[i].id&&
+  record.status===manifest[i].introStatus&&record.status==='author-approved assembled'));
  const authorText=Object.fromEntries(authorRegister.filter(r=>r.paragraphs).map(r=>[r.id,[r.paragraphs,r.status]]));
  const renderedText=await page.evaluate(ids=>Object.fromEntries(ids.map(id=>{
   const row=qa.ladder.find(item=>item.id===id);
