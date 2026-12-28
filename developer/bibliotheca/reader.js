@@ -39,7 +39,8 @@ function installScrolls(rows) {
 
 // Keep the last published paper available for attempts and pinned assignments.
 function reviseScrollAssessments(edits, orders={}) {
- for (const [id, additions] of Object.entries(edits)) {
+ for (const id of new Set([...Object.keys(edits),...Object.keys(orders)])) {
+  const additions=edits[id] || [];
   const row = LADDER.find(reading=>reading.id===id);
   BibliothecaHistory.remember(row);
   const replacements = new Map(additions.map(item=>[item.candidateId,item]));
