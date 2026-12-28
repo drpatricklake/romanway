@@ -7,6 +7,7 @@ const data=JSON.parse(file('developer/bibliotheca/phase-i-editorial.json')).read
 const edits=JSON.parse(file('developer/bibliotheca/assessment-revisions.json'));
 const review=JSON.parse(file('developer/bibliotheca/question-review.json'));
 const gates=JSON.parse(file('developer/bibliotheca/gate-opening-revisions.json'));
+const decisions=JSON.parse(file('developer/bibliotheca/decisions-28-december.json'));
 const beforeGates=JSON.parse(JSON.stringify(data));
 assert.equal(Object.values(review.revisions).flat().length,19);
 for(const row of data){
@@ -25,6 +26,12 @@ for(const row of data){
   row.questionOrder.splice(to-1,0,question);
  }
  if(gates.passages[row.id])row.lines[gates.passages[row.id].line-1]=gates.passages[row.id].to;
+ for(const q of decisions.revisions[row.id]||[]){
+  const i=row.questions.findIndex(old=>old.candidateId===q.candidateId);
+  assert.ok(i>=0,row.id+' candidate');
+  row.questions[i]=q;
+ }
+ if(decisions.questionOrder[row.id])row.questionOrder=decisions.questionOrder[row.id];
  assert.ok(row.questions.every(q=>q.lines.length && !q.background),row.id+' passage evidence');
 }
 const forum=file('index.html').includes('function beginLocalPractice()');
@@ -68,11 +75,14 @@ try{
  const carthage=await page.evaluate(()=>({
   current:qa.ladder.find(r=>r.id==='gt36').lines[0],
   prior:qa.history.previousPaper('gt36')?.lines[0],
+  priorRevision:qa.history.previousPaper('gt36')?.revision,
+  currentRevision:qa.history.revision('gt36'),
   old:qa.history.originalPaper('gt36')?.lines[0],
   dictionary:qa.scrollEntry('gt36','habitābam',1,7)?.g
  }));
  assert.match(carthage.current,/Carthāgine habitābam/);
- assert.match(carthage.prior,/Carthāgine habitō/);
+ assert.match(carthage.prior,/Carthāgine habitābam/);
+ assert.notEqual(carthage.priorRevision,carthage.currentRevision);
  assert.deepEqual(carthage.dictionary,['habitō','1st sg. imperfect active','I used to live']);
  assert.ok(carthage.old && carthage.old!==carthage.current);
  const authorRegister=JSON.parse(file('developer/bibliotheca/introduction-register.json')).records;
@@ -423,7 +433,7 @@ try{
    if(s.biblio.history[id].length!==1)throw Error(id+' repeated migration');
   }
   return snapshot===JSON.stringify([s.forum.coins,s.forum.gp,s.biblio.paid,s.attempts]);
- },Object.keys({...edits,...review.revisions}));
+ },Object.keys({...edits,...review.revisions,...decisions.revisions,...decisions.questionOrder}));
  assert.ok(recent,'previous assessment migration and rewards');
  if(!forum){
   const pinned=await page.evaluate(()=>{
@@ -435,7 +445,7 @@ try{
    qa.ACT['open-biblioteca']({dataset:{}});
    __pilot.assignments=[];
    return view.includes('Earlier assignment · completed')&&view.includes('Prior 55-reading edition gt10')&&
-    view.includes(qa.nleItems(paper.set)[8].q)&&!view.includes(qa.nleItems(qa.sets[id])[8].q);
+    view.includes(qa.nleItems(paper.set)[5].q)&&!view.includes(qa.nleItems(qa.sets[id])[5].q);
   });
   assert.ok(pinned,'pinned Classroom assignment displays the earlier paper and submission');
  }
