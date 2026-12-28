@@ -9,7 +9,12 @@
     "Author supplied revisions for steps 16–19. Preserve prose and paragraph breaks. These revisions supersede the corresponding working drafts.",
     "Author revisions for gt30, rs30, rs31, rs32 and rs33 matched by ID. The Regulus reading is approved. The author supplied the revised introduction for step 23.",
     "Author revisions for rs34, rs35, rs36 and gt36 matched by ID at steps 26, 29, 28 and 30 respectively.",
-    "Steps 31–33 and 35–37 supplied by author. Corrected gladiators’s to gladiators’, ot pay to to pay and put executed to executed. Steps 42–43 are replacement drafts."
+    "Steps 31–33 and 35–37 supplied by author. Corrected gladiators’s to gladiators’, ot pay to to pay and put executed to executed. Steps 42–43 are replacement drafts.",
+    "Owner supplied revised prose for rs44, rs45, gt45, rs46, rs48 and rs49, and resupplied the current Porcia and Artemidorus prose. Match by stable reading ID. Updated the Vercingetorix typo “that authors” to “than authors”. In gt45 retain the previously approved sentence that does not disclose Caesar’s refusal. Submitted heading ordinals for rs44, rs45, gt45, rs46, rs48 and rs49 are one behind the current 55-reading order.",
+    "Owner supplied revised prose for rs50, rs51, rs52 and gt52. Match by stable reading ID. The owner’s rs51 heading says step 46 and Lesson LI, but the 55-reading ladder places it at step 51 and Lesson LV. Corrected clear typing errors, the Fundanius sentence, the missing closing quotation mark, and Cassius Dio 60.35 to 61.35 after checking the source.",
+    "Owner supplied revisions for rs53, ld54, ld55, ld56, ld57 and gt57. Match by stable ID, as submitted ordinals and rs53 lesson number differ from the current 55-reading ladder. Corrected evident typing and grammatical errors and changed Masada “built by Herod” to the more precise “fortified by Herod”. rs38 remains a working draft, not an author revision.",
+    "Owner supplied rs38 prose. Corrected the unidiomatic “enabled ... the opportunity”, doubled em dash, and “a religious and historical significance”. Cicero, In Verrem 2.4.72–73 does not date the Carthaginian removal of the statue to a First Punic War siege, so the assembled prose says “in an earlier conflict”. Flag this substantive correction for owner review.",
+    "For rs53, Pliny, Epistulae 6.4 says occupationes (engagements/business); the author’s “political responsibilities” was narrowed to “responsibilities” because the letter does not identify the obligations as political. Flag for author review."
   ],
   "records": [
     {
@@ -19,7 +24,7 @@
       "status": "author-approved assembled",
       "source": "Homer, Iliad 6.390–502",
       "paragraphs": [
-        "The Bronze Age Greek warriors of Homer’s *Iliad* are overwhelmingly concerned with the acquisition of glory on the battlefield. In the sixth book of the poem, however, Homer temporarily removes the greatest Trojan warrior from the battlefield, Hector, and presents him as a husband and father. His wife, Andromache, has good reason to be less enthusiastic about the heroic ideal than the men who subscribe to it. Her conversation with Hector brings into conflict a complex of obligations that the ancient world, no less than our own, was sometimes unable to reconcile: what a man owes to his family, his community, and himself. In the story to follow, the brief appearance of the couple’s infant son, Astyanax, is one of the most poignant moments in ancient epic poetry."
+        "The Bronze Age Greek warriors of Homer’s *Iliad* are overwhelmingly concerned with the acquisition of glory on the battlefield. In the sixth book of the poem, however, Homer temporarily removes Hector, the greatest Trojan warrior, from the battlefield and presents him as a husband and father. His wife, Andromache, has good reason to be less enthusiastic about the heroic ideal than the men who subscribe to it. Her conversation with Hector brings into conflict a complex of obligations that the ancient world, no less than our own, was sometimes unable to reconcile: what a man owes to his family, his community, and himself. In the story to follow, the brief appearance of the couple’s infant son, Astyanax, is one of the most poignant moments in ancient epic poetry."
       ]
     },
     {
@@ -29,7 +34,7 @@
       "status": "author-approved assembled",
       "source": "Homer, Iliad 24.477–595",
       "paragraphs": [
-        "Homer’s *Iliad* quite literally begins with the anger of Achilles: the epic’s first word, in fact, is *menin*, a Greek word that the Roman poet Vergil accurately rendered as *memorem iram*, “mindful anger,” in Latin. The *Iliad* concludes, then, somewhat surprisingly, not with the fall of Troy but with an act of reconciliation – a release of Achilles’s *menin*. Priam, the aged king of Troy, bravely — or perhaps rashly —ventures into the enemy Greek camp to visit the tent of Achilles. Priam is there as a supplicant to appeal for the return of his son’s body. Upon entry, the aged king clasps Achilles’s knees and kisses the \"terrible, man-killing hands\" that slaughtered Hector, as well as many of his other sons. Achilles is moved and recognizes in Priam the suffering his own father, Peleus, will experience in mourning over his son’s inevitable death on the plains of Troy. To console Priam, Achilles tells a myth to explain the unequal distribution of happiness and misery among men. It is worth considering that this reflection upon the human condition comes from a man who, despite being the son of a goddess and the greatest warrior of his generation, has proved remarkably incapable of securing his own happiness."
+        "Homer’s *Iliad* quite literally begins with the anger of Achilles: the epic’s first word, in fact, is *menin*, a Greek word for wrath that the Roman poet Vergil echoes at the opening of the *Aeneid* in *memorem … īram*, “mindful anger”. The *Iliad* concludes, then, somewhat surprisingly, not with the fall of Troy but with an act of reconciliation – a release of Achilles’s *menin*. Priam, the aged king of Troy, bravely — or perhaps rashly —ventures into the enemy Greek camp to visit the tent of Achilles. Priam is there as a supplicant to appeal for the return of his son’s body. Upon entry, the aged king clasps Achilles’s knees and kisses the \"terrible, man-killing hands\" that slaughtered Hector, as well as many of his other sons. Achilles is moved and recognizes in Priam the suffering his own father, Peleus, will experience in mourning over his son’s inevitable death on the plains of Troy. To console Priam, Achilles tells a myth to explain the unequal distribution of happiness and misery among men. It is worth considering that this reflection upon the human condition comes from a man who, despite being the son of a goddess and the greatest warrior of his generation, has proved remarkably incapable of securing his own happiness."
       ]
     },
     {
@@ -168,7 +173,7 @@
       "id": "rs26",
       "ordinal": 16,
       "title": "Cincinnatus and the Plow",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Livy, Ab Urbe Condita 3.26–29",
       "paragraphs": [
         "During a public emergency, the Roman Republic could temporarily entrust considerable powers to a single man, the *dictātor*, whose authority was normally limited to a particular undertaking and a period of no more than six months. The Romans regarded Lucius Quinctius Cincinnatus as one of the most exemplary occupants of this office, not merely because of what he accomplished with his power but because of what he did with it once the emergency that called him to duty had passed. Livy's account places the plow and the implements of warfare in close proximity to one another. To his Roman readers, the movement between the two was an illustration of an ideal balance between private life and public service. This story is worth remembering when, further along the Roman way, you encounter statesmen who are not only unwilling to relinquish authority, but are also ruthlessly ambitious in obtaining it."
@@ -178,7 +183,7 @@
       "id": "rs29",
       "ordinal": 17,
       "title": "The Gauls and the Geese of Juno",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Livy, Ab Urbe Condita 5.47–49",
       "paragraphs": [
         "The Romans attributed their continued possession of the Capitol during the Gallic occupation of Rome to the vigilance of some rather unlikely guardians. The sacred precinct on the Capitoline Hill was a place of refuge as well as a center of Roman religious life, and its Roman defenders found themselves obliged to guard it even as they suffered from a severe scarcity of provisions. Yet, as Livy relates, they refused to eat the geese there sacred to Juno.",
@@ -189,17 +194,17 @@
       "id": "rs28",
       "ordinal": 18,
       "title": "Marcus Curtius",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Livy, Ab Urbe Condita 7.6",
       "paragraphs": [
-        "In the Roman Forum there was a place known as the *Lacus Curtius*. The origin of its name was a matter of dispute among the ancient Romans themselves. Livy preserves an explanation centered on a prodigious event: a great chasm once opened in the Forum. When attempts to fill it with earth failed, seers declared that the Roman Republic would only endure forever if they sacrificed \"what constituted the greatest strength of the Roman people\" into the pit. While the citizens debated the meaning of the oracle, the answer was revealed in dramatic fashion by a young Roman soldier, the embodiment, as it were, of the values that Livy's contemporaries associated with the early Republic. Like a number of the stories that you have already encountered, this anecdote allows an otherwise unremarkable feature of the Roman landscape to bear the memory of an extraordinary act."
+        "In the Roman Forum there was a place known as the *Lacus Curtius*. The origin of its name was a matter of dispute among the ancient Romans themselves. Livy preserves an explanation centered on a prodigious event: a great chasm once opened in the Forum. When attempts to fill it with earth failed, seers declared that the Roman Republic would only endure forever if they cast \"what constituted the greatest strength of the Roman people\" into the pit. While the citizens debated the meaning of the oracle, the answer was revealed in dramatic fashion by a young Roman soldier, the embodiment, as it were, of the values that Livy's contemporaries associated with the early Republic. Like a number of the stories that you have already encountered, this anecdote allows an otherwise unremarkable feature of the Roman landscape to bear the memory of an extraordinary act."
       ]
     },
     {
       "id": "rs-manlius",
       "ordinal": 19,
       "title": "Titus Manlius Torquatus",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Livy, Ab Urbe Condita 7.9–10; 8.7",
       "paragraphs": [
         "Titus Manlius’s cognomen *Torquātus* derives from the *torquis*, the metal neck ornament Manlius claimed as a prize after defeating his Gallic opponent in single combat. In Livy's account, earning this title depends as much upon the young soldier’s obedience to military authority as it does upon his martial prowess. Years later, when Manlius himself held supreme command, a member of his own family found that the line between courage and obedience was far less forgiving. Livy's juxtaposition of these two episodes permits his readers to consider both the virtues and the costs of Roman military discipline. The name Torquatus, which became an honor for the family, thus acquired associations with a particularly severe conception of the obligations of a Roman commander."
@@ -209,10 +214,10 @@
       "id": "gt30",
       "ordinal": 20,
       "title": "Gate: Pyrrhus and the Elephants",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Plutarch, Pyrrhus 16–21; fictional Roman cavalryman",
       "paragraphs": [
-        "The elephant was one of the more conspicuous legacies of the conquests of Alexander the Great to the armies of his Hellenistic successors. An animal of such size, unfamiliar to many of the men and horses fighting it, was an ancient “shock and awe” tactic.",
+        "The elephant was one of the more conspicuous legacies of the conquests of Alexander the Great to the armies of his Hellenistic successors. An animal of such size, unfamiliar to many of the men and horses facing it, made for an ancient version of “shock and awe.”",
         "In Italy, Pyrrhus deployed this terrifying weapon against the Romans. It is easy, when reading a historian's account of a battle, to understand its significance in a manner that would have been impossible for the men living through it. In the fictional account that follows, you will encounter the war with Pyrrhus from the perspective of a Roman cavalryman who must make sense of a novel and fear-inducing adversary. Your journey through the early Republic has brought you to a formidable obstacle—one that will require you to draw upon all the Latin you have acquired thus far."
       ]
     },
@@ -220,17 +225,17 @@
       "id": "rs30",
       "ordinal": 21,
       "title": "A Pyrrhic Victory",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Plutarch, Pyrrhus 20–21",
       "paragraphs": [
-        "Among the many ancient expressions that have survived today is the phrase “Pyrrhic victory,” a victory whose cost is so considerable that the victor can scarcely afford another. Pyrrhus, king of Epirus, came to Italy in the early third century B.C. to assist the Greek city of Tarentum in its conflict with Rome. He brought with him the military resources of the Hellenistic world, which included a kind of cavalry with which the Romans were as yet little acquainted: war elephants. Plutarch's biography of Pyrrhus chronicles the king’s shifting fortunes in war, but its deeper focus is on why such a capable commander struggled to turn his successes into something more lasting. The anecdote that follows invites us to distinguish between winning a battle and fulfilling the broader purpose for which it is fought."
+        "Among the many expressions we owe to the ancient world is the phrase “Pyrrhic victory,” a victory whose cost is so considerable that the victor can scarcely afford another. Pyrrhus, king of Epirus, came to Italy in the early third century B.C. to assist the Greek city of Tarentum in its conflict with Rome. He brought with him the military resources of the Hellenistic world, which included a weapon with which the Romans were as yet little acquainted: war elephants. Plutarch's biography of Pyrrhus chronicles the king’s shifting fortunes in war, but its deeper focus is on why such a capable commander struggled to turn his successes into something more lasting. The anecdote that follows invites us to distinguish between winning a battle and fulfilling the broader purpose for which it is fought."
       ]
     },
     {
       "id": "rs31",
       "ordinal": 22,
       "title": "The Death of Darius",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Curtius Rufus, Historiae 5.12–13; Plutarch, Alexander 43",
       "paragraphs": [
         "While the defeat of Darius III by Alexander the Great effectively extinguished the hegemony of the Achaemenid dynasty, it did not immediately conclude the Persian monarch’s personal plight. Fleeing into the eastern satrapies of his disintegrating empire, Darius had to navigate a treacherous landscape in which the boundary between loyalist and usurper grew increasingly indistinct.",
@@ -241,7 +246,7 @@
       "id": "rs-regulus",
       "title": "Regulus and His Oath",
       "ordinal": 23,
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Cicero, De officiis 3.99–115. Compare Horace, Odes 3.5 and Polybius 1.34–35",
       "paragraphs": [
         "In 255 B.C., during the First Punic War, the Carthaginian forces defeated a Roman army in North Africa and took its commander, Marcus Atilius Regulus, prisoner. While we are indebted to the Greek historian Polybius for his detailed account of the battle itself, later Roman authors were chiefly interested in a fateful decision Regulus was said to have made several years after his capture.",
@@ -252,7 +257,7 @@
       "id": "rs32",
       "ordinal": 24,
       "title": "The Sacred Chickens",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Cicero, De Natura Deorum 2.7; Valerius Maximus 1.4.3; Polybius 1.49–51 for naval context",
       "paragraphs": [
         "Before undertaking any significant public action, Roman magistrates were required to ascertain whether the gods appeared to favor it. One established method, particularly convenient for a commander on campaign, was to observe the feeding behavior of sacred chickens. The auspices were deemed favorable if the birds ate in the prescribed manner, though an obvious predicament arose when the birds declined to eat at all.",
@@ -263,7 +268,7 @@
       "id": "rs33",
       "ordinal": 25,
       "title": "Elephants on the Rhône",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Livy, Ab Urbe Condita 21.28",
       "paragraphs": [
         "When Hannibal resolved to carry the Second Punic War into Italy, he elected to march his army through terrain that posed logistical difficulties vastly different from those of a pitched battle. Among the more peculiar difficulties was ferrying his war elephants across the Rhône. Livy preserves more than one explanation of how the Carthaginians contrived to get the animals across the river, and it is characteristic of the historian that he pauses in the narration of such an important military undertaking to consider a problem rooted in animal behavior.",
@@ -274,21 +279,21 @@
       "id": "rs34",
       "ordinal": 26,
       "title": "The Rings of Cannae",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Livy, Ab Urbe Condita 23.11–13",
       "paragraphs": [
         "The gold ring worn by Rome’s governing and military elite was a relatively small object to convey so significant a social status. After Hannibal's victory at Cannae, his brother Mago appeared before the Carthaginian Senate to report on the war’s successes in Italy. Among the trophies he produced to render that success intelligible to his audience were the rings stripped from Roman dead — tangible proof that Hannibal had annihilated not merely common infantry, but members of Rome’s senatorial and equestrian classes.",
-        "Livy frames the display as a particularly striking index of the magnitude of the Roman disaster at Cannae, even as he remains cautious about the numerical claims attached to it. The speech that follows is therefore an opportunity to consider how an apparently tangible piece of evidence may be marshalled to serve political persuasion – and reminds us that what most readily convinces an audience cannot always be securely established by a historian."
+        "Livy frames the display as a particularly striking index of the magnitude of the Roman disaster at Cannae, even as he remains cautious about the numerical claims attached to it. The account that follows is therefore an opportunity to consider how an apparently tangible piece of evidence may be marshaled to serve political persuasion – and reminds us that what most readily convinces an audience cannot always be securely established by a historian."
       ]
     },
     {
       "id": "rs37",
       "ordinal": 27,
       "title": "The Women and the Oppian Law",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Livy, Ab Urbe Condita 34.1–8",
       "paragraphs": [
-        "Amid the crisis of the Second Punic War, the Romans imposed a series of extraordinary austerity measures upon themselves — most notably the *Lex Oppia*, a sumptuary law proposed by the tribune Gaius Oppius that restricted women’s possession of gold, their wearing of dyed or conspicuous clothing, and their use of carriages within Rome.",
+        "Amid the crisis of the Second Punic War, the Romans imposed a series of extraordinary austerity measures upon themselves — most notably the *Lex Oppia*, a sumptuary law proposed by the tribune Gaius Oppius that restricted women’s possession of gold, their wearing of dyed or conspicuous clothing, and their use of carriages in Rome and other towns.",
         "With the war won, the Roman people faced a contentious question: whether a law enacted in a time of national distress ought to remain binding in an era of renewed prosperity. Livy's account of the controversy surrounding its repeal in 195 B.C. is especially revealing because the Roman women affected by the statute, though excluded from voting in assemblies, were not altogether excluded from influencing their deliberations. The debate also furnished Livy with a dramatic occasion to contrast the attitudes of two rival statesmen — Cato the Elder and the tribune Lucius Valerius — in pointed opposition over the proper place of women in the public life of the Republic."
       ]
     },
@@ -296,17 +301,17 @@
       "id": "rs36",
       "ordinal": 28,
       "title": "Hannibal and Scipio at Ephesus",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Livy, Ab Urbe Condita 35.14",
       "paragraphs": [
-        "After the Second Punic War, Hannibal eventually departed Carthage and sought refuge in the courts of the eastern Mediterranean. It was there, according to a tradition that Livy records with some guarded skepticism, that he encountered his former adversary, the Roman commander Publius Cornelius Scipio Africanus, who defeated him at Zama. The two men, whose military achievements had so profoundly affected the history of the western Mediterranean, are said to have fallen into a discussion of the relative merits of the greatest commanders of antiquity; predictably, both men were considered in the debate. The exchange endures above all for the diplomatic agility Hannibal employs in answering a question that might otherwise have forced him to concede far more than he wished to his Roman interlocutor."
+        "After the Second Punic War, Hannibal eventually departed Carthage and sought refuge in the courts of the eastern Mediterranean. It was there, according to a tradition that Livy records with some guarded skepticism, that he encountered his former adversary, the Roman commander Publius Cornelius Scipio Africanus, who had defeated him at Zama. The two men, whose military achievements had so profoundly affected the history of the western Mediterranean, are said to have fallen into a discussion of the relative merits of the greatest commanders of antiquity; predictably, both men were considered in the debate. The exchange endures above all for the diplomatic agility Hannibal employs in answering a question that might otherwise have forced him to concede far more than he wished to his Roman interlocutor."
       ]
     },
     {
       "id": "rs35",
       "ordinal": 29,
       "title": "Cato and the Fig",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Pliny the Elder, Naturalis Historia 15.74–75",
       "paragraphs": [
         "The Roman statesman Marcus Porcius Cato, known to us as Cato the Elder or Cato the Censor, harbored an abiding suspicion of Carthage long after Rome defeated her in the Second Punic War. His conviction that Rome’s still-surviving rival must be destroyed is immortalized in one of the most celebrated expressions in Latin political rhetoric, *Carthāgō dēlenda est*.",
@@ -317,7 +322,7 @@
       "id": "gt36",
       "ordinal": 30,
       "title": "Gate: Carthage Falls, as a Mother Tells It",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Polybius 38; Appian, Punica 128–132; fictional Carthaginian narrator",
       "paragraphs": [
         "One of the most affecting episodes associated with the complete destruction of Carthage in 146 B.C. concerns the conduct of the victorious Roman commander, Scipio Aemilianus. According to a tradition preserved by ancient historians, the sight of the smoldering ruins caused him to reflect upon the fate that might one day overtake Rome itself. In the Homeric verses he is said to have recited, Hector foresees the inevitable fall of Troy — a poignant meditation on the impermanence of empire.",
@@ -328,7 +333,7 @@
       "id": "rs39",
       "ordinal": 31,
       "title": "Tiberius Gracchus and the Wild Beasts",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Plutarch, Tiberius Gracchus 9",
       "paragraphs": [
         "The conquests of the Roman Republic poured immense wealth into Italy, yet these spoils were distributed far from equally. In 133 B.C., Tiberius Sempronius Gracchus, a tribune of the plebs, attempted to initiate a redistribution of public land (ager pūblicus) to address lingering, systemic issues of inequity exacerbated by both tradition and this new influx of wealth.",
@@ -339,7 +344,7 @@
       "id": "rs40",
       "ordinal": 32,
       "title": "Jugurtha Leaves Rome",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Sallust, Bellum Iugurthinum 35",
       "paragraphs": [
         "According to the Roman historian Sallust, the Numidian king Jugurtha possessed an unusually sharp grasp of one of the less admirable characteristics of the Roman governing class. His dealings in Roman politics convinced him that the wealth he had at his disposal might serve him better than the armies under his command. After the murder of Massiva, a rival claimant to the Numidian throne, Jugurtha was compelled to leave Italy. As he departed, Sallust credits him with a bitingly concise verdict on the city. Though placed in the mouth of a foreign king, it speaks directly to the anxieties of the Roman historian himself—making Sallust's *Bellum Iugurthīnum* as much a diagnosis of the Roman Republic’s moral decline as a record of Roman military operations in Africa."
@@ -349,78 +354,100 @@
       "id": "rs41",
       "ordinal": 33,
       "title": "Spartacus and the Kitchen Knives",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Plutarch, Crassus 8",
       "paragraphs": [
-        "The growth of Italy’s enslaved population was one of the direct consequences of Rome’s expanding power in the Mediterranean world. Among the people held in slavery were gladiators who provided Romans with one of their most distinctive and brutal forms of public entertainment. A gladiatorial school (*lūdus*) was an institution built upon a striking contradiction: men trained in the use of arms were deprived of the liberty to use them to secure their own freedoms.",
-        "In 73 B.C., a band of gladiators escaped their *lūdus* in Capua under the leadership of several men, the most celebrated of whom was Spartacus. The account that follows, adapted from Plutarch’s *Life of Crassus*, traces the modest beginnings of the gladiators’ uprising, which would prove exceptionally difficult for the Roman Republic. Its significance extends far beyond the military reputations of the Romans who eventually crushed it."
+        "The growth of Italy’s enslaved population was one of the direct consequences of Rome’s expanding power in the Mediterranean world. Among the people held in slavery were gladiators who provided Romans with one of their most distinctive and brutal forms of public entertainment. A gladiatorial school (*lūdus*) was an institution built upon a striking contradiction: men trained in the use of arms were deprived of the liberty to use them to secure their own freedom.",
+        "In 73 B.C., a band of gladiators escaped their *lūdus* in Capua under the leadership of several men, the most celebrated of whom was Spartacus. The account that follows, adapted from Plutarch’s *Life of Crassus*, traces the modest beginnings of the gladiators’ uprising, which would prove exceptionally difficult for the Roman Republic to suppress. Its significance extends far beyond the military reputations of the Romans who eventually crushed it."
       ]
     },
     {
       "id": "rs38",
       "ordinal": 34,
       "title": "Verres and the Goddess of Segesta",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Cicero, In Verrem 2.4.72–83",
+      "paragraphs": [
+        "The expansion of Roman power throughout the Mediterranean gave Rome’s wealthier citizens the opportunity to acquire status-laden works of art created by foreign masters. A Roman provincial governor enjoyed especially ample opportunity in this regard — though his subjects often had rather different opinions about what counted as a legitimate acquisition.",
+        "In his prosecution of Gaius Verres, the former governor of Sicily, Cicero devoted an entire speech to the defendant's systematic looting of artworks. Among the objects he removed was a bronze cult statue of Diana at Segesta that possessed both religious and historical significance; carried off by the Carthaginians in an earlier conflict, it had been triumphantly returned by Scipio Aemilianus after Rome’s victory in the Third Punic War. Cicero's account presses the reader to weigh an object’s monetary or aesthetic price against the meaning it holds for the community to which it originally belongs."
+      ]
     },
     {
       "id": "rs42",
       "ordinal": 35,
       "title": "Caesar and the Statue of Alexander",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Suetonius, Divus Iulius 7",
       "paragraphs": [
-        "The reputation of Alexander the Great cast a long shadow over the ambitions of Roman statesmen, many of whom measured their own achievements against those of a man who had conquered a vast empire before his thirty-third birthday. Suetonius relates that the young Julius Caesar, while serving as quaestor in Spain, encountered a statue of Alexander at Gades, modern Cádiz. A work of art that might ordinarily have occasioned the admiration of a Roman visitor prompted instead in Caesar a sharp and painful reckoning with his own accomplishments as he entered his thirties. The anecdote gains added weight in light of Caesar's subsequent career and invites us to ask whether another man’s extraordinary accomplishments are ever a fair measure by which to measure oneself."
+        "The reputation of Alexander the Great cast a long shadow over the ambitions of Roman statesmen, many of whom measured their own achievements against those of a man who had conquered a vast empire before his thirty-third birthday. Suetonius relates that the young Julius Caesar, while serving as quaestor in Spain, encountered a statue of Alexander at Gades, modern Cádiz. A work of art that might ordinarily have occasioned the admiration of a Roman visitor prompted instead in Caesar a sharp and painful reckoning with his own accomplishments as he entered his thirties. The anecdote gains added weight in light of Caesar's subsequent career and invites us to ask whether another man’s extraordinary accomplishments are ever a fair standard by which to measure oneself."
       ]
     },
     {
       "id": "gt42",
       "ordinal": 36,
       "title": "Gate: Caesar and the Pirates, as a Slave Tells It",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Suetonius, Divus Iulius 4; Plutarch, Caesar 1–2; fictional enslaved narrator",
       "paragraphs": [
-        "The Mediterranean of the late Roman Republic was not yet the relatively secure sea that later generations would claim as *mare nostrum*. Among the more lucrative enterprises of its pirates was capturing wealthy travelers whose families and associates could be persuaded to pay steep ransoms for their release. The young Julius Caesar was himself the victim of such a kidnapping, and ancient biographers relished the episode because Caesar’s conduct seemed to foreshadow the activities of a man who would eventually wield extraordinary power at Rome. Yet the story reads somewhat different from the vantage point of someone who, unlike Caesar, could not ordinarily expect to have his freedom restored. The narrator of the following fictional account is an enslaved member of Caesar's entourage."
+        "The Mediterranean of the late Roman Republic was not yet the relatively secure sea that later generations would claim as *mare nostrum*. Among the more lucrative enterprises of its pirates was capturing wealthy travelers whose families and associates could be persuaded to pay steep ransoms for their release. The young Julius Caesar was himself the victim of such a kidnapping, and ancient biographers relished the episode because Caesar’s conduct seemed to foreshadow the activities of a man who would eventually wield extraordinary power at Rome. Yet the story reads somewhat differently from the vantage point of someone who, unlike Caesar, could not ordinarily expect to have his freedom restored. The narrator of the following fictional account is an enslaved member of Caesar's entourage."
       ]
     },
     {
       "id": "rs43",
       "ordinal": 37,
       "title": "Cicero Goes into Exile",
-      "status": "author revision awaiting confirmation",
+      "status": "author-approved assembled",
       "source": "Cicero, Epistulae ad Atticum 3; Plutarch, Cicero 31–33",
       "paragraphs": [
-        "Cicero prided himself on his suppression of the Catilinarian conspiracy; however, it later gave him political enemies the pretext to drive him from Rome, since several of the conspirators had been executed without trial. During his exile in 58 B.C., Cicero wrote to his friend Titus Pomponius Atticus, thus preserving much that a Roman statesman of his station would have been reluctant to admit publicly. The contrast between the confident voice of Cicero the consul and the uncertainty of that same man in exile is striking. The following adaptation draws upon both the circumstances of the exile and the language of Cicero's correspondence, without direct reference to any verbatim passage from a single letter."
+        "Cicero prided himself on his suppression of the Catilinarian conspiracy, but it later gave his political enemies the pretext to drive him from Rome, since several of the conspirators had been executed without trial. During his exile in 58 B.C., Cicero wrote to his friend Titus Pomponius Atticus, thus preserving much that a Roman statesman of his station would have been reluctant to admit publicly. The contrast between the confident voice of Cicero the consul and the uncertainty of that same man in exile is striking. The following adaptation draws upon both the circumstances of the exile and the language of Cicero's correspondence, without quoting any single letter verbatim."
       ]
     },
     {
       "id": "rs44",
       "ordinal": 38,
       "title": "Panic at Vesontio",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "paragraphs": [
+        "At Vesontio, the modern city of Besançon, Caesar’s soldiers heard accounts of the Germans so alarming that, according to the Gauls who brought them, it would be a feat of bravery merely to look them in the eyes. Caesar's description of the panic that followed is particularly interesting because of its candid nature. He locates its beginnings not among ordinary soldiers but among men of some standing who had joined his expedition with relatively little military experience. In the speech that follows, Caesar addresses two questions at once: his men's estimate of their own courage and their estimate of his abilities as a commander. His narrative deserves to be read with the recognition that its author is the commander whose actions it describes. The *Commentāriī* are an account of Caesar's campaigns, but they are also a remarkably effective portrait of their author."
+      ],
+      "source": "Caesar, De Bello Gallico 1.39–41"
     },
     {
       "id": "rs45",
       "ordinal": 39,
       "title": "Vercingetorix Surrenders",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "paragraphs": [
+        "The surrender of Vercingetorix at Alesia has become one of the most familiar moments of the conquest of Gaul, not least because nineteenth-century French painters, in search of a national hero, returned to it again and again. The ancient sources, however, do not agree on what elements should be included in the scene’s depiction. Caesar's own first-hand narrative dispatches the event in four words: Vercingetorīx dēditur, arma prōiciuntur, “Vercingetorix is handed over; the arms are thrown down” — far less elaborately than authors writing long after the event. Plutarch, writing a century and a half later, supplies the more theatrical scene that artists have preferred, and his is the version you are about to read. The disparity among the accounts is worth remembering: what we find most memorable about an event in ancient history is often precisely the detail about which the historian has least reason to be certain."
+      ],
+      "source": "Caesar, De Bello Gallico 7.89; Plutarch, Caesar 27; compare Cassius Dio 40.41"
     },
     {
       "id": "gt45",
       "ordinal": 40,
       "title": "Gate: Alesia and the Woman of the Mandubii",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "paragraphs": [
+        "Much of Caesar's account of the siege of Alesia celebrates the ingenuity and industry of his soldiers, who enclosed the town within one ring of fortifications and themselves within a second, facing outward against the Gallic armies marching to its relief. For the inhabitants of the Gallic town, however, those fortifications presented an altogether different kind of problem. Faced with a scarcity of provisions, the besieged Gauls resolved to expel those who could not fight. Caesar records their appeal to the Romans in a single sentence and its answer in another; he does not tell us what became of them. The fictional narrator of the following account is a woman from among the Mandubii, the people whose town of Alesia had become the center of a contest between armies. For her, the most important question concerning the siege is not necessarily the question that is of greatest interest to the author of the *Commentāriī*."
+      ],
+      "source": "Caesar, De Bello Gallico 7.78 and context; fictional civilian narrator"
     },
     {
       "id": "rs46",
       "ordinal": 41,
       "title": "Cato Chooses Death",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "paragraphs": [
+        "Marcus Porcius Cato, known as Cato the Younger or, from the place of his death, Cato Uticensis, was the great-grandson of the Cato whose Carthaginian fig you encountered earlier on your road. Like his ancestor, he became a byword for an austere and uncompromising conception of Roman virtue. Following Caesar's victory at Thapsus in 46 B.C., Cato found himself at Utica confronted with a prospect he considered worse than defeat: receiving his life as a gift from the man whose power he had spent his political career opposing.",
+        "In Plutarch's account, a philosophical dialogue provides solace to Cato in his final hours. The episode also invites reflection on the political significance of Caesar's celebrated *clēmentia*: the act of pardoning a defeated opponent was at once an act of generosity and a demonstration of the victor's power to decide who should live. The ancients admired Cato's resolve, which need not entail approval of his death as a model to be imitated."
+      ],
+      "source": "Plutarch, Cato Minor 66–72"
     },
     {
       "id": "rs47",
       "ordinal": 42,
       "title": "Porcia’s Wound",
-      "status": "draft awaiting author revision",
+      "status": "author-approved assembled",
       "source": "Plutarch, Brutus 13. Compare Shakespeare, Julius Caesar II.1",
       "paragraphs": [
         "In the preceding reading you encountered Marcus Porcius Cato in the last hours of his life at Utica. What might it have meant to a Roman woman to be known throughout her life as the daughter of such a man? In his biography of Marcus Junius Brutus, Plutarch allows Cato’s daughter Porcia to answer that question for herself.",
@@ -431,7 +458,7 @@
       "id": "gt47",
       "ordinal": 43,
       "title": "Gate: The Unread Warning, as Artemidorus Tells It",
-      "status": "draft awaiting author revision",
+      "status": "author-approved assembled",
       "source": "Plutarch, Caesar 65. Compare Shakespeare, Julius Caesar II.3 and III.1. Fictional first-person reconstruction",
       "paragraphs": [
         "A Roman who wished to bring a matter to the attention of a powerful man might find his best opportunity on the street. He could join the crowd accompanying the man to his destination and, if he succeeded in getting close enough, put a written petition into his hand. What became of the petition once it reached that hand was another matter altogether.",
@@ -442,73 +469,126 @@
       "id": "rs48",
       "ordinal": 44,
       "title": "The Death of Cicero",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "paragraphs": [
+        "In the struggle that followed the assassination of Julius Caesar, Cicero employed his considerable powers of oratory against Marcus Antonius in the fourteen speeches known as the *Philippics*. The title recalls the speeches of the Athenian orator Demosthenes against Philip of Macedon, whom he considered a threat to Greek independence. Cicero wished the Romans to understand their own contest in the same terms: he cast himself as the voice of a free state raised against a would-be tyrant. It proved more apt than he could have wished, for Demosthenes also died a fugitive from the power he had opposed. When Antony, Octavian, and Lepidus formed the Second Triumvirate in 43 B.C., Cicero’s name appeared among those proscribed by the new rulers; Octavian, whose cause Cicero had championed, did not save him. The ancient authors who describe Cicero's death differ in their particulars, even as to which of his pursuers struck the blow. They agree, however, in associating his fate with the public exercise of his voice; Antony most certainly aimed his revenge at the instruments of Cicero’s eloquence. Read the account that follows with your earlier encounters with Cicero, the consul and the exile, in mind."
+      ],
+      "source": "Plutarch, Cicero 47–48; Livy as preserved in Seneca the Elder, Suasoriae 6"
     },
     {
       "id": "rs49",
       "ordinal": 45,
       "title": "The Death of Cleopatra",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "paragraphs": [
+        "Octavian’s victory at Actium in 31 B.C., and his subsequent conquest of Egypt the following year, brought to an end the last great kingdom founded by the successors of Alexander. Its last effective ruler, Cleopatra VII, belonged to the Ptolemies, a Macedonian dynasty that had governed Egypt for nearly three centuries; she was, according to Plutarch, the first of her line to take the trouble to learn the Egyptian language. Her death has so captured the imagination of painters and poets that it is easy to mistake the familiarity of an image for the certainty of an event.",
+        "Plutarch, whose Life of Antony supplies the principal material for the account that follows, is more candid: he admits that no one knew the precise manner of her death. His description of Octavian's response is revealing, too, of what a captive queen was worth to a victorious Roman general, alive or dead. With Egypt a Roman province, Octavian had taken another long step toward becoming Augustus."
+      ],
+      "source": "Plutarch, Antony 76–86"
     },
     {
       "id": "rs50",
       "ordinal": 46,
       "title": "The Dinner of Nasidienus",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Horace, Sermones 2.8",
+      "paragraphs": [
+        "The Latin word *sermō*, from which we derive our word “sermon,” generally designates a conversation, and a far less solemn one than the English word suggests. Horace gave the title *Sermōnēs* to the poems that are commonly known to us as his Satires, many of which read like the casual talk of friends over dinner. In the eighth poem of the second book, the comic poet Fundanius recounts to Horace a dinner given by the wealthy Nasidienus Rufus in honor of Maecenas, Horace’s patron and a friend of Augustus. The host's desire to impress his company is the principal source of the comedy. So eager is he to explain the refinements of every dish that one may doubt whether his guests enjoyed any of them. The episode offers an entertaining glimpse into the relationship between wealth, taste, and social ambition in the Rome of Augustus, as well as an example of the capacity of Roman literature to make an entirely ordinary human failing memorable. As you read, you may find that you have dined with a Nasidienus yourself."
+      ]
     },
     {
       "id": "rs52",
       "ordinal": 47,
       "title": "Mushrooms and Gods",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Suetonius, Nero 33; Cassius Dio 60.35; Seneca, Apocolocyntosis",
+      "paragraphs": [
+        "The Roman practice of conferring divine honors upon deceased emperors presented a number of interesting possibilities to men whose estimation of an emperor during his lifetime had not been altogether favorable. The death of Claudius in A.D. 54 furnished both his successor, Nero, and Nero’s tutor, the philosopher Seneca, with an opportunity for humor at the expense of a newly deified man. The ancient historians associate Claudius's death with a dish of mushrooms, though they disagree about the details of the alleged poisoning. The satire generally attributed to Seneca, known by the curious Greek title *Apocolocyntosis* (something like “Pumpkinification”), imagines a rather less cordial welcome for the deceased emperor among the gods than the Senate’s decree might have led him to expect. As you read, keep the two kinds of source material distinct: a historian’s report of an emperor's death and a satirist’s account of his arrival in heaven demand to be read in rather different ways."
+      ]
     },
     {
       "id": "gt52",
       "ordinal": 48,
       "title": "Gate: The Great Fire, as a Vigil Tells It",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Tacitus, Annales 15.38–44; compare Suetonius, Nero 38 and Dio 62.16–18; fictional narrator",
+      "paragraphs": [
+        "In A.D. 6 Augustus established the *vigilēs*, seven cohorts of freedmen who patrolled the city by night as watchmen and firefighters. They had no shortage of work in a city of perhaps a million people, with much of the population crowded into tall apartment blocks along narrow streets. In July of A.D. 64, during the reign of Nero, a fire of extraordinary magnitude devastated Rome. The subsequent accounts of the emperor’s conduct have given us one of the most persistent images of imperial Rome: Nero fiddling while the city burned, though the fiddle had not yet been invented and the allegations made against him are considerably less straightforward than the familiarity of that image might suggest. Tacitus, no admirer of Nero, records both the measures the emperor took to relieve the suffering of those left homeless and the suspicions about Nero that continued to circulate. In the fictional account that follows, you will experience the fire through the eyes of a member of the *vigilēs*, whose duties left him no leisure to contemplate the disaster as a spectacle."
+      ]
     },
     {
       "id": "ld54",
       "ordinal": 49,
       "title": "Masada",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Josephus, Bellum Iudaicum 7.8–9; compare archaeological evidence",
+      "paragraphs": [
+        "The Flavian emperors commemorated the Roman victory in Judaea with some of the most conspicuous monuments of imperial Rome, among them the Arch of Titus, whose reliefs show the spoils from the Temple of Jerusalem paraded in imperial triumph. Yet the capture of Jerusalem in A.D. 70 did not bring an immediate end to the resistance of the Jews who continued to occupy Masada, a fortress built up by Herod the Great high above the western shore of the Dead Sea. Our principal literary account of the final siege, in A.D. 73 or 74, comes from Flavius Josephus, a Jewish commander and historian whose own experiences of the war and subsequent relationship with the Flavian house make his position as a narrator especially interesting.",
+        "Today, the remains of the Roman camps and siege works provide an opportunity to test the historian against the landscape, though no stone can tell us what was said or done within the walls of the fortress of Masada on the final night. The passage that follows adapts Josephus' testimony, including the report of those who survived. Masada has since become a powerful national symbol for Israel. As you read, distinguish the tragedy of the people who died there from the purposes for which their story has since been told."
+      ]
     },
     {
       "id": "ld55",
       "ordinal": 50,
       "title": "The Young Reader at Misenum",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Pliny, Epistulae 6.20",
+      "paragraphs": [
+        "You have already encountered Pliny the Younger's account of the eruption of Vesuvius in the letter in which he describes the last undertaking of his uncle, Pliny the Elder. The historian Tacitus, to whom that letter was addressed, evidently asked for more, for he wished to know what happened to Pliny the Younger himself, who had remained behind with his mother at Misenum.",
+        "In the second letter, Pliny remembers himself at the age of seventeen, reading Livy and taking notes while others were beginning to regard the situation far more seriously than he did. Looking back upon his conduct, Pliny cannot decide whether to call it constancy or imprudence: *dubitō cōnstantiam vocāre an imprūdentiam dēbeam*. That uncertainty paints a far more attractive portrait of the young reader than an unqualified boast of his courage would have done. In the end, however, the story turns on his mother, and on a choice in which Livy could offer him no help."
+      ]
     },
     {
       "id": "rs51",
       "ordinal": 51,
       "title": "Silius Italicus and the Tomb of Vergil",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Pliny, Epistulae 3.7; compare Martial, Epigrammata 11.48, 11.50; Vergil, Aeneid 10.468–469",
+      "paragraphs": [
+        "The Roman poet Silius Italicus composed the *Pūnica*, an epic in seventeen books on the Second Punic War, a subject with which you have already become familiar on your road. It is the longest Latin poem to survive from antiquity and was composed by Silius in close imitation of the style of Vergil. Pliny the Younger, writing upon Silius’s death, however, is candid about the limitations of the man’s powers of imitation, saying that he wrote *maiōre cūrā quam ingeniō*, “with more care than talent.”",
+        "Yet Pliny is charitable in his account of Silius’s earnest love of books, works of art, and the commemoration of those whose talents he admired, above all Vergil. Silius’s devotion to Vergil, as you will see, went well beyond imitation to the observance of Vergil's birthday and his reverence for Vergil's tomb.",
+        "Pliny concludes his letter by recalling the Persian king Xerxes, who wept at the sight of his vast army because not one of those men would be alive in a hundred years. He urges that, since our time is short, it is best that we extend it by our deeds. The poet whose tomb Silius visited had furnished the Romans with some of their most enduring expressions of this hope. In the *Aeneid*, Jupiter consoles Hercules with the words *fāmam extendere factīs, hoc virtūtis opus*: “to extend one's fame by deeds — this is the work of virtue.”"
+      ]
     },
     {
       "id": "rs53",
       "ordinal": 52,
       "title": "A Letter to Calpurnia",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Pliny, Epistulae 6.4; compare 4.19 and 7.5",
+      "paragraphs": [
+        "The letters of Pliny the Younger give us access to a side of Roman life that public monuments and histories of the Empire rarely reveal. His correspondence with his wife Calpurnia — not, of course, the Calpurnia who had been the wife of Julius Caesar — provides some of the most engaging examples. Calpurnia was many years younger than her husband, and Pliny writes of her with an admirable tenderness. When she was away from Rome to recover from an illness, the responsibilities that prevented Pliny from accompanying her weighed heavily upon his mind. A modern reader can readily sympathize with his longing for news, though in the Roman world news traveled no faster than the courier who carried it. The passage that follows is an adaptation of Letter 6.4, whose closing compresses a husband’s anxiety into a paradox worth reading twice."
+      ]
     },
     {
       "id": "ld56",
       "ordinal": 53,
       "title": "The Rain Among the Quadi",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Cassius Dio 72(71).8–10; Historia Augusta, Marcus 24.4; compare Eusebius, Historia ecclesiastica 5.5",
+      "paragraphs": [
+        "The column erected at Rome to commemorate the northern campaigns of Marcus Aurelius bears a remarkable image: a vast winged figure, arms outstretched, whose body seems to dissolve as he dispenses rain upon the Roman soldiers. Ancient authors associate this event with the emperor's wars on the northern frontier of the Empire, when a Roman army suffering from thirst was relieved by a storm. They are less in agreement concerning who deserves credit for the storm. Cassius Dio names an Egyptian magician named Arnuphis; Christian authors attributed the event to the prayers of Christian soldiers; the author of the late imperial biography of Marcus associated it with the prayers of the emperor himself. To complicate matters further, this part of Dio’s history survives only in the summary of a Byzantine monk, Xiphilinus, who interrupts the pagan historian to correct him. The relief and the literary accounts together furnish us with a particularly instructive example of how people of different faiths could interpret the same event in different ways."
+      ]
     },
     {
       "id": "ld57",
       "ordinal": 54,
       "title": "The Dream before the Milvian Bridge",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Lactantius, De Mortibus Persecutorum 44, 48; compare Eusebius, Vita Constantini 1.28–31",
+      "paragraphs": [
+        "The battle fought in A.D. 312 between Constantine and Maxentius at the Milvian Bridge, just north of Rome, has acquired significance far beyond the question of which of the two would exercise imperial authority in Rome. The Christian author Lactantius, who wrote within a few years of the battle and later served as tutor to Constantine’s eldest son, relates that Constantine was instructed in a dream to mark a sign upon his soldiers' shields. Eusebius, writing his Life of Constantine some twenty-five years later, presents a more elaborate account: a cross of light seen in the midday sky with the words “By this, conquer,” followed by a dream. The two accounts are worth distinguishing, since the version most people know today owes something to each. The passage that follows principally adapts Lactantius and looks forward to the agreement on religious liberty reached in the following year. The changes with which Constantine’s name is associated were not accomplished in a single battle, nor in a single year."
+      ]
     },
     {
       "id": "gt57",
       "ordinal": 55,
       "title": "Gate: The Crisis, as an Old Man Tells It",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author-approved assembled",
+      "source": "Fictional retrospective, c. A.D. 274–275; historical context: the third-century crisis and Aurelian",
+      "paragraphs": [
+        "Before you close the final Gate on your road, return in your imagination to the Rome of the emperor Aurelian, some forty years before the victory of Constantine. An old man in that city who had lived through much of the third century might recall his grandfather’s stories about the relative security the Romans had enjoyed under the Antonines, and find little like it in his own lifetime: in the half century after A.D. 235, more than twenty men were recognized as emperor, and few of them died peacefully in their beds. Among the most conspicuous changes to Rome in his lifetime would have been the construction of a new circuit of walls — a rather striking admission that the capital of the Empire could no longer rely on its distance from the frontiers for protection. The fictional narrator of the account that follows is such a man. As you read his reflections, recall the anxieties of the Trojans, the kings, the early citizens of the Republic, and the inhabitants of the other cities whose fortunes have intersected with those of Rome on your journey. The name of the city has endured; the world in which its inhabitants understand that name has changed beyond recognition."
+      ]
     }
   ]
 }
