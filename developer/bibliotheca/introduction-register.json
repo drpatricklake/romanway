@@ -11,7 +11,8 @@
     "Author revisions for rs34, rs35, rs36 and gt36 matched by ID at steps 26, 29, 28 and 30 respectively.",
     "Steps 31–33 and 35–37 supplied by author. Corrected gladiators’s to gladiators’, ot pay to to pay and put executed to executed. Steps 42–43 are replacement drafts.",
     "Owner supplied revised prose for rs44, rs45, gt45, rs46, rs48 and rs49, and resupplied the current Porcia and Artemidorus prose. Match by stable reading ID. Updated the Vercingetorix typo “that authors” to “than authors”. In gt45 retain the previously approved sentence that does not disclose Caesar’s refusal. Submitted heading ordinals for rs44, rs45, gt45, rs46, rs48 and rs49 are one behind the current 55-reading order.",
-    "Owner supplied revised prose for rs50, rs51, rs52 and gt52. Match by stable reading ID. The owner’s rs51 heading says step 46 and Lesson LI, but the 55-reading ladder places it at step 51 and Lesson LV. Corrected clear typing errors, the Fundanius sentence, the missing closing quotation mark, and Cassius Dio 60.35 to 61.35 after checking the source."
+    "Owner supplied revised prose for rs50, rs51, rs52 and gt52. Match by stable reading ID. The owner’s rs51 heading says step 46 and Lesson LI, but the 55-reading ladder places it at step 51 and Lesson LV. Corrected clear typing errors, the Fundanius sentence, the missing closing quotation mark, and Cassius Dio 60.35 to 61.35 after checking the source.",
+    "Owner supplied revisions for rs53, ld54, ld55, ld56, ld57 and gt57. Match by stable ID, as submitted ordinals and rs53 lesson number differ from the current 55-reading ladder. Corrected evident typing and grammatical errors and changed Masada “built by Herod” to the more precise “fortified by Herod”. rs38 remains a working draft, not an author revision."
   ],
   "records": [
     {
@@ -512,13 +513,23 @@
       "id": "ld54",
       "ordinal": 49,
       "title": "Masada",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Josephus, Bellum Iudaicum 7.8–9; compare archaeological evidence",
+      "paragraphs": [
+        "The Flavian emperors commemorated the Roman victory in Judaea with some of the most conspicuous monuments of imperial Rome, among them the Arch of Titus, whose reliefs show the spoils from the Temple of Jerusalem paraded in imperial triumph. Yet the capture of Jerusalem in A.D. 70 did not bring an immediate end to the resistance of the Jews who continued to occupy the fortress of Masada fortified by Herod the Great, high above the western shore of the Dead Sea. Our principal literary account of the final siege, in A.D. 73 or 74, comes from Flavius Josephus, a Jewish commander and historian whose own experiences of the war and subsequent relationship with the Flavian house make his position as a narrator especially interesting.",
+        "Today, the remains of the Roman camp and siege works provide an opportunity to test the historian against the landscape, though no stone can tell us what was said or done within the walls of the fortress of Masada on the final night. The passage that follows adapts Josephus' testimony, including the report of those who survived. Masada has since become a powerful national symbol for Israel. As you read, distinguish the tragedy of the people who died there from the purposes for which their story has since been told."
+      ]
     },
     {
       "id": "ld55",
       "ordinal": 50,
       "title": "The Young Reader at Misenum",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Pliny, Epistulae 6.20",
+      "paragraphs": [
+        "You have already encountered Pliny the Younger's account of the eruption of Vesuvius in the letter in which he describes the last undertaking of his uncle, Pliny the Elder. The historian Tacitus, to whom that letter was addressed, evidently asked for more, for he wished to know what happened to Pliny the Younger himself, who had remained behind with his mother at Misenum.",
+        "In the second letter, Pliny remembers himself at the age of seventeen, reading Livy and taking notes while others were beginning to regard the situation far more seriously than he did. Looking back upon his conduct, Pliny cannot decide whether to call it constancy or imprudence: *dubitō cōnstantiam vocāre an imprūdentiam dēbeam*. That uncertainty paints a far more attractive portrait of the young reader than an unqualified boast of his courage would have done. In the end, however, the story turns on his mother, and on a choice in which Livy could offer him no help."
+      ]
     },
     {
       "id": "rs51",
@@ -536,25 +547,41 @@
       "id": "rs53",
       "ordinal": 52,
       "title": "A Letter to Calpurnia",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Pliny, Epistulae 6.4; compare 4.19 and 7.5",
+      "paragraphs": [
+        "The letters of Pliny the Younger give us access to a side of Roman life that public monuments and histories of the Empire rarely reveal. His correspondence with his wife Calpurnia — not, of course, the Calpurnia who had been the wife of Julius Caesar — provides some of the most engaging examples. Calpurnia was many years younger than her husband, and Pliny writes of her with an admirable tenderness. When she was away from Rome to recover from an illness, the political responsibilities that prevented Pliny from accompanying her weighed heavily upon his mind. A modern reader can readily sympathize with his longing for news, though in the Roman world news traveled no faster than the courier who carried it. The passage that follows is an adaptation of Letter 6.4, whose closing compresses a husband’s anxiety into a paradox worth reading twice."
+      ]
     },
     {
       "id": "ld56",
       "ordinal": 53,
       "title": "The Rain Among the Quadi",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Cassius Dio 72(71).8–10; Historia Augusta, Marcus 24.4; compare Eusebius, Historia ecclesiastica 5.5",
+      "paragraphs": [
+        "The column erected at Rome to commemorate the northern campaigns of Marcus Aurelius bears a remarkable image: a vast winged figure, arms outstretched, whose body seems to dissolve as he dispenses rain upon the Roman soldiers. Ancient authors associate this event with the emperor's wars on the northern frontier of the Empire, when a Roman army suffering from thirst was relieved by a storm. They are less in agreement concerning who deserves credit for the storm. Cassius Dio names an Egyptian magician named Arnuphis; Christian authors attributed the event to the prayers of Christian soldiers; the author of the late imperial biography of Marcus associated it with the prayers of the emperor himself. To complicate matters further, this part of Dio’s history survives only in the summary of a Byzantine monk, Xiphilinus, who interrupts the pagan historian to correct him. The relief and the literary accounts together furnish us with a particularly instructive example of how people of different faiths could interpret the same event in different ways."
+      ]
     },
     {
       "id": "ld57",
       "ordinal": 54,
       "title": "The Dream before the Milvian Bridge",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Lactantius, De Mortibus Persecutorum 44, 48; compare Eusebius, Vita Constantini 1.28–31",
+      "paragraphs": [
+        "The battle fought in A.D. 312 between Constantine and Maxentius at the Milvian Bridge, just north of Rome, has acquired significance far beyond the question of which of the two would exercise imperial authority in Rome. The Christian author Lactantius, who wrote within a few years of the battle and later served as tutor to Constantine’s eldest son, relates that Constantine was instructed in a dream to mark a sign upon his soldiers' shields. Eusebius, writing his Life of Constantine some twenty-five years later, presents a more elaborate account: a cross of light seen in the midday sky with the words “By this, conquer,” followed by a dream. The two accounts are worth distinguishing, since the version most people know today owes something to each. The passage that follows principally adapts Lactantius and looks forward to the agreement on religious liberty reached in the following year. The changes with which Constantine’s name is associated were not accomplished in a single battle, nor in a single year."
+      ]
     },
     {
       "id": "gt57",
       "ordinal": 55,
       "title": "Gate: The Crisis, as an Old Man Tells It",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Fictional retrospective, c. A.D. 274–275; historical context: the third-century crisis and Aurelian",
+      "paragraphs": [
+        "Before you close the final Gate on your road, return in your imagination to the Rome of the emperor Aurelian, some forty years before the victory of Constantine. An old man in that city who had lived through much of the third century might recall his grandfather’s stories about the relative security the Romans had enjoyed under the Antonines, and find little like it in his own lifetime: in the half century after A.D. 235, more than twenty men were recognized as emperor, and few of them died peacefully in their beds. Among the most conspicuous changes to Rome in his lifetime would have been the construction of a new circuit of walls — a rather striking admission that the capital of the Empire could no longer rely on its distance from the frontiers for protection. The fictional narrator of the account that follows is such a man. As you read his reflections, recall the anxieties of the Trojans, the kings, the early citizens of the Republic, and the inhabitants of the other cities whose fortunes have intersected with those of Rome on your journey. The name of the city has endured; the world in which its inhabitants understand that name has changed beyond recognition."
+      ]
     }
   ]
 }
