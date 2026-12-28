@@ -10,7 +10,8 @@
     "Author revisions for gt30, rs30, rs31, rs32 and rs33 matched by ID. The Regulus reading is approved. The author supplied the revised introduction for step 23.",
     "Author revisions for rs34, rs35, rs36 and gt36 matched by ID at steps 26, 29, 28 and 30 respectively.",
     "Steps 31–33 and 35–37 supplied by author. Corrected gladiators’s to gladiators’, ot pay to to pay and put executed to executed. Steps 42–43 are replacement drafts.",
-    "Owner supplied revised prose for rs44, rs45, gt45, rs46, rs48 and rs49, and resupplied the current Porcia and Artemidorus prose. Match by stable reading ID. Updated the Vercingetorix typo “that authors” to “than authors”. In gt45 retain the previously approved sentence that does not disclose Caesar’s refusal. Submitted heading ordinals for rs44, rs45, gt45, rs46, rs48 and rs49 are one behind the current 55-reading order."
+    "Owner supplied revised prose for rs44, rs45, gt45, rs46, rs48 and rs49, and resupplied the current Porcia and Artemidorus prose. Match by stable reading ID. Updated the Vercingetorix typo “that authors” to “than authors”. In gt45 retain the previously approved sentence that does not disclose Caesar’s refusal. Submitted heading ordinals for rs44, rs45, gt45, rs46, rs48 and rs49 are one behind the current 55-reading order.",
+    "Owner supplied revised prose for rs50, rs51, rs52 and gt52. Match by stable reading ID. The owner’s rs51 heading says step 46 and Lesson LI, but the 55-reading ladder places it at step 51 and Lesson LV. Corrected clear typing errors, the Fundanius sentence, the missing closing quotation mark, and Cassius Dio 60.35 to 61.35 after checking the source."
   ],
   "records": [
     {
@@ -481,19 +482,31 @@
       "id": "rs50",
       "ordinal": 46,
       "title": "The Dinner of Nasidienus",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Horace, Sermones 2.8",
+      "paragraphs": [
+        "The Latin word *sermō*, from which we derive our word “sermon,” generally designates a conversation, and a far less solemn one than the English word suggests. Horace gave the title *Sermōnēs* to the poems that are commonly known to us as his Satires, many of which read like the casual talk of friends over dinner. In the eighth poem of the second book, the comic poet Fundanius recounts to Horace a dinner given by the wealthy Nasidienus Rufus in honor of Maecenas, Horace’s patron and friend of Augustus. The host's desire to impress his company is the principal source of the comedy. So eager is he to explain the refinements of every dish that one may doubt whether his guests enjoyed any of them. The episode offers an entertaining glimpse into the relationship between wealth, taste, and social ambition in the Rome of Augustus, as well as an example of the capacity of Roman literature to make an entirely ordinary human failing memorable. As you read, you may find that you have dined with a Nasidienus yourself."
+      ]
     },
     {
       "id": "rs52",
       "ordinal": 47,
       "title": "Mushrooms and Gods",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Suetonius, Nero 33; Cassius Dio 61.35; Seneca, Apocolocyntosis",
+      "paragraphs": [
+        "The Roman practice of conferring divine honors upon deceased emperors presented a number of interesting possibilities to men whose estimation of an emperor during his lifetime had not been altogether favorable. The death of Claudius in A.D. 54 furnished both his successor, Nero, and Nero’s tutor, the philosopher Seneca, with an opportunity for humor at the expense of a newly deified man. The ancient historians associate Claudius's death with a dish of mushrooms, though they disagree about the details of the alleged poisoning. The satire generally attributed to Seneca, known by the curious Greek title *Apocolocyntosis* (something like “Pumpkinification”), imagines a rather less cordial welcome for the deceased emperor among the gods than the Senate’s decree might have led him to expect. As you read, keep the two kinds of source material distinct: a historian’s report of an emperor's death and a satirist’s account of his arrival in heaven demand to be read in rather different ways."
+      ]
     },
     {
       "id": "gt52",
       "ordinal": 48,
       "title": "Gate: The Great Fire, as a Vigil Tells It",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Tacitus, Annales 15.38–44; compare Suetonius, Nero 38 and Dio 62.16–18; fictional narrator",
+      "paragraphs": [
+        "In A.D. 6 Augustus established the *vigilēs*, seven cohorts of freedmen who patrolled the city by night as watchmen and firefighters. They had no shortage of work in a city of perhaps a million people, with much of the population crowded into tall apartment blocks along narrow streets. In July of A.D. 64, during the reign of Nero, a fire of extraordinary magnitude devastated Rome. The subsequent accounts of the emperor’s conduct have given us one of the most persistent images of imperial Rome: Nero fiddling while the city burned, though the fiddle had not yet been invented and the allegations made against him are considerably less straightforward than the familiarity of that image might suggest. Tacitus, no admirer of Nero, records both the measures the emperor took to relieve the suffering of those left homeless and the suspicions about Nero that continued to circulate. In the fictional account that follows, you will experience the fire through the eyes of a member of the *vigilēs*, whose duties left him no leisure to contemplate the disaster as a spectacle."
+      ]
     },
     {
       "id": "ld54",
@@ -511,7 +524,13 @@
       "id": "rs51",
       "ordinal": 51,
       "title": "Silius Italicus and the Tomb of Vergil",
-      "status": "not author-edited; draft required or recover existing draft"
+      "status": "author revision awaiting confirmation",
+      "source": "Pliny, Epistulae 3.7; compare Martial, Epigrammata 11.48, 11.50; Vergil, Aeneid 10.468–469",
+      "paragraphs": [
+        "The Roman poet Silius Italicus composed the *Pūnica*, an epic in seventeen books on the Second Punic War, a subject with which you have already become familiar on your road. It is the longest Latin poem to survive from antiquity and was composed by Silius in close imitation of the style of Vergil. Pliny the Younger, writing upon Silius’s death, however, is candid about the limitations of the man’s powers of imitation, saying he writes *maiōre cūrā quam ingeniō*, “with more care than talent.”",
+        "Yet Pliny is charitable in his account of Silius’s earnest love of books, works of art, and the commemoration of those whose talents he admired, above all Vergil. Silius’s devotion to Vergil, as you will see, went well beyond imitation to the observance of Vergil's birthday and his reverence for Vergil's tomb.",
+        "Pliny concludes his letter by recalling the Persian king Xerxes, who wept at the sight of his vast army because not one of those men would be alive in a hundred years. He urges that, since our time is short, it is best that we extend it by our deeds. The poet whose tomb Silius visited had furnished the Romans with some of their most enduring expressions of this hope. In the *Aeneid*, Jupiter consoles Hercules with the words *fāmam extendere factīs, hoc virtūtis opus*: “to extend one's fame by deeds — this is the work of virtue.”"
+      ]
     },
     {
       "id": "rs53",
