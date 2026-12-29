@@ -52,6 +52,18 @@ def once(old, new):
     assert source.count(old) == 1, old
     source = source.replace(old, new)
 
+if "scrollTeaser(r):'<br>'" not in source:
+    visible = 'un||PUBLIC_PRACTICE' if 'function beginLocalPractice()' in source else 'un'
+    once(visible + "?esc(r.title):'a scroll not yet opened')+'</b> '+chip+'<br><span",
+         visible + "?scrollHeading(r):'a scroll not yet opened')+'</b> '+chip+(" + visible + "?scrollTeaser(r):'<br>')+'<span")
+    once("""<h2 style="margin-top:0">'+g.title+'</h2>""",
+         """<h2 style="margin-top:0">'+scrollHeading(g)+'</h2>""")
+    # The legacy ladder also has an English heading. Scope this to the library.
+    start = source.index('screenBiblioteca=function(){')
+    heading = "<h2>'+esc(r.title)+'</h2>"
+    assert source[start:].count(heading) == 1
+    source = source[:start] + source[start:].replace(heading, "<h2>'+scrollHeading(r)+'</h2>")
+
 if not installed:
     once(' GATES.forEach(function(g){byN', ' bibliographyGates=GATES;\n GATES.forEach(function(g){byN')
     once('readingCard(readingById(g.id))+nleView(g.id,true)', 'readingCard(readingById(g.id),{quiz:true,translation:false})+nleView(g.id,true)')
