@@ -8,6 +8,7 @@ const edits=JSON.parse(file('developer/bibliotheca/assessment-revisions.json'));
 const review=JSON.parse(file('developer/bibliotheca/question-review.json'));
 const gates=JSON.parse(file('developer/bibliotheca/gate-opening-revisions.json'));
 const decisions=JSON.parse(file('developer/bibliotheca/decisions-28-december.json'));
+const update=JSON.parse(file('developer/bibliotheca/catalogue-decisions.json'));
 const beforeGates=JSON.parse(JSON.stringify(data));
 assert.equal(Object.values(review.revisions).flat().length,19);
 for(const row of data){
@@ -33,6 +34,21 @@ for(const row of data){
  }
  if(decisions.questionOrder[row.id])row.questionOrder=decisions.questionOrder[row.id];
  assert.ok(row.questions.every(q=>q.lines.length && !q.background),row.id+' passage evidence');
+}
+for(const row of data){
+ const entry=update.catalogue[row.step-1];
+ assert.equal(row.id,entry.id);
+ assert.equal(row.title,entry.previousTitle);
+ row.title=entry.title;
+ for(const q of update.revisions[row.id]||[]){
+  assert.equal(row.questionOrder[q.reviewNumber-1],q.candidateId);
+  row.questions[row.questions.findIndex(x=>x.candidateId===q.candidateId)]=q;
+ }
+ if(row.id==='ld56')row.lines[2]=row.lines[2].replace('siti dēfessī','sitī dēfessī');
+}
+for(const [step,n,mask] of [[6,1,[[1,6,7]]],[33,9,[[4,7,9],[5,1,1]]],[53,7,[[6,1,1]]]]){
+ const row=data[step-1];
+ row.questions.find(q=>q.candidateId===row.questionOrder[n-1]).withhold=mask;
 }
 const forum=file('index.html').includes('function beginLocalPractice()');
 const mock=file('developer/tests/browser.test.mjs').split('const mock=`')[1].split('`;')[0];
@@ -72,6 +88,9 @@ try{
  await login();
 
  assert.deepEqual(await page.evaluate(()=>qa.ladder.map(r=>[r.id,r.L,r.title,r.lines])),data.map(r=>[r.id,r.L,r.title,r.lines]));
+ assert.deepEqual(await page.evaluate(()=>qa.ladder.map(r=>[r.latinTitle,r.teaser])),update.catalogue.map(r=>[r.latinTitle,r.teaser]));
+ assert.equal(await page.evaluate(()=>qa.scrollEntry('ld56','sitī',3,8)?.g[2]),'thirst');
+ assert.equal(await page.evaluate(()=>qa.ladder.find(r=>r.id==='ld56').annotations.find(a=>a.line===3&&a.start===8).surface),'sitī dēfessī');
  const carthage=await page.evaluate(()=>({
   current:qa.ladder.find(r=>r.id==='gt36').lines[0],
   prior:qa.history.previousPaper('gt36')?.lines[0],
@@ -242,6 +261,15 @@ try{
   qa.ladder.forEach((r,i)=>{if(qa.lessonProgress(r.L).done!==totals[i])report.dependsOnOptional.push(r.id)});
   for(const r of qa.ladder)qa.nleState(r.id).done=false;
   const actual=window.__rinfo;
+  window.__rinfo=()=>({live:true,done:0,total:1});
+  const locked=document.createElement('div');
+  locked.innerHTML=qa.screen();
+  if(locked.querySelector('[data-act="bb-read"]'))throw Error('Locked reading accessible');
+  for(const r of qa.ladder){
+   for(const value of [r.title,r.latinTitle,r.teaser]){
+    if(locked.textContent.includes(value)!==forum)throw Error('Locked catalogue '+r.id+' '+value);
+   }
+  }
   // Supply a deterministic core completion boundary for each lesson independently.
   for(const r of qa.ladder){
    for(const done of [0,1]){
@@ -283,6 +311,10 @@ try{
  const open=async id=>{await act('bb-read','[data-id="'+id+'"]').click();await page.locator('#rd-'+id).waitFor()};
  const rows=await page.locator('[data-act="bb-read"]').evaluateAll(els=>els.map(el=>el.dataset.id));
  assert.deepEqual(rows,data.map(r=>r.id));
+ assert.deepEqual(await page.locator('[data-act="bb-read"]').evaluateAll(els=>els.map(el=>{
+  const card=el.closest('.panel');
+  return [card.querySelector('b').textContent.split(': ').slice(1).join(': '),card.querySelector('.scroll-teaser').textContent];
+ })),update.catalogue.map(r=>[r.latinTitle+' · '+r.title,r.teaser]));
  const initial=await page.evaluate(()=>__fc.coins());
  const r=data[5],key='[data-span="'+r.questions[2].withhold[0].join('-')+'"]';
  await open(r.id);
@@ -436,7 +468,7 @@ try{
    if(s.biblio.history[id].length!==1)throw Error(id+' repeated migration');
   }
   return snapshot===JSON.stringify([s.forum.coins,s.forum.gp,s.biblio.paid,s.attempts]);
- },Object.keys({...edits,...review.revisions,...decisions.revisions,...decisions.questionOrder}));
+ },Object.keys({...edits,...review.revisions,...decisions.revisions,...decisions.questionOrder,...update.revisions}));
  assert.ok(recent,'previous assessment migration and rewards');
  if(!forum){
   const pinned=await page.evaluate(()=>{
@@ -448,7 +480,7 @@ try{
    qa.ACT['open-biblioteca']({dataset:{}});
    __pilot.assignments=[];
    return view.includes('Earlier assignment · completed')&&view.includes('Prior 55-reading edition gt10')&&
-    view.includes(qa.nleItems(paper.set)[5].q)&&!view.includes(qa.nleItems(qa.sets[id])[5].q);
+    view.includes(paper.title)&&!view.includes(qa.readingById(id).title);
   });
   assert.ok(pinned,'pinned Classroom assignment displays the earlier paper and submission');
  }
