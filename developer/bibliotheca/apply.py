@@ -12,6 +12,9 @@ assert hashlib.sha256(corpus).hexdigest() == 'a7d1c0e116c19dfed794b5785472dbf3a2
 rows = json.loads(corpus)['readings']
 manifest = json.loads((root / 'phase-h-integration-manifest.json').read_text())['readings']
 register = {r['id']: r for r in json.loads((root / 'introduction-register.json').read_text())['records']}
+catalogue = json.loads((root / 'catalogue-decisions.json').read_text())
+titles = {entry['id']: entry for entry in catalogue['catalogue']}
+assert len(titles) == len(catalogue['catalogue']) == 55
 drafts = (root / 'proposed-introductions-16-54.md').read_text().split('\n### ')[1:]
 assert len(rows) == len(register) == len(manifest) == 55
 for row, spec in zip(rows, manifest):
@@ -20,7 +23,14 @@ for row, spec in zip(rows, manifest):
     assert len(row['questions']) == spec['questionCount']
     assert sorted(row['questionOrder']) == sorted(q['candidateId'] for q in row['questions'])
     record = register[key]
-    assert (record['ordinal'], record['title']) == (row['step'], row['title']), key
+    entry = titles[key]
+    assert (entry['step'], entry['previousTitle']) == (row['step'], row['title']), key
+    assert record['ordinal'] == row['step'] and record['title'] == spec['title'] == entry['title'], key
+    assert entry['teaser'] and entry['latinTitle']
+    # Keep the published paper titles until the final edition is installed.
+    if key == 'ld56':
+        gloss, = [a for a in row['annotations'] if a['surface'] == 'siti dēfessī']
+        gloss['surface'] = 'sitī dēfessī'
     assert record['status'] == spec['introStatus'], key
     paragraphs = record.get('paragraphs')
     if not paragraphs:
@@ -98,6 +108,16 @@ for key, order in decisions['questionOrder'].items():
     for question in decisions['revisions'].get(key, []):
         assert question['reviewNumber'] == order.index(question['candidateId']) + 1, key
 
+# Additional direct answers in inline help, hidden only until Check.
+for key, number, spans in [('gt10', 1, [[1,6,7]]), ('rs41', 9, [[4,7,9],[5,1,1]]),
+                           ('ld56', 7, [[6,1,1]])]:
+    item, = [q for q in catalogue['revisions'][key] if q['reviewNumber'] == number]
+    item['withhold'].extend(spans)
+for key, changes in catalogue['revisions'].items():
+    order = decisions['questionOrder'].get(key, by_id[key]['questionOrder'])
+    for item in changes:
+        assert order[item['reviewNumber']-1] == item['candidateId'], key
+
 def payload_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
 
@@ -108,6 +128,7 @@ installation = ('\nvar bibliographyGates;\n'+reader+'\n/* START SCROLLS */\ninst
      'reviseScrollAssessments('+payload_json(gates['revisions'])+','+payload_json(gates['questionOrder'])+');\n'
      'reviseScrollPassages('+payload_json(gates['passages'])+','+payload_json(gates['context'])+');\n'
      'reviseScrollAssessments('+payload_json(decisions['revisions'])+','+payload_json(decisions['questionOrder'])+');\n'
+     'publishCatalogue('+payload_json(catalogue)+');\n'
      '/* END SCROLLS */')
 if installed:
     start = source.index('\nvar bibliographyGates;\n')

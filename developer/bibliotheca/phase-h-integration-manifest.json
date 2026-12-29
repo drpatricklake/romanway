@@ -76,7 +76,7 @@
     },
     {
       "id": "rs6",
-      "title": "Ulysses and the Bag of Winds",
+      "title": "Ulysses and the Bag",
       "L": 8,
       "sourceLabel": "Adapted from Homer, Odyssey 10.1–79",
       "lines": 9,
@@ -124,7 +124,7 @@
     },
     {
       "id": "gt10",
-      "title": "Gate: Turnus and the War in Latium",
+      "title": "Gate: Turnus and the Trojans",
       "L": 10,
       "sourceLabel": "Adapted from Vergil, Aeneid 7.25–106, 148–285, 286–474, 572–640 (compressed narrative; final speech composed)",
       "lines": 14,
@@ -220,7 +220,7 @@
     },
     {
       "id": "rs21",
-      "title": "The Poppy Heads at Gabii",
+      "title": "The Messenger from Gabii",
       "L": 21,
       "sourceLabel": "Adapted from Livy, Ab Urbe Condita 1.53–54",
       "lines": 8,
@@ -252,7 +252,7 @@
     },
     {
       "id": "gt24",
-      "title": "Gate: The Etruscans, and a Farmer in the Siege",
+      "title": "Gate: A Farmer in Besieged Rome",
       "L": 24,
       "sourceLabel": "Adapted from Livy 2.10–12. Grammar through Lesson XXIII.",
       "lines": 13,
@@ -634,7 +634,7 @@
     },
     {
       "id": "rs41",
-      "title": "Spartacus and the Kitchen Knives",
+      "title": "Spartacus and His Companions",
       "L": 41,
       "sourceLabel": "Plutarch, Crassus 8–9",
       "lines": 8,
@@ -682,7 +682,7 @@
     },
     {
       "id": "gt42",
-      "title": "Gate: Caesar and the Pirates, as a Slave Tells It",
+      "title": "Gate: Caesar and the Pirates, as an Enslaved Man Tells It",
       "L": 42,
       "sourceLabel": "Suetonius, Divus Iulius 4, 74.1; Plutarch, Caesar 1–2",
       "lines": 15,
@@ -762,7 +762,7 @@
     },
     {
       "id": "rs46",
-      "title": "Cato Chooses Death",
+      "title": "Cato and Caesar",
       "L": 46,
       "sourceLabel": "Adapted from Plutarch, Cato Minor 66–72",
       "lines": 7,
@@ -796,7 +796,7 @@
     },
     {
       "id": "gt47",
-      "title": "Gate: The Unread Warning, as Artemidorus Tells It",
+      "title": "Gate: The Warning, as Artemidorus Tells It",
       "L": 47,
       "sourceLabel": "Plutarch, Caesar 65. Compare Shakespeare, Julius Caesar II.3 and III.1. Fictional first-person reconstruction.",
       "lines": 15,
@@ -862,7 +862,7 @@
     },
     {
       "id": "rs52",
-      "title": "Mushrooms and Gods",
+      "title": "Claudius Among the Gods",
       "L": 52,
       "sourceLabel": "Adapted from Suetonius, Claudius 44 and Nero 33; Cassius Dio 60.35; Seneca, Apocolocyntosis",
       "lines": 8,
@@ -878,7 +878,7 @@
     },
     {
       "id": "gt52",
-      "title": "Gate: The Great Fire, as a Vigil Tells It",
+      "title": "Gate: The Great Fire, as a Watchman Tells It",
       "L": 52,
       "sourceLabel": "Fictional narrator; adapted principally from Tacitus, Annales 15.38–44; compare Suetonius, Nero 38",
       "lines": 16,
@@ -910,7 +910,7 @@
     },
     {
       "id": "ld55",
-      "title": "The Young Reader at Misenum",
+      "title": "The Young Reader",
       "L": 55,
       "sourceLabel": "Adapted from Pliny the Younger, Epistula 6.20",
       "lines": 10,
