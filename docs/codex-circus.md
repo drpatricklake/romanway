@@ -4,9 +4,15 @@
 
 ## How a student reaches a drill
 
-The full Codex stays readable throughout the course. Practice appears within a chiseled article when the student has completed the guided notes for the destination lesson. For example, finishing Lesson I opens present active practice. Lesson VIII adds passive forms and XLIII adds subjunctives. The app checks the map, notes and available tabs again on activation. A missing match leaves the article readable without a shortcut. The small Codex dialog remains a reference during other work.
+The full Codex stays readable throughout the course. Practice appears within a chiseled article when the student has completed the guided notes for the destination lesson. For example, finishing Lesson I opens present active practice. Lesson VIII adds passive forms and XLIII adds subjunctives. Until then, a short note names the lesson to complete. If some drills are already available, a single note identifies the next set of guided notes. The app checks the map, notes and available tabs again on activation. A missing match leaves the article readable without a shortcut. The small Codex dialog remains a reference during other work.
 
 The button identifies the lesson, tab and scope of the whole exercise, including mixed forms. Opening it starts the standard timed training run or opens the student's result for review. An initial submission counts toward accuracy. Existing drafts, practice sets, lesson credit and scoring follow the normal Circus rules. No new exercise IDs, rewards, stakes or saved navigation fields are needed. A return link reopens the article and restores focus in the same search. Switching to another training tab ends that shortcut.
+
+## First Declension bookmarklet
+
+Copy the entire line in [circus-first-declension.txt](circus-first-declension.txt). In Safari, bookmark the RomanWay page, then edit the bookmark. Name it **Circus III A** and replace the address with the copied line, including `javascript:`. Save it. Use it while the home page or full Codex is open in Safari in either edition.
+
+When the First Declension shortcut is available on the current page, the bookmarklet clicks it. Otherwise it follows the regular Spectācula and Circus menus to Lesson III and selects Drill A. It does not complete guided notes or submit answers. The normal timer and first-submission rules apply. A completed drill opens for review.
 
 ## Matched articles
 
