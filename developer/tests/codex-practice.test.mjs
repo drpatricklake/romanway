@@ -37,6 +37,13 @@ async function login(){
  await page.waitForFunction(()=>window.qa?.state.user);
 }
 
+const bookmark=file('docs/circus-first-declension.txt').trim();
+async function useBookmark(){
+ assert.match(bookmark,/^javascript:/);
+ await page.evaluate(url=>{location.href=url},bookmark);
+ await page.waitForSelector('main [data-act=cir-train][data-tab=l3A][aria-selected=true]',{timeout:5000});
+ assert.deepEqual(await page.evaluate(()=>[qa.view.lesson,qa.view.tab,__circus.race]),[3,'l3A',null]);
+}
 const map=JSON.parse(file('developer/codex-practice.json'));
 const link='[data-act="codex-train"]',back='[data-act="codex-return"]';
 // Independent anchors in the reference and actual exercise bodies catch index or content drift.
@@ -63,7 +70,20 @@ try {
   qa.ACT['open-appendix']();
  });
  assert.equal(await page.locator(link).count(),0);
- await page.evaluate(()=>{qa.finish(1);qa.render()});
+ const hints=page.locator('.codex-unlock');
+ const firstHint=page.locator('details.apx-g').filter({has:page.locator('summary',{hasText:'First Declension ('})}).locator('.codex-unlock');
+ assert.equal(await hints.count(),Object.keys(headings).length);
+ assert.equal(await firstHint.textContent(),'Complete the guided notes for Lesson III to unlock this practice.');
+ await firstHint.evaluate(el=>el.closest('details').open=true);
+ assert.ok(await firstHint.isVisible());
+ assert.ok(await firstHint.evaluate(el=>el.getBoundingClientRect().right<=innerWidth));
+ // The regular training menu is accessible before the Codex shortcut unlocks.
+ await useBookmark();
+ assert.equal(await page.locator(back).count(),0);
+ assert.deepEqual(await page.evaluate(()=>[qa.state.attempts,qa.state.checks,!!qa.state.codex.ch[10]]),[[],{},false]);
+ await page.evaluate(()=>{qa.ACT['open-appendix']();qa.finish(1);qa.render()});
+ assert.equal(await page.locator('details.apx-g:has([data-act=codex-train][data-tab=C]) .codex-unlock').textContent(),
+  'Complete the guided notes for Lesson II to unlock more practice.');
  assert.deepEqual(await page.locator(link).evaluateAll(nodes=>nodes.map(b=>b.dataset.tab)),['C']);
  await page.evaluate(()=>{
   qa.ACT['codex-train']({dataset:{section:'31',tab:'l43A'}});
@@ -77,19 +97,24 @@ try {
  });
  assert.deepEqual(inventory,[49,71]);
  assert.equal(await page.locator(link).count(),map.length);
+ assert.equal(await hints.count(),0);
  await page.evaluate(()=>{
   qa.CP.mode='live';qa.render();
  });
  assert.equal(await page.locator(link).count(),0);
+ assert.equal(await hints.count(),0);
  await page.evaluate(()=>{
   qa.CP.mode=null;
   const tabs=__circusAPI.drillTabs;
+  delete qa.state.codex.ch[10];
+  qa.state.checks={};
   __circusAPI.drillTabs=()=>[];
   qa.render();
   __circusAPI.drillTabs=tabs;
  });
  assert.equal(await page.locator(link).count(),0);
- await page.evaluate(()=>qa.render());
+ assert.equal(await hints.count(),0);
+ await page.evaluate(()=>{for(let n=1;n<=57;n++) qa.finish(n);qa.render()});
  for(const [section,n,tab,label] of map){
   const selector=link+'[data-section="'+section+'"][data-tab="'+tab+'"]';
   const button=page.locator(selector);
@@ -112,7 +137,7 @@ try {
  await page.setViewportSize({width:1280,height:800});
  await page.fill('#apx-q','first declension');
  const noun=page.locator(link+'[data-tab=l3A]'),cell=page.locator('input[data-ref=l3A]').first();
- await noun.click();
+ await useBookmark();
  await cell.fill('mēnsa');
  await page.locator('[data-act=codex-peek]').first().click();
  assert.equal(await page.locator('#codex-peek '+link).count(),0);
@@ -132,6 +157,10 @@ try {
  assert.deepEqual(await page.evaluate(()=>qa.state.attempts),first);
  await page.locator('[data-act=cir-train][data-tab=l3B]').click();
  assert.equal(await page.locator(back).count(),0);
+ await page.evaluate(()=>qa.ACT.home());
+ await useBookmark();
+ assert.ok(await cell.isDisabled());
+ assert.deepEqual(await page.evaluate(()=>qa.state.attempts),first);
  assert.deepEqual(errors,[]);
  assert.deepEqual(external,[]);
  console.log((forum?'Forum':'Classroom')+' passed '+map.length+' Codex routes, lesson boundaries, search, drafts and first-attempt review.');
