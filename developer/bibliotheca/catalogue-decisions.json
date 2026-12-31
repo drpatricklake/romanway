@@ -1,0 +1,649 @@
+{
+ "catalogue": [
+  {
+   "step": 1,
+   "id": "rs7",
+   "title": "Hector and Andromache",
+   "latinTitle": "Hector et Andromacha",
+   "teaser": "At the gates of Troy, what can a husband promise his wife on his way to battle?",
+   "previousTitle": "Hector and Andromache"
+  },
+  {
+   "step": 2,
+   "id": "rs8",
+   "title": "Achilles and the Two Jars",
+   "latinTitle": "Achillēs et duo vāsa",
+   "teaser": "An old man asks a favor of the one man he has most cause to hate.",
+   "previousTitle": "Achilles and the Two Jars"
+  },
+  {
+   "step": 3,
+   "id": "rs6",
+   "title": "Ulysses and the Bag",
+   "latinTitle": "Ulixēs et saccus",
+   "teaser": "A gift meant for Ulysses makes his crew curious.",
+   "previousTitle": "Ulysses and the Bag of Winds"
+  },
+  {
+   "step": 4,
+   "id": "rs9",
+   "title": "Dido and Iarbas",
+   "latinTitle": "Dīdō et Iarbās",
+   "teaser": "A disappointed suitor wonders what he has to show for all his sacrifices.",
+   "previousTitle": "Dido and Iarbas"
+  },
+  {
+   "step": 5,
+   "id": "rs10",
+   "title": "Nisus and Euryalus",
+   "latinTitle": "Nīsus et Euryalus",
+   "teaser": "Two friends have a chance to slip away in the dark. Will they still be together at dawn?",
+   "previousTitle": "Nisus and Euryalus"
+  },
+  {
+   "step": 6,
+   "id": "gt10",
+   "title": "Gate: Turnus and the Trojans",
+   "latinTitle": "Turnus et Trōiānī",
+   "teaser": "Aeneas hopes his wandering is over. Turnus has other plans.",
+   "previousTitle": "Gate: Turnus and the War in Latium"
+  },
+  {
+   "step": 7,
+   "id": "rs13",
+   "title": "The Shepherd Faustulus",
+   "latinTitle": "Faustulus pāstor",
+   "teaser": "On the riverbank, Faustulus comes upon a very unusual family.",
+   "previousTitle": "The Shepherd Faustulus"
+  },
+  {
+   "step": 8,
+   "id": "rs15",
+   "title": "Numa and the Nymph Egeria",
+   "latinTitle": "Numa et Ēgeria",
+   "teaser": "What might a king learn in the quiet of a grove?",
+   "previousTitle": "Numa and the Nymph Egeria"
+  },
+  {
+   "step": 9,
+   "id": "rs16",
+   "title": "Numa and the Shield from Heaven",
+   "latinTitle": "Numa et scūtum",
+   "teaser": "An unexpected gift leaves Numa with a problem for a craftsman.",
+   "previousTitle": "Numa and the Shield from Heaven"
+  },
+  {
+   "step": 10,
+   "id": "gt17",
+   "title": "Gate: Alba Longa and the Horatii",
+   "latinTitle": "Alba Longa et Horātiī",
+   "teaser": "A father remembers the day two cities put their quarrel in the hands of his family.",
+   "previousTitle": "Gate: Alba Longa and the Horatii"
+  },
+  {
+   "step": 11,
+   "id": "rs17",
+   "title": "The Sibyl’s Books",
+   "latinTitle": "Librī Sibyllīnī",
+   "teaser": "A stranger arrives at the palace with an offer the king can scarcely believe.",
+   "previousTitle": "The Sibyl’s Books"
+  },
+  {
+   "step": 12,
+   "id": "rs21",
+   "title": "The Messenger from Gabii",
+   "latinTitle": "Nūntius Sextī",
+   "teaser": "A messenger returns from the king. What can he possibly tell Sextus?",
+   "previousTitle": "The Poppy Heads at Gabii"
+  },
+  {
+   "step": 13,
+   "id": "rs22",
+   "title": "Brutus at Delphi",
+   "latinTitle": "Brūtus Delphīs",
+   "teaser": "Three travelers hear the same prophecy. Will they understand it in the same way?",
+   "previousTitle": "Brutus at Delphi"
+  },
+  {
+   "step": 14,
+   "id": "gt24",
+   "title": "Gate: A Farmer in Besieged Rome",
+   "latinTitle": "Agricola in urbe obsessā",
+   "teaser": "A farmer tells how the war came to his doorstep.",
+   "previousTitle": "Gate: The Etruscans, and a Farmer in the Siege"
+  },
+  {
+   "step": 15,
+   "id": "rs25",
+   "title": "Cloelia and the Etruscan King",
+   "latinTitle": "Cloelia et rēx Etrūscōrum",
+   "teaser": "What does a promise between two peoples mean for one young woman?",
+   "previousTitle": "Cloelia and the Etruscan King"
+  },
+  {
+   "step": 16,
+   "id": "rs26",
+   "title": "Cincinnatus and the Plow",
+   "latinTitle": "Cincinnātus et arātrum",
+   "teaser": "Rome needs Cincinnatus. How much of his life can it ask of him?",
+   "previousTitle": "Cincinnatus and the Plow"
+  },
+  {
+   "step": 17,
+   "id": "rs29",
+   "title": "The Gauls and the Geese of Juno",
+   "latinTitle": "Gallī et ānserēs Iūnōnis",
+   "teaser": "When food runs out, what is still too sacred to eat?",
+   "previousTitle": "The Gauls and the Geese of Juno"
+  },
+  {
+   "step": 18,
+   "id": "rs28",
+   "title": "Marcus Curtius",
+   "latinTitle": "Mārcus Curtius",
+   "teaser": "If Rome had to name its greatest treasure, what would its citizens choose?",
+   "previousTitle": "Marcus Curtius"
+  },
+  {
+   "step": 19,
+   "id": "rs-manlius",
+   "title": "Titus Manlius Torquatus",
+   "latinTitle": "Titus Mānlius Torquātus",
+   "teaser": "A young soldier faces a challenge. Years later, his son will face one too.",
+   "previousTitle": "Titus Manlius Torquatus"
+  },
+  {
+   "step": 20,
+   "id": "gt30",
+   "title": "Gate: Pyrrhus and the Elephants",
+   "latinTitle": "Pyrrhus et elephantī",
+   "teaser": "A Roman horseman remembers his first sight of the king’s extraordinary army.",
+   "previousTitle": "Gate: Pyrrhus and the Elephants"
+  },
+  {
+   "step": 21,
+   "id": "rs30",
+   "title": "A Pyrrhic Victory",
+   "latinTitle": "Victōria Pyrrhī",
+   "teaser": "Pyrrhus knows how to win a battle. Can he win over a single Roman?",
+   "previousTitle": "A Pyrrhic Victory"
+  },
+  {
+   "step": 22,
+   "id": "rs31",
+   "title": "The Death of Darius",
+   "latinTitle": "Mors Dārēī",
+   "teaser": "What can a king still give when his kingdom is gone?",
+   "previousTitle": "The Death of Darius"
+  },
+  {
+   "step": 23,
+   "id": "rs-regulus",
+   "title": "Regulus and His Oath",
+   "latinTitle": "Rēgulus et iūs iūrandum",
+   "teaser": "A Roman prisoner has a chance to speak for himself. Whose interests will he serve?",
+   "previousTitle": "Regulus and His Oath"
+  },
+  {
+   "step": 24,
+   "id": "rs32",
+   "title": "The Sacred Chickens",
+   "latinTitle": "Pullī sacrī",
+   "teaser": "A consul is ready for battle. One small formality stands in his way.",
+   "previousTitle": "The Sacred Chickens"
+  },
+  {
+   "step": 25,
+   "id": "rs33",
+   "title": "Elephants on the Rhône",
+   "latinTitle": "Elephantī in Rhodanō",
+   "teaser": "An army on the march must make allowances for its largest travelers.",
+   "previousTitle": "Elephants on the Rhône"
+  },
+  {
+   "step": 26,
+   "id": "rs34",
+   "title": "The Rings of Cannae",
+   "latinTitle": "Ānulī Cannēnsēs",
+   "teaser": "Mago has brought something home from Italy. Will it convince his listeners?",
+   "previousTitle": "The Rings of Cannae"
+  },
+  {
+   "step": 27,
+   "id": "rs37",
+   "title": "The Women and the Oppian Law",
+   "latinTitle": "Fēminae et lēx Oppia",
+   "teaser": "How long should a rule made in an emergency last?",
+   "previousTitle": "The Women and the Oppian Law"
+  },
+  {
+   "step": 28,
+   "id": "rs36",
+   "title": "Hannibal and Scipio at Ephesus",
+   "latinTitle": "Hannibal et Scīpiō Ephesī",
+   "teaser": "Hannibal is asked for an opinion. The trick lies in who is asking.",
+   "previousTitle": "Hannibal and Scipio at Ephesus"
+  },
+  {
+   "step": 29,
+   "id": "rs35",
+   "title": "Cato and the Fig",
+   "latinTitle": "Catō et fīcus",
+   "teaser": "A senator has a question for his colleagues that seems better suited to a farmer.",
+   "previousTitle": "Cato and the Fig"
+  },
+  {
+   "step": 30,
+   "id": "gt36",
+   "title": "Gate: Carthage Falls, as a Mother Tells It",
+   "latinTitle": "Carthāgō capta",
+   "teaser": "A Carthaginian mother remembers the fall of the city she called home.",
+   "previousTitle": "Gate: Carthage Falls, as a Mother Tells It"
+  },
+  {
+   "step": 31,
+   "id": "rs39",
+   "title": "Tiberius Gracchus and the Wild Beasts",
+   "latinTitle": "Tiberius Gracchus et ferae",
+   "teaser": "What might a Roman soldier envy in a wild animal?",
+   "previousTitle": "Tiberius Gracchus and the Wild Beasts"
+  },
+  {
+   "step": 32,
+   "id": "rs40",
+   "title": "Jugurtha Leaves Rome",
+   "latinTitle": "Iugurtha et Rōma",
+   "teaser": "A foreign king delivers his verdict on the Romans in a few well-chosen words.",
+   "previousTitle": "Jugurtha Leaves Rome"
+  },
+  {
+   "step": 33,
+   "id": "rs41",
+   "title": "Spartacus and His Companions",
+   "latinTitle": "Spartacus et sociī",
+   "teaser": "What can men trained to fight do when they have no weapons of their own?",
+   "previousTitle": "Spartacus and the Kitchen Knives"
+  },
+  {
+   "step": 34,
+   "id": "rs38",
+   "title": "Verres and the Goddess of Segesta",
+   "latinTitle": "Verrēs et dea Segestāna",
+   "teaser": "Who has the right to decide where a work of art belongs?",
+   "previousTitle": "Verres and the Goddess of Segesta"
+  },
+  {
+   "step": 35,
+   "id": "rs42",
+   "title": "Caesar and the Statue of Alexander",
+   "latinTitle": "Caesar et statua Alexandrī",
+   "teaser": "How old is too old to begin making a name for yourself?",
+   "previousTitle": "Caesar and the Statue of Alexander"
+  },
+  {
+   "step": 36,
+   "id": "gt42",
+   "title": "Gate: Caesar and the Pirates, as an Enslaved Man Tells It",
+   "latinTitle": "Caesar et pīrātae",
+   "teaser": "An enslaved member of Caesar’s household recalls an adventure in which freedom had a price.",
+   "previousTitle": "Gate: Caesar and the Pirates, as a Slave Tells It"
+  },
+  {
+   "step": 37,
+   "id": "rs43",
+   "title": "Cicero Goes into Exile",
+   "latinTitle": "Cicerō in exsiliō",
+   "teaser": "What can Cicero say to a friend that he would never say before a crowd?",
+   "previousTitle": "Cicero Goes into Exile"
+  },
+  {
+   "step": 38,
+   "id": "rs44",
+   "title": "Panic at Vesontio",
+   "latinTitle": "Timor in castrīs",
+   "teaser": "The enemy has yet to appear. Already Caesar has a problem in his own ranks.",
+   "previousTitle": "Panic at Vesontio"
+  },
+  {
+   "step": 39,
+   "id": "rs45",
+   "title": "Vercingetorix Surrenders",
+   "latinTitle": "Vercingetorīx sē dēdit",
+   "teaser": "What can a defeated commander convey without speaking a word?",
+   "previousTitle": "Vercingetorix Surrenders"
+  },
+  {
+   "step": 40,
+   "id": "gt45",
+   "title": "Gate: Alesia and the Woman of the Mandubii",
+   "latinTitle": "Mulier Mandubia",
+   "teaser": "A woman of Alesia tells what it meant to be caught between two armies.",
+   "previousTitle": "Gate: Alesia and the Woman of the Mandubii"
+  },
+  {
+   "step": 41,
+   "id": "rs46",
+   "title": "Cato and Caesar",
+   "latinTitle": "Catō et Caesar",
+   "teaser": "Two Romans have very different ideas about the value of a pardon.",
+   "previousTitle": "Cato Chooses Death"
+  },
+  {
+   "step": 42,
+   "id": "rs47",
+   "title": "Porcia’s Wound",
+   "latinTitle": "Vulnus Porciae",
+   "teaser": "How much of a husband’s public life may his wife expect to share?",
+   "previousTitle": "Porcia’s Wound"
+  },
+  {
+   "step": 43,
+   "id": "gt47",
+   "title": "Gate: The Warning, as Artemidorus Tells It",
+   "latinTitle": "Libellus Artemidōrī",
+   "teaser": "In a crowd of petitioners, how can one man make Caesar understand that his message is urgent?",
+   "previousTitle": "Gate: The Unread Warning, as Artemidorus Tells It"
+  },
+  {
+   "step": 44,
+   "id": "rs48",
+   "title": "The Death of Cicero",
+   "latinTitle": "Mors Cicerōnis",
+   "teaser": "What becomes of a public speaker when his enemies control the city?",
+   "previousTitle": "The Death of Cicero"
+  },
+  {
+   "step": 45,
+   "id": "rs49",
+   "title": "The Death of Cleopatra",
+   "latinTitle": "Mors Cleopātrae",
+   "teaser": "The war is nearly over. What would count as a final victory for Octavian?",
+   "previousTitle": "The Death of Cleopatra"
+  },
+  {
+   "step": 46,
+   "id": "rs50",
+   "title": "The Dinner of Nasidienus",
+   "latinTitle": "Cēna Nasidiēnī",
+   "teaser": "How much explanation can a good dinner bear?",
+   "previousTitle": "The Dinner of Nasidienus"
+  },
+  {
+   "step": 47,
+   "id": "rs52",
+   "title": "Claudius Among the Gods",
+   "latinTitle": "Claudius inter deōs",
+   "teaser": "Rome has acquired a new god. What will the other gods make of him?",
+   "previousTitle": "Mushrooms and Gods"
+  },
+  {
+   "step": 48,
+   "id": "gt52",
+   "title": "Gate: The Great Fire, as a Watchman Tells It",
+   "latinTitle": "Incendium Rōmae",
+   "teaser": "A Roman night watchman remembers a fire that put his training to the test.",
+   "previousTitle": "Gate: The Great Fire, as a Vigil Tells It"
+  },
+  {
+   "step": 49,
+   "id": "ld54",
+   "title": "Masada",
+   "latinTitle": "Masada",
+   "teaser": "What can the remains of a siege tell us about the people inside the fortress?",
+   "previousTitle": "Masada"
+  },
+  {
+   "step": 50,
+   "id": "ld55",
+   "title": "The Young Reader",
+   "latinTitle": "Plīnius adulēscēns",
+   "teaser": "What would it take to make a devoted young reader put down his book?",
+   "previousTitle": "The Young Reader at Misenum"
+  },
+  {
+   "step": 51,
+   "id": "rs51",
+   "title": "Silius Italicus and the Tomb of Vergil",
+   "latinTitle": "Silius Italicus et sepulcrum Vergiliī",
+   "teaser": "How might one poet pay a visit to another who died a century earlier?",
+   "previousTitle": "Silius Italicus and the Tomb of Vergil"
+  },
+  {
+   "step": 52,
+   "id": "rs53",
+   "title": "A Letter to Calpurnia",
+   "latinTitle": "Epistula ad Calpurniam",
+   "teaser": "For Pliny, the hardest part of writing a letter begins after he sends it.",
+   "previousTitle": "A Letter to Calpurnia"
+  },
+  {
+   "step": 53,
+   "id": "ld56",
+   "title": "The Rain Among the Quadi",
+   "latinTitle": "Imber apud Quadōs",
+   "teaser": "A sculptor and several writers tell the story of an army in peril. Who deserves the credit for its rescue?",
+   "previousTitle": "The Rain Among the Quadi"
+  },
+  {
+   "step": 54,
+   "id": "ld57",
+   "title": "The Dream before the Milvian Bridge",
+   "latinTitle": "Somnium ante proelium",
+   "teaser": "What place does a dream have in a commander’s preparations for battle?",
+   "previousTitle": "The Dream before the Milvian Bridge"
+  },
+  {
+   "step": 55,
+   "id": "gt57",
+   "title": "Gate: The Crisis, as an Old Man Tells It",
+   "latinTitle": "Senex Rōmānus",
+   "teaser": "An old Roman compares the world he inherited with the one he will leave behind.",
+   "previousTitle": "Gate: The Crisis, as an Old Man Tells It"
+  }
+ ],
+ "revisions": {
+  "gt10": [
+   {
+    "candidateId": "gt10:candidate:0",
+    "reviewNumber": 1,
+    "category": "read",
+    "prompt": "Where does Aeneas sail? (line 1)",
+    "options": [
+     "To the shore of Latium",
+     "To the shore of Campania",
+     "To the harbor of Carthage",
+     "To the harbor of Troy"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lītus Latiī means “the shore of Latium.” Ad with the accusative shows motion toward it.",
+    "withhold": [],
+    "lines": [
+     1
+    ]
+   }
+  ],
+  "rs21": [
+   {
+    "candidateId": "rs21:candidate:5",
+    "reviewNumber": 6,
+    "category": "read",
+    "prompt": "How does Tarquin answer? (line 6)",
+    "options": [
+     "He strikes off the tallest poppy heads.",
+     "He cuts down the tallest tree.",
+     "He hands the messenger his ring.",
+     "He writes a reply on a tablet."
+    ],
+    "correctIndex": 0,
+    "explanation": "Summōrum papāverum capita baculō dēcussit means “he knocked off the heads of the tallest poppies with a stick.”",
+    "withhold": [],
+    "lines": [
+     6
+    ]
+   }
+  ],
+  "rs34": [
+   {
+    "candidateId": "rs34:candidate:4",
+    "reviewNumber": 5,
+    "category": "grammar",
+    "prompt": "What is the function of hōs ānulōs in line 5?",
+    "options": [
+     "Direct object of gerēbant",
+     "Subject of gerēbant",
+     "Direct object of effūdit",
+     "Indirect object of effūdit"
+    ],
+    "correctIndex": 0,
+    "explanation": "Equitēs Rōmānī is the subject: “Roman equestrians used to wear these rings.”",
+    "withhold": [],
+    "lines": [
+     5
+    ]
+   }
+  ],
+  "rs40": [
+   {
+    "candidateId": "rs40:candidate:4",
+    "reviewNumber": 4,
+    "category": "grammar",
+    "prompt": "Why does Rōmā need no preposition in line 4?",
+    "options": [
+     "It is the name of a city.",
+     "It is the name of a province.",
+     "It is the name of a river.",
+     "It is the name of a person."
+    ],
+    "correctIndex": 0,
+    "explanation": "Names of cities show “from” with the ablative alone: Rōmā exiit, “he went out of Rome.” Compare ex Ītaliā in line 3.",
+    "withhold": [],
+    "lines": [
+     4
+    ]
+   }
+  ],
+  "rs41": [
+   {
+    "candidateId": "rs41:candidate:8",
+    "reviewNumber": 9,
+    "category": "read",
+    "prompt": "What did the gladiators do with what they had found? (line 5)",
+    "options": [
+     "They carried it and fled the school.",
+     "They sold it in the market.",
+     "They gave it to their teacher.",
+     "They left it in the kitchen."
+    ],
+    "correctIndex": 0,
+    "explanation": "Cultrōs portābant et ē lūdō fūgērunt means “they carried the knives and fled from the school.”",
+    "withhold": [],
+    "lines": [
+     5
+    ]
+   }
+  ],
+  "rs46": [
+   {
+    "candidateId": "rs46:candidate:9",
+    "reviewNumber": 11,
+    "category": "grammar",
+    "prompt": "Why is tibi dative in mē enim tibi parcere nōluistī? (line 7)",
+    "options": [
+     "Parcere takes the dative.",
+     "It shows possession.",
+     "It shows the agent of nōluistī.",
+     "It is the indirect object of audīvit."
+    ],
+    "correctIndex": 0,
+    "explanation": "Parcō, “spare,” takes a dative: “for you did not want me to spare you.”",
+    "withhold": [
+     [
+      7,
+      14,
+      18
+     ]
+    ],
+    "lines": [
+     7
+    ]
+   }
+  ],
+  "ld55": [
+   {
+    "candidateId": "ld55:candidate:0",
+    "reviewNumber": 1,
+    "category": "grammar",
+    "prompt": "How is Mīsēnī used in line 1?",
+    "options": [
+     "As a locative, showing where",
+     "As a genitive, showing possession",
+     "As a dative, showing an indirect object",
+     "As a nominative, naming the subject"
+    ],
+    "correctIndex": 0,
+    "explanation": "Mīsēnī is the locative of Mīsēnum: “at Misenum.” Names of towns use the locative to show place where.",
+    "withhold": [
+     [
+      1,
+      5,
+      5
+     ]
+    ],
+    "lines": [
+     1
+    ]
+   }
+  ],
+  "ld56": [
+   {
+    "candidateId": "ld56:candidate:2",
+    "reviewNumber": 3,
+    "category": "grammar",
+    "prompt": "What does the ablative sitī show in sitī dēfessī? (line 3)",
+    "options": [
+     "Cause",
+     "Agent",
+     "Place where",
+     "Time when"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sitī is an ablative of cause: “weary from thirst.”",
+    "withhold": [
+     [
+      3,
+      8,
+      9
+     ]
+    ],
+    "lines": [
+     3
+    ]
+   },
+   {
+    "candidateId": "ld56:candidate:7",
+    "reviewNumber": 7,
+    "category": "read",
+    "prompt": "What does subitō tell us about the clouds? (line 6)",
+    "options": [
+     "They came without warning.",
+     "They came from the north.",
+     "They came at sunset.",
+     "They came again and again."
+    ],
+    "correctIndex": 0,
+    "explanation": "Subitō means “suddenly.”",
+    "withhold": [],
+    "lines": [
+     6
+    ]
+   }
+  ]
+ },
+ "passages": {
+  "ld56": {
+   "line": 3,
+   "from": "Aestās erat, et sōl ācriter ārdēbat; mīlitēs, siti dēfessī, vix pugnāre poterant.",
+   "to": "Aestās erat, et sōl ācriter ārdēbat; mīlitēs, sitī dēfessī, vix pugnāre poterant."
+  }
+ }
+}
