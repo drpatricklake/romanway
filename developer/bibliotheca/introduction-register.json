@@ -40,7 +40,7 @@
     {
       "id": "rs6",
       "ordinal": 3,
-      "title": "Ulysses and the Bag of Winds",
+      "title": "Ulysses and the Bag",
       "status": "author-approved assembled",
       "source": "Homer, Odyssey 10.1–79; compare 1.32–34",
       "paragraphs": [
@@ -70,7 +70,7 @@
     {
       "id": "gt10",
       "ordinal": 6,
-      "title": "Gate: Turnus and the War in Latium",
+      "title": "Gate: Turnus and the Trojans",
       "status": "author-approved assembled",
       "source": "Vergil, Aeneid 7",
       "paragraphs": [
@@ -132,7 +132,7 @@
     {
       "id": "rs21",
       "ordinal": 12,
-      "title": "The Poppy Heads at Gabii",
+      "title": "The Messenger from Gabii",
       "status": "author-approved assembled",
       "source": "Livy, Ab Urbe Condita 1.53–54",
       "paragraphs": [
@@ -152,7 +152,7 @@
     {
       "id": "gt24",
       "ordinal": 14,
-      "title": "Gate: The Etruscans, and a Farmer in the Siege",
+      "title": "Gate: A Farmer in Besieged Rome",
       "status": "author-approved assembled",
       "source": "Livy 2.10–12",
       "paragraphs": [
@@ -353,7 +353,7 @@
     {
       "id": "rs41",
       "ordinal": 33,
-      "title": "Spartacus and the Kitchen Knives",
+      "title": "Spartacus and His Companions",
       "status": "author-approved assembled",
       "source": "Plutarch, Crassus 8",
       "paragraphs": [
@@ -385,7 +385,7 @@
     {
       "id": "gt42",
       "ordinal": 36,
-      "title": "Gate: Caesar and the Pirates, as a Slave Tells It",
+      "title": "Gate: Caesar and the Pirates, as an Enslaved Man Tells It",
       "status": "author-approved assembled",
       "source": "Suetonius, Divus Iulius 4; Plutarch, Caesar 1–2; fictional enslaved narrator",
       "paragraphs": [
@@ -435,7 +435,7 @@
     {
       "id": "rs46",
       "ordinal": 41,
-      "title": "Cato Chooses Death",
+      "title": "Cato and Caesar",
       "status": "author-approved assembled",
       "paragraphs": [
         "Marcus Porcius Cato, known as Cato the Younger or, from the place of his death, Cato Uticensis, was the great-grandson of the Cato whose Carthaginian fig you encountered earlier on your road. Like his ancestor, he became a byword for an austere and uncompromising conception of Roman virtue. Following Caesar's victory at Thapsus in 46 B.C., Cato found himself at Utica confronted with a prospect he considered worse than defeat: receiving his life as a gift from the man whose power he had spent his political career opposing.",
@@ -457,7 +457,7 @@
     {
       "id": "gt47",
       "ordinal": 43,
-      "title": "Gate: The Unread Warning, as Artemidorus Tells It",
+      "title": "Gate: The Warning, as Artemidorus Tells It",
       "status": "author-approved assembled",
       "source": "Plutarch, Caesar 65. Compare Shakespeare, Julius Caesar II.3 and III.1. Fictional first-person reconstruction",
       "paragraphs": [
@@ -499,7 +499,7 @@
     {
       "id": "rs52",
       "ordinal": 47,
-      "title": "Mushrooms and Gods",
+      "title": "Claudius Among the Gods",
       "status": "author-approved assembled",
       "source": "Suetonius, Nero 33; Cassius Dio 60.35; Seneca, Apocolocyntosis",
       "paragraphs": [
@@ -509,7 +509,7 @@
     {
       "id": "gt52",
       "ordinal": 48,
-      "title": "Gate: The Great Fire, as a Vigil Tells It",
+      "title": "Gate: The Great Fire, as a Watchman Tells It",
       "status": "author-approved assembled",
       "source": "Tacitus, Annales 15.38–44; compare Suetonius, Nero 38 and Dio 62.16–18; fictional narrator",
       "paragraphs": [
@@ -530,7 +530,7 @@
     {
       "id": "ld55",
       "ordinal": 50,
-      "title": "The Young Reader at Misenum",
+      "title": "The Young Reader",
       "status": "author-approved assembled",
       "source": "Pliny, Epistulae 6.20",
       "paragraphs": [

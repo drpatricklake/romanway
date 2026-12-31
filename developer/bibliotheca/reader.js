@@ -70,6 +70,49 @@ function reviseScrollPassages(passages,context) {
  Object.assign(scrollContext,context);
 }
 
+// Archive one paper per changed quiz, including its original passage and title.
+// Titles alone do not affect the revision or invalidate a saved score.
+function publishCatalogue({catalogue,revisions,passages}) {
+ const cards=allGloss();
+ for (const {id,title,latinTitle,teaser} of catalogue) {
+  const row=LADDER.find(r=>r.id===id), rd=readingById(id);
+  const changes=revisions[id], passage=passages[id];
+  if(changes || passage) BibliothecaHistory.remember(row);
+  if(passage) {
+   if(row.lines[passage.line-1]!==passage.from) throw Error('Unexpected passage '+id);
+   row.lines=row.lines.slice();
+   row.lines[passage.line-1]=passage.to;
+  }
+  if(changes) {
+   const byCandidate=new Map(changes.map(q=>[q.candidateId,q]));
+   row.questions=row.questions.map(q=>byCandidate.get(q.candidateId)||q);
+   row.q=scrollQuestions(row);
+  }
+  const fields={title,latinTitle,teaser,lines:row.lines};
+  Object.assign(row,fields);
+  Object.assign(rd,fields);
+  Object.assign(rd.scroll,fields,{questions:row.questions});
+  for(const item of row.annotations) cards[scrollKey(row,item)].src=title;
+  if(row.gate) {
+   const gate=bibliographyGates.find(g=>g.id===id);
+   Object.assign(gate,fields,{q:row.q});
+   window.__rgates.GATE[row.L]=title.replace(/^Gate: /,'');
+  }
+  if(changes || passage || NLESETS[id].title!=='Questions: '+title) {
+   NLESETS[id]=ladderQuiz(row);
+   nleItems(NLESETS[id]);
+  }
+ }
+}
+
+function scrollHeading(row) {
+ return '<span lang="la" translate="no" class="lat">'+esc(row.latinTitle)+'</span> · '+esc(row.title);
+}
+
+function scrollTeaser(row) {
+ return '<p class="scroll-teaser" style="max-width:58ch;margin:.35em 0">'+esc(row.teaser)+'</p>';
+}
+
 // Pin card identity to the reviewed corpus and occurrence, including repeated forms.
 function scrollKey(row, item) {
  return 'bib-a7d1c0e1-'+row.id+':'+[item.line,item.start,item.end].join('-');
