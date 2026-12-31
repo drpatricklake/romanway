@@ -13236,7 +13236,7 @@ var screenBiblioteca;
  function record(n,tab,first){var c=cs();if(c.runs[tab])return c.runs[tab];
   var T0=CI.train&&CI.train.tab===tab?CI.train.t0:null,ai=aiFor(n,tab,cellsOf(tab));
   var r={n:n,acc:pct(first.correct,first.total),ms:T0?Date.now()-T0:null,t:Date.now(),aiN:ai.n,aiMs:ai.ms,aiAcc:ai.acc};c.runs[tab]=r;persist();return r}
- function trainView(){var n=CI.train.n,tab=CI.train.tab,st=trainStat(n),h='<div class="crumb"><button class="link" data-act="cir-menu">The Circus</button></div><h1 style="font-size:1.8rem;margin:.1em 0">Training run: Lesson '+ROMAN[n-1]+'</h1>';
+ function trainView(){var n=CI.train.n,tab=CI.train.tab,st=trainStat(n),h='<div class="crumb"><button class="link" data-act="cir-menu">The Circus</button>'+(CI.train.codexOrigin?' · <button class="link" data-act="codex-return">Back to the Codex</button>':'')+'</div><h1 style="font-size:1.8rem;margin:.1em 0">Training run: Lesson '+ROMAN[n-1]+'</h1>';
   h+='<div class="tabs" role="tablist">'+st.tabs.map(function(t){return '<button class="tab'+(t[0]===tab?' on':'')+'" role="tab" aria-selected="'+(t[0]===tab)+'" data-act="cir-train" data-n="'+n+'" data-tab="'+t[0]+'">'+esc(t[1])+(okS(t)?' ✓':'')+'</button>'}).join('')+'</div>';
   var first=null;try{first=firstAttempt(tab)}catch(e){}
   var ai=aiFor(n,tab,cellsOf(tab)),fac=myFaction();
@@ -13290,7 +13290,7 @@ var screenBiblioteca;
  var _la=labActs;labActs=function(A){_la(A);
   A['open-circus']=function(){V.screen='circus';CI.view='menu';CI.msg='';CI.msg2='';if(!CI.loaded)load();window.scrollTo(0,0);render(true)};
   A['cir-menu']=function(){if(CI.race&&CI.race.nt)clearTimeout(CI.race.nt);CI.view='menu';CI.train=null;CI.msg='';window.scrollTo(0,0);render(true)};
-  A['cir-train']=function(t){var n=+t.dataset.n,tab=t.dataset.tab;V.practice=null;V.screen='circus';CI.train={n:n,tab:tab,t0:null};CI.view='train';window.scrollTo(0,0);render(true)};
+  A['cir-train']=function(t){var n=+t.dataset.n,tab=t.dataset.tab;V.practice=null;V.screen='circus';CI.train={n:n,tab:tab,t0:null,codexOrigin:t.codexOrigin};CI.view='train';window.scrollTo(0,0);render(true)};
   A['cir-set']=function(t){var k=t.dataset.k,v=t.dataset.v;CI.sel[k]=(k==='ev')?v:+v;CI.msg='';render(true)};
   A['cir-start']=function(){CI.msg='';startRace()};
   A['cir-again']=function(){CI.msg='';startRace()};
@@ -13477,10 +13477,97 @@ var APX={"G": [{"title": "A. Inflection", "part": "Volume II · I. Cases & their
  }
  var CXORD=(function(){var o=[];for(var i=0;i<=16;i++)o.push(i);o.push(61);for(i=17;i<=44;i++)o.push(i);o.push(78,79,80);return o})(),CXPART={};CXPART[61]=APX.G[16]&&APX.G[16].part;CXPART[78]=CXPART[79]=CXPART[80]='Pronunciation';
  window.__cxKeep=(function(){var k={};CXORD.forEach(function(i){k[i]=1});return k})();
+// Full Codex only. Each row is an APX.G index, lesson, existing training tab and scope.
+var codexDrills = [
+  [10, 3, "l3A", "Decline first-declension nouns"],
+  [11, 6, "l6A", "First- and second-declension forms"],
+  [12, 15, "l15A", "Third-declension forms with earlier declensions"],
+  [12, 16, "l16A", "Third-declension nouns and mixed phrases"],
+  [13, 28, "l28A", "Fourth- and fifth-declension forms"],
+  [14, 28, "l28A", "Fourth- and fifth-declension forms"],
+  [16, 7, "l7A", "Decline first- and second-declension adjectives with nouns"],
+  [16, 7, "l7D", "Adjective agreement"],
+  [61, 20, "l20A", "Decline third-declension adjectives with nouns"],
+  [61, 20, "l20B", "Third-declension adjective agreement"],
+  [17, 31, "l31B", "Comparatives and superlatives"],
+  [17, 32, "l32B", "Irregular comparison and agreement"],
+  [18, 34, "l34A", "Write Roman numerals"],
+  [18, 34, "l34B", "Read Roman numerals"],
+  [22, 13, "dA", "Decline demonstratives with nouns"],
+  [23, 14, "l14A", "Decline īdem, ipse and iste with nouns"],
+  [24, 14, "l14A", "Decline īdem, ipse and iste with nouns"],
+  [25, 9, "l9C", "Personal pronouns in sentences"],
+  [26, 21, "l21B", "Relative pronoun forms"],
+  [31, 1, "C", "Present active forms"],
+  [31, 2, "l2D", "Present, imperfect and future active indicative"],
+  [31, 8, "l8A", "Present, imperfect and future passive indicative"],
+  [31, 43, "l43A", "Present and imperfect subjunctive"],
+  [32, 11, "l11A", "Perfect system in a six-tense active synopsis"],
+  [32, 12, "l12C", "Perfect system in a six-tense active and passive synopsis"],
+  [32, 45, "l45A", "Perfect and pluperfect subjunctive"],
+  [33, 26, "l26A", "Present, perfect and future participles"],
+  [34, 38, "l38A", "Active and passive infinitives"],
+  [35, 49, "l49C", "Deponent and semi-deponent forms"],
+  [36, 4, "l4A", "Sum and possum alongside regular verbs"],
+  [36, 48, "l48A", "Ferō and referō in both moods and voices"]
+];
+function codexTargets(section) {
+  var ci = window.__circus, api = window.__circusAPI;
+  if (!ci || !api || !window.__cxKeep[section] || !S.codex?.ch?.[section] ||
+      CP?.mode || (ci.view === 'race' && ci.race && !ci.race.done)) return [];
+  return codexDrills.flatMap(function([article, lesson, tab, label]) {
+    if (article !== section || !(lesson >= window.__codexMap[article])) return [];
+    // A chiseled article can span many lessons. Check each destination separately.
+    var notes = notesStatus('l' + lesson);
+    if (!notes.t || notes.s !== 'done') return [];
+    var drill = api.drillTabs(lesson).find(function(t) { return t[0] === tab });
+    return drill ? [{lesson, tab, label, title: drill[1]}] : [];
+  });
+}
+
+function codexPractice(section) {
+  var targets = codexTargets(section);
+  if (!targets.length) return '';
+  return '<div class="panel" style="margin:.6em 0;padding:.75em">' +
+    '<b>Practice in the Circus</b>' +
+    '<p class="note" style="margin:.25em 0">Your first submission counts toward accuracy. Completed drills open for review.</p>' +
+    targets.map(function(d) {
+      return '<button type="button" class="btn sm ghost" style="display:block;margin-top:.5em;white-space:normal;text-align:left" ' +
+        'data-act="codex-train" data-section="' + section + '" data-tab="' + esc(d.tab) + '">' +
+        'Lesson ' + ROMAN[d.lesson-1] + ' · ' + esc(d.title) + ' · ' + esc(d.label) + '</button>';
+    }).join('') + '</div>';
+}
+
+var beforeCodexPractice = labActs;
+labActs = function(A) {
+  beforeCodexPractice(A);
+  A['codex-train'] = function(button) {
+    if (V.screen !== 'appendix') return;
+    var section = Number(button.dataset.section);
+    var target = codexTargets(section).find(function(d) { return d.tab === button.dataset.tab });
+    if (!target) return;
+    V.warn = false;
+    A['cir-train']({dataset: {n: String(target.lesson), tab: target.tab}, codexOrigin: section});
+  };
+  A['codex-return'] = function() {
+    var ci = window.__circus, run = ci.train;
+    if (V.screen !== 'circus' || ci.view !== 'train' || !run?.codexOrigin) return;
+    ci.train = null;
+    ci.view = 'menu';
+    A['open-appendix']();
+    var button = document.querySelector('[data-act="codex-train"][data-section="' + run.codexOrigin + '"][data-tab="' + run.tab + '"]');
+    if (button) {
+      button.closest('details').open = true;
+      button.focus({preventScroll:true});
+      button.scrollIntoView({block:'center'});
+    }
+  };
+};
+
  function gramHtml(ts,open){
   var parts=[],cur=null;CXORD.forEach(function(i){var s=APX.G[i];if(!s)return;if(ts.length&&!match(s._n,ts))return;var pp=String(CXPART[i]||s.part||'').replace(/^Volume I+\s*[·:–-]\s*/,'');if(!cur||cur.p!==pp){cur={p:pp,items:[]};parts.push(cur)}s._i=i;cur.items.push(s)});
   if(!parts.length)return {html:'<p class="note">No grammar sections match.</p>',n:0};
-  var n=0;return {html:parts.map(function(p){return '<h3 style="margin:1em 0 .3em">'+hl(esc(p.p),ts)+'</h3>'+p.items.map(function(s){n++;return '<details class="apx-g" style="border:1px solid var(--line,#ccc);border-radius:6px;padding:4px 10px;margin:.3em 0"'+(open||ts.length?' open':'')+'><summary style="cursor:pointer;font-weight:600">'+hl(esc(s.title),ts)+(window.__codexBadge?window.__codexBadge(s._i):'')+'</summary><div class="apx-gb">'+hl(s.html,ts)+'</div></details>'}).join('')}).join(''),n:n};
+  var n=0;return {html:parts.map(function(p){return '<h3 style="margin:1em 0 .3em">'+hl(esc(p.p),ts)+'</h3>'+p.items.map(function(s){n++;return '<details class="apx-g" style="border:1px solid var(--line,#ccc);border-radius:6px;padding:4px 10px;margin:.3em 0"'+(open||ts.length?' open':'')+'><summary style="cursor:pointer;font-weight:600">'+hl(esc(s.title),ts)+(window.__codexBadge?window.__codexBadge(s._i):'')+'</summary>'+codexPractice(s._i)+'<div class="apx-gb">'+hl(s.html,ts)+'</div></details>'}).join('')}).join(''),n:n};
  }
  function body(){
   var a=st(),ts=terms(a.q),h='';
