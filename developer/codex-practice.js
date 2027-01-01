@@ -25,6 +25,8 @@ function codexPracticeOptions(section) {
 }
 
 function codexPractice(section) {
+  const optional = codexForms.offer(section);
+  if (optional !== null) return optional;
   var {targets, next} = codexPracticeOptions(section);
   var hint = next ? '<span class="codex-unlock">Complete the guided notes for Lesson ' +
     ROMAN[next-1] + ' to unlock ' + (targets.length ? 'more' : 'this') + ' practice.</span>' : '';
@@ -43,6 +45,7 @@ function codexPractice(section) {
 var beforeCodexPractice = labActs;
 labActs = function(A) {
   beforeCodexPractice(A);
+  codexForms.install(A);
   A['codex-train'] = function(button) {
     if (V.screen !== 'appendix') return;
     var section = Number(button.dataset.section);

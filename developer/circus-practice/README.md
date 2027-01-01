@@ -1,20 +1,24 @@
-# Adverbs and pronouns for editorial review
+# Optional Codex practice
 
-Draft 1 for Issue #22 §5.5. The same exercise content is proposed for Classroom and Forum. No build step loads this draft. Preserve item IDs when applying owner corrections.
+The 1 January 2027 owner decisions for Issue #22 §5.5 cover 62 items. The full Codex opens each set from its own article after the corresponding guided notes are complete.
 
 | Set | Lesson | Codex article index | Focus | Items |
 | --- | --- | --- | --- | --- |
-| A | XXII | 27 | Interrogative pronouns and their contrast with adjectives | 10 |
-| B | XXXIII | 19 | Positive adverbs formed from adjectives | 9 |
+| A | XXII | 27 | Interrogative pronouns and adjectives, including quis and quī | 11 |
+| B | XXXIII | 19 | Positive adverbs, including magnopere | 10 |
 | C | XXXIII | 20 | Comparative and superlative adverbs | 10 |
 | D | XXXVII | 29 | Direct reflexives, intensives and possession | 10 |
 | E | XL | 21 | Location, destination and source | 9 |
 | F | XLI | 28 | Indefinite pronouns and adjectives | 12 |
 
-## Handoff
+## Content and behavior
 
-Review against Classroom a462435 and Forum 609adf9. The two editions agree on the Codex and the relevant Volume II lessons. Lesson XXII teaches the singular interrogative table and refers back to the plural relative forms in XXI. The XXXIII cues include pulchrē and celeriter from the lesson text. The nine XL forms each occur once. In F08 and F11 accept both spellings in the answer arrays.
+The build reads `review.json` and omits editorial notes. Preserve item IDs when revising a set. Set C opens the same irregular adverb table as Lesson XXXIII. The indirect reflexive is introduced in XXXIX. All nine XL forms appear once, with the camp included in E08 so it works on retry.
 
-The student sees the task, sentence with one blank and cue. Keep the key and explanation behind Check and the editorial note out of the student interface. Use the existing Latin input policy, including macrons. Keep the original order for the connected exchanges in E.
+Check uses the course macron setting except for E02 (hīc) and F10 (quōque), where vowel length changes the word. F08 and F11 accept both spellings listed in the lesson. Retry includes only missed forms and preserves input with a macron error for editing.
 
-Proposed release after owner review: offer each set after its own guided notes, as optional untimed practice. Keep the translation exercises in XXXVII and XL and the cumulative XXXVI Drill IV (l36F). Do not add these sets to the list used for required Circus training. Existing runs, race eligibility, grades and rewards should stay unchanged. Test these boundaries on both fresh and existing student records before release.
+The answers exist only in the view. These sets have no lesson tabs or Circus training records. Lesson XXXVI keeps all six runs including Drill IV (`l36F`). Existing translation exercises remain in XXXVII and XL.
+
+## Verification
+
+Run `python developer/build.py` and `node developer/tests/codex-practice.test.mjs` in each edition. The browser suite checks the lesson boundaries, the 71 original Circus tabs, 31 training links, all six optional sets, alternate spellings, strict and lenient retries, and compares the student record before and after each set.

@@ -1,5 +1,5 @@
 {
-  "status": "draft",
+  "status": "approved",
   "optional": true,
   "sets": [
     {
@@ -77,7 +77,7 @@
         {
           "id": "A08",
           "prompt": "Dē ___ scrīpsistī?",
-          "cue": "whom, one man",
+          "cue": "whom",
           "answers": [
             "quō"
           ],
@@ -95,11 +95,20 @@
         {
           "id": "A10",
           "prompt": "___ dōna dedistī?",
-          "cue": "To whom, several people",
+          "cue": "To whom, plural",
           "answers": [
             "quibus"
           ],
           "feedback": "The recipients are plural. Dōna names what they received."
+        },
+        {
+          "id": "A11",
+          "prompt": "___ nūntius epistulam scrīpsit?",
+          "cue": "Which",
+          "answers": [
+            "quī"
+          ],
+          "feedback": "The adjective agrees with nūntius, masculine nominative singular. Quis stands alone."
         }
       ]
     },
@@ -164,7 +173,7 @@
           "answers": [
             "sapienter"
           ],
-          "feedback": "Replace -ns in sapiēns with -nter and shorten the ē."
+          "feedback": "Adjectives in -ēns, -entis use -ter. The stem sapient- already ends in t, so only one t is written."
         },
         {
           "id": "B07",
@@ -192,6 +201,15 @@
             "male"
           ],
           "feedback": "Male ends in short -e."
+        },
+        {
+          "id": "B10",
+          "prompt": "Dux mīlitēs ___ laudat.",
+          "cue": "magnus · greatly",
+          "answers": [
+            "magnopere"
+          ],
+          "feedback": "Magnus has the irregular adverb magnopere."
         }
       ]
     },
@@ -303,7 +321,7 @@
       "section": 29,
       "title": "Reflexives",
       "task": "Supply the missing Latin word. Pay attention to who acts, who receives the action and who owns an object. Write a pronoun with attached cum as one word.",
-      "note": "These are direct reflexives. The contrasts with ipse and eius use one clause at a time, leaving indirect reflexives for Lesson XXXVIII.",
+      "note": "These are direct reflexives. The contrasts with ipse and eius use one clause at a time, leaving indirect reflexives for Lesson XXXIX.",
       "items": [
         {
           "id": "D01",
@@ -422,7 +440,8 @@
           "answers": [
             "hīc"
           ],
-          "feedback": "The messenger is at the speaker’s location. Mark the long ī."
+          "feedback": "The messenger is at the speaker’s location. Hic with a short i means “this.”",
+          "requireMacron": true
         },
         {
           "id": "E03",
@@ -471,7 +490,7 @@
         },
         {
           "id": "E08",
-          "prompt": "Etiam mīlitēs ___ eunt.",
+          "prompt": "Nūntius ad castra it. Etiam mīlitēs ___ eunt.",
           "cue": "there, as a destination",
           "answers": [
             "eō"
@@ -545,7 +564,7 @@
         },
         {
           "id": "F06",
-          "prompt": "Sī ___ epistula adest, eam legam.",
+          "prompt": "Sī ___ epistula adest, eam legere possum.",
           "cue": "any",
           "answers": [
             "qua"
@@ -587,7 +606,8 @@
           "answers": [
             "quōque"
           ],
-          "feedback": "The ordinal and the form of quisque agree with diē in the ablative."
+          "feedback": "The ordinal and the form of quisque agree with diē in the ablative. Quoque with a short o means “also.”",
+          "requireMacron": true
         },
         {
           "id": "F11",
@@ -601,12 +621,12 @@
         },
         {
           "id": "F12",
-          "prompt": "___ fēmina adest, respondēre potest.",
-          "cue": "Whichever, form in -cumque",
+          "prompt": "___ adest, respondēre potest.",
+          "cue": "Whoever, feminine, form in -cumque",
           "answers": [
             "quaecumque"
           ],
-          "feedback": "The relative adjective agrees with fēmina. The suffix stays unchanged."
+          "feedback": "The relative part is feminine nominative singular. The suffix stays unchanged."
         }
       ]
     }
