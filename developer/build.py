@@ -147,4 +147,24 @@ replace_once(
     """data-act="cir-menu">The Circus</button></div><h1 style="font-size:1.8rem""",
     """data-act="cir-menu">The Circus</button>'+(CI.train.codexOrigin?' · <button class="link" data-act="codex-return">Back to the Codex</button>':'')+'</div><h1 style="font-size:1.8rem""",
 )
+
+# Optional Codex exercises never enter the Circus tab or lesson registries.
+forms = root / "circus-practice"
+review = json.loads((forms / "review.json").read_text())
+assert review["status"] == "approved" and review["optional"]
+sets = [{key: group[key] for key in ("id", "lesson", "section", "title", "task", "items")}
+        for group in review["sets"]]
+def inline_json(value):
+    return json.dumps(value, ensure_ascii=False).replace("<", r"\u003c")
+
+module = (forms / "practice.js").read_text()
+module = module.replace("OPTIONAL_CODEX_SETS", inline_json(sets))
+module = module.replace("ADVERB_REFERENCE", inline_json(adverb_table))
+replace_once("var APX=", module + "\nvar APX=")
+# Discard transient input even when the student leaves through the global header.
+replace_once("function render(nav){", "function render(nav){\n  if(V.screen!=='codex-forms' && V.codexForms)delete V.codexForms;")
+anchor = "else if(V.screen==='appendix')body=screenAppendix();"
+replace_once(anchor, "else if(V.screen==='codex-forms')body=codexForms.screen();" + anchor)
+replace_once("as we shall learn in the next lesson when the  so-called",
+             "as we shall learn in Lesson XXXIX when the  so-called")
 (repo / "index.html").write_text(s)
