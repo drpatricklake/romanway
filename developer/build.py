@@ -128,3 +128,23 @@ runpy.run_path(str(root / "tabernae/apply.py"), run_name="__main__")
 # Preserve Bibliothēca work and keep optional readings out of core lesson progress.
 runpy.run_path(str(root / 'apply-bibliotheca-safeguards.py'), run_name='__main__')
 runpy.run_path(str(root / "bibliotheca/apply.py"), run_name="__main__")
+
+# Connect the full Codex to existing Circus training tabs in both editions.
+s = (repo / "index.html").read_text()
+practice = (root / "codex-practice.js").read_text().replace(
+    "CODEX_DRILLS", (root / "codex-practice.json").read_text().strip()
+)
+replace_once(" function gramHtml(ts,open){", practice + "\n function gramHtml(ts,open){")
+replace_once(
+    """</summary><div class="apx-gb">'+hl(s.html,ts)""",
+    """</summary>'+codexPractice(s._i)+'<div class="apx-gb">'+hl(s.html,ts)""",
+)
+replace_once(
+    "CI.train={n:n,tab:tab,t0:null};",
+    "CI.train={n:n,tab:tab,t0:null,codexOrigin:t.codexOrigin};",
+)
+replace_once(
+    """data-act="cir-menu">The Circus</button></div><h1 style="font-size:1.8rem""",
+    """data-act="cir-menu">The Circus</button>'+(CI.train.codexOrigin?' · <button class="link" data-act="codex-return">Back to the Codex</button>':'')+'</div><h1 style="font-size:1.8rem""",
+)
+(repo / "index.html").write_text(s)
