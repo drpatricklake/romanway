@@ -1,0 +1,614 @@
+{
+  "status": "draft",
+  "optional": true,
+  "sets": [
+    {
+      "id": "A",
+      "lesson": 22,
+      "roman": "XXII",
+      "section": 27,
+      "title": "Interrogatives",
+      "task": "Supply the Latin question word. Use the singular unless the cue specifies a plural. Decide whether the word stands alone or modifies a noun.",
+      "note": "The guided notes give the singular table. Here a letter changes hands, and the reader must distinguish the writer, the recipient and the object sent.",
+      "items": [
+        {
+          "id": "A01",
+          "prompt": "___ epistulam scrīpsit?",
+          "cue": "Who",
+          "answers": [
+            "quis"
+          ],
+          "feedback": "Quis stands alone as the subject of scrīpsit."
+        },
+        {
+          "id": "A02",
+          "prompt": "___ puella epistulam scrīpsit?",
+          "cue": "Which",
+          "answers": [
+            "quae"
+          ],
+          "feedback": "The adjective agrees with puella, feminine nominative singular."
+        },
+        {
+          "id": "A03",
+          "prompt": "___ est haec epistula?",
+          "cue": "Whose",
+          "answers": [
+            "cuius"
+          ],
+          "feedback": "The genitive asks who owns the letter."
+        },
+        {
+          "id": "A04",
+          "prompt": "___ epistulam mīsistī?",
+          "cue": "To whom",
+          "answers": [
+            "cui"
+          ],
+          "feedback": "The recipient takes the dative. Epistulam is already the direct object."
+        },
+        {
+          "id": "A05",
+          "prompt": "___ ad rēgem mīsistī?",
+          "cue": "Whom",
+          "answers": [
+            "quem"
+          ],
+          "feedback": "The person sent is the direct object. Ad rēgem gives the destination."
+        },
+        {
+          "id": "A06",
+          "prompt": "___ ad rēgem mīsistī?",
+          "cue": "What",
+          "answers": [
+            "quid"
+          ],
+          "feedback": "The question asks about a thing. The neuter pronoun stands alone."
+        },
+        {
+          "id": "A07",
+          "prompt": "___ dōnum ad rēgem mīsistī?",
+          "cue": "Which",
+          "answers": [
+            "quod"
+          ],
+          "feedback": "Dōnum needs a neuter accusative adjective."
+        },
+        {
+          "id": "A08",
+          "prompt": "Dē ___ scrīpsistī?",
+          "cue": "whom, one man",
+          "answers": [
+            "quō"
+          ],
+          "feedback": "Dē takes the ablative."
+        },
+        {
+          "id": "A09",
+          "prompt": "___ puellās vīdistī?",
+          "cue": "Which, plural",
+          "answers": [
+            "quās"
+          ],
+          "feedback": "Puellās is the feminine plural object of vīdistī."
+        },
+        {
+          "id": "A10",
+          "prompt": "___ dōna dedistī?",
+          "cue": "To whom, several people",
+          "answers": [
+            "quibus"
+          ],
+          "feedback": "The recipients are plural. Dōna names what they received."
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "lesson": 33,
+      "roman": "XXXIII",
+      "section": 19,
+      "title": "Forming adverbs",
+      "task": "Turn the adjective in the cue into a positive adverb that modifies the verb. Write only the adverb.",
+      "note": "These sentences ask for one form at a time. Lesson XXXVI keeps its cumulative three-column comparison drill.",
+      "items": [
+        {
+          "id": "B01",
+          "prompt": "Puer ___ clāmat.",
+          "cue": "laetus · happily",
+          "answers": [
+            "laetē"
+          ],
+          "feedback": "Add -ē to laet-, the stem of laetus."
+        },
+        {
+          "id": "B02",
+          "prompt": "Campus ___ patet.",
+          "cue": "lātus · widely",
+          "answers": [
+            "lātē"
+          ],
+          "feedback": "The stem lāt- takes -ē. The adverb describes how far the plain extends."
+        },
+        {
+          "id": "B03",
+          "prompt": "Puella ___ scrībit.",
+          "cue": "pulcher · beautifully",
+          "answers": [
+            "pulchrē"
+          ],
+          "feedback": "Pulchra shows the stem pulchr-."
+        },
+        {
+          "id": "B04",
+          "prompt": "Mīlitēs ___ pugnant.",
+          "cue": "fortis · bravely",
+          "answers": [
+            "fortiter"
+          ],
+          "feedback": "Add -iter to fort-. The adverb stays the same with a plural subject."
+        },
+        {
+          "id": "B05",
+          "prompt": "Nūntius ___ currit.",
+          "cue": "celer · swiftly",
+          "answers": [
+            "celeriter"
+          ],
+          "feedback": "The stem celer- takes -iter."
+        },
+        {
+          "id": "B06",
+          "prompt": "Rēx ___ respondet.",
+          "cue": "sapiēns · wisely",
+          "answers": [
+            "sapienter"
+          ],
+          "feedback": "Replace -ns in sapiēns with -nter and shorten the ē."
+        },
+        {
+          "id": "B07",
+          "prompt": "Dux hostēs ___ vincit.",
+          "cue": "facilis · easily",
+          "answers": [
+            "facile"
+          ],
+          "feedback": "Facile has the form of the neuter singular adjective. Here it modifies vincit."
+        },
+        {
+          "id": "B08",
+          "prompt": "Māter puerum ___ docet.",
+          "cue": "bonus · well",
+          "answers": [
+            "bene"
+          ],
+          "feedback": "The positive adverb corresponding to bonus is bene."
+        },
+        {
+          "id": "B09",
+          "prompt": "Puer ___ respondet.",
+          "cue": "malus · badly",
+          "answers": [
+            "male"
+          ],
+          "feedback": "Male ends in short -e."
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "lesson": 33,
+      "roman": "XXXIII",
+      "section": 20,
+      "title": "Comparing adverbs",
+      "task": "Use the adverb in the cue to supply the degree requested. Write one Latin word. Translate the completed sentence on paper.",
+      "note": "Only one degree is missing per item. The cue fixes the intended meaning even when Latin could express the idea with another adverb.",
+      "items": [
+        {
+          "id": "C01",
+          "prompt": "Hic equus ___ quam ille currit.",
+          "cue": "celeriter · faster",
+          "answers": [
+            "celerius"
+          ],
+          "feedback": "The comparative adverb matches the neuter singular comparative in -ius."
+        },
+        {
+          "id": "C02",
+          "prompt": "Mīlitēs ___ pugnāvērunt.",
+          "cue": "fortiter · very bravely",
+          "answers": [
+            "fortissimē"
+          ],
+          "feedback": "Change the final -us of fortissimus to -ē."
+        },
+        {
+          "id": "C03",
+          "prompt": "Rēx ___ quam dux respondit.",
+          "cue": "sapienter · more wisely",
+          "answers": [
+            "sapientius"
+          ],
+          "feedback": "Add -ius to sapient-, the stem seen in sapientis."
+        },
+        {
+          "id": "C04",
+          "prompt": "Puella ___ scrīpsit.",
+          "cue": "pulchrē · most beautifully",
+          "answers": [
+            "pulcherrimē"
+          ],
+          "feedback": "Pulcherrimus supplies the doubled r."
+        },
+        {
+          "id": "C05",
+          "prompt": "Puer ___ quam soror dormit.",
+          "cue": "bene · better",
+          "answers": [
+            "melius"
+          ],
+          "feedback": "Bene has the irregular comparative melius."
+        },
+        {
+          "id": "C06",
+          "prompt": "Hostēs ___ pugnāvērunt.",
+          "cue": "male · very badly",
+          "answers": [
+            "pessimē"
+          ],
+          "feedback": "The superlative belongs to the series male, pēius, pessimē."
+        },
+        {
+          "id": "C07",
+          "prompt": "Dux oppidum ___ cēpit.",
+          "cue": "facile · very easily",
+          "answers": [
+            "facillimē"
+          ],
+          "feedback": "Facillimus supplies the double l."
+        },
+        {
+          "id": "C08",
+          "prompt": "Hī mīlitēs ___ quam illī mānsērunt.",
+          "cue": "diū · longer in time",
+          "answers": [
+            "diūtius"
+          ],
+          "feedback": "Diūtius measures time. Longius can measure distance."
+        },
+        {
+          "id": "C09",
+          "prompt": "Hic puer ___ quam frāter labōrat.",
+          "cue": "multum · more",
+          "answers": [
+            "plūs"
+          ],
+          "feedback": "The comparative of multum is plūs."
+        },
+        {
+          "id": "C10",
+          "prompt": "Haec via ___ idōnea est.",
+          "cue": "magis · most suitable",
+          "answers": [
+            "maximē"
+          ],
+          "feedback": "Maximē raises idōnea to the superlative degree. The adjective keeps its ending."
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "lesson": 37,
+      "roman": "XXXVII",
+      "section": 29,
+      "title": "Reflexives",
+      "task": "Supply the missing Latin word. Pay attention to who acts, who receives the action and who owns an object. Write a pronoun with attached cum as one word.",
+      "note": "These are direct reflexives. The contrasts with ipse and eius use one clause at a time, leaving indirect reflexives for Lesson XXXVIII.",
+      "items": [
+        {
+          "id": "D01",
+          "prompt": "Dux ___ laudat.",
+          "cue": "himself as object",
+          "answers": [
+            "sē"
+          ],
+          "feedback": "The leader praises himself. The object refers back to the subject."
+        },
+        {
+          "id": "D02",
+          "prompt": "Dux ___ mīlitēs laudat.",
+          "cue": "himself for emphasis",
+          "answers": [
+            "ipse"
+          ],
+          "feedback": "The leader himself praises the soldiers. Ipse agrees with dux."
+        },
+        {
+          "id": "D03",
+          "prompt": "Mīlitēs ___ frūmentum parant.",
+          "cue": "for themselves",
+          "answers": [
+            "sibi"
+          ],
+          "feedback": "The dative marks the people for whom the grain is prepared."
+        },
+        {
+          "id": "D04",
+          "prompt": "Puer dē ___ scrībit.",
+          "cue": "himself",
+          "answers": [
+            "sē"
+          ],
+          "feedback": "Dē takes the ablative. Its form here is identical to the accusative."
+        },
+        {
+          "id": "D05",
+          "prompt": "Puella librum ___ portat.",
+          "cue": "with her, referring to the girl",
+          "answers": [
+            "sēcum"
+          ],
+          "feedback": "Attach cum to the ablative reflexive."
+        },
+        {
+          "id": "D06",
+          "prompt": "Amor ___",
+          "cue": "of oneself, genitive",
+          "answers": [
+            "suī"
+          ],
+          "feedback": "Suī is the genitive form. The whole phrase means “love of oneself.”"
+        },
+        {
+          "id": "D07",
+          "prompt": "Ad castra ___ recipiō.",
+          "cue": "I retreat",
+          "answers": [
+            "mē"
+          ],
+          "feedback": "Recipiō is first person singular, so use the corresponding reflexive."
+        },
+        {
+          "id": "D08",
+          "prompt": "Ad castra ___ recipitis.",
+          "cue": "you all retreat",
+          "answers": [
+            "vōs"
+          ],
+          "feedback": "The ending -itis calls for the second person plural reflexive."
+        },
+        {
+          "id": "D09",
+          "prompt": "Rēx mīlitēs ___ laudat.",
+          "cue": "his own",
+          "answers": [
+            "suōs"
+          ],
+          "feedback": "Suōs refers back to the king and agrees with mīlitēs in the accusative plural."
+        },
+        {
+          "id": "D10",
+          "prompt": "Rēx mīlitēs ___ laudat.",
+          "cue": "his, referring to another man",
+          "answers": [
+            "eius"
+          ],
+          "feedback": "The possessor is someone other than the subject. Eius is genitive singular."
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "lesson": 40,
+      "roman": "XL",
+      "section": 21,
+      "title": "Adverbs of place",
+      "task": "Supply the adverb from the Lesson XL table. Distinguish a place where someone is, a destination and a point of departure. Use the cue to locate the speaker.",
+      "note": "Each of the nine cells in the place table occurs once. Follow the messenger and the soldiers through three short exchanges.",
+      "items": [
+        {
+          "id": "E01",
+          "prompt": "___ est nūntius?",
+          "cue": "Where",
+          "answers": [
+            "ubi"
+          ],
+          "feedback": "Est asks for a location."
+        },
+        {
+          "id": "E02",
+          "prompt": "Nūntius ___ est.",
+          "cue": "here",
+          "answers": [
+            "hīc"
+          ],
+          "feedback": "The messenger is at the speaker’s location. Mark the long ī."
+        },
+        {
+          "id": "E03",
+          "prompt": "Mīlitēs ___ veniunt.",
+          "cue": "here, as a destination",
+          "answers": [
+            "hūc"
+          ],
+          "feedback": "The soldiers are coming toward the speaker."
+        },
+        {
+          "id": "E04",
+          "prompt": "___ mīlitēs veniunt?",
+          "cue": "From where",
+          "answers": [
+            "unde"
+          ],
+          "feedback": "The question asks for the starting point."
+        },
+        {
+          "id": "E05",
+          "prompt": "Ab urbe veniunt. Etiam nūntius ___ venit.",
+          "cue": "from there",
+          "answers": [
+            "inde"
+          ],
+          "feedback": "The city is the place from which the messenger comes."
+        },
+        {
+          "id": "E06",
+          "prompt": "___ nūntius it?",
+          "cue": "Where to",
+          "answers": [
+            "quō"
+          ],
+          "feedback": "The verb it means “he goes.” The question asks for a destination."
+        },
+        {
+          "id": "E07",
+          "prompt": "Ad castra it. Dux ___ manet.",
+          "cue": "there",
+          "answers": [
+            "ibi"
+          ],
+          "feedback": "The leader stays at the camp."
+        },
+        {
+          "id": "E08",
+          "prompt": "Etiam mīlitēs ___ eunt.",
+          "cue": "there, as a destination",
+          "answers": [
+            "eō"
+          ],
+          "feedback": "The soldiers are going to the camp. Eō here is an adverb."
+        },
+        {
+          "id": "E09",
+          "prompt": "Crās ___ discēdēmus.",
+          "cue": "from here",
+          "answers": [
+            "hinc"
+          ],
+          "feedback": "The point of departure is the speaker’s present location."
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "lesson": 41,
+      "roman": "XLI",
+      "section": 28,
+      "title": "Indefinite pronouns and adjectives",
+      "task": "Supply one word from the Lesson XLI families. Use the short indefinite after sī, the form in -quam after vix and the particular formation requested in the final two items.",
+      "note": "The first four items distinguish pronouns and adjectives. Items 8 and 11 accept both textbook spellings. The cues keep alternative constructions from competing for credit.",
+      "items": [
+        {
+          "id": "F01",
+          "prompt": "___ ad portam stat.",
+          "cue": "Someone",
+          "answers": [
+            "aliquis"
+          ],
+          "feedback": "The pronoun stands alone as the subject."
+        },
+        {
+          "id": "F02",
+          "prompt": "Nūntius ___ portat.",
+          "cue": "something",
+          "answers": [
+            "aliquid"
+          ],
+          "feedback": "An unnamed thing is the neuter accusative object."
+        },
+        {
+          "id": "F03",
+          "prompt": "Nūntius ___ dōnum portat.",
+          "cue": "some",
+          "answers": [
+            "aliquod"
+          ],
+          "feedback": "The adjective agrees with the neuter singular noun dōnum."
+        },
+        {
+          "id": "F04",
+          "prompt": "Nūntius ___ epistulam portat.",
+          "cue": "some",
+          "answers": [
+            "aliquam"
+          ],
+          "feedback": "Epistulam calls for a feminine accusative singular adjective."
+        },
+        {
+          "id": "F05",
+          "prompt": "Sī ___ adest, respondēre potest.",
+          "cue": "anyone",
+          "answers": [
+            "quis"
+          ],
+          "feedback": "After sī the short pronoun can stand alone."
+        },
+        {
+          "id": "F06",
+          "prompt": "Sī ___ epistula adest, eam legam.",
+          "cue": "any",
+          "answers": [
+            "qua"
+          ],
+          "feedback": "The short adjective agrees with epistula, feminine nominative singular."
+        },
+        {
+          "id": "F07",
+          "prompt": "Vix ___ ducem audīvit.",
+          "cue": "anyone",
+          "answers": [
+            "quisquam"
+          ],
+          "feedback": "Vix gives the clause a negative sense. The subject is a person."
+        },
+        {
+          "id": "F08",
+          "prompt": "Dux vix ___ audīvit.",
+          "cue": "anything",
+          "answers": [
+            "quidquam",
+            "quicquam"
+          ],
+          "feedback": "Both spellings are accepted for the neuter object."
+        },
+        {
+          "id": "F09",
+          "prompt": "Sibi ___ frūmentum parat.",
+          "cue": "each person, simple form",
+          "answers": [
+            "quisque"
+          ],
+          "feedback": "The distributive pronoun follows sibi."
+        },
+        {
+          "id": "F10",
+          "prompt": "Tertiō ___ diē nūntius venit.",
+          "cue": "every third day",
+          "answers": [
+            "quōque"
+          ],
+          "feedback": "The ordinal and the form of quisque agree with diē in the ablative."
+        },
+        {
+          "id": "F11",
+          "prompt": "___ videt, scrībit.",
+          "cue": "Whatever, doubled form",
+          "answers": [
+            "quidquid",
+            "quicquid"
+          ],
+          "feedback": "Both spellings give the neuter object of videt."
+        },
+        {
+          "id": "F12",
+          "prompt": "___ fēmina adest, respondēre potest.",
+          "cue": "Whichever, form in -cumque",
+          "answers": [
+            "quaecumque"
+          ],
+          "feedback": "The relative adjective agrees with fēmina. The suffix stays unchanged."
+        }
+      ]
+    }
+  ]
+}
