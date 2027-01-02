@@ -25,8 +25,10 @@ function codexPracticeOptions(section) {
 }
 
 function codexPractice(section) {
-  const optional = codexForms.offer(section);
-  if (optional !== null) return optional;
+  return codexTraining(section) + codexForms.offer(section);
+}
+
+function codexTraining(section) {
   var {targets, next} = codexPracticeOptions(section);
   var hint = next ? '<span class="codex-unlock">Complete the guided notes for Lesson ' +
     ROMAN[next-1] + ' to unlock ' + (targets.length ? 'more' : 'this') + ' practice.</span>' : '';
