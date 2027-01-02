@@ -1,4 +1,5 @@
 // Exercise the generated application. Only login and class settings are simulated.
+import {checkOptionalForms} from './codex-forms.mjs';
 import {readFileSync as read} from 'node:fs';
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
@@ -81,7 +82,9 @@ try {
  await useBookmark();
  assert.equal(await page.locator(back).count(),0);
  assert.deepEqual(await page.evaluate(()=>[qa.state.attempts,qa.state.checks,!!qa.state.codex.ch[10]]),[[],{},false]);
- await page.evaluate(()=>{qa.ACT['open-appendix']();qa.finish(1);qa.render()});
+ await page.evaluate(()=>{qa.ACT['open-appendix']()});
+ await checkOptionalForms(page,file);
+ await page.evaluate(()=>{qa.finish(1);qa.render()});
  assert.equal(await page.locator('details.apx-g:has([data-act=codex-train][data-tab=C]) .codex-unlock').textContent(),
   'Complete the guided notes for Lesson II to unlock more practice.');
  assert.deepEqual(await page.locator(link).evaluateAll(nodes=>nodes.map(b=>b.dataset.tab)),['C']);
