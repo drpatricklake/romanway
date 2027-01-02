@@ -7359,7 +7359,7 @@ LREG[16]={
   if(tb==='ladder')return tabLadder(16);
   return '';
  },
- progress:function(){var parts=[notesStatus('l16').s==='done',vocabStatus(16).s==='done',okRefOf('l16A')&&okRefOf('l16B'),setProgress('l16X').n>=setProgress('l16X').t,labDone('M')>=10,nleState('nle16').done];return {done:parts.filter(Boolean).length,total:7}}
+ progress:function(){var parts=[notesStatus('l16').s==='done',vocabStatus(16).s==='done',okRefOf('l16A')&&okRefOf('l16B'),setProgress('l16X').n>=setProgress('l16X').t,labDone('M')>=10,nleState('nle16').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'neuter3',lesson:16,title:'Third declension neuter nouns',html:function(){return tabNeut('Consonant stem','corpus, corporis n.',n16cols(N16[0],'corpus'))+tabNeut('i-stems','mare and animal',n16cols(N16[6],'mare').concat(n16cols(N16[7],'animal')))}});
 
@@ -7595,7 +7595,7 @@ LREG[18]={
   if(tb==='ladder')return tabLadder(18);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l18').s==='done',vocabStatus(18).s==='done',sp('l18A')&&sp('l18B'),sp('l18X'),labDone('N')>=10,nleState('nle18').done];return {done:parts.filter(Boolean).length,total:7}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l18').s==='done',vocabStatus(18).s==='done',sp('l18A')&&sp('l18B'),sp('l18X'),labDone('N')>=10,nleState('nle18').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'conj3',lesson:18,title:'Third conjugation active (mittō)',html:function(){var g=chartForms18();return chartKey18()+conjTbl('Present','mittō, mittere, mīsī, missum',0,g.pres)+conjTbl('Imperfect','',0,g.imp)+conjTbl('Future','',0,g.fut)+conjTbl('Perfect','',0,g.perf)+conjTbl('Pluperfect','',0,g.plup)+conjTbl('Future perfect','',0,g.fp)}});
 
@@ -7736,7 +7736,7 @@ LREG[17]={
   if(tb==='ladder')return tabLadder(17);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[okRefOf('l17F')&&okRefOf('l17III')&&okRefOf('l17V'),['l17IV','l17VI','l17VII','l17X'].every(sp),labDone('O')>=7,!!(rdState().tr.oh||'').trim(),nleState('nle17').done];return {done:parts.filter(Boolean).length,total:6}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[okRefOf('l17F')&&okRefOf('l17III')&&okRefOf('l17V'),['l17IV','l17VI','l17VII','l17X'].every(sp),labDone('O')>=7,!!(rdState().tr.oh||'').trim(),nleState('nle17').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 
 /* ================= Lesson XIX: third conjugation, passive voice; ablative of separation; Roman dress ================= */
@@ -7947,7 +7947,7 @@ LREG[19]={
   if(tb==='ladder')return tabLadder(19);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l19').s==='done',vocabStatus(19).s==='done',sp('l19A')&&sp('l19B')&&sp('l19C')&&sp('l19D'),sp('l19X'),labDone('P')>=10,nleState('nle19').done];return {done:parts.filter(Boolean).length,total:7}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l19').s==='done',vocabStatus(19).s==='done',sp('l19A')&&sp('l19B')&&sp('l19C')&&sp('l19D'),sp('l19X'),labDone('P')>=10,nleState('nle19').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'pass3',lesson:19,title:'Third conjugation passive (mittō)',html:function(){var g=g3p('mitt');return passTbl('Present passive','',g.pres)+passTbl('Imperfect passive','',g.imp)+passTbl('Future passive','',g.fut)}});
 
@@ -8131,7 +8131,7 @@ LREG[20]={
   if(tb==='ladder')return tabLadder(20);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l20').s==='done',vocabStatus(20).s==='done',okRefOf('l20A')&&okRefOf('l20B')&&okRefOf('l20C'),sp('l20X'),labDone('Q')>=9,!!(rdState().tr.mt||'').trim(),nleState('nle20').done];return {done:parts.filter(Boolean).length,total:8}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l20').s==='done',vocabStatus(20).s==='done',okRefOf('l20A')&&okRefOf('l20B')&&okRefOf('l20C'),sp('l20X'),labDone('Q')>=9,!!(rdState().tr.mt||'').trim(),nleState('nle20').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'adj3',lesson:20,title:'Third declension adjectives',html:function(){return adjTbl3('i-stem: fortis, forte','',ADJ3[0])+adjTbl3('Three termination: ācer, ācris, ācre','',ADJ3[6])}});
 
@@ -8302,7 +8302,7 @@ LREG[21]={
   if(tb==='ladder')return tabLadder(21);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l21').s==='done',vocabStatus(21).s==='done',sp('l21A')&&okRefOf('l21B')&&sp('l21C'),sp('l21X'),labDone('R')>=10,!!(rdState().tr.lc||'').trim(),nleState('nle21').done];return {done:parts.filter(Boolean).length,total:8}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l21').s==='done',vocabStatus(21).s==='done',sp('l21A')&&okRefOf('l21B')&&sp('l21C'),sp('l21X'),labDone('R')>=10,!!(rdState().tr.lc||'').trim(),nleState('nle21').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'rel',lesson:21,title:'The relative pronoun',html:function(){return '<h3>quī, quae, quod</h3>'+relTbl()}});
 
@@ -8548,7 +8548,7 @@ LREG[22]={
   if(tb==='ladder')return tabLadder(22);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l22').s==='done',vocabStatus(22).s==='done',sp('l22A')&&sp('l22B'),sp('l22X'),labDone('S')>=10,!!(rdState().tr.cm||'').trim(),nleState('nle22').done];return {done:parts.filter(Boolean).length,total:8}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l22').s==='done',vocabStatus(22).s==='done',sp('l22A')&&sp('l22B'),sp('l22X'),labDone('S')>=10,!!(rdState().tr.cm||'').trim(),nleState('nle22').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'quis',lesson:22,title:'The interrogative pronoun and adjective',html:function(){return '<h3>quis, quid</h3>'+quisTbl()+'<h3>quī, quae, quod</h3>'+relTbl()}});
 
@@ -8699,7 +8699,7 @@ LREG[23]={
   if(tb==='ladder')return tabLadder(23);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l23').s==='done',vocabStatus(23).s==='done',okRefOf('l23A')&&sp('l23B')&&sp('l23C'),sp('l23X'),labDone('T')>=9,!!(rdState().tr.hc||'').trim(),nleState('nle23').done];return {done:parts.filter(Boolean).length,total:8}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l23').s==='done',vocabStatus(23).s==='done',okRefOf('l23A')&&sp('l23B')&&sp('l23C'),sp('l23X'),labDone('T')>=9,!!(rdState().tr.hc||'').trim(),nleState('nle23').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'conj4',lesson:23,title:'Fourth conjugation: audiō',html:function(){var g=g4('aud','audīv'),gp=g4p('aud');return conjTbl('Present active','audiō, audīre, audīvī, audītum',0,g.pres)+passTbl('Present passive','',gp.pres)+conjTbl('Imperfect active','',0,g.imp)+conjTbl('Future active','',0,g.fut)}});
 
@@ -8808,7 +8808,7 @@ LREG[24]={
   if(tb==='ladder')return tabLadder(24);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[okRefOf('l24F')&&okRefOf('l24G'),okRefOf('l24S'),sp('l24V')&&sp('l24W')&&sp('l24U'),labDone('U')>=10,sp('l24X'),nleState('nle24').done];return {done:parts.filter(Boolean).length,total:7}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[okRefOf('l24F')&&okRefOf('l24G'),okRefOf('l24S'),sp('l24V')&&sp('l24W')&&sp('l24U'),labDone('U')>=10,sp('l24X'),nleState('nle24').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 
 
@@ -8955,7 +8955,7 @@ LREG[25]={
   if(tb==='ladder')return tabLadder(25);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l25').s==='done',vocabStatus(25).s==='done',okRefOf('l25A')&&sp('l25B')&&sp('l25C'),sp('l25X'),labDone('V')>=9,!!(rdState().tr.ms||'').trim(),nleState('nle25').done];return {done:parts.filter(Boolean).length,total:8}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l25').s==='done',vocabStatus(25).s==='done',okRefOf('l25A')&&sp('l25B')&&sp('l25C'),sp('l25X'),labDone('V')>=9,!!(rdState().tr.ms||'').trim(),nleState('nle25').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'conj3i',lesson:25,title:'-iō verbs: capiō',html:function(){var g=g3i('cap','cēp'),gp=g3ip('cap');return conjTbl('Present active','capiō, capere, cēpī, captum',0,g.pres)+passTbl('Present passive','',gp.pres)+conjTbl('Imperfect active','',0,g.imp)+conjTbl('Future active','',0,g.fut)}});
 
@@ -9105,7 +9105,7 @@ LREG[26]={
   if(tb==='ladder')return tabLadder(26);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l26').s==='done',vocabStatus(26).s==='done',okRefOf('l26A')&&sp('l26B')&&sp('l26C'),sp('l26X'),labDone('Y')>=11,nleState('nle26').done];return {done:parts.filter(Boolean).length,total:7}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l26').s==='done',vocabStatus(26).s==='done',okRefOf('l26A')&&sp('l26B')&&sp('l26C'),sp('l26X'),labDone('Y')>=11,nleState('nle26').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'prt',lesson:26,title:'Participles',html:function(){return '<h3>Present participle: mittēns</h3>'+prtTbl()+'<h3>All three participles</h3>'+prtSum()}});
 
@@ -9291,7 +9291,7 @@ LREG[27]={
   if(tb==='ladder')return tabLadder(27);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l27').s==='done',vocabStatus(27).s==='done',okRefOf('l27A')&&sp('l27B'),sp('l27X'),labDone('Z')>=10,!!(rdState().tr.cm27||'').trim(),nleState('nle27').done];return {done:parts.filter(Boolean).length,total:8}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l27').s==='done',vocabStatus(27).s==='done',okRefOf('l27A')&&sp('l27B'),sp('l27X'),labDone('Z')>=10,!!(rdState().tr.cm27||'').trim(),nleState('nle27').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'tot',lesson:27,title:'The irregular -ius adjectives (tōtus)',html:function(){return '<h3>tōtus, tōta, tōtum</h3>'+totTbl()}});
 
@@ -9428,7 +9428,7 @@ LREG[28]={
   if(tb==='ladder')return tabLadder(28);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l28').s==='done',vocabStatus(28).s==='done',okRefOf('l28A')&&sp('l28B')&&okRefOf('l28C'),okRefOf('l28D')&&okRefOf('l28E'),sp('l28X'),labDone('AB')>=10,nleState('nle28').done];return {done:parts.filter(Boolean).length,total:8}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l28').s==='done',vocabStatus(28).s==='done',okRefOf('l28A')&&sp('l28B')&&okRefOf('l28C'),okRefOf('l28D')&&okRefOf('l28E'),sp('l28X'),labDone('AB')>=10,nleState('nle28').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'d45',lesson:28,title:'Fourth and fifth declensions',html:function(){return '<h3>impetus, cornū</h3>'+d4Tbl()+'<h3>domus</h3>'+domTbl()+'<h3>rēs</h3>'+resTbl()}});
 
@@ -9592,7 +9592,7 @@ LREG[29]={
   if(tb==='ladder')return tabLadder(29);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l29').s==='done',vocabStatus(29).s==='done',labDone('AC')>=10,sp('l29X'),nleState('nle29').done];return {done:parts.filter(Boolean).length,total:6}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l29').s==='done',vocabStatus(29).s==='done',labDone('AC')>=10,sp('l29X'),nleState('nle29').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'absabs',lesson:29,title:'The ablative absolute',html:function(){return '<h3>Patterns</h3><ol><li>noun + participle (present or perfect): <span class="lat">Ānulō āmissō</span></li><li>noun + noun: <span class="lat">Cicerōne duce</span></li><li>noun + adjective: <span class="lat">discipulīs pigrīs</span></li></ol><p class="note">The noun of the ablative absolute may not be the subject or object of the main clause.</p>'}});
 
@@ -9723,7 +9723,7 @@ LREG[30]={
   if(tb==='ladder')return tabLadder(30);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[okRefOf('l30S'),sp('l30T')&&sp('l30U'),labDone('AD')>=8,sp('l30X'),nleState('nle30').done];return {done:parts.filter(Boolean).length,total:6}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[okRefOf('l30S'),sp('l30T')&&sp('l30U'),labDone('AD')>=8,sp('l30X'),nleState('nle30').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 
 
@@ -9953,7 +9953,7 @@ LREG[31]={
   if(tb==='ladder')return tabLadder(31);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l31').s==='done',vocabStatus(31).s==='done',okRefOf('l31A')&&okRefOf('l31B'),sp('l31X'),labDone('AE')>=11,!!(rdState().tr.pr||'').trim(),nleState('nle31').done];return {done:parts.filter(Boolean).length,total:8}}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[notesStatus('l31').s==='done',vocabStatus(31).s==='done',okRefOf('l31A')&&okRefOf('l31B'),sp('l31X'),labDone('AE')>=11,!!(rdState().tr.pr||'').trim(),nleState('nle31').done];return {done:parts.filter(Boolean).length,total:parts.length}}
 };
 CHARTS.push({id:'cmp',lesson:31,title:'Comparison of adjectives',html:function(){return '<h3>fortior, fortius</h3>'+cmpTbl()+'<h3>The three degrees</h3>'+degTbl()}});
 
