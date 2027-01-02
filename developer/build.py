@@ -137,6 +137,29 @@ replace_once(
     """data-act="cir-menu">The Circus</button>'+(CI.train.codexOrigin?' · <button class="link" data-act="codex-return">Back to the Codex</button>':'')+'</div><h1 style="font-size:1.8rem""",
 )
 
+# Third conjugation. Limit the macron fixes to verb prompts, preserving ducēs (leaders).
+replace_once("What does ducēs mean?", "What does dūcēs mean?")
+replace_once("That is delēs, from the second conjugation. Ducēs is third conjugation.",
+             "That is dēlēs, from the second conjugation. Dūcēs is third conjugation.")
+replace_once("future: ducēs = “you will lead.”", "future: dūcēs = “you will lead.”")
+replace_once("Compare delēs, “you destroy.”", "Compare dēlēs, “you destroy.”")
+for key in ("he fell", "no passive", "cecidērunt"):
+    replace_once("{p:'cecīdit',m:['" + key + "'", "{p:'cecidit',m:['" + key + "'")
+replace_once("['reddita est','reddit est']", "['reddita est','redditum est']")
+replace_once("['Future passive',['conicietur']]", "['Future passive',['coniciētur']]")
+
+# syn() expands even strict keys to unmarked aliases. Let gradeLatin handle leniency here.
+end_of_synopsis = "['Future perfect passive',pp('coniect','erit')]])]};"
+replace_once(end_of_synopsis, end_of_synopsis + "\n GRIDS.l25A.items[2].rows[2].ans=['coniciētur'];")
+
+# Neither passive table uses the active ending -erint. Preserve the later note numbers.
+exception = ('With the exception of the third person plural where <span class="lat">erint</span> '
+             'is used rather than <span class="lat">erunt</span>.')
+replace_once('<sup>37</sup> I will have been sent', ' I will have been sent')
+replace_once('<p class="note"><sup>37</sup> ' + exception + '</p>', '')
+replace_once('<sup>49</sup> I will have been taken', ' I will have been taken')
+replace_once("+fn(49,'" + exception + "')", "")
+
 # Optional Codex exercises never enter the Circus tab or lesson registries.
 forms = root / "circus-practice"
 review = json.loads((forms / "review.json").read_text())

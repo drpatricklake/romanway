@@ -13,7 +13,7 @@ page.setDefaultTimeout(30000);
 page.on('pageerror',e=>{errors.push(e.message);console.error(e.message.slice(0,200))});
 function hook(){
  window.qa={
-  ACT, render, CP, APX, get state(){return S}, get view(){return V},
+  ACT, render, CP, APX, NOTES_BY, TSETS, gridCells, tabText19, tabText25, gradeLatin, credit, get state(){return S}, get view(){return V},
   finish(n){
    for(const group of NOTES_BY['l'+n]||[]) for(const c of group.checks) S.checks[c.id]={done:true};
   }
