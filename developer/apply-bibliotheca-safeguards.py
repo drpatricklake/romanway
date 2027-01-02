@@ -11,13 +11,19 @@ def once(old, new):
     assert source.count(old) == 1, (old[:100], source.count(old))
     source = source.replace(old, new, 1)
 
-# Remove the optional part where the lesson progress arrays are authored.
-source, count = re.subn(r",ladderStatus\(\d+\)\.s==='done'(?=\];return \{done:parts)", '', source)
+# XVI–XXXI have fixed totals in the baseline. When dropping the optional
+# reading, count the remaining groups just as the later lessons do.
+source, count = re.subn(
+    r",ladderStatus\(\d+\)\.s==='done'\];return \{done:parts\.filter\(Boolean\)\.length,total:\d+\}",
+    "];return {done:parts.filter(Boolean).length,total:parts.length}", source)
 if count:
     assert count == 16, count
     once(";parts.push(ladderStatus(n).s==='done');", ";")
 else:
-    source, count = re.subn(r""",lessonPartStatus\(ladderStatus\(\d+\)\.s==='done',"ladder",\["ladder"\]\)""", '', source)
+    source, count = re.subn(
+        r""",lessonPartStatus\(ladderStatus\(\d+\)\.s==='done',"ladder",\["ladder"\]\)"""
+        r"\];return summarizeLessonParts\(parts,\d+\)",
+        "];return summarizeLessonParts(parts,parts.length)", source)
     assert count == 16, count
     once("parts.push(lessonPartStatus(ladderStatus(n).s==='done','ladder',['ladder']));", '')
 # Strip the old detector while keeping the existing tab behavior.
