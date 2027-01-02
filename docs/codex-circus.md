@@ -2,7 +2,11 @@
 
 [Issue #22, §5.5](https://github.com/drpatricklake/romanway/issues/22) asks for a match by form and lesson. The full Codex has 49 grammar articles. Of the 71 training tabs across Lessons I–LVII, 29 supply 31 links in 20 articles. Two pairs of articles share a drill. The [map](../developer/codex-practice.json) lists the appendix index, lesson, original tab ID and student label for each link.
 
-## How a student reaches a drill
+## Optional practice
+
+Six more articles offer [62 optional practice items](../developer/circus-practice/README.md). Articles 19–21 cover adverbs and 27–29 cover pronouns. The Practice button opens an untimed set in the full Codex. These answers never count toward accuracy, lesson progress or race eligibility. This brings the total with practice to 26 of 49 articles.
+
+## How a student reaches a training run
 
 The full Codex stays readable throughout the course. Practice appears within a chiseled article when the student has completed the guided notes for the destination lesson. For example, finishing Lesson I opens present active practice. Lesson VIII adds passive forms and XLIII adds subjunctives. Until then, a short note names the lesson to complete. If some drills are already available, a single note identifies the next set of guided notes. The app checks the map, notes and available tabs again on activation. A missing match leaves the article readable without a shortcut. The small Codex dialog remains a reference during other work.
 
@@ -39,17 +43,15 @@ When the First Declension shortcut is available on the current page, the bookmar
 
 ## Gaps and further work
 
-The other 29 articles have no shortcut in this pass.
+The other 23 articles have no shortcut in this pass.
 
 - **0–9, 15, 30** cover introductory concepts, case functions and overviews. Producing an ending alone does not test why a case is used.
-- **19–21** cover adverbs. XXXVI F practices comparison, but that review lesson has no guided notes. A future review link needs an explicit rule for when that review becomes available.
-- **27–29** cover interrogative, indefinite and reflexive pronouns. The relative-pronoun drill cannot substitute for those forms.
 - **37–44** cover syntax and verbal nouns. Conjugating a subjunctive does not test sequence of tense or choice of construction.
 - **78–80** cover pronunciation. No matching Circus training tab was found.
 
 The 42 other training tabs remain in their usual places. They include alternate or cumulative exercises (I B, III B, V C, VII B, VIII B, XI D, XII D, XIV B, XV B, XVI B, XX C, XXIII A, XXV A, XXVII A, XXVIII B–E, XXXI A, XXXII A, XLIII B, XLIV A, XLV B) and the 19 review tabs in XXXVI, XLII, XLVII and LII. The map favors a small number of direct choices per article. A student seeking only third-conjugation present forms in XVIII will find no dedicated tab there.
 
-For review, first try a chiseled first declension, a partially chiseled present system and the shared fourth/fifth exercise. Confirm that a previous submission opens for review. The next editorial decision is whether to add dedicated drills for the missing forms or introduce links to cumulative reviews with their own prerequisites.
+For review, first try a chiseled first declension, a partially chiseled present system and the shared fourth/fifth exercise. Confirm that a previous submission opens for review. For optional practice, try the Lesson XXXIII comparison table, retry E02 with a missing macron, and verify that no new attempts appear.
 
 ## Verification
 
