@@ -6,7 +6,7 @@ var codexForms = (function () {
   const route = 'codex-forms';
 
   function eligible(set) {
-    if (!set || !window.__cxKeep[set.section] || window.__codexMap[set.section] !== set.lesson) return false;
+    if (!set || !window.__cxKeep[set.section]) return false;
     const ci = window.__circus;
     return !CP?.mode && !(ci?.view === 'race' && ci.race && !ci.race.done);
   }
@@ -18,13 +18,24 @@ var codexForms = (function () {
   }
 
   function offer(section) {
-    const set = sets.find(s => s.section === section);
-    if (!set) return null;
-    if (!eligible(set)) return '';
-    if (!unlocked(set)) return '<p class="note"><b>Practice</b><br>Complete the guided notes for Lesson ' +
-      ROMAN[set.lesson-1] + ' to unlock this practice.</p>';
-    return '<p><button class="btn sm ghost" data-act="codex-forms-open" data-set="' + set.id +
-      '">Practice</button> <span class="note">' + set.items.length + ' items · Optional and untimed</span></p>';
+    const groups = sets.filter(set => set.section === section && eligible(set));
+    if (!groups.length) return '';
+    const shared = groups.length > 1;
+    const heading = shared ? '<b>Optional practice · Third conjugation</b>' : '';
+    return heading + groups.map(set => {
+      const lesson = 'Lesson ' + ROMAN[set.lesson-1];
+      const title = shared ? esc(set.title) : 'Practice';
+      if (!unlocked(set)) {
+        const articleLesson = window.__codexMap[section];
+        const required = !S.codex?.ch?.[section] && articleLesson !== set.lesson
+          ? 'Lessons ' + ROMAN[articleLesson-1] + ' and ' + ROMAN[set.lesson-1] : lesson;
+        return '<p class="note"><b>' + title + '</b><br>Complete the guided notes for ' +
+          required + ' to unlock this practice.</p>';
+      }
+      return '<p><button type="button" class="btn sm ghost" data-act="codex-forms-open" data-set="' + set.id +
+        '">' + (shared ? lesson + ' · ' : '') + title + '</button> <span class="note">' +
+        set.items.length + ' items · Optional and untimed</span></p>';
+    }).join('');
   }
 
   function start(set, items = set.items, values = {}) {
@@ -97,8 +108,9 @@ var codexForms = (function () {
       session.results = {};
       for (const row of session.items) {
         const result = gradeLatin(session.values[row.id], row.answers);
-        // In hīc and quōque, omitting the mark changes the word.
-        result.ok = row.requireMacron ? result.state === 'ok' : !!credit(result);
+        // Some pairs require exact length. L05 excludes just the infinitive fugere.
+        const exact = row.requireMacron || row.rejectUnmarked?.includes(nfc(session.values[row.id]));
+        result.ok = exact ? result.state === 'ok' : !!credit(result);
         session.results[row.id] = result;
       }
       render(true);

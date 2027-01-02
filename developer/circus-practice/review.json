@@ -629,6 +629,630 @@
           "feedback": "The relative part is feminine nominative singular. The suffix stays unchanged."
         }
       ]
+    },
+    {
+      "id": "G",
+      "lesson": 18,
+      "roman": "XVIII",
+      "section": 31,
+      "title": "The active voice and commands",
+      "task": "Supply the complete Latin verb. Use the active indicative for a statement and the present imperative for a command.",
+      "note": "The first two items change only the time of the action. The final three ask for commands to one person or to several people.",
+      "items": [
+        {
+          "id": "G01",
+          "prompt": "Nunc dux mīlitēs ad flūmen ___.",
+          "cue": "dūcō · leads",
+          "answers": [
+            "dūcit"
+          ],
+          "feedback": "Dux is singular. The present ends in -it, even with a plural object."
+        },
+        {
+          "id": "G02",
+          "prompt": "Crās dux mīlitēs ad flūmen ___.",
+          "cue": "dūcō · will lead",
+          "answers": [
+            "dūcet"
+          ],
+          "feedback": "Crās points to the future. In the third person singular, -it becomes -et."
+        },
+        {
+          "id": "G03",
+          "prompt": "Mīlitēs ad pontem ___.",
+          "cue": "currō · are running",
+          "answers": [
+            "currunt"
+          ],
+          "feedback": "The third person plural takes -unt in the present."
+        },
+        {
+          "id": "G04",
+          "prompt": "Nōs prope flūmen castra ___.",
+          "cue": "pōnō · were pitching",
+          "answers": [
+            "pōnēbāmus"
+          ],
+          "feedback": "Castra pōnere means “to pitch camp.” The ending -ēbāmus gives the imperfect, first person plural."
+        },
+        {
+          "id": "G05",
+          "prompt": "Vōs epistulās ___.",
+          "cue": "scrībō · were writing",
+          "answers": [
+            "scrībēbātis"
+          ],
+          "feedback": "The imperfect has -ēbā- before the second person plural ending -tis."
+        },
+        {
+          "id": "G06",
+          "prompt": "Ego nūntium ad Caesarem ___.",
+          "cue": "mittō · will send",
+          "answers": [
+            "mittam"
+          ],
+          "feedback": "The future begins with mittam. The other five persons use e or ē."
+        },
+        {
+          "id": "G07",
+          "prompt": "Crās mīlitēs castra ___.",
+          "cue": "relinquō · will leave",
+          "answers": [
+            "relinquent"
+          ],
+          "feedback": "The future ends in -ent here. The present would be relinquunt."
+        },
+        {
+          "id": "G08",
+          "prompt": "Mīles, nūntium ad ducem ___!",
+          "cue": "mittō · send, singular",
+          "answers": [
+            "mitte"
+          ],
+          "feedback": "Remove -re from mittere to give one soldier a command."
+        },
+        {
+          "id": "G09",
+          "prompt": "Mīles, puerum ad pontem ___!",
+          "cue": "dūcō · lead, singular",
+          "answers": [
+            "dūc"
+          ],
+          "feedback": "The singular command of dūcō drops the final -e."
+        },
+        {
+          "id": "G10",
+          "prompt": "Mīlitēs, puerum ad pontem ___!",
+          "cue": "dūcō · lead, plural",
+          "answers": [
+            "dūcite"
+          ],
+          "feedback": "The command to several soldiers has the regular ending -ite."
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "lesson": 18,
+      "roman": "XVIII",
+      "section": 32,
+      "title": "The perfect active system",
+      "task": "Supply the complete active verb. Choose the perfect, pluperfect or future perfect from the cue. For the third person plural perfect, either textbook ending is accepted.",
+      "note": "The change of stem matters as much as the ending. The verbs include a reduplicated perfect and a perfect in -uī. Each sentence is independent.",
+      "items": [
+        {
+          "id": "H01",
+          "prompt": "Herī epistulam ___.",
+          "cue": "scrībō · I wrote",
+          "answers": [
+            "scrīpsī"
+          ],
+          "feedback": "The third principal part already gives the first person singular perfect."
+        },
+        {
+          "id": "H02",
+          "prompt": "Tū epistulam ad rēgem ___.",
+          "cue": "mittō · have sent",
+          "answers": [
+            "mīsistī"
+          ],
+          "feedback": "Take the stem mīs- from mīsī and add -istī."
+        },
+        {
+          "id": "H03",
+          "prompt": "Nūntius ad portam ___.",
+          "cue": "currō · ran",
+          "answers": [
+            "cucurrit"
+          ],
+          "feedback": "Currō forms its perfect by reduplication. Compare currit, “he runs.”"
+        },
+        {
+          "id": "H04",
+          "prompt": "Mīlitēs castra ad flūmen ___.",
+          "cue": "pōnō · pitched",
+          "answers": [
+            "posuērunt",
+            "posuēre"
+          ],
+          "feedback": "The perfect stem is posu-. Either -ērunt or -ēre marks the third person plural."
+        },
+        {
+          "id": "H05",
+          "prompt": "Caesar iam mīlitēs in oppidum ___.",
+          "cue": "dūcō · had led",
+          "answers": [
+            "dūxerat"
+          ],
+          "feedback": "Dūx- is the perfect stem. The ending -erat marks the pluperfect singular here."
+        },
+        {
+          "id": "H06",
+          "prompt": "Nōs iam nāvēs ___.",
+          "cue": "relinquō · had left",
+          "answers": [
+            "relīquerāmus"
+          ],
+          "feedback": "Relīquī supplies the long ī of the stem. Add -erāmus for “we had.”"
+        },
+        {
+          "id": "H07",
+          "prompt": "Vōs bellum cum Britannīs ___.",
+          "cue": "gerō · had waged",
+          "answers": [
+            "gesserātis"
+          ],
+          "feedback": "Bellum gerere means “to wage war.” Use gess- and the ending -erātis."
+        },
+        {
+          "id": "H08",
+          "prompt": "Ego epistulam ___.",
+          "cue": "scrībō · will have written",
+          "answers": [
+            "scrīpserō"
+          ],
+          "feedback": "The first person singular future perfect ends in -erō."
+        },
+        {
+          "id": "H09",
+          "prompt": "Tū nūntium ___.",
+          "cue": "mittō · will have sent",
+          "answers": [
+            "mīseris"
+          ],
+          "feedback": "Add -eris to mīs-. The cue puts the action in the future perfect."
+        },
+        {
+          "id": "H10",
+          "prompt": "Mīlitēs castra ___.",
+          "cue": "pōnō · will have pitched",
+          "answers": [
+            "posuerint"
+          ],
+          "feedback": "The third person plural future perfect ends in -erint. Compare posuerant, “they had pitched.”"
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "lesson": 19,
+      "roman": "XIX",
+      "section": 31,
+      "title": "The passive voice",
+      "task": "Supply the present, imperfect or future passive indicative. Use the ending -ris for the second person singular. In items 2 and 3 the length of the e determines the tense.",
+      "note": "Require the distinction between mitteris and mittēris in both directions, even in a class that generally accepts missing macrons. Lesson XIX singles out this pair.",
+      "items": [
+        {
+          "id": "I01",
+          "prompt": "Epistula ad Caesarem ___.",
+          "cue": "mittō · is being sent",
+          "answers": [
+            "mittitur"
+          ],
+          "feedback": "Epistula is singular, so the verb ends in -itur."
+        },
+        {
+          "id": "I02",
+          "prompt": "Nunc tū ad Caesarem ___.",
+          "cue": "mittō · are being sent",
+          "answers": [
+            "mitteris"
+          ],
+          "feedback": "The e before -ris is short in the present. A long ē would make this future.",
+          "requireMacron": true
+        },
+        {
+          "id": "I03",
+          "prompt": "Crās tū ad Caesarem ___.",
+          "cue": "mittō · will be sent",
+          "answers": [
+            "mittēris"
+          ],
+          "feedback": "The future has a long ē before -ris. Without it, the form means “you are sent.”",
+          "requireMacron": true
+        },
+        {
+          "id": "I04",
+          "prompt": "Epistulae ad rēgem ___.",
+          "cue": "mittō · are being sent",
+          "answers": [
+            "mittuntur"
+          ],
+          "feedback": "The plural subject takes -untur in the present passive."
+        },
+        {
+          "id": "I05",
+          "prompt": "Nōs ad pontem ___.",
+          "cue": "dūcō · are being led",
+          "answers": [
+            "dūcimur"
+          ],
+          "feedback": "The first person plural present passive ends in -imur."
+        },
+        {
+          "id": "I06",
+          "prompt": "Urbs ā mīlitibus ___.",
+          "cue": "dēfendō · was being defended",
+          "answers": [
+            "dēfendēbātur"
+          ],
+          "feedback": "Urbs is singular. The soldiers are the agents, introduced by ā."
+        },
+        {
+          "id": "I07",
+          "prompt": "Vōs ad nāvēs ___.",
+          "cue": "dūcō · were being led",
+          "answers": [
+            "dūcēbāminī"
+          ],
+          "feedback": "Vōs calls for -minī. The -ēbā- before it marks the imperfect."
+        },
+        {
+          "id": "I08",
+          "prompt": "Ego ad rēgem ___.",
+          "cue": "mittō · will be sent",
+          "answers": [
+            "mittar"
+          ],
+          "feedback": "The first person singular future passive ends in -ar."
+        },
+        {
+          "id": "I09",
+          "prompt": "Oppidum ā mīlitibus ___.",
+          "cue": "dēfendō · will be defended",
+          "answers": [
+            "dēfendētur"
+          ],
+          "feedback": "The future has -ētur in the third person singular."
+        },
+        {
+          "id": "I10",
+          "prompt": "Nāvēs ab hostibus ___.",
+          "cue": "incendō · will be set on fire",
+          "answers": [
+            "incendentur"
+          ],
+          "feedback": "Nāvēs is plural. The future has -entur where the present has -untur."
+        }
+      ]
+    },
+    {
+      "id": "J",
+      "lesson": 19,
+      "roman": "XIX",
+      "section": 32,
+      "title": "The perfect passive system",
+      "task": "Each verb has two parts. Write only the missing word. Make the participle agree with the subject, or supply the appropriate form of sum.",
+      "note": "The first six items test agreement in gender and number. The last four items supply the participle so that students must choose the auxiliary.",
+      "items": [
+        {
+          "id": "J01",
+          "prompt": "Nūntius ad rēgem ___ est.",
+          "cue": "mittō · has been sent",
+          "answers": [
+            "missus"
+          ],
+          "feedback": "The fourth principal part missum gives miss-. Nūntius is masculine singular."
+        },
+        {
+          "id": "J02",
+          "prompt": "Epistula ad rēgem ___ est.",
+          "cue": "mittō · has been sent",
+          "answers": [
+            "missa"
+          ],
+          "feedback": "Epistula is feminine singular, so the participle ends in -a."
+        },
+        {
+          "id": "J03",
+          "prompt": "Dōna ad rēgem ___ sunt.",
+          "cue": "mittō · have been sent",
+          "answers": [
+            "missa"
+          ],
+          "feedback": "Dōna is neuter plural. The ending -a looks like the feminine singular, but sunt is plural."
+        },
+        {
+          "id": "J04",
+          "prompt": "Mīlitēs ad flūmen ___ erant.",
+          "cue": "dūcō · had been led",
+          "answers": [
+            "ductī"
+          ],
+          "feedback": "Use duct- from ductum and -ī for the masculine plural subject."
+        },
+        {
+          "id": "J05",
+          "prompt": "Nāvēs ab hostibus ___ erant.",
+          "cue": "incendō · had been set on fire",
+          "answers": [
+            "incēnsae"
+          ],
+          "feedback": "Incēnsum supplies the stem. Nāvēs requires feminine plural -ae."
+        },
+        {
+          "id": "J06",
+          "prompt": "Oppidum hostibus ___ erit.",
+          "cue": "trādō · will have been surrendered",
+          "answers": [
+            "trāditum"
+          ],
+          "feedback": "Oppidum is neuter singular. Hostibus names those to whom the town will be surrendered."
+        },
+        {
+          "id": "J07",
+          "prompt": "Epistula ā puellā scrīpta ___.",
+          "cue": "scrībō · has been written",
+          "answers": [
+            "est"
+          ],
+          "feedback": "The perfect passive uses the present of sum. Epistula is singular."
+        },
+        {
+          "id": "J08",
+          "prompt": "Castra ā mīlitibus dēfēnsa ___.",
+          "cue": "dēfendō · have been defended",
+          "answers": [
+            "sunt"
+          ],
+          "feedback": "The Latin noun castra is plural even when English uses “camp.”"
+        },
+        {
+          "id": "J09",
+          "prompt": "Pōns ab hostibus incēnsus ___.",
+          "cue": "incendō · had been set on fire",
+          "answers": [
+            "erat"
+          ],
+          "feedback": "The pluperfect passive uses the imperfect of sum. Pōns is singular."
+        },
+        {
+          "id": "J10",
+          "prompt": "Hostēs ā Caesare victī ___.",
+          "cue": "vincō · will have been defeated",
+          "answers": [
+            "erunt"
+          ],
+          "feedback": "The future perfect passive uses the future of sum. Hostēs is plural."
+        }
+      ]
+    },
+    {
+      "id": "K",
+      "lesson": 25,
+      "roman": "XXV",
+      "section": 31,
+      "title": "Third-conjugation verbs in -iō",
+      "task": "Supply the complete Latin verb. Follow the cue for tense and voice. In items 9 and 10, give the present active imperative.",
+      "note": "The first three items contrast capit, capiunt and capient. These sentence prompts complement the synopses of accipiō, cupiō and coniciō in Lesson XXV Drill A.",
+      "items": [
+        {
+          "id": "K01",
+          "prompt": "Mīles portam ___.",
+          "cue": "capiō · seizes",
+          "answers": [
+            "capit"
+          ],
+          "feedback": "The third person singular follows the same pattern as mittit."
+        },
+        {
+          "id": "K02",
+          "prompt": "Mīlitēs portam ___.",
+          "cue": "capiō · seize",
+          "answers": [
+            "capiunt"
+          ],
+          "feedback": "Keep the i before -unt in the third person plural."
+        },
+        {
+          "id": "K03",
+          "prompt": "Mīlitēs portam ___.",
+          "cue": "capiō · will seize",
+          "answers": [
+            "capient"
+          ],
+          "feedback": "The future ends in -ient. Compare the present in -iunt."
+        },
+        {
+          "id": "K04",
+          "prompt": "Hostēs ad flūmen ___.",
+          "cue": "fugiō · were fleeing",
+          "answers": [
+            "fugiēbant"
+          ],
+          "feedback": "The imperfect of fugiō keeps i before -ēba-. Fugō would mean “put to flight.”"
+        },
+        {
+          "id": "K05",
+          "prompt": "Nōs dōna ā rēge ___.",
+          "cue": "accipiō · receive",
+          "answers": [
+            "accipimus"
+          ],
+          "feedback": "The first person plural ends in -imus, as in mittimus."
+        },
+        {
+          "id": "K06",
+          "prompt": "Vōs in oppidō ___.",
+          "cue": "capiō · were being captured",
+          "answers": [
+            "capiēbāminī"
+          ],
+          "feedback": "The -iēbā- marks the imperfect here. The ending -minī gives the second person plural passive."
+        },
+        {
+          "id": "K07",
+          "prompt": "Saxa in flūmen ___.",
+          "cue": "iaciō · are being thrown",
+          "answers": [
+            "iaciuntur"
+          ],
+          "feedback": "The neuter plural subject requires the plural passive ending -iuntur."
+        },
+        {
+          "id": "K08",
+          "prompt": "Opus crās ___.",
+          "cue": "cōnficiō · will be finished",
+          "answers": [
+            "cōnficiētur"
+          ],
+          "feedback": "Keep the i before the future passive ending -ētur."
+        },
+        {
+          "id": "K09",
+          "prompt": "Puer, hoc ___!",
+          "cue": "faciō · do, singular",
+          "answers": [
+            "fac"
+          ],
+          "feedback": "Faciō has the short command fac, like dīc and dūc in Lesson XVIII."
+        },
+        {
+          "id": "K10",
+          "prompt": "Puerī, hoc ___!",
+          "cue": "faciō · do, plural",
+          "answers": [
+            "facite"
+          ],
+          "feedback": "The plural imperative keeps the ordinary ending -ite."
+        },
+        {
+          "id": "K11",
+          "prompt": "Nunc tū ab hostibus ___.",
+          "cue": "capiō · are being captured",
+          "answers": [
+            "caperis"
+          ],
+          "feedback": "The second person singular ends in -eris, as in mitteris. Capiēris would be future."
+        }
+      ]
+    },
+    {
+      "id": "L",
+      "lesson": 25,
+      "roman": "XXV",
+      "section": 32,
+      "title": "Perfect stems in context",
+      "task": "Supply one word. For a passive form, write just the participle or auxiliary that is missing. In items 9 and 10, distinguish the two perfect stems by vowel length. Mark all long vowels in these two answers.",
+      "note": "The final pair revisits the Lesson XXV warning about cadō and caedō. These two verbs belong to the regular third conjugation. Their contrast is included here because caedō enters the vocabulary in XXV.",
+      "items": [
+        {
+          "id": "L01",
+          "prompt": "Dux oppidum ___.",
+          "cue": "capiō · has captured",
+          "answers": [
+            "cēpit"
+          ],
+          "feedback": "Cēpī gives the perfect stem cēp-. Compare capit, “he captures.”"
+        },
+        {
+          "id": "L02",
+          "prompt": "Nōs epistulam iam ___.",
+          "cue": "accipiō · had received",
+          "answers": [
+            "accēperāmus"
+          ],
+          "feedback": "Accēpī supplies the stem accēp-. Add -erāmus."
+        },
+        {
+          "id": "L03",
+          "prompt": "Mīlitēs opus ___.",
+          "cue": "cōnficiō · will have finished",
+          "answers": [
+            "cōnfēcerint"
+          ],
+          "feedback": "The perfect stem is cōnfēc-. The third person plural future perfect ends in -erint."
+        },
+        {
+          "id": "L04",
+          "prompt": "Mīles saxum in flūmen ___.",
+          "cue": "iaciō · threw",
+          "answers": [
+            "iēcit"
+          ],
+          "feedback": "Iaciō changes its stem to iēc- in the perfect system."
+        },
+        {
+          "id": "L05",
+          "prompt": "Hostēs ad nāvēs ___.",
+          "cue": "fugiō · fled",
+          "answers": [
+            "fūgērunt",
+            "fūgēre"
+          ],
+          "feedback": "The long ū belongs to fūgī. Both -ērunt and -ēre are possible, but fugere without macrons is the infinitive.",
+          "rejectUnmarked": [
+            "fugere"
+          ]
+        },
+        {
+          "id": "L06",
+          "prompt": "Urbs ā Caesare ___ est.",
+          "cue": "capiō · has been captured",
+          "answers": [
+            "capta"
+          ],
+          "feedback": "The stem capt- comes from captum. Urbs is feminine singular."
+        },
+        {
+          "id": "L07",
+          "prompt": "Saxa in flūmen ___ erant.",
+          "cue": "iaciō · had been thrown",
+          "answers": [
+            "iacta"
+          ],
+          "feedback": "Use iact- from iactum. Saxa is neuter plural."
+        },
+        {
+          "id": "L08",
+          "prompt": "Opus cōnfectum ___.",
+          "cue": "cōnficiō · will have been finished",
+          "answers": [
+            "erit"
+          ],
+          "feedback": "Opus is singular. The auxiliary for the future perfect is erit."
+        },
+        {
+          "id": "L09",
+          "prompt": "Ego dē mūrō ___.",
+          "cue": "I fell · perfect",
+          "answers": [
+            "cecidī"
+          ],
+          "feedback": "Cadō has the perfect cecidī with a short first i. The subject falls.",
+          "requireMacron": true
+        },
+        {
+          "id": "L10",
+          "prompt": "Ego arborem ___.",
+          "cue": "I cut down · perfect",
+          "answers": [
+            "cecīdī"
+          ],
+          "feedback": "Caedō has the perfect cecīdī with a long first ī. Arborem is the direct object.",
+          "requireMacron": true
+        }
+      ]
     }
   ]
 }
