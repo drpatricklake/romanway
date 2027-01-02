@@ -1,3 +1,4 @@
+import {checkLessonCounts} from './lesson-counts.mjs';
 // Exercise the generated application. Only login and class settings are simulated.
 import {readFileSync as read} from 'node:fs';
 import {chromium} from 'playwright';
@@ -54,37 +55,46 @@ const forum=file('index.html').includes('function beginLocalPractice()');
 const mock=file('developer/tests/browser.test.mjs').split('const mock=`')[1].split('`;')[0];
 const browser=await chromium.launch({headless:true,executablePath:process.env.ROMANWAY_CHROMIUM_PATH,args:['--no-sandbox']});
 const errors=[],external=[];
-const page=await browser.newPage({viewport:{width:390,height:844},hasTouch:true,serviceWorkers:'block'});
-page.setDefaultTimeout(30000);
-page.on('pageerror',e=>{errors.push(e.message);console.error(e.message.slice(0,200))});
 function hook(){
 
- window.qa={scrollEntry,history:BibliothecaHistory,render,ACT,rdState,lessonProgress,nleState,nleScore,nleItems,readingById,screen:()=>screenBiblioteca(),
+ window.qa={syncRewards:window.syncLessonRewards,NOTES_BY,GRIDS,TSETS,setState,LABSETS,labState,
+  scrollEntry,history:BibliothecaHistory,render,ACT,rdState,lessonProgress,nleState,nleScore,nleItems,readingById,screen:()=>screenBiblioteca(),
   get state(){return S},get view(){return V},get ladder(){return LADDER},get sets(){return NLESETS},
   body:n=>LREG[n].body('gate'),tabs:n=>LREG[n].tabs(),persist,
 
  };
 }
 let html=file('index.html')
+ .replace('function monEarned(m){','window.syncLessonRewards=sync; function monEarned(m){')
  .replace(' function rungs(){return LADDER.map',' window.qaBib={unlocked,isDone,lessonComplete,task,settle,bs}; function rungs(){return LADDER.map')
  .replace('\nrender();\n})();\n</script>',()=> '\n('+hook.toString()+')();\nrender();\n})();\n</script>');
 const origin='http://127.0.0.1:18977';
-await page.route('**/*',async route=>{
- const url=new URL(route.request().url()),name=url.pathname.slice(1);
- if(url.hostname==="fonts.googleapis.com")return route.abort();
- if(url.origin!==origin||forum&&/firebase|^api\//.test(name)){external.push(name);return route.abort()}
- if(!name)return route.fulfill({contentType:'text/html',body:html});
- if(name==='firebase-auth.js')return route.fulfill({contentType:'text/javascript',body:mock});
- if(['app-config.js','pilot-core.js','word-forms.js','app-bootstrap.js','local-progress.js'].includes(name))return route.fulfill({contentType:'text/javascript',body:file(name)});
- return route.fulfill({status:404,body:''});
-});
-async function login(){
- await page.goto(origin,{waitUntil:'domcontentloaded'});
- if(forum)await page.locator('[data-act="local-start"]').click();
- else await page.getByRole('button',{name:'Continue with Google'}).click();
- await page.waitForFunction(()=>window.qa?.state.user);
+async function newPage(){
+ const page=await browser.newPage({viewport:{width:390,height:844},hasTouch:true,serviceWorkers:'block'});
+ page.setDefaultTimeout(30000);
+ page.on('pageerror',e=>{errors.push(e.message);console.error(e.message.slice(0,200))});
+ await page.route('**/*',async route=>{
+  const url=new URL(route.request().url()),name=url.pathname.slice(1);
+  if(url.hostname==="fonts.googleapis.com")return route.abort();
+  if(url.origin!==origin||forum&&/firebase|^api\//.test(name)){external.push(name);return route.abort()}
+  if(!name)return route.fulfill({contentType:'text/html',body:html});
+  if(name==='firebase-auth.js')return route.fulfill({contentType:'text/javascript',body:mock});
+  if(['app-config.js','pilot-core.js','word-forms.js','app-bootstrap.js','local-progress.js'].includes(name))return route.fulfill({contentType:'text/javascript',body:file(name)});
+  return route.fulfill({status:404,body:''});
+ });
+ return page;
+}
+const page=await newPage();
+async function login(pageToOpen=page){
+ await pageToOpen.goto(origin,{waitUntil:'domcontentloaded'});
+ if(forum)await pageToOpen.locator('[data-act="local-start"]').click();
+ else await pageToOpen.getByRole('button',{name:'Continue with Google'}).click();
+ await pageToOpen.waitForFunction(()=>window.qa?.state.user);
 }
 try{
+ const countsPage=await newPage();
+ await checkLessonCounts(countsPage,()=>login(countsPage),forum);
+ await countsPage.close();
  await login();
 
  assert.deepEqual(await page.evaluate(()=>qa.ladder.map(r=>[r.id,r.L,r.title,r.lines])),data.map(r=>[r.id,r.L,r.title,r.lines]));

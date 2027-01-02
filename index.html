@@ -7370,7 +7370,7 @@ LREG[16]={
   if(tb==='ladder')return tabLadder(16);
   return '';
  },
- progress:function(){var parts=[lessonPartStatus(notesStatus('l16').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(16).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l16A')&&okRefOf('l16B'),"group",[["l16A", "drill"], ["l16B", "drill"]]),lessonPartStatus(setProgress('l16X').n>=setProgress('l16X').t,"group",[["l16X", "set"]]),lessonPartStatus(labDone('M')>=10,"lab",["M"],10),lessonPartStatus(nleState('nle16').done,"nle",["nle"])];return summarizeLessonParts(parts,7)}
+ progress:function(){var parts=[lessonPartStatus(notesStatus('l16').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(16).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l16A')&&okRefOf('l16B'),"group",[["l16A", "drill"], ["l16B", "drill"]]),lessonPartStatus(setProgress('l16X').n>=setProgress('l16X').t,"group",[["l16X", "set"]]),lessonPartStatus(labDone('M')>=10,"lab",["M"],10),lessonPartStatus(nleState('nle16').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'neuter3',lesson:16,title:'Third declension neuter nouns',html:function(){return tabNeut('Consonant stem','corpus, corporis n.',n16cols(N16[0],'corpus'))+tabNeut('i-stems','mare and animal',n16cols(N16[6],'mare').concat(n16cols(N16[7],'animal')))}});
 
@@ -7609,7 +7609,7 @@ LREG[18]={
   if(tb==='ladder')return tabLadder(18);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l18').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(18).s==='done',"vocab",["vocab"]),lessonPartStatus(sp('l18A')&&sp('l18B'),"group",[["l18A", "set"], ["l18B", "set"]]),lessonPartStatus(sp('l18X'),"group",[["l18X", "set"]]),lessonPartStatus(labDone('N')>=10,"lab",["N"],10),lessonPartStatus(nleState('nle18').done,"nle",["nle"])];return summarizeLessonParts(parts,7)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l18').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(18).s==='done',"vocab",["vocab"]),lessonPartStatus(sp('l18A')&&sp('l18B'),"group",[["l18A", "set"], ["l18B", "set"]]),lessonPartStatus(sp('l18X'),"group",[["l18X", "set"]]),lessonPartStatus(labDone('N')>=10,"lab",["N"],10),lessonPartStatus(nleState('nle18').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'conj3',lesson:18,title:'Third conjugation active (mittō)',html:function(){var g=chartForms18();return chartKey18()+conjTbl('Present','mittō, mittere, mīsī, missum',0,g.pres)+conjTbl('Imperfect','',0,g.imp)+conjTbl('Future','',0,g.fut)+conjTbl('Perfect','',0,g.perf)+conjTbl('Pluperfect','',0,g.plup)+conjTbl('Future perfect','',0,g.fp)}});
 
@@ -7750,7 +7750,7 @@ LREG[17]={
   if(tb==='ladder')return tabLadder(17);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(okRefOf('l17F')&&okRefOf('l17III')&&okRefOf('l17V'),"group",[["l17F", "drill"], ["l17III", "drill"], ["l17V", "drill"]]),lessonPartStatus(['l17IV','l17VI','l17VII','l17X'].every(sp),"group",[["l17IV", "set"], ["l17VI", "set"], ["l17VII", "set"], ["l17X", "set"]]),lessonPartStatus(labDone('O')>=7,"lab",["O"],7),lessonPartStatus(!!(rdState().tr.oh||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle17').done,"nle",["nle"])];return summarizeLessonParts(parts,6)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(okRefOf('l17F')&&okRefOf('l17III')&&okRefOf('l17V'),"group",[["l17F", "drill"], ["l17III", "drill"], ["l17V", "drill"]]),lessonPartStatus(['l17IV','l17VI','l17VII','l17X'].every(sp),"group",[["l17IV", "set"], ["l17VI", "set"], ["l17VII", "set"], ["l17X", "set"]]),lessonPartStatus(labDone('O')>=7,"lab",["O"],7),lessonPartStatus(!!(rdState().tr.oh||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle17').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 
 /* ================= Lesson XIX: third conjugation, passive voice; ablative of separation; Roman dress ================= */
@@ -7961,7 +7961,7 @@ LREG[19]={
   if(tb==='ladder')return tabLadder(19);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l19').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(19).s==='done',"vocab",["vocab"]),lessonPartStatus(sp('l19A')&&sp('l19B')&&sp('l19C')&&sp('l19D'),"group",[["l19A", "set"], ["l19B", "set"], ["l19C", "set"], ["l19D", "set"]]),lessonPartStatus(sp('l19X'),"group",[["l19X", "set"]]),lessonPartStatus(labDone('P')>=10,"lab",["P"],10),lessonPartStatus(nleState('nle19').done,"nle",["nle"])];return summarizeLessonParts(parts,7)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l19').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(19).s==='done',"vocab",["vocab"]),lessonPartStatus(sp('l19A')&&sp('l19B')&&sp('l19C')&&sp('l19D'),"group",[["l19A", "set"], ["l19B", "set"], ["l19C", "set"], ["l19D", "set"]]),lessonPartStatus(sp('l19X'),"group",[["l19X", "set"]]),lessonPartStatus(labDone('P')>=10,"lab",["P"],10),lessonPartStatus(nleState('nle19').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'pass3',lesson:19,title:'Third conjugation passive (mittō)',html:function(){var g=g3p('mitt');return passTbl('Present passive','',g.pres)+passTbl('Imperfect passive','',g.imp)+passTbl('Future passive','',g.fut)}});
 
@@ -8145,7 +8145,7 @@ LREG[20]={
   if(tb==='ladder')return tabLadder(20);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l20').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(20).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l20A')&&okRefOf('l20B')&&okRefOf('l20C'),"group",[["l20A", "drill"], ["l20B", "drill"], ["l20C", "drill"]]),lessonPartStatus(sp('l20X'),"group",[["l20X", "set"]]),lessonPartStatus(labDone('Q')>=9,"lab",["Q"],9),lessonPartStatus(!!(rdState().tr.mt||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle20').done,"nle",["nle"])];return summarizeLessonParts(parts,8)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l20').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(20).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l20A')&&okRefOf('l20B')&&okRefOf('l20C'),"group",[["l20A", "drill"], ["l20B", "drill"], ["l20C", "drill"]]),lessonPartStatus(sp('l20X'),"group",[["l20X", "set"]]),lessonPartStatus(labDone('Q')>=9,"lab",["Q"],9),lessonPartStatus(!!(rdState().tr.mt||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle20').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'adj3',lesson:20,title:'Third declension adjectives',html:function(){return adjTbl3('i-stem: fortis, forte','',ADJ3[0])+adjTbl3('Three termination: ācer, ācris, ācre','',ADJ3[6])}});
 
@@ -8316,7 +8316,7 @@ LREG[21]={
   if(tb==='ladder')return tabLadder(21);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l21').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(21).s==='done',"vocab",["vocab"]),lessonPartStatus(sp('l21A')&&okRefOf('l21B')&&sp('l21C'),"group",[["l21B", "drill"], ["l21A", "set"], ["l21C", "set"]]),lessonPartStatus(sp('l21X'),"group",[["l21X", "set"]]),lessonPartStatus(labDone('R')>=10,"lab",["R"],10),lessonPartStatus(!!(rdState().tr.lc||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle21').done,"nle",["nle"])];return summarizeLessonParts(parts,8)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l21').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(21).s==='done',"vocab",["vocab"]),lessonPartStatus(sp('l21A')&&okRefOf('l21B')&&sp('l21C'),"group",[["l21B", "drill"], ["l21A", "set"], ["l21C", "set"]]),lessonPartStatus(sp('l21X'),"group",[["l21X", "set"]]),lessonPartStatus(labDone('R')>=10,"lab",["R"],10),lessonPartStatus(!!(rdState().tr.lc||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle21').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'rel',lesson:21,title:'The relative pronoun',html:function(){return '<h3>quī, quae, quod</h3>'+relTbl()}});
 
@@ -8566,7 +8566,7 @@ LREG[22]={
   if(tb==='ladder')return tabLadder(22);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l22').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(22).s==='done',"vocab",["vocab"]),lessonPartStatus(sp('l22A')&&sp('l22B'),"group",[["l22A", "set"], ["l22B", "set"]]),lessonPartStatus(sp('l22X'),"group",[["l22X", "set"]]),lessonPartStatus(labDone('S')>=10,"lab",["S"],10),lessonPartStatus(!!(rdState().tr.cm||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle22').done,"nle",["nle"])];return summarizeLessonParts(parts,8)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l22').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(22).s==='done',"vocab",["vocab"]),lessonPartStatus(sp('l22A')&&sp('l22B'),"group",[["l22A", "set"], ["l22B", "set"]]),lessonPartStatus(sp('l22X'),"group",[["l22X", "set"]]),lessonPartStatus(labDone('S')>=10,"lab",["S"],10),lessonPartStatus(!!(rdState().tr.cm||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle22').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'quis',lesson:22,title:'The interrogative pronoun and adjective',html:function(){return '<h3>quis, quid</h3>'+quisTbl()+'<h3>quī, quae, quod</h3>'+relTbl()}});
 
@@ -8717,7 +8717,7 @@ LREG[23]={
   if(tb==='ladder')return tabLadder(23);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l23').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(23).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l23A')&&sp('l23B')&&sp('l23C'),"group",[["l23A", "drill"], ["l23B", "set"], ["l23C", "set"]]),lessonPartStatus(sp('l23X'),"group",[["l23X", "set"]]),lessonPartStatus(labDone('T')>=9,"lab",["T"],9),lessonPartStatus(!!(rdState().tr.hc||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle23').done,"nle",["nle"])];return summarizeLessonParts(parts,8)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l23').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(23).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l23A')&&sp('l23B')&&sp('l23C'),"group",[["l23A", "drill"], ["l23B", "set"], ["l23C", "set"]]),lessonPartStatus(sp('l23X'),"group",[["l23X", "set"]]),lessonPartStatus(labDone('T')>=9,"lab",["T"],9),lessonPartStatus(!!(rdState().tr.hc||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle23').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'conj4',lesson:23,title:'Fourth conjugation: audiō',html:function(){var g=g4('aud','audīv'),gp=g4p('aud');return conjTbl('Present active','audiō, audīre, audīvī, audītum',0,g.pres)+passTbl('Present passive','',gp.pres)+conjTbl('Imperfect active','',0,g.imp)+conjTbl('Future active','',0,g.fut)}});
 
@@ -8826,7 +8826,7 @@ LREG[24]={
   if(tb==='ladder')return tabLadder(24);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(okRefOf('l24F')&&okRefOf('l24G'),"group",[["l24F", "drill"], ["l24G", "drill"]]),lessonPartStatus(okRefOf('l24S'),"group",[["l24S", "drill"]]),lessonPartStatus(sp('l24V')&&sp('l24W')&&sp('l24U'),"group",[["l24V", "set"], ["l24W", "set"], ["l24U", "set"]]),lessonPartStatus(labDone('U')>=10,"lab",["U"],10),lessonPartStatus(sp('l24X'),"group",[["l24X", "set"]]),lessonPartStatus(nleState('nle24').done,"nle",["nle"])];return summarizeLessonParts(parts,7)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(okRefOf('l24F')&&okRefOf('l24G'),"group",[["l24F", "drill"], ["l24G", "drill"]]),lessonPartStatus(okRefOf('l24S'),"group",[["l24S", "drill"]]),lessonPartStatus(sp('l24V')&&sp('l24W')&&sp('l24U'),"group",[["l24V", "set"], ["l24W", "set"], ["l24U", "set"]]),lessonPartStatus(labDone('U')>=10,"lab",["U"],10),lessonPartStatus(sp('l24X'),"group",[["l24X", "set"]]),lessonPartStatus(nleState('nle24').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 
 
@@ -8973,7 +8973,7 @@ LREG[25]={
   if(tb==='ladder')return tabLadder(25);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l25').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(25).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l25A')&&sp('l25B')&&sp('l25C'),"group",[["l25A", "drill"], ["l25B", "set"], ["l25C", "set"]]),lessonPartStatus(sp('l25X'),"group",[["l25X", "set"]]),lessonPartStatus(labDone('V')>=9,"lab",["V"],9),lessonPartStatus(!!(rdState().tr.ms||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle25').done,"nle",["nle"])];return summarizeLessonParts(parts,8)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l25').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(25).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l25A')&&sp('l25B')&&sp('l25C'),"group",[["l25A", "drill"], ["l25B", "set"], ["l25C", "set"]]),lessonPartStatus(sp('l25X'),"group",[["l25X", "set"]]),lessonPartStatus(labDone('V')>=9,"lab",["V"],9),lessonPartStatus(!!(rdState().tr.ms||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle25').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'conj3i',lesson:25,title:'-iō verbs: capiō',html:function(){var g=g3i('cap','cēp'),gp=g3ip('cap');return conjTbl('Present active','capiō, capere, cēpī, captum',0,g.pres)+passTbl('Present passive','',gp.pres)+conjTbl('Imperfect active','',0,g.imp)+conjTbl('Future active','',0,g.fut)}});
 
@@ -9123,7 +9123,7 @@ LREG[26]={
   if(tb==='ladder')return tabLadder(26);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l26').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(26).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l26A')&&sp('l26B')&&sp('l26C'),"group",[["l26A", "drill"], ["l26B", "set"], ["l26C", "set"]]),lessonPartStatus(sp('l26X'),"group",[["l26X", "set"]]),lessonPartStatus(labDone('Y')>=11,"lab",["Y"],11),lessonPartStatus(nleState('nle26').done,"nle",["nle"])];return summarizeLessonParts(parts,7)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l26').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(26).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l26A')&&sp('l26B')&&sp('l26C'),"group",[["l26A", "drill"], ["l26B", "set"], ["l26C", "set"]]),lessonPartStatus(sp('l26X'),"group",[["l26X", "set"]]),lessonPartStatus(labDone('Y')>=11,"lab",["Y"],11),lessonPartStatus(nleState('nle26').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'prt',lesson:26,title:'Participles',html:function(){return '<h3>Present participle: mittēns</h3>'+prtTbl()+'<h3>All three participles</h3>'+prtSum()}});
 
@@ -9309,7 +9309,7 @@ LREG[27]={
   if(tb==='ladder')return tabLadder(27);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l27').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(27).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l27A')&&sp('l27B'),"group",[["l27A", "drill"], ["l27B", "set"]]),lessonPartStatus(sp('l27X'),"group",[["l27X", "set"]]),lessonPartStatus(labDone('Z')>=10,"lab",["Z"],10),lessonPartStatus(!!(rdState().tr.cm27||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle27').done,"nle",["nle"])];return summarizeLessonParts(parts,8)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l27').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(27).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l27A')&&sp('l27B'),"group",[["l27A", "drill"], ["l27B", "set"]]),lessonPartStatus(sp('l27X'),"group",[["l27X", "set"]]),lessonPartStatus(labDone('Z')>=10,"lab",["Z"],10),lessonPartStatus(!!(rdState().tr.cm27||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle27').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'tot',lesson:27,title:'The irregular -ius adjectives (tōtus)',html:function(){return '<h3>tōtus, tōta, tōtum</h3>'+totTbl()}});
 
@@ -9446,7 +9446,7 @@ LREG[28]={
   if(tb==='ladder')return tabLadder(28);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l28').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(28).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l28A')&&sp('l28B')&&okRefOf('l28C'),"group",[["l28A", "drill"], ["l28C", "drill"], ["l28B", "set"]]),lessonPartStatus(okRefOf('l28D')&&okRefOf('l28E'),"group",[["l28D", "drill"], ["l28E", "drill"]]),lessonPartStatus(sp('l28X'),"group",[["l28X", "set"]]),lessonPartStatus(labDone('AB')>=10,"lab",["AB"],10),lessonPartStatus(nleState('nle28').done,"nle",["nle"])];return summarizeLessonParts(parts,8)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l28').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(28).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l28A')&&sp('l28B')&&okRefOf('l28C'),"group",[["l28A", "drill"], ["l28C", "drill"], ["l28B", "set"]]),lessonPartStatus(okRefOf('l28D')&&okRefOf('l28E'),"group",[["l28D", "drill"], ["l28E", "drill"]]),lessonPartStatus(sp('l28X'),"group",[["l28X", "set"]]),lessonPartStatus(labDone('AB')>=10,"lab",["AB"],10),lessonPartStatus(nleState('nle28').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'d45',lesson:28,title:'Fourth and fifth declensions',html:function(){return '<h3>impetus, cornū</h3>'+d4Tbl()+'<h3>domus</h3>'+domTbl()+'<h3>rēs</h3>'+resTbl()}});
 
@@ -9610,7 +9610,7 @@ LREG[29]={
   if(tb==='ladder')return tabLadder(29);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l29').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(29).s==='done',"vocab",["vocab"]),lessonPartStatus(labDone('AC')>=10,"lab",["AC"],10),lessonPartStatus(sp('l29X'),"group",[["l29X", "set"]]),lessonPartStatus(nleState('nle29').done,"nle",["nle"])];return summarizeLessonParts(parts,6)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l29').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(29).s==='done',"vocab",["vocab"]),lessonPartStatus(labDone('AC')>=10,"lab",["AC"],10),lessonPartStatus(sp('l29X'),"group",[["l29X", "set"]]),lessonPartStatus(nleState('nle29').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'absabs',lesson:29,title:'The ablative absolute',html:function(){return '<h3>Patterns</h3><ol><li>noun + participle (present or perfect): <span class="lat">Ānulō āmissō</span></li><li>noun + noun: <span class="lat">Cicerōne duce</span></li><li>noun + adjective: <span class="lat">discipulīs pigrīs</span></li></ol><p class="note">The noun of the ablative absolute may not be the subject or object of the main clause.</p>'}});
 
@@ -9741,7 +9741,7 @@ LREG[30]={
   if(tb==='ladder')return tabLadder(30);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(okRefOf('l30S'),"group",[["l30S", "drill"]]),lessonPartStatus(sp('l30T')&&sp('l30U'),"group",[["l30T", "set"], ["l30U", "set"]]),lessonPartStatus(labDone('AD')>=8,"lab",["AD"],8),lessonPartStatus(sp('l30X'),"group",[["l30X", "set"]]),lessonPartStatus(nleState('nle30').done,"nle",["nle"])];return summarizeLessonParts(parts,6)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(okRefOf('l30S'),"group",[["l30S", "drill"]]),lessonPartStatus(sp('l30T')&&sp('l30U'),"group",[["l30T", "set"], ["l30U", "set"]]),lessonPartStatus(labDone('AD')>=8,"lab",["AD"],8),lessonPartStatus(sp('l30X'),"group",[["l30X", "set"]]),lessonPartStatus(nleState('nle30').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 
 
@@ -9971,7 +9971,7 @@ LREG[31]={
   if(tb==='ladder')return tabLadder(31);
   return '';
  },
- progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l31').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(31).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l31A')&&okRefOf('l31B'),"group",[["l31A", "drill"], ["l31B", "drill"]]),lessonPartStatus(sp('l31X'),"group",[["l31X", "set"]]),lessonPartStatus(labDone('AE')>=11,"lab",["AE"],11),lessonPartStatus(!!(rdState().tr.pr||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle31').done,"nle",["nle"])];return summarizeLessonParts(parts,8)}
+ progress:function(){var sp=function(i){var p=setProgress(i);return p.n>=p.t};var parts=[lessonPartStatus(notesStatus('l31').s==='done',"notes",["notes"]),lessonPartStatus(vocabStatus(31).s==='done',"vocab",["vocab"]),lessonPartStatus(okRefOf('l31A')&&okRefOf('l31B'),"group",[["l31A", "drill"], ["l31B", "drill"]]),lessonPartStatus(sp('l31X'),"group",[["l31X", "set"]]),lessonPartStatus(labDone('AE')>=11,"lab",["AE"],11),lessonPartStatus(!!(rdState().tr.pr||'').trim(),"reading",["read"]),lessonPartStatus(nleState('nle31').done,"nle",["nle"])];return summarizeLessonParts(parts,parts.length)}
 };
 CHARTS.push({id:'cmp',lesson:31,title:'Comparison of adjectives',html:function(){return '<h3>fortior, fortius</h3>'+cmpTbl()+'<h3>The three degrees</h3>'+degTbl()}});
 
